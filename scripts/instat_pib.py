@@ -27,7 +27,7 @@ Cette série remplace la capture EDEN 2018-2022 (identique à ± 0,01 Md sur ces
 n'a repris la base 2015 qu'à partir de 2014, sans rétropolation.
 
 Le classeur est lu dans un dossier local (par défaut
-`../sources-afrique-ouest/corpus/mali/instat-cn/`, téléchargé le 2026-12-04 avec son empreinte
+`../../sources-afrique-ouest/corpus/mali/instat-cn/`, téléchargé le 2026-12-04 avec son empreinte
 SHA-256) ; source : https://www.instat-mali.org/fr/publications/comptes-nationaux
 
     uv run scripts/instat_pib.py [--dossier CHEMIN]
@@ -42,7 +42,7 @@ import openpyxl
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
-DEFAUT = RACINE.parent / "sources-afrique-ouest" / "corpus" / "mali" / "instat-cn"
+DEFAUT = RACINE.parent.parent / "sources-afrique-ouest" / "corpus" / "mali" / "instat-cn"
 CLASSEUR = "comptes-nationaux-scn2008_pub.xlsx"
 TRIMESTRIEL = "tab-pib2004_4t2025_pub.xlsx"
 FEUILLE_TRIM = "PIB_Trim_CHainé_Millards_Fcfa"

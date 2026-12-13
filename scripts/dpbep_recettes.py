@@ -12,7 +12,7 @@ Contrôles :
     2024 = 2 185,2, à 0,2 Md près des valeurs lues ici ;
   - les lignes EDEN 2018-2022 du cache sont conservées telles quelles.
 
-Le PDF est lu dans `../sources-afrique-ouest/corpus/mali/` (pdftotext, poppler).
+Le PDF est lu dans `../../sources-afrique-ouest/corpus/mali/` (pdftotext, poppler).
 
     uv run scripts/dpbep_recettes.py [--dossier CHEMIN]
 """
@@ -25,7 +25,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache" / "ml-recettes-fiscales.csv"
-DEFAUT = RACINE.parent / "sources-afrique-ouest" / "corpus" / "mali"
+DEFAUT = RACINE.parent.parent / "sources-afrique-ouest" / "corpus" / "mali"
 PLF_2027, PAGE_2027 = "plf-2027-mali.pdf", 289
 PLF_2026, PAGE_2026 = "plf-2026-mali.pdf", 301
 SOURCE = ("TOFE du DPBEP 2027-2029 (PLF 2027, tableau 6, p. 289 du PDF ; réalisé, DGTCP mars 2026 ; "

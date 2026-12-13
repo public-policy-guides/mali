@@ -13,7 +13,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
-# Paramètres du modèle OpenFisca (../openfisca-mali) : capturés dans data/instantanes.yml (chemins
+# Paramètres du modèle OpenFisca (../../openfisca-mali) : capturés dans data/instantanes.yml (chemins
 # déclarés dans dispositifs/*.yml), lu au rendu SANS le modèle. Le modèle épingle openfisca-core<35 :
 # capturer dans un environnement jetable, recette dans la docstring de socle.instantanes.
 site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "itables>=2.9.2"]
@@ -25,7 +25,7 @@ package = false
 
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
-# { path = "../socle-socio-fiscal", editable = true }.
+# { path = "../../socle-socio-fiscal", editable = true }.
 socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 socle-uemoa = { git = "ssh://git@github.com/benjello/socle-uemoa.git", branch = "main" }
 
