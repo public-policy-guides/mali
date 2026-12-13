@@ -1,10 +1,24 @@
-# reperes-socio-fiscaux-mali
+# Mali — tax and benefit guide
+
+**Site: <https://public-policy-guides.github.io/mali/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
+
+An open, sourced guide to the tax and social benefit legislation of Mali: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+- **Status**: draft.
+- **Read**: [Français](https://public-policy-guides.github.io/mali/fr/).
+- **Feedback**: corrections and comments are welcome as [issues](https://github.com/public-policy-guides/mali/issues).
+
+## Français
+
+Guide ouvert et sourcé de la législation fiscale et sociale du Mali : ce que dit le droit, comment il a évolué, d’où vient chaque règle, avec renvoi aux textes officiels. État : ébauche. Site : <https://public-policy-guides.github.io/mali/>. Corrections et remarques bienvenues dans les *issues*.
+
+## For maintainers (notes in French)
 
 Repères socio-fiscaux du **Mali** : registre des sources, textes fiscaux et Journal officiel. Bâti
-sur le cœur réutilisable [`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal) — ce
+sur le cœur réutilisable `socle-socio-fiscal` (shared core, private) — ce
 dépôt ne contient que le spécifique Mali.
 
-## Contenu
+### Contenu
 
 | Élément | Rôle |
 |---|---|
@@ -13,7 +27,7 @@ dépôt ne contient que le spécifique Mali.
 | `site/` | volume Quarto (page impôt sur le revenu), rendu par `socle-rendre` |
 | `sources/registre.yml` | sources maliennes (à compléter), validées par `socle.registre` |
 
-## Installation
+### Installation
 
 ```bash
 uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git SSH)
@@ -22,13 +36,13 @@ uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git S
 > Le **modèle OpenFisca du Mali** n'existe pas encore comme dépôt voisin : le barème de l'impôt sur
 > le revenu est tracé directement à partir du **Code général des impôts** (article 10), sans modèle.
 
-## Build du site
+### Build du site
 
 ```bash
 uv run socle-rendre --racine . --site site
 ```
 
-## Tests
+### Tests
 
 ```bash
 uv run --extra dev pytest -q
