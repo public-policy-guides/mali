@@ -3,21 +3,13 @@
 site:
   titre: Guide des politiques publiques — Mali
   sous_titre: Histoire, textes, données et analyse des politiques publiques
-  portail_url: https://public-policy-guides.github.io/
-  libelle_portail: Tous les pays
   auteur: Mahdi Ben Jelloul
   langue: fr
   langues:
   - fr
   langue_defaut: fr
-  csl: guide.csl
   glossaire: ../glossaire.yml  # régénère les _glossaire.qmd des volumes à l'assemblage (socle)
-  theme:
-  - cosmo
-  - legendes.scss
-  crossref:
-    fig: Figure
-    tbl: Tableau
+  couleur_principale: '#1b6b4f'  # thème du socle (CSL, thème, filtres : défauts du socle par langue)
   include_after_body:
   - _glossaire.infobulles.html
   pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)

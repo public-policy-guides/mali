@@ -3,6 +3,8 @@ project:
   type: book
   output-dir: _site
 lang: fr
+filters:
+- _socle_insecables.lua
 book:
   title: Le marché du travail
   author: Mahdi Ben Jelloul
@@ -15,12 +17,12 @@ book:
   - _salaire_minimum.qmd
 bibliography:
 - references.json
-csl: guide.csl
+csl: _socle_guide.csl
 format:
   html:
     theme:
     - cosmo
-    - legendes.scss
+    - _socle_theme.scss
     include-after-body:
     - _glossaire.infobulles.html
     - _socle_infobulles.html
