@@ -1,14 +1,16 @@
 # Manifeste multi-book (schéma socle.structure) — Mali, édition française.
 # Engendre les _quarto.yml des volumes + l'accueil : socle-structurer --manifeste structure-fr.yml --racine site
 site:
-  titre: Repères socio-fiscaux — Mali
-  sous_titre: Sources et fiscalité
+  titre: Guide des politiques publiques — Mali
+  sous_titre: Histoire, textes, données et analyse des politiques publiques
+  portail_url: https://public-policy-guides.github.io/
+  libelle_portail: Tous les pays
   auteur: Mahdi Ben Jelloul
   langue: fr
   langues:
   - fr
   langue_defaut: fr
-  csl: precis.csl
+  csl: guide.csl
   glossaire: ../glossaire.yml  # régénère les _glossaire.qmd des volumes à l'assemblage (socle)
   theme:
   - cosmo
@@ -18,11 +20,11 @@ site:
     tbl: Tableau
   include_after_body:
   - _glossaire.infobulles.html
-  pied_de_page: '[Accueil](../index.html) · [Comment ces repères sont constitués](../comment-constitue.html)
+  pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
     · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:
   - references.json
-  objet: 'Ces repères documentent, dispositif par dispositif, la fiscalité du Mali : son histoire, les
+  objet: 'Ce guide documente, dispositif par dispositif, la fiscalité du Mali : son histoire, les
     textes qui la régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand
     des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde,
     pour que le lecteur puisse la vérifier.'

@@ -100,7 +100,7 @@ etapes:
       figure pas et reste à reconstituer (numéro spécial probable, absent du corpus). La loi
       n°08-002 du 8 février 2008 insère les articles 12 A et 12 B : l'impôt calculé est réduit de
       deux points de pourcentage au profit de l'employé à compter du 1er janvier 2008. Le code n'a
-      pas de clause d'effet : rattaché aux salaires de 2007 (convention des repères, règle 2).
+      pas de clause d'effet : rattaché aux salaires de 2007 (convention du guide, règle 2).
     date_effet: "2007-01-01"   # règle 2 (impôt annuel, retenue à la source : salaires 2007)
     statut: verifie
     textes:

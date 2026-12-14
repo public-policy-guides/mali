@@ -3,12 +3,12 @@
  "n_pages": 23,
  "pages": {
   "fr/comment-constitue.html": {
-   "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
+   "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
    "figures": 0,
    "mots_prose": 205,
    "n_cellules": 0,
    "titres": [
-    "Comment ces repères sont constitués",
+    "Comment ce guide est constitué",
     "Les sources",
     "La datation : continuités et ruptures",
     "Les barèmes et les séries chiffrées"
@@ -17,7 +17,7 @@
   "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
    "empreinte": "95e9847b6ca3d303ce6ee1fd8bc9455e31b6f6e8",
    "figures": 0,
-   "mots_prose": 311,
+   "mots_prose": 313,
    "n_cellules": 12,
    "titres": [
     "Table des matières",
@@ -29,7 +29,7 @@
   "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
    "empreinte": "f01f5eeb83f143e89e45c67696b2c70e20e2e1d1",
    "figures": 0,
-   "mots_prose": 193,
+   "mots_prose": 195,
    "n_cellules": 9,
    "titres": [
     "Table des matières",
@@ -41,7 +41,7 @@
   "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
    "empreinte": "ca9c5faae00693ac48bfba5b6369299ec4b31ae3",
    "figures": 0,
-   "mots_prose": 378,
+   "mots_prose": 380,
    "n_cellules": 15,
    "titres": [
     "Table des matières",
@@ -53,7 +53,7 @@
   "fr/cotisations-sociales/_prestations_familiales.html": {
    "empreinte": "bb98886d2f30d55fb5c8d352e462f3e8396607e2",
    "figures": 0,
-   "mots_prose": 392,
+   "mots_prose": 394,
    "n_cellules": 27,
    "titres": [
     "Table des matières",
@@ -65,7 +65,7 @@
   "fr/cotisations-sociales/index.html": {
    "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
    "figures": 0,
-   "mots_prose": 91,
+   "mots_prose": 93,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -76,7 +76,7 @@
   "fr/fiscalite/_annexe_comptes_nation.html": {
    "empreinte": "9fca811bf931f2eb11d4e2abc26cb0b4ae409f30",
    "figures": 4,
-   "mots_prose": 2038,
+   "mots_prose": 2040,
    "n_cellules": 517,
    "titres": [
     "Table des matières",
@@ -93,7 +93,7 @@
   "fr/fiscalite/_annexe_lois_finances.html": {
    "empreinte": "37643b87db474ca38383e563548e46f65c02ae92",
    "figures": 0,
-   "mots_prose": 265,
+   "mots_prose": 267,
    "n_cellules": 414,
    "titres": [
     "Annexe B — Annexe — Les lois de finances, 1997-2026"
@@ -102,7 +102,7 @@
   "fr/fiscalite/_droits_accises.html": {
    "empreinte": "b7a52925c8f532e4239e585bd9b8640d5f9304b2",
    "figures": 0,
-   "mots_prose": 848,
+   "mots_prose": 850,
    "n_cellules": 258,
    "titres": [
     "Table des matières",
@@ -115,7 +115,7 @@
   "fr/fiscalite/_droits_enregistrement.html": {
    "empreinte": "8e291ac1e824fa81bedce0777fbb470fd0c2139a",
    "figures": 0,
-   "mots_prose": 433,
+   "mots_prose": 435,
    "n_cellules": 103,
    "titres": [
     "Table des matières",
@@ -128,7 +128,7 @@
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "37042a2557099cbe6f7af64ac02ce9f29e8253e1",
    "figures": 0,
-   "mots_prose": 762,
+   "mots_prose": 764,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -154,7 +154,7 @@
   "fr/fiscalite/_impot_revenu.html": {
    "empreinte": "c54e830c2690ef8fd97f74287a6a211a93143ae3",
    "figures": 2,
-   "mots_prose": 4821,
+   "mots_prose": 4823,
    "n_cellules": 663,
    "titres": [
     "Table des matières",
@@ -180,9 +180,9 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "42906a5bf6e8f4ddcb0a382534831b6b7d8860f9",
+   "empreinte": "52ff614f180e8ef8c3a19d756eab8c8c135ac972",
    "figures": 0,
-   "mots_prose": 725,
+   "mots_prose": 727,
    "n_cellules": 51,
    "titres": [
     "Table des matières",
@@ -195,7 +195,7 @@
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "37c1e5ffe26ecb31e1c8f470c100b84e706cd6a8",
    "figures": 3,
-   "mots_prose": 2421,
+   "mots_prose": 2423,
    "n_cellules": 138,
    "titres": [
     "Table des matières",
@@ -213,7 +213,7 @@
   "fr/fiscalite/_taxe_fonciere.html": {
    "empreinte": "6e35ac1b533b83d500d4299bcb00218c6656f2ed",
    "figures": 0,
-   "mots_prose": 435,
+   "mots_prose": 437,
    "n_cellules": 68,
    "titres": [
     "Table des matières",
@@ -226,7 +226,7 @@
   "fr/fiscalite/index.html": {
    "empreinte": "8021f05de021cf36d4b713a332d9b377d5f3c4ab",
    "figures": 0,
-   "mots_prose": 185,
+   "mots_prose": 187,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -235,12 +235,12 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "ea258f1726c2ec511ea633da01ebf9af0e22da30",
+   "empreinte": "bcc2edc6bb77d12f818ec9e337ffce31c67916b5",
    "figures": 0,
-   "mots_prose": 280,
+   "mots_prose": 285,
    "n_cellules": 0,
    "titres": [
-    "Repères socio-fiscaux — Mali",
+    "Guide des politiques publiques — Mali",
     "Les parties",
     "I. Les prélèvements",
     "II. La protection sociale",
@@ -250,7 +250,7 @@
   "fr/marche-travail/_salaire_minimum.html": {
    "empreinte": "36484ac889d8f990b6291494a34ad2b18476cf96",
    "figures": 1,
-   "mots_prose": 469,
+   "mots_prose": 471,
    "n_cellules": 126,
    "titres": [
     "Table des matières",
@@ -263,7 +263,7 @@
   "fr/marche-travail/index.html": {
    "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
    "figures": 0,
-   "mots_prose": 45,
+   "mots_prose": 47,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -274,7 +274,7 @@
   "fr/retraites/_retraites_agents_publics.html": {
    "empreinte": "51659d19881834be2e8f03e544480aae33fa484a",
    "figures": 0,
-   "mots_prose": 263,
+   "mots_prose": 265,
    "n_cellules": 18,
    "titres": [
     "Table des matières",
@@ -286,7 +286,7 @@
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
    "empreinte": "edf2a3b782e278504403176c3446596a71623605",
    "figures": 0,
-   "mots_prose": 384,
+   "mots_prose": 386,
    "n_cellules": 21,
    "titres": [
     "Table des matières",
@@ -298,7 +298,7 @@
   "fr/retraites/index.html": {
    "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
    "figures": 0,
-   "mots_prose": 68,
+   "mots_prose": 70,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
