@@ -28,6 +28,8 @@ site:
     textes qui la régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand
     des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde,
     pour que le lecteur puisse la vérifier.'
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
   pages_generales:
   - index
   - comment-constitue
@@ -35,11 +37,22 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-- titre: I. Les prélèvements
-  resume: 'Ce que l''État prélève : l''impôt sur le revenu des personnes physiques (impôt sur les
-    traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane),
-    leur héritage colonial et leurs réformes, avec leur rendement et, en annexe, les comptes
-    nationaux du Mali.'
+- titre: I. Les revenus du travail et de l'activité
+  compte: revenus_primaires
+  resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles,
+    les subventions sur les produits et les revenus de la propriété.
+  volumes:
+  - slug: marche-travail
+    titre: Le marché du travail
+    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
+    chapitres:
+    - index.qmd
+    - _salaire_minimum.qmd
+- titre: II. Impôts, cotisations et prestations
+  compte: distribution_secondaire
+  resume: 'Ce que l''État, les collectivités et les caisses prélèvent sur les revenus
+    et servent aux ménages en espèces : impôts, cotisations, retraites et prestations
+    sociales.'
   volumes:
   - slug: fiscalite
     titre: Fiscalité
@@ -59,10 +72,6 @@ parties:
     - _annexe_comptes_nation.qmd
     - _annexe_lois_finances.qmd
     - _glossaire.qmd
-- titre: II. La protection sociale
-  resume: 'Ce que financent les cotisations sociales : assurance maladie obligatoire, retraites des
-    salariés et des agents publics, accidents du travail, politique de l''emploi.'
-  volumes:
   - slug: cotisations-sociales
     titre: Les cotisations sociales
     resume: 'Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites
@@ -81,12 +90,3 @@ parties:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
     - _retraites_agents_publics.qmd
-- titre: III. Le marché du travail
-  resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
-  volumes:
-  - slug: marche-travail
-    titre: Le marché du travail
-    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
-    chapitres:
-    - index.qmd
-    - _salaire_minimum.qmd

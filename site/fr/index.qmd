@@ -14,17 +14,25 @@ Ce guide documente, dispositif par dispositif, la fiscalité du Mali : son histo
 
 ::: {.sommaire-parties}
 
-### I. Les prélèvements {#partie-1}
+### I. Les revenus du travail et de l'activité {#partie-1}
 
-Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impôt sur les traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes, avec leur rendement et, en annexe, les comptes nationaux du Mali.
+[Formation et affectation primaire des revenus]{.etiquette-compte}
+
+Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions sur les produits et les revenus de la propriété.
+
+- [Le marché du travail](./marche-travail/)
+
+  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+
+### II. Impôts, cotisations et prestations {#partie-2}
+
+[Distribution secondaire du revenu]{.etiquette-compte}
+
+Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et servent aux ménages en espèces : impôts, cotisations, retraites et prestations sociales.
 
 - [Fiscalité](./fiscalite/)
 
   L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.
-
-### II. La protection sociale {#partie-2}
-
-Ce que financent les cotisations sociales : assurance maladie obligatoire, retraites des salariés et des agents publics, accidents du travail, politique de l'emploi.
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
@@ -33,13 +41,5 @@ Ce que financent les cotisations sociales : assurance maladie obligatoire, retra
 - [Les retraites](./retraites/)
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
-
-### III. Le marché du travail {#partie-3}
-
-Le salaire minimum : montants successifs et textes qui les fixent.
-
-- [Le marché du travail](./marche-travail/)
-
-  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
 :::
