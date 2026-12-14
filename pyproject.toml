@@ -1,7 +1,7 @@
 [project]
 name = "reperes-socio-fiscaux-mali"
 version = "0.1.0"
-description = "Repères socio-fiscaux du Mali : sources, fiscalité et Journal officiel. Bâti sur le cœur réutilisable socle-socio-fiscal."
+description = "Public Policy Guide — Mali: history, texts, data and analysis of public policy. Built on socle-socio-fiscal."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }

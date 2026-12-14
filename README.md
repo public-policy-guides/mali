@@ -1,4 +1,4 @@
-# Mali — tax and benefit guide
+# Public Policy Guide — Mali
 
 **Site: <https://public-policy-guides.github.io/mali/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 
@@ -22,7 +22,7 @@ Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
 
 ## For maintainers (notes in French)
 
-Repères socio-fiscaux du **Mali** : registre des sources, textes fiscaux et Journal officiel. Bâti
+Guide des politiques publiques — dépôt du **Mali** : registre des sources, textes fiscaux et Journal officiel. Bâti
 sur le cœur réutilisable `socle-socio-fiscal` (shared core, private) — ce
 dépôt ne contient que le spécifique Mali.
 
