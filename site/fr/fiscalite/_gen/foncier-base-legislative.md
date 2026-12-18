@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - [Arrêtés d'agrément au Code des investissements (exonération de l'impôt sur les revenus fonciers et de la taxe sur les biens de mainmorte)](https://sgg-mali.ml/JO/2003/mali-jo-2003-10.pdf) (J.O. de la République du Mali n°10 du 10 avril 2003, p. 2185-2186 (exemple))

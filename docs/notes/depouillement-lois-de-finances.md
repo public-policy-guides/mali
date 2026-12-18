@@ -132,5 +132,5 @@ mali-2015-56 p.39 (décret 2015-0857 du 28/12/2015). Aucune loi de règlement ad
 n'apparaît (ni titre, ni visa).
 
 `scripts/verifier_lois_finances.py` contrôle désormais aussi les lignes sans numéro : l'exercice doit
-figurer sur la page citée. Rejeu : **76 lignes, 0 anomalie** ; golden identique, `socle-recette` OK.
+figurer sur la page citée. Rejeu : **76 lignes, 0 anomalie** ; golden identique, `ppg-acceptance` OK.
 Bilan inchangé (60 `verifie`, 16 `a_reconstituer`).

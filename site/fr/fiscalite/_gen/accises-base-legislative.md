@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - Texte d'institution de l'ISCP et taux antérieurs à 1999 — à retrouver

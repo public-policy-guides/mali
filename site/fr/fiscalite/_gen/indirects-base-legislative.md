@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 ```
 
 - Loi n°90-115/AN-RM du 30 décembre 1990 portant institution de la Taxe sur la Valeur Ajoutée et de la Taxe sur les Prestations de Services

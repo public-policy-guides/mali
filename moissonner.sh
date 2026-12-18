@@ -1,6 +1,6 @@
 #!/bin/bash
 # Moissonnage JO Mali — ROBUSTE AUX COUPURES. Relançable à l'identique à tout moment :
-# chaque étape du moteur socle-corpus est idempotente/reprenable (base corpus_cache.db,
+# chaque étape du moteur ppg-corpus est idempotente/reprenable (base corpus_cache.db,
 # sha256, FTS). Ce superviseur réessaie avec attente progressive en cas d'échec réseau.
 #   ./moissonner.sh            # lance/reprend tout (sonder → telecharger → indexer → verifier)
 # Journal : moissonnage.log à côté. Après une coupure ou un reboot : relancer, il reprend.
@@ -20,9 +20,9 @@ etape(){
   log "$nom : OK"
 }
 log "=== moissonnage (reprise idempotente) ==="
-etape "sonder"      uv run socle-corpus sonder      --manifeste corpus.yml || exit 1
-etape "telecharger" uv run socle-corpus telecharger --manifeste corpus.yml || exit 1
-etape "indexer"     uv run socle-corpus indexer     --manifeste corpus.yml || exit 1
+etape "sonder"      uv run ppg-corpus probe      --manifest corpus.yml || exit 1
+etape "telecharger" uv run ppg-corpus download --manifest corpus.yml || exit 1
+etape "indexer"     uv run ppg-corpus index     --manifest corpus.yml || exit 1
 # verifier = un CONSTAT (code != 0 si citations non vérifiables), pas une panne : joué une fois
-uv run socle-corpus verifier --manifeste corpus.yml --citations sources/citations-jo.yml >> "$LOG" 2>&1; log "verifier : constat écrit (code $?)"
+uv run ppg-corpus verify --manifest corpus.yml --citations sources/citations-jo.yml >> "$LOG" 2>&1; log "verifier : constat écrit (code $?)"
 log "=== terminé ==="

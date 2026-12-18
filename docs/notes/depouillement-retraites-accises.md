@@ -8,7 +8,7 @@ page imprimée. **Aucune source non nationale utilisée** : ce que le corpus ne 
 
 Livrables : `dispositifs/retraites.yml` (11 étapes) et `dispositifs/droits-accises.yml` (15 étapes),
 tous deux validés par `socle.dispositif.charger` ; 33 entrées ajoutées à `sources/citations-jo.yml`
-(YAML relu et rechargé ; `socle-corpus verifier` non utilisé).
+(YAML relu et rechargé ; `ppg-corpus verify` non utilisé).
 
 ## A. Retraites
 

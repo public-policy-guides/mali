@@ -1,4 +1,4 @@
-# Manifeste du corpus JO Mali pour `socle-corpus` (socle.corpus).
+# Manifeste du corpus JO Mali pour `ppg-corpus` (socle.corpus).
 # Avant 1997 : fascicules scannés illisibles -> hors couverture du pilote.
 # Les numéros « spéciaux » ont un autre motif d'URL (ex. mali-jo-2022-09-sp.pdf) : non couverts
 # par le schéma ; à traiter via un connecteur ou à la main.

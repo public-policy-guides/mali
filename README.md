@@ -32,7 +32,7 @@ dépôt ne contient que le spécifique Mali.
 |---|---|
 | `dispositifs/impot-revenu.yml` | lignée datée de l'impôt sur les traitements et salaires (ITS), validée par `socle.dispositif` |
 | `glossaire.yml` | notions fiscales maliennes, validées par `socle.glossaire` |
-| `site/` | volume Quarto (page impôt sur le revenu), rendu par `socle-rendre` |
+| `site/` | volume Quarto (page impôt sur le revenu), rendu par `ppg-render` |
 | `sources/registre.yml` | sources maliennes (à compléter), validées par `socle.registre` |
 
 ### Installation
@@ -47,7 +47,7 @@ uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git S
 ### Build du site
 
 ```bash
-uv run socle-rendre --racine . --site site
+uv run ppg-render --root . --site site
 ```
 
 ### Tests

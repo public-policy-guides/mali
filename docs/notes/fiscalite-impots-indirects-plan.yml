@@ -2,13 +2,13 @@
 #
 # Patron des pilotes SN et CI (étape 6 du plan du helper de section, socle
 # docs/notes/plan-helper-section-dispositif.md). Il ne sert pas à écrire le squelette : la page
-# existe et sa prose est rédigée. Il déclare les blocs que `socle-engendrer` (lancé par
-# `socle-verifier-tout`) écrit en Markdown statique dans site/fr/fiscalite/_gen/, et que la page
+# existe et sa prose est rédigée. Il déclare les blocs que `ppg-generate` (lancé par
+# `ppg-verify-all`) écrit en Markdown statique dans site/fr/fiscalite/_gen/, et que la page
 # inclut par {{< include _gen/… >}}. Les valeurs en vigueur de la TVA et les bandes du TEC restent
 # montrées par les figures à onglets de la page (nourries de `repere.en_vigueur`) ; les bandes
 # n'ont qu'un état saisi (2015), d'où pas d'historique. Les valeurs viennent des dispositifs
 # (saisies d'après la loi, elles font foi) et de l'instantané figé data/instantanes.yml.
-# Régénérer l'instantané après un changement du modèle : `socle-instantanes --depuis-dispositifs
+# Régénérer l'instantané après un changement du modèle : `ppg-snapshots --from-measures
 # dispositifs --sortie data/instantanes.yml` dans un environnement jetable (numpy 1.23.5) ;
 # recette dans la docstring de `socle.instantanes`.
 chapitre: {titre: Les impôts indirects, ancre: sec-indirects, prefixe: indirects}
