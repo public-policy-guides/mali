@@ -174,18 +174,7 @@ du TOFE du ministère des Finances ensuite (DPBEP 2027-2029, tableau 6, réalisa
 provisoire) [@mali2026plf2027] ; 2024 et 2025 incluent des paiements miniers exceptionnels
 (environ 185 et 187 Md FCFA selon le FMI).
 
-```{python}
-#| echo: false
-#| output: asis
-from socle import plan as socle_plan
-from socle import figtools_riche as fr
-fr.charger_catalogue(racine() / "catalog.yml")
-print(socle_plan.rendement_onglets(
-    socle_plan.charger(racine() / "plan-macro.yml"), "tva",
-    dossier=racine() / "data" / "seriescache", slug="rendement-fiscal",
-    caption="Recettes fiscales du Mali : en % du PIB (base 2015) et des recettes totales et dons du TOFE",
-    generated="{{< meta date >}}"))
-```
+{{< include _gen/indirects-tva-rendement.md >}}
 
 ::: {.callout-note title="Séries de rendement à reconstituer"}
 La sous-ligne *Impôts sur le commerce extérieur* figure à zéro dans EDEN pour le Mali : le
