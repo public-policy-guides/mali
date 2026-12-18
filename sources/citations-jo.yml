@@ -12,7 +12,7 @@ citations:
   - dispositifs/impot-revenu.yml (l. 57-58)
   - site/fr/fiscalite/_impot_revenu.qmd (l. 80, 96)
   - site/fr/fiscalite/references.json (id mali2016loi010)
-  fichier_local: /home/benjello/projets/jo-mali/2016/mali-jo-2016-19.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2016/mali-jo-2016-19.pdf
   statut: verifie
   note: 'Aucun exemplaire local (cherché dans ~/projets, dont sources-afrique-ouest/corpus/mali/ qui ne
     contient que 1997-01 et 2024-01). Vérification de la couche texte impossible sans téléchargement.
@@ -26,7 +26,7 @@ citations:
   fichiers:
   - dispositifs/droits-douane.yml (l. 33-36)
   - site/fr/fiscalite/references.json (id mali2022douanes)
-  fichier_local: /home/benjello/projets/jo-mali/2022/mali-jo-2022-09-sp.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2022/mali-jo-2022-09-sp.pdf
   statut: verifie
   note: Aucun exemplaire local trouvé.
   page_constatee: 1
@@ -37,7 +37,7 @@ citations:
     mention de l'impôt sur les traitements et salaires)
   fichiers:
   - dispositifs/impot-revenu.yml
-  fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-02.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-02.pdf
   statut: a_telecharger
   verifie_le: '2026-02-05'
 - jo: Journal officiel de la République du Mali, n°15 du 15 août 1997
@@ -46,7 +46,7 @@ citations:
     au titre des traitements et salaires (IGR/salaires) »
   fichiers:
   - dispositifs/impot-revenu.yml
-  fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-15.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-15.pdf
   statut: verifie
   note: 'Deux arrêtés : n°97-0937/MFC-SG du 6 juin 1997 (PSARK), art. 10, p. 631
     (id mali1997arr0937) ; n°97-0939/MFC-SG du 9 juin 1997 (PAIB, cellule et BGP), art. 5,
@@ -61,7 +61,7 @@ citations:
   url: https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf
   fichiers:
   - dispositifs/impot-revenu.yml
-  fichier_local: /home/benjello/projets/jo-mali/2007/mali-jo-2007-05.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2007/mali-jo-2007-05.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -72,7 +72,7 @@ citations:
   url: https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf
   fichiers:
   - dispositifs/impot-revenu.yml
-  fichier_local: /home/benjello/projets/jo-mali/2008/mali-jo-2008-09.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2008/mali-jo-2008-09.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   note: Corrige la référence antérieure « loi n°2008-002 » — le numéro exact est 08-002.
@@ -83,7 +83,7 @@ citations:
     ne touche pas l'ITS ; citée comme preuve d'absence de modification du barème)
   fichiers:
   - dispositifs/impot-revenu.yml (étape veille 2016-2026)
-  fichier_local: /home/benjello/projets/jo-mali/2018/mali-jo-2018-07.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2018/mali-jo-2018-07.pdf
   statut: a_telecharger
   verifie_le: '2026-02-05'
 - jo: Journal officiel de la République du Mali, n°13 du 15 juillet 1997
@@ -94,7 +94,7 @@ citations:
   url: https://sgg-mali.ml/JO/1997/mali-jo-1997-13.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-13.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-13.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -105,7 +105,7 @@ citations:
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-01.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-01.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-01.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -117,7 +117,7 @@ citations:
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-34.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-34.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -128,7 +128,7 @@ citations:
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-04.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-04.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-04.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 3
@@ -139,7 +139,7 @@ citations:
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-28.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-28.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -150,7 +150,7 @@ citations:
   url: https://sgg-mali.ml/JO/2004/mali-jo-2004-05.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2004/mali-jo-2004-05.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2004/mali-jo-2004-05.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -161,7 +161,7 @@ citations:
   url: https://sgg-mali.ml/JO/2005/mali-jo-2005-30.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2005/mali-jo-2005-30.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2005/mali-jo-2005-30.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -172,7 +172,7 @@ citations:
   url: https://sgg-mali.ml/JO/2005/mali-jo-2005-30.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2005/mali-jo-2005-30.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2005/mali-jo-2005-30.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -183,7 +183,7 @@ citations:
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-43.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-43.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-43.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -194,7 +194,7 @@ citations:
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-44.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-44.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-44.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -205,7 +205,7 @@ citations:
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-23.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-23.pdf
   statut: absent_corpus
   verifie_le: '2026-12-02'
 - jo: Journal officiel de la République du Mali, n°51 du 19 décembre 2014
@@ -215,7 +215,7 @@ citations:
   url: https://sgg-mali.ml/JO/2014/mali-jo-2014-51.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2014/mali-jo-2014-51.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2014/mali-jo-2014-51.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -227,7 +227,7 @@ citations:
   url: https://sgg-mali.ml/JO/2018/mali-jo-2018-07.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2018/mali-jo-2018-07.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2018/mali-jo-2018-07.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   note: Précédent de la contribution spéciale de solidarité de 2025 (même taux).
@@ -239,7 +239,7 @@ citations:
   url: https://sgg-mali.ml/JO/2019/mali-jo-2019-02.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2019/mali-jo-2019-02.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-02.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -250,7 +250,7 @@ citations:
   url: https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2019/mali-jo-2019-37.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-37.pdf
   statut: absent_corpus
   verifie_le: '2026-12-02'
 - jo: Journal officiel de la République du Mali, n°08 du 27 mars 2020
@@ -260,7 +260,7 @@ citations:
   url: https://sgg-mali.ml/JO/2020/mali-jo-2020-08.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2020/mali-jo-2020-08.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2020/mali-jo-2020-08.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -271,7 +271,7 @@ citations:
   url: https://sgg-mali.ml/JO/2021/mali-jo-2021-03.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2021/mali-jo-2021-03.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2021/mali-jo-2021-03.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -282,7 +282,7 @@ citations:
   url: https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/2021/mali-jo-2021-08.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2021/mali-jo-2021-08.pdf
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 4
@@ -293,10 +293,10 @@ citations:
   url: https://sgg-mali.ml/JO/1998/mali-jo-1998-02.pdf
   fichiers:
   - dispositifs/tva.yml
-  fichier_local: /home/benjello/projets/jo-mali/1998/mali-jo-1998-02.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1998/mali-jo-1998-02.pdf
   statut: scan_sans_texte
   verifie_le: '2026-12-02'
-  note: 'Scan sans couche texte : lu sur l''OCR local ~/projets/jo-mali/ocr/mali-1998-02.txt (pages 22
+  note: 'Scan sans couche texte : lu sur l''OCR local ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/ocr/mali-1998-02.txt (pages 22
     et 24 du PDF). Qualité OCR moyenne ; relecture image conseillée.'
 
 # Mentions génériques sans numéro de fascicule (non téléchargeables en l'état) :

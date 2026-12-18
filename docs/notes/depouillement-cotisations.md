@@ -1,7 +1,7 @@
 # Dépouillement hors ligne — cotisations sociales du Mali (INPS, AMO/RAMU, CMSS)
 
-Date : 2026-12-03. Travail entièrement hors ligne : corpus `~/projets/jo-mali/` (PDF) +
-index FTS5 `corpus_cache.db` (`textes_fts(fascicule, texte)`) + OCR `~/projets/jo-mali/ocr/`.
+Date : 2026-12-03. Travail entièrement hors ligne : corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` (PDF) +
+index FTS5 `corpus_cache.db` (`textes_fts(fascicule, texte)`) + OCR `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/ocr/`.
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`. Aucune affirmation sans
 fascicule + page. Les pages citées sont les pages imprimées du J.O.
 

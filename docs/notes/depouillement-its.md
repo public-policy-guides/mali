@@ -1,6 +1,6 @@
 # Dépouillement hors ligne — lignée IGR→ITS du Mali (1997-2026)
 
-Date : 2026-02-05. Travail entièrement hors ligne : corpus `~/projets/jo-mali/` (PDF) +
+Date : 2026-02-05. Travail entièrement hors ligne : corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` (PDF) +
 index FTS5 `corpus_cache.db` (table `textes_fts(fascicule, texte)`), lectures ciblées via
 `pdftotext`. Aucune affirmation sans fascicule+page.
 

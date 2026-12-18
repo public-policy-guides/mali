@@ -1,6 +1,6 @@
 # Dépouillement hors ligne — SMIG et impôt sur les sociétés (IS) du Mali
 
-Date : 2026-12-03. Travail entièrement hors ligne sur le corpus `~/projets/jo-mali/` (PDF intacts),
+Date : 2026-12-03. Travail entièrement hors ligne sur le corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` (PDF intacts),
 l'index FTS5 `corpus_cache.db` (`textes_fts(fascicule, texte)`) et l'OCR local `ocr/`. Méthode :
 `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`. Aucune affirmation sans fascicule+page ;
 tout chiffre lu par OCR a été vérifié visuellement sur l'image de la page (pdftoppm, 150 et 300 dpi).

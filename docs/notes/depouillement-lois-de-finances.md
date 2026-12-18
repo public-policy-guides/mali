@@ -5,7 +5,7 @@ Livrable : `data/lois-de-finances.csv` (76 lignes, une par loi attendue ou trouv
 montants présents sur la page citée ou les 8 suivantes ; à défaut de numéro, exercice présent sur la
 page) → 0 anomalie au 2026-12-02, puis au 2026-12-03 après OCR.
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`, hors ligne strict (PDF
-locaux `~/projets/jo-mali/` + `corpus_cache.db`), aucun accès web, aucun PDF modifié.
+locaux `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` + `corpus_cache.db`), aucun accès web, aucun PDF modifié.
 
 ## Bilan
 

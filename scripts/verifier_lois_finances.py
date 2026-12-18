@@ -8,13 +8,14 @@ page citée, et chaque montant (recettes/dépenses) dans la page citée ou les 8
 """
 
 import csv
+import os
 import re
 import subprocess
 import sys
 import unicodedata
 from pathlib import Path
 
-CORPUS = Path.home() / "projets" / "jo-mali"
+CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser() / "official-gazettes" / "mali"
 CSV = Path(__file__).resolve().parent.parent / "data" / "lois-de-finances.csv"
 
 

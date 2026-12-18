@@ -122,14 +122,14 @@ Dépôt : `reperes-socio-fiscaux-mali`. Ne modifie aucun fichier du site ; rends
 ## Avant toute recherche web
 
 1. **Registres** : `sources/registre.yml` du dépôt, puis
-   `~/projets/sources-afrique-ouest/sources/registre.yml` (section `mali` : sites, statuts, accès ;
+   `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section `mali` : sites, statuts, accès ;
    `grep -n -A12 '<mot-clé>'`) et le savoir de l'agent `sources-mali`
-   (`~/projets/sources-afrique-ouest/.pi/agents/herites/sources-mali.md`). Un statut `annonce` n'est
+   (`${POLICY_GUIDES_SOURCES}/west-africa/.pi/agents/herites/sources-mali.md`). Un statut `annonce` n'est
    pas une lecture.
-2. **Corpus** : JO `~/projets/jo-mali/` et son index (`corpus.yml`, `docs/notes/corpus-jo.md`,
+2. **Corpus** : JO `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` et son index (`corpus.yml`, `docs/notes/corpus-jo.md`,
    `sources/citations-jo.yml`) ; autres PDF (lois de finances, BCEAO) dans
-   `~/projets/sources-afrique-ouest/corpus/{mali,bceao}/`. Comptes nationaux de l'INSTAT :
-   `~/projets/sources-afrique-ouest/docs/notes/instat-mali-rebasage.md`.
+   `${POLICY_GUIDES_SOURCES}/west-africa/corpus/{mali,bceao}/`. Comptes nationaux de l'INSTAT :
+   `${POLICY_GUIDES_SOURCES}/west-africa/docs/notes/instat-mali-rebasage.md`.
 3. **Notes** : `docs/notes/depouillement-*.md` (méthode, fascicules déjà lus),
    `fiscalite-impot-revenu-plan.md`, et `docs/notes/backlog-2025-11-30.md` (lacunes, recherches
    tentées) avant de rouvrir une recherche.

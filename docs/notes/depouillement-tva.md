@@ -1,7 +1,7 @@
 # Dépouillement hors ligne — lignée de la TVA du Mali (1991-2026)
 
-Date : 2026-12-02. Travail entièrement hors ligne : corpus `~/projets/jo-mali/` (PDF), index
-FTS5 `corpus_cache.db` (table `textes_fts(fascicule, texte)`), OCR local `~/projets/jo-mali/ocr/`
+Date : 2026-12-02. Travail entièrement hors ligne : corpus `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` (PDF), index
+FTS5 `corpus_cache.db` (table `textes_fts(fascicule, texte)`), OCR local `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/ocr/`
 pour 1998-2001 (en cours), lectures ciblées via `pdftotext -f N -l N`. Méthode :
 `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`. Aucune affirmation sans
 fascicule+page ; ce qui manque reste `a_reconstituer` avec son motif.
