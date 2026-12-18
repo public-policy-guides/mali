@@ -561,6 +561,11 @@ texte publié depuis la loi de 2016 ne modifie les articles 1^er^ à 13 du code
 
 Source : loi n°2016-010 du 19 avril 2016, art. 10 nouveau [@mali2016loi010, p. 724].
 
+Depuis 2015, les seuils du barème ne sont pas indexés : à revenu réel constant, le taux moyen
+monte avec les prix (@fig-its-bareme-reel).
+
+{{< include _gen/its-its-bareme-reel.md >}}
+
 - **Le barème** : sept tranches, de 0 % jusqu'à 330 000 FCFA à 37 % au-delà de 3 494 130 FCFA
   (@tbl-ir-bareme-2026).
 - **La réduction pour charge de famille** : 10 % pour le contribuable marié, 2,5 % par enfant à

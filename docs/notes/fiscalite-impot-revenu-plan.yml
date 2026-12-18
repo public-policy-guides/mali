@@ -1,0 +1,17 @@
+# Plan du chapitre « L'impôt sur les traitements et salaires » (site/fr/fiscalite/_impot_revenu.qmd) :
+# seul le bloc `bareme_reel` est engendré (la page est rédigée). Barèmes datés :
+# dispositifs/impot-revenu.yml (`bareme_its`, 1999 et 1er juillet 2015). Le barème du Code de 2006
+# n'est pas publié au J.O. : la figure commence en 2015 pour ne pas prolonger celui de 1999 sur
+# 2007-2015 sans preuve.
+chapitre: {titre: L'impôt sur les traitements et salaires, ancre: sec-its, prefixe: its}
+dispositif: dispositifs/impot-revenu.yml
+qmd: site/fr/fiscalite/_impot_revenu.qmd
+date_etat: "2026-01-01"
+sections:
+  - id: its
+    titre: L'impôt sur les traitements et salaires
+    blocs:
+      - {type: bareme_reel, id: its-bareme-reel, parametre: bareme_its, label: fig-its-bareme-reel,
+         revenus: [500000, 1500000, 3000000, 6000000], prix: ml-ipc, debut: 2015,
+         legende: "Barème de l'impôt sur les traitements et salaires lu année par année, 2015-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante",
+         note: "Revenus annuels imposables de référence, avant réductions pour charges de famille. Le barème de 1999 n'est pas repris : celui du Code de 2006 (2007 à juin 2015) n'est pas publié au Journal officiel."}

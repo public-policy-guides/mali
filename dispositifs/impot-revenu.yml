@@ -148,3 +148,19 @@ etapes:
       docs/notes/depouillement-its.md (complément du 2026-12-04).
     statut: verifie
     textes: []
+parametres:
+  - id: bareme_its
+    datation: paie         # retenue à la source, sans décalage
+    type: bareme
+    libelle: Barème de l'impôt sur les traitements et salaires (art. 10 du CGI)
+    champ: revenu annuel imposable (net, arrondi aux mille francs inférieurs), avant les réductions pour charge de famille (art. 11) ; seuil = début de la tranche
+    unite: FCFA
+    chemin: prelevements_obligatoires.impots_directs.impot_traitement_salaire
+    valeurs:
+      # 1999 : loi 99-011, art. 10 nouveau, J.O. 10 du 10-05-1999, p. 364 (lu sur l'image, juriste 19/12)
+      "1999-01-01": [[0, 0.0], [175000, 0.05], [600000, 0.13], [1200000, 0.20],
+                     [1800000, 0.28], [2400000, 0.34], [3500000, 0.40]]
+      # 2007 (Code de 2006) : barème non publié au J.O. (extrait seulement) ; aucune valeur saisie.
+      # 2015 : loi 2016-010, art. 10 nouveau, J.O. 19 du 06-05-2016, p. 724 (couche texte, juriste 19/12)
+      "2015-07-01": [[0, 0.0], [330000, 0.05], [578400, 0.12], [1176400, 0.18],
+                     [1789733, 0.26], [2384195, 0.31], [3494130, 0.37]]

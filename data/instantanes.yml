@@ -96,6 +96,14 @@ _metadonnees:
       '2022-09-30':
       - title
       - href
+  impot-revenu.bareme_its:
+    reference:
+      '1999-01-01':
+      - title
+      - href
+      '2015-07-01':
+      - title
+      - href
   tva.taux_normal:
     reference:
       '1999-04-01':
@@ -162,6 +170,37 @@ droits-douane.prelevement_communautaire_solidarite:
   '2007-01-01': 0.01
 droits-douane.redevance_statistique:
   '2007-01-01': 0.01
+impot-revenu.bareme_its:
+  '1999-01-01':
+  - - 0
+    - 0.0
+  - - 175000
+    - 0.05
+  - - 600000
+    - 0.13
+  - - 1200000
+    - 0.2
+  - - 1800000
+    - 0.28
+  - - 2400000
+    - 0.34
+  - - 3500000
+    - 0.4
+  '2015-07-01':
+  - - 0
+    - 0.0
+  - - 330000
+    - 0.05
+  - - 578400
+    - 0.12
+  - - 1176400
+    - 0.18
+  - - 1789733
+    - 0.26
+  - - 2384195
+    - 0.31
+  - - 3494130
+    - 0.37
 tva.taux_normal:
   '1999-04-01': 0.18
 tva.taux_reduit:
