@@ -2,6 +2,3 @@
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
 site/fr/fiscalite/_gen/enregistrement-valeurs.md:
   bareme: 1
-site/fr/fiscalite/_impot_revenu.qmd:
-  bareme: 2
-  parametre_date: 1

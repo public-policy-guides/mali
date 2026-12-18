@@ -168,8 +168,6 @@ Le barème de 1999 compte sept tranches de revenu annuel imposable, de 0 % à 40
 (@tbl-ir-bareme-1999). Il est donné ici en entier parce qu'il sert de point de comparaison au barème
 de 2015.
 
-: Barème de l'impôt sur les traitements et salaires de 1999 (art. 10 nouveau du Code général des impôts) {#tbl-ir-bareme-1999}
-
 | Revenu annuel imposable<br>(FCFA courants) | Taux marginal<br>(%) |
 |---|---:|
 | de 0 à 175 000 | 0 |
@@ -179,6 +177,8 @@ de 2015.
 | de 1 800 001 à 2 400 000 | 28 |
 | de 2 400 001 à 3 500 000 | 34 |
 | au-delà de 3 500 000 | 40 |
+
+: Barème de l'impôt sur les traitements et salaires de 1999 (art. 10 nouveau du Code général des impôts) {#tbl-ir-bareme-1999 .tableau-prose}
 
 Source : loi n°99-011 du 1^er^ avril 1999, art. 10 nouveau [@mali1999loi011, p. 364]. Le taux de
 chaque ligne s'applique à la seule fraction du revenu comprise dans la tranche.
@@ -547,8 +547,6 @@ puis se réduit selon la famille et de deux points de taux ; le salaire minimum 
 texte publié depuis la loi de 2016 ne modifie les articles 1^er^ à 13 du code
 ([registre](#r-ir-2015)).
 
-: Barème de l'impôt sur les traitements et salaires au 1^er^ janvier 2026 (art. 10 du Code général des impôts, à compter du 1^er^ juillet 2015) {#tbl-ir-bareme-2026}
-
 | Revenu annuel imposable<br>(FCFA courants) | Taux marginal<br>(%) |
 |---|---:|
 | de 0 à 330 000 | 0 |
@@ -558,6 +556,8 @@ texte publié depuis la loi de 2016 ne modifie les articles 1^er^ à 13 du code
 | de 1 789 734 à 2 384 195 | 26 |
 | de 2 384 196 à 3 494 130 | 31 |
 | au-delà de 3 494 130 | 37 |
+
+: Barème de l'impôt sur les traitements et salaires au 1^er^ janvier 2026 (art. 10 du Code général des impôts, à compter du 1^er^ juillet 2015) {#tbl-ir-bareme-2026 .tableau-prose}
 
 Source : loi n°2016-010 du 19 avril 2016, art. 10 nouveau [@mali2016loi010, p. 724].
 
@@ -604,13 +604,13 @@ lui-même, en 2004 puis en 2015 ([registre](#r-ir-smig-2004)) ; ses montants son
   un revenu qui, avant elle, y était soumis. En 2016, le salaire minimum annuel (480 000 FCFA)
   dépasse encore le seuil du barème de 2015 (330 000 FCFA) (@tbl-ir-smig).
 
-: Salaire minimum annuel et seuil d'imposition du barème, 2004-2016 {#tbl-ir-smig}
-
 | Date d'effet | Salaire minimum mensuel<br>(FCFA courants) | Salaire minimum annuel<br>(FCFA courants) | Seuil d'imposition du barème<br>(FCFA courants) | Barème |
 |---|---:|---:|---:|---|
 | [5 juillet 2004]{.insecable} | 28 460 | 341 520 | 175 000 | 1999 (attesté en 1999) |
 | [1^er^ janvier 2015]{.insecable} | 35 000 | 420 000 | non établi, puis 330 000 au 1^er^ juillet | Code de 2006, puis 2015 |
 | [1^er^ janvier 2016]{.insecable} | 40 000 | 480 000 | 330 000 | 2015 |
+
+: Salaire minimum annuel et seuil d'imposition du barème, 2004-2016 {#tbl-ir-smig .tableau-prose}
 
 Montants mensuels : décrets de 2004 et de 2015 [@mali2004smig, p. 793 ; @mali2015smig, p. 973].
 Montants annuels calculés (12 mois). Le salaire minimum est un montant brut et le seuil s'applique
