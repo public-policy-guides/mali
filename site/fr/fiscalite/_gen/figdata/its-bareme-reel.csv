@@ -4,7 +4,7 @@
 # fiches : 
 # méthode/hypothèses : 
 # note : Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali
-Année de revenus,Barème,Tranches (dont la tranche à taux nul),Fin de la tranche à taux nul (valeurs courantes),Fin de la tranche à taux nul (valeurs de 2024),Seuil du taux maximal (valeurs courantes),Seuil du taux maximal (valeurs de 2024),Taux marginal maximal (%),Taux marginal à 1 200 000 (valeurs de 2024) (%),Taux moyen à 1 200 000 (valeurs de 2024) (%),Taux marginal à 3 000 000 (valeurs de 2024) (%),Taux moyen à 3 000 000 (valeurs de 2024) (%),Taux marginal à 6 000 000 (valeurs de 2024) (%),Taux moyen à 6 000 000 (valeurs de 2024) (%),Indice des prix
+Année de revenus,Barème,Tranches (dont la tranche à taux nul),Fin de la tranche à taux nul (FCFA courants),Fin de la tranche à taux nul (FCFA de 2024),Seuil du taux maximal (FCFA courants),Seuil du taux maximal (FCFA de 2024),Taux marginal maximal (%),Taux marginal à 1 200 000 FCFA de 2024 (%),Taux moyen à 1 200 000 FCFA de 2024 (%),Taux marginal à 3 000 000 FCFA de 2024 (%),Taux moyen à 3 000 000 FCFA de 2024 (%),Taux marginal à 6 000 000 FCFA de 2024 (%),Taux moyen à 6 000 000 FCFA de 2024 (%),Indice des prix
 1999,Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts,7,175000,307186,3500000,6143714,40.0,13.0,4.7,20.0,11.76,34.0,21.46,69.2
 2000,Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts,7,175000,302810,3500000,6056197,40.0,13.0,4.82,20.0,11.88,34.0,21.64,70.2
 2001,Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts,7,175000,287649,3500000,5752977,40.0,13.0,5.23,28.0,12.4,40.0,22.5,73.9

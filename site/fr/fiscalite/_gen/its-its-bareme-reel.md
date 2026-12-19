@@ -995,7 +995,7 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 (valeurs de 2024)</title>
+   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
     <path d="M 53.404967 262.779469 
 L 77.563338 262.061213 
 L 101.72171 259.572684 
@@ -1044,7 +1044,7 @@ L 186.27601 212.357901
 L 198.355195 212.357901 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 (valeurs de 2024)</title>
+   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
     <path d="M 464.097281 253.610587 
 L 488.255652 252.789588 
 L 512.414023 252.144946 
@@ -1088,7 +1088,7 @@ L 645.285066 181.98832
 L 657.364252 181.98832 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
+   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
     <path d="M 53.404967 219.862237 
 L 77.563338 219.149677 
 L 101.72171 216.011517 
@@ -1137,7 +1137,7 @@ L 186.27601 121.249159
 L 198.355195 121.249159 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
+   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
     <path d="M 464.097281 199.316643 
 L 488.255652 197.069454 
 L 512.414023 195.304978 
@@ -1181,7 +1181,7 @@ L 645.285066 103.027411
 L 657.364252 103.027411 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 (valeurs de 2024)</title>
+   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
     <path d="M 53.404967 160.993318 
 L 77.563338 159.908024 
 L 101.72171 154.647427 
@@ -1230,7 +1230,7 @@ L 186.27601 48.362166
 L 198.355195 48.362166 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 (valeurs de 2024)</title>
+   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
     <path d="M 464.097281 140.611705 
 L 488.255652 138.884051 
 L 512.414023 137.52751 
@@ -1295,10 +1295,170 @@ L 669.443438 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
-    <!-- Réforme 2016 -->
+    <!-- Barème du 1er juillet 2015 -->
     <g style="fill: #57606a" transform="translate(456.018095 17.198828) scale(0.075 -0.075)">
      <defs>
-      <path id="DejaVuSans-35" d="M 2841 2188 
+      <path id="DejaVuSans-25" d="M 1259 2228 
+L 1259 519 
+L 2272 519 
+Q 2781 519 3026 730 
+Q 3272 941 3272 1375 
+Q 3272 1813 3026 2020 
+Q 2781 2228 2272 2228 
+L 1259 2228 
+z
+M 1259 4147 
+L 1259 2741 
+L 2194 2741 
+Q 2656 2741 2882 2914 
+Q 3109 3088 3109 3444 
+Q 3109 3797 2882 3972 
+Q 2656 4147 2194 4147 
+L 1259 4147 
+z
+M 628 4666 
+L 2241 4666 
+Q 2963 4666 3353 4366 
+Q 3744 4066 3744 3513 
+Q 3744 3084 3544 2831 
+Q 3344 2578 2956 2516 
+Q 3422 2416 3680 2098 
+Q 3938 1781 3938 1306 
+Q 3938 681 3513 340 
+Q 3088 0 2303 0 
+L 628 0 
+L 628 4666 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4d" d="M 603 3500 
+L 1178 3500 
+L 1178 -63 
+Q 1178 -731 923 -1031 
+Q 669 -1331 103 -1331 
+L -116 -1331 
+L -116 -844 
+L 38 -844 
+Q 366 -844 484 -692 
+Q 603 -541 603 -63 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4c" d="M 603 3500 
+L 1178 3500 
+L 1178 0 
+L 603 0 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4f" d="M 603 4863 
+L 1178 4863 
+L 1178 0 
+L 603 0 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-57" d="M 1172 4494 
+L 1172 3500 
+L 2356 3500 
+L 2356 3053 
+L 1172 3053 
+L 1172 1153 
+Q 1172 725 1289 603 
+Q 1406 481 1766 481 
+L 2356 481 
+L 2356 0 
+L 1766 0 
+Q 1100 0 847 248 
+Q 594 497 594 1153 
+L 594 3053 
+L 172 3053 
+L 172 3500 
+L 594 3500 
+L 594 4494 
+L 1172 4494 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-18" d="M 691 4666 
+L 3169 4666 
+L 3169 4134 
+L 1269 4134 
+L 1269 2991 
+Q 1406 3038 1543 3061 
+Q 1681 3084 1819 3084 
+Q 2600 3084 3056 2656 
+Q 3513 2228 3513 1497 
+Q 3513 744 3044 326 
+Q 2575 -91 1722 -91 
+Q 1428 -91 1123 -41 
+Q 819 9 494 109 
+L 494 744 
+Q 775 591 1075 516 
+Q 1375 441 1709 441 
+Q 2250 441 2565 725 
+Q 2881 1009 2881 1497 
+Q 2881 1984 2565 2268 
+Q 2250 2553 1709 2553 
+Q 1456 2553 1204 2497 
+Q 953 2441 691 2322 
+L 691 4666 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-25"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(68.609375 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(129.890625 0)"/>
+     <use xlink:href="#DejaVuSans-aa" transform="translate(168.796875 0)"/>
+     <use xlink:href="#DejaVuSans-50" transform="translate(230.328125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(327.734375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(389.265625 0)"/>
+     <use xlink:href="#DejaVuSans-47" transform="translate(421.046875 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(484.53125 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(547.90625 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(579.6875 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(643.3125 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(704.84375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(745.953125 0)"/>
+     <use xlink:href="#DejaVuSans-4d" transform="translate(777.734375 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(805.515625 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(868.890625 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(896.671875 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(924.453125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(952.234375 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(1013.765625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1052.96875 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(1084.75 0)"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(1148.375 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(1212 0)"/>
+     <use xlink:href="#DejaVuSans-18" transform="translate(1275.625 0)"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_34">
+     <path d="M 119.565234 339.053005 
+L 127.565234 339.053005 
+L 135.565234 339.053005 
+" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#mff19124a9f" x="127.565234" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
+     </g>
+    </g>
+    <g id="text_17">
+     <!-- Revenu de 1 200 000 FCFA de 2024 -->
+     <g transform="translate(141.965234 341.853005) scale(0.08 -0.08)">
+      <defs>
+       <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
 Q 3428 1669 3622 1275 
 L 4263 0 
@@ -1326,82 +1486,38 @@ Q 2509 4147 2053 4147
 L 1259 4147 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-49" d="M 2375 4863 
-L 2375 4384 
-L 1825 4384 
-Q 1516 4384 1395 4259 
-Q 1275 4134 1275 3809 
-L 1275 3500 
-L 2222 3500 
-L 2222 3053 
-L 1275 3053 
-L 1275 0 
-L 697 0 
-L 697 3053 
-L 147 3053 
-L 147 3500 
-L 697 3500 
-L 697 3744 
-Q 697 4328 969 4595 
-Q 1241 4863 1831 4863 
-L 2375 4863 
+       <path id="DejaVuSans-29" d="M 628 4666 
+L 3309 4666 
+L 3309 4134 
+L 1259 4134 
+L 1259 2759 
+L 3109 2759 
+L 3109 2228 
+L 1259 2228 
+L 1259 0 
+L 628 0 
+L 628 4666 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-52" d="M 1959 3097 
-Q 1497 3097 1228 2736 
-Q 959 2375 959 1747 
-Q 959 1119 1226 758 
-Q 1494 397 1959 397 
-Q 2419 397 2687 759 
-Q 2956 1122 2956 1747 
-Q 2956 2369 2687 2733 
-Q 2419 3097 1959 3097 
-z
-M 1959 3584 
-Q 2709 3584 3137 3096 
-Q 3566 2609 3566 1747 
-Q 3566 888 3137 398 
-Q 2709 -91 1959 -91 
-Q 1206 -91 779 398 
-Q 353 888 353 1747 
-Q 353 2609 779 3096 
-Q 1206 3584 1959 3584 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-35"/>
-     <use xlink:href="#DejaVuSans-ab" transform="translate(65 0)"/>
-     <use xlink:href="#DejaVuSans-49" transform="translate(126.53125 0)"/>
-     <use xlink:href="#DejaVuSans-52" transform="translate(161.734375 0)"/>
-     <use xlink:href="#DejaVuSans-55" transform="translate(222.921875 0)"/>
-     <use xlink:href="#DejaVuSans-50" transform="translate(262.28125 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(359.6875 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(421.21875 0)"/>
-     <use xlink:href="#DejaVuSans-15" transform="translate(453 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(516.625 0)"/>
-     <use xlink:href="#DejaVuSans-14" transform="translate(580.25 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(643.875 0)"/>
-    </g>
-   </g>
-   <g id="legend_1">
-    <g id="line2d_34">
-     <path d="M 103.541484 339.053005 
-L 111.541484 339.053005 
-L 119.541484 339.053005 
-" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-     <g>
-      <use xlink:href="#mff19124a9f" x="111.541484" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
-     </g>
-    </g>
-    <g id="text_17">
-     <!-- Revenu de 1 200 000 (valeurs de 2024) -->
-     <g transform="translate(125.941484 341.853005) scale(0.08 -0.08)">
-      <defs>
-       <path id="DejaVuSans-4f" d="M 603 4863 
-L 1178 4863 
-L 1178 0 
-L 603 0 
-L 603 4863 
+       <path id="DejaVuSans-26" d="M 4122 4306 
+L 4122 3641 
+Q 3803 3938 3442 4084 
+Q 3081 4231 2675 4231 
+Q 1875 4231 1450 3742 
+Q 1025 3253 1025 2328 
+Q 1025 1406 1450 917 
+Q 1875 428 2675 428 
+Q 3081 428 3442 575 
+Q 3803 722 4122 1019 
+L 4122 359 
+Q 3791 134 3420 21 
+Q 3050 -91 2638 -91 
+Q 1578 -91 968 557 
+Q 359 1206 359 2328 
+Q 359 3453 968 4101 
+Q 1578 4750 2638 4750 
+Q 3056 4750 3426 4639 
+Q 3797 4528 4122 4306 
 z
 " transform="scale(0.015625)"/>
       </defs>
@@ -1425,37 +1541,32 @@ z
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_35">
-     <path d="M 103.541484 351.05363 
-L 111.541484 351.05363 
-L 119.541484 351.05363 
+     <path d="M 119.565234 351.05363 
+L 127.565234 351.05363 
+L 135.565234 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mb228244d69" x="111.541484" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#mb228244d69" x="127.565234" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
     <g id="text_18">
-     <!-- Revenu de 3 000 000 (valeurs de 2024) -->
-     <g transform="translate(125.941484 353.85363) scale(0.08 -0.08)">
+     <!-- Revenu de 3 000 000 FCFA de 2024 -->
+     <g transform="translate(141.965234 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -1476,23 +1587,18 @@ L 119.541484 351.05363
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_36">
@@ -1505,7 +1611,7 @@ L 317.202734 339.053005
      </g>
     </g>
     <g id="text_19">
-     <!-- Revenu de 6 000 000 (valeurs de 2024) -->
+     <!-- Revenu de 6 000 000 FCFA de 2024 -->
      <g transform="translate(323.602734 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
@@ -1527,23 +1633,18 @@ L 317.202734 339.053005
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_37">
@@ -1556,25 +1657,25 @@ L 317.202734 351.05363
      <!-- taux moyen (trait plein) -->
      <g transform="translate(323.602734 353.85363) scale(0.08 -0.08)">
       <defs>
-       <path id="DejaVuSans-57" d="M 1172 4494 
-L 1172 3500 
-L 2356 3500 
-L 2356 3053 
-L 1172 3053 
-L 1172 1153 
-Q 1172 725 1289 603 
-Q 1406 481 1766 481 
-L 2356 481 
-L 2356 0 
-L 1766 0 
-Q 1100 0 847 248 
-Q 594 497 594 1153 
-L 594 3053 
-L 172 3053 
-L 172 3500 
-L 594 3500 
-L 594 4494 
-L 1172 4494 
+       <path id="DejaVuSans-52" d="M 1959 3097 
+Q 1497 3097 1228 2736 
+Q 959 2375 959 1747 
+Q 959 1119 1226 758 
+Q 1494 397 1959 397 
+Q 2419 397 2687 759 
+Q 2956 1122 2956 1747 
+Q 2956 2369 2687 2733 
+Q 2419 3097 1959 3097 
+z
+M 1959 3584 
+Q 2709 3584 3137 3096 
+Q 3566 2609 3566 1747 
+Q 3566 888 3137 398 
+Q 2709 -91 1959 -91 
+Q 1206 -91 779 398 
+Q 353 888 353 1747 
+Q 353 2609 779 3096 
+Q 1206 3584 1959 3584 
 z
 " transform="scale(0.015625)"/>
        <path id="DejaVuSans-5c" d="M 2059 -325 
@@ -1592,19 +1693,6 @@ L 1894 763
 L 2988 3500 
 L 3597 3500 
 L 2059 -325 
-z
-" transform="scale(0.015625)"/>
-       <path id="DejaVuSans-4c" d="M 603 3500 
-L 1178 3500 
-L 1178 0 
-L 603 0 
-L 603 3500 
-z
-M 603 4863 
-L 1178 4863 
-L 1178 4134 
-L 603 4134 
-L 603 4863 
 z
 " transform="scale(0.015625)"/>
        <path id="DejaVuSans-53" d="M 1159 525 
@@ -1661,14 +1749,14 @@ z
      </g>
     </g>
     <g id="line2d_38">
-     <path d="M 498.863984 339.053005 
-L 506.863984 339.053005 
-L 514.863984 339.053005 
+     <path d="M 482.840234 339.053005 
+L 490.840234 339.053005 
+L 498.840234 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
     <g id="text_21">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(521.263984 341.853005) scale(0.08 -0.08)">
+     <g transform="translate(505.240234 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -1750,9 +1838,9 @@ z
 
 :::
 
-### Seuils en valeurs de 2024
+### Seuils en FCFA de 2024
 
-![](_gen/fig/its-bareme-reel-2.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Seuils en valeurs de 2024"}
+![](_gen/fig/its-bareme-reel-2.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Seuils en FCFA de 2024"}
 
 :::
 
@@ -2741,7 +2829,7 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 (valeurs de 2024)</title>
+   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
     <path d="M 53.404967 262.779469 
 L 77.563338 262.061213 
 L 101.72171 259.572684 
@@ -2790,7 +2878,7 @@ L 186.27601 212.357901
 L 198.355195 212.357901 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 (valeurs de 2024)</title>
+   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
     <path d="M 464.097281 253.610587 
 L 488.255652 252.789588 
 L 512.414023 252.144946 
@@ -2834,7 +2922,7 @@ L 645.285066 181.98832
 L 657.364252 181.98832 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
+   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
     <path d="M 53.404967 219.862237 
 L 77.563338 219.149677 
 L 101.72171 216.011517 
@@ -2883,7 +2971,7 @@ L 186.27601 121.249159
 L 198.355195 121.249159 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 (valeurs de 2024)</title>
+   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
     <path d="M 464.097281 199.316643 
 L 488.255652 197.069454 
 L 512.414023 195.304978 
@@ -2927,7 +3015,7 @@ L 645.285066 103.027411
 L 657.364252 103.027411 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 (valeurs de 2024)</title>
+   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
     <path d="M 53.404967 160.993318 
 L 77.563338 159.908024 
 L 101.72171 154.647427 
@@ -2976,7 +3064,7 @@ L 186.27601 48.362166
 L 198.355195 48.362166 
 " clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 (valeurs de 2024)</title>
+   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
     <path d="M 464.097281 140.611705 
 L 488.255652 138.884051 
 L 512.414023 137.52751 
@@ -3041,10 +3129,170 @@ L 669.443438 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
-    <!-- Réforme 2016 -->
+    <!-- Barème du 1er juillet 2015 -->
     <g style="fill: #57606a" transform="translate(456.018095 17.198828) scale(0.075 -0.075)">
      <defs>
-      <path id="DejaVuSans-35" d="M 2841 2188 
+      <path id="DejaVuSans-25" d="M 1259 2228 
+L 1259 519 
+L 2272 519 
+Q 2781 519 3026 730 
+Q 3272 941 3272 1375 
+Q 3272 1813 3026 2020 
+Q 2781 2228 2272 2228 
+L 1259 2228 
+z
+M 1259 4147 
+L 1259 2741 
+L 2194 2741 
+Q 2656 2741 2882 2914 
+Q 3109 3088 3109 3444 
+Q 3109 3797 2882 3972 
+Q 2656 4147 2194 4147 
+L 1259 4147 
+z
+M 628 4666 
+L 2241 4666 
+Q 2963 4666 3353 4366 
+Q 3744 4066 3744 3513 
+Q 3744 3084 3544 2831 
+Q 3344 2578 2956 2516 
+Q 3422 2416 3680 2098 
+Q 3938 1781 3938 1306 
+Q 3938 681 3513 340 
+Q 3088 0 2303 0 
+L 628 0 
+L 628 4666 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4d" d="M 603 3500 
+L 1178 3500 
+L 1178 -63 
+Q 1178 -731 923 -1031 
+Q 669 -1331 103 -1331 
+L -116 -1331 
+L -116 -844 
+L 38 -844 
+Q 366 -844 484 -692 
+Q 603 -541 603 -63 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4c" d="M 603 3500 
+L 1178 3500 
+L 1178 0 
+L 603 0 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-4f" d="M 603 4863 
+L 1178 4863 
+L 1178 0 
+L 603 0 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-57" d="M 1172 4494 
+L 1172 3500 
+L 2356 3500 
+L 2356 3053 
+L 1172 3053 
+L 1172 1153 
+Q 1172 725 1289 603 
+Q 1406 481 1766 481 
+L 2356 481 
+L 2356 0 
+L 1766 0 
+Q 1100 0 847 248 
+Q 594 497 594 1153 
+L 594 3053 
+L 172 3053 
+L 172 3500 
+L 594 3500 
+L 594 4494 
+L 1172 4494 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-18" d="M 691 4666 
+L 3169 4666 
+L 3169 4134 
+L 1269 4134 
+L 1269 2991 
+Q 1406 3038 1543 3061 
+Q 1681 3084 1819 3084 
+Q 2600 3084 3056 2656 
+Q 3513 2228 3513 1497 
+Q 3513 744 3044 326 
+Q 2575 -91 1722 -91 
+Q 1428 -91 1123 -41 
+Q 819 9 494 109 
+L 494 744 
+Q 775 591 1075 516 
+Q 1375 441 1709 441 
+Q 2250 441 2565 725 
+Q 2881 1009 2881 1497 
+Q 2881 1984 2565 2268 
+Q 2250 2553 1709 2553 
+Q 1456 2553 1204 2497 
+Q 953 2441 691 2322 
+L 691 4666 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-25"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(68.609375 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(129.890625 0)"/>
+     <use xlink:href="#DejaVuSans-aa" transform="translate(168.796875 0)"/>
+     <use xlink:href="#DejaVuSans-50" transform="translate(230.328125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(327.734375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(389.265625 0)"/>
+     <use xlink:href="#DejaVuSans-47" transform="translate(421.046875 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(484.53125 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(547.90625 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(579.6875 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(643.3125 0)"/>
+     <use xlink:href="#DejaVuSans-55" transform="translate(704.84375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(745.953125 0)"/>
+     <use xlink:href="#DejaVuSans-4d" transform="translate(777.734375 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(805.515625 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(868.890625 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(896.671875 0)"/>
+     <use xlink:href="#DejaVuSans-4f" transform="translate(924.453125 0)"/>
+     <use xlink:href="#DejaVuSans-48" transform="translate(952.234375 0)"/>
+     <use xlink:href="#DejaVuSans-57" transform="translate(1013.765625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1052.96875 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(1084.75 0)"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(1148.375 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(1212 0)"/>
+     <use xlink:href="#DejaVuSans-18" transform="translate(1275.625 0)"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_34">
+     <path d="M 119.565234 339.053005 
+L 127.565234 339.053005 
+L 135.565234 339.053005 
+" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#mff19124a9f" x="127.565234" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
+     </g>
+    </g>
+    <g id="text_17">
+     <!-- Revenu de 1 200 000 FCFA de 2024 -->
+     <g transform="translate(141.965234 341.853005) scale(0.08 -0.08)">
+      <defs>
+       <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
 Q 3428 1669 3622 1275 
 L 4263 0 
@@ -3072,82 +3320,38 @@ Q 2509 4147 2053 4147
 L 1259 4147 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-49" d="M 2375 4863 
-L 2375 4384 
-L 1825 4384 
-Q 1516 4384 1395 4259 
-Q 1275 4134 1275 3809 
-L 1275 3500 
-L 2222 3500 
-L 2222 3053 
-L 1275 3053 
-L 1275 0 
-L 697 0 
-L 697 3053 
-L 147 3053 
-L 147 3500 
-L 697 3500 
-L 697 3744 
-Q 697 4328 969 4595 
-Q 1241 4863 1831 4863 
-L 2375 4863 
+       <path id="DejaVuSans-29" d="M 628 4666 
+L 3309 4666 
+L 3309 4134 
+L 1259 4134 
+L 1259 2759 
+L 3109 2759 
+L 3109 2228 
+L 1259 2228 
+L 1259 0 
+L 628 0 
+L 628 4666 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-52" d="M 1959 3097 
-Q 1497 3097 1228 2736 
-Q 959 2375 959 1747 
-Q 959 1119 1226 758 
-Q 1494 397 1959 397 
-Q 2419 397 2687 759 
-Q 2956 1122 2956 1747 
-Q 2956 2369 2687 2733 
-Q 2419 3097 1959 3097 
-z
-M 1959 3584 
-Q 2709 3584 3137 3096 
-Q 3566 2609 3566 1747 
-Q 3566 888 3137 398 
-Q 2709 -91 1959 -91 
-Q 1206 -91 779 398 
-Q 353 888 353 1747 
-Q 353 2609 779 3096 
-Q 1206 3584 1959 3584 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-35"/>
-     <use xlink:href="#DejaVuSans-ab" transform="translate(65 0)"/>
-     <use xlink:href="#DejaVuSans-49" transform="translate(126.53125 0)"/>
-     <use xlink:href="#DejaVuSans-52" transform="translate(161.734375 0)"/>
-     <use xlink:href="#DejaVuSans-55" transform="translate(222.921875 0)"/>
-     <use xlink:href="#DejaVuSans-50" transform="translate(262.28125 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(359.6875 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(421.21875 0)"/>
-     <use xlink:href="#DejaVuSans-15" transform="translate(453 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(516.625 0)"/>
-     <use xlink:href="#DejaVuSans-14" transform="translate(580.25 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(643.875 0)"/>
-    </g>
-   </g>
-   <g id="legend_1">
-    <g id="line2d_34">
-     <path d="M 103.541484 339.053005 
-L 111.541484 339.053005 
-L 119.541484 339.053005 
-" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-     <g>
-      <use xlink:href="#mff19124a9f" x="111.541484" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
-     </g>
-    </g>
-    <g id="text_17">
-     <!-- Revenu de 1 200 000 (valeurs de 2024) -->
-     <g transform="translate(125.941484 341.853005) scale(0.08 -0.08)">
-      <defs>
-       <path id="DejaVuSans-4f" d="M 603 4863 
-L 1178 4863 
-L 1178 0 
-L 603 0 
-L 603 4863 
+       <path id="DejaVuSans-26" d="M 4122 4306 
+L 4122 3641 
+Q 3803 3938 3442 4084 
+Q 3081 4231 2675 4231 
+Q 1875 4231 1450 3742 
+Q 1025 3253 1025 2328 
+Q 1025 1406 1450 917 
+Q 1875 428 2675 428 
+Q 3081 428 3442 575 
+Q 3803 722 4122 1019 
+L 4122 359 
+Q 3791 134 3420 21 
+Q 3050 -91 2638 -91 
+Q 1578 -91 968 557 
+Q 359 1206 359 2328 
+Q 359 3453 968 4101 
+Q 1578 4750 2638 4750 
+Q 3056 4750 3426 4639 
+Q 3797 4528 4122 4306 
 z
 " transform="scale(0.015625)"/>
       </defs>
@@ -3171,37 +3375,32 @@ z
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_35">
-     <path d="M 103.541484 351.05363 
-L 111.541484 351.05363 
-L 119.541484 351.05363 
+     <path d="M 119.565234 351.05363 
+L 127.565234 351.05363 
+L 135.565234 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mb228244d69" x="111.541484" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#mb228244d69" x="127.565234" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
     <g id="text_18">
-     <!-- Revenu de 3 000 000 (valeurs de 2024) -->
-     <g transform="translate(125.941484 353.85363) scale(0.08 -0.08)">
+     <!-- Revenu de 3 000 000 FCFA de 2024 -->
+     <g transform="translate(141.965234 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -3222,23 +3421,18 @@ L 119.541484 351.05363
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_36">
@@ -3251,7 +3445,7 @@ L 317.202734 339.053005
      </g>
     </g>
     <g id="text_19">
-     <!-- Revenu de 6 000 000 (valeurs de 2024) -->
+     <!-- Revenu de 6 000 000 FCFA de 2024 -->
      <g transform="translate(323.602734 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
@@ -3273,23 +3467,18 @@ L 317.202734 339.053005
       <use xlink:href="#DejaVuSans-13" transform="translate(944.265625 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1007.890625 0)"/>
       <use xlink:href="#DejaVuSans-3" transform="translate(1071.515625 0)"/>
-      <use xlink:href="#DejaVuSans-b" transform="translate(1103.296875 0)"/>
-      <use xlink:href="#DejaVuSans-59" transform="translate(1142.3125 0)"/>
-      <use xlink:href="#DejaVuSans-44" transform="translate(1201.5 0)"/>
-      <use xlink:href="#DejaVuSans-4f" transform="translate(1262.78125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1290.5625 0)"/>
-      <use xlink:href="#DejaVuSans-58" transform="translate(1352.09375 0)"/>
-      <use xlink:href="#DejaVuSans-55" transform="translate(1415.46875 0)"/>
-      <use xlink:href="#DejaVuSans-56" transform="translate(1456.578125 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1508.671875 0)"/>
-      <use xlink:href="#DejaVuSans-47" transform="translate(1540.453125 0)"/>
-      <use xlink:href="#DejaVuSans-48" transform="translate(1603.9375 0)"/>
-      <use xlink:href="#DejaVuSans-3" transform="translate(1665.46875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1697.25 0)"/>
-      <use xlink:href="#DejaVuSans-13" transform="translate(1760.875 0)"/>
-      <use xlink:href="#DejaVuSans-15" transform="translate(1824.5 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1888.125 0)"/>
-      <use xlink:href="#DejaVuSans-c" transform="translate(1951.75 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1103.296875 0)"/>
+      <use xlink:href="#DejaVuSans-26" transform="translate(1160.8125 0)"/>
+      <use xlink:href="#DejaVuSans-29" transform="translate(1230.640625 0)"/>
+      <use xlink:href="#DejaVuSans-24" transform="translate(1278.984375 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1347.390625 0)"/>
+      <use xlink:href="#DejaVuSans-47" transform="translate(1379.171875 0)"/>
+      <use xlink:href="#DejaVuSans-48" transform="translate(1442.65625 0)"/>
+      <use xlink:href="#DejaVuSans-3" transform="translate(1504.1875 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
+      <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
+      <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
+      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
      </g>
     </g>
     <g id="line2d_37">
@@ -3302,25 +3491,25 @@ L 317.202734 351.05363
      <!-- taux moyen (trait plein) -->
      <g transform="translate(323.602734 353.85363) scale(0.08 -0.08)">
       <defs>
-       <path id="DejaVuSans-57" d="M 1172 4494 
-L 1172 3500 
-L 2356 3500 
-L 2356 3053 
-L 1172 3053 
-L 1172 1153 
-Q 1172 725 1289 603 
-Q 1406 481 1766 481 
-L 2356 481 
-L 2356 0 
-L 1766 0 
-Q 1100 0 847 248 
-Q 594 497 594 1153 
-L 594 3053 
-L 172 3053 
-L 172 3500 
-L 594 3500 
-L 594 4494 
-L 1172 4494 
+       <path id="DejaVuSans-52" d="M 1959 3097 
+Q 1497 3097 1228 2736 
+Q 959 2375 959 1747 
+Q 959 1119 1226 758 
+Q 1494 397 1959 397 
+Q 2419 397 2687 759 
+Q 2956 1122 2956 1747 
+Q 2956 2369 2687 2733 
+Q 2419 3097 1959 3097 
+z
+M 1959 3584 
+Q 2709 3584 3137 3096 
+Q 3566 2609 3566 1747 
+Q 3566 888 3137 398 
+Q 2709 -91 1959 -91 
+Q 1206 -91 779 398 
+Q 353 888 353 1747 
+Q 353 2609 779 3096 
+Q 1206 3584 1959 3584 
 z
 " transform="scale(0.015625)"/>
        <path id="DejaVuSans-5c" d="M 2059 -325 
@@ -3338,19 +3527,6 @@ L 1894 763
 L 2988 3500 
 L 3597 3500 
 L 2059 -325 
-z
-" transform="scale(0.015625)"/>
-       <path id="DejaVuSans-4c" d="M 603 3500 
-L 1178 3500 
-L 1178 0 
-L 603 0 
-L 603 3500 
-z
-M 603 4863 
-L 1178 4863 
-L 1178 4134 
-L 603 4134 
-L 603 4863 
 z
 " transform="scale(0.015625)"/>
        <path id="DejaVuSans-53" d="M 1159 525 
@@ -3407,14 +3583,14 @@ z
      </g>
     </g>
     <g id="line2d_38">
-     <path d="M 498.863984 339.053005 
-L 506.863984 339.053005 
-L 514.863984 339.053005 
+     <path d="M 482.840234 339.053005 
+L 490.840234 339.053005 
+L 498.840234 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
     <g id="text_21">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(521.263984 341.853005) scale(0.08 -0.08)">
+     <g transform="translate(505.240234 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -3613,17 +3789,17 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href=https://itables.org/fallbacks/static_preview.html title="ITables v2.9.2 static preview">ⓘ</a></sup>Année de revenus</th>
       <th style="border:1px solid #ddd;padding:8px">Barème</th>
       <th style="border:1px solid #ddd;padding:8px">Tranches (dont la tranche à taux nul)</th>
-      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (valeurs courantes)</th>
-      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (valeurs de 2024)</th>
-      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (valeurs courantes)</th>
-      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (valeurs de 2024)</th>
+      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (FCFA courants)</th>
+      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (FCFA de 2024)</th>
+      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (FCFA courants)</th>
+      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (FCFA de 2024)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux marginal maximal (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 1 200 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 1 200 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 3 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 3 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 6 000 000 (valeurs de 2024) (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 6 000 000 (valeurs de 2024) (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 1 200 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 1 200 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 3 000 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 3 000 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 6 000 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 6 000 000 FCFA de 2024 (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Indice des prix</th>
     </tr></thead><tbody>
 <tr><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">307186</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">6143714</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">4.70</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">11.76</td><td style="border:1px solid #ddd;padding:8px">34.0</td><td style="border:1px solid #ddd;padding:8px">21.46</td><td style="border:1px solid #ddd;padding:8px">69.2</td></tr>
@@ -3666,7 +3842,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "scrollX": true,
           "scrollY": "420px",
           "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
-          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs courantes)</th>\n      <th>Fin de la tranche \u00e0 taux nul (valeurs de 2024)</th>\n      <th>Seuil du taux maximal (valeurs courantes)</th>\n      <th>Seuil du taux maximal (valeurs de 2024)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 1 200 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 1 200 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 3 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 3 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux marginal \u00e0 6 000 000 (valeurs de 2024) (%)</th>\n      <th>Taux moyen \u00e0 6 000 000 (valeurs de 2024) (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA courants)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA de 2024)</th>\n      <th>Seuil du taux maximal (FCFA courants)</th>\n      <th>Seuil du taux maximal (FCFA de 2024)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 1 200 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 1 200 000 FCFA de 2024 (%)</th>\n      <th>Taux marginal \u00e0 3 000 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 3 000 000 FCFA de 2024 (%)</th>\n      <th>Taux marginal \u00e0 6 000 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 6 000 000 FCFA de 2024 (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
           "text_in_header_can_be_selected": true
         };
         new ITable(table, dt_args);
