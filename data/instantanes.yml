@@ -104,6 +104,11 @@ _metadonnees:
       '2015-07-01':
       - title
       - href
+  impot-revenu.reduction_points_employe:
+    reference:
+      '2008-01-01':
+      - title
+      - href
   tva.taux_normal:
     reference:
       '1999-04-01':
@@ -201,6 +206,8 @@ impot-revenu.bareme_its:
     - 0.31
   - - 3494130
     - 0.37
+impot-revenu.reduction_points_employe:
+  '2008-01-01': 0.02
 tva.taux_normal:
   '1999-04-01': 0.18
 tva.taux_reduit:

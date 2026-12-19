@@ -167,6 +167,7 @@ parametres:
                      [1789733, 0.26], [2384195, 0.31], [3494130, 0.37]]
 
   - id: reduction_points_employe
+    chemin: prelevements_obligatoires.impots_directs.reduction_points_employe
     datation: paie
     type: valeur
     libelle: Réduction de l'impôt au profit de l'employé (art. 12 A et 12 B du CGI)
