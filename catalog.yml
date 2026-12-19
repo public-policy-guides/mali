@@ -1,6 +1,6 @@
 # Catalogue des séries macro du Mali. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
-# (data/seriescache/ : ml-pib-nominal.csv, ml-pib-volume.csv, ml-pib-nominal-{eden-long,wdi,weo}.csv, ml-recettes-fiscales.csv, ml-tofe-recettes.csv, ml-tofe-depenses.csv, ml-ipc.csv).
+# (data/seriescache/ : ml-pib-nominal.csv, ml-pib-volume.csv, ml-pib-nominal-{eden-long,wdi,weo}.csv, ml-recettes-fiscales.csv, ml-tofe-recettes.csv, ml-tofe-depenses.csv, ml-ipc.csv, ml-ipc-base2023.csv).
 
 - id: ml.pib_nominal
   titre: PIB nominal (base 2015)
@@ -123,6 +123,22 @@
       détaillée par DBnomics) : on ne raccorde rien nous-mêmes, on reprend la série déjà rebasée.'
     - 'edenpub.bceao.int renvoyait 404 le 2026-12-03 : accès par le miroir DBnomics.'
     - 'Snapshot : data/seriescache/ml-ipc.csv ; régénéré par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py.'
+    - 'S''arrête en 2024 : prolongé en 2025 par la variation de ml.ipc_base2023 (décision du 2026-12-19, `prix: [ml-ipc, ml-ipc-base2023]` des plans, socle.plan.lire_indice_prix) ; jamais réécrit sur ses propres années.'
+
+- id: ml.ipc_base2023
+  titre: Indice des prix à la consommation (IHPC, ensemble), base 2023
+  unite: indice base 100 en 2023
+  perimetre: Mali
+  frequence: A
+  base: "2023"
+  sources:
+    - nom: BCEAO, EDEN (tableau 5, IHPC annuel, Mali, ligne « Ensemble », série DDDSR3017A0BP), export direct
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-12-18
+  caveats:
+    - 'Snapshot : data/seriescache/ml-ipc-base2023.csv (1997-2025, une décimale), écrit par scripts/ipc_eden_base2023.py depuis ${POLICY_GUIDES_SOURCES}/west-africa/corpus/bceao/eden-direct-ihpc-ml-2026-12-18.csv.'
+    - 'La ligne EDEN juxtapose deux échelles : 1971-1996 à l''ancienne (égales à ml.ipc), 1997-2025 rebasés en 2023 (rupture 78,16 → 58,5) ; seul ce segment est repris. Ratio base 2014 / base 2023 ≈ 1,177 (1999 : 1,151 ; 2010 : 1,160, révisions).'
+    - 'Sert seulement à prolonger ml.ipc au-delà de 2024 par sa variation (2024 → 2025 : × 1,0233) ; ne remplace pas ml.ipc. DBnomics s''arrête en 2024 (base 2014).'
 
 # Séries longues du PIB nominal (décision du 2026-12-04) : vision longue période seulement, jamais
 # raccordées à la série principale ni entre elles. Rafraîchies par sources-afrique-ouest/scripts/pib_long_extraire.py.

@@ -1,13 +1,14 @@
 {
  "#resultats": {
-  "_salaire_minimum.qmd": "98a6c3c6f4db367b5b5eddc663e4dc58f408b2e4"
+  "_salaire_minimum.qmd": "6f3ca36bf3a6a4373bd8418f769b344cb4b0e999"
  },
  "_salaire_minimum.qmd": {
-  "catalog.yml": "3eae9edd334f1f8fb4c79d662ab8e00c684128f0",
+  "catalog.yml": "472fa5711fc84ef38fdb72c2d94fd7ab14996baa",
+  "data/seriescache/ml-ipc-base2023.csv": "0f20b118b340a8e0af00992a3a38e759826a9901",
   "data/seriescache/ml-ipc.csv": "249fdc811cf2ebc57ee66756f6acb6be4389433a",
   "data/smig.csv": "30b1ccd796b78c4f35e0943c895e0f597301cb22",
   "dispositifs/smig.yml": "b506278693fd26301423d94c3d9c8bd5213738a0",
-  "site/fr/marche-travail/figdata/smig.csv": "s1:9f20f6f1478052c33fe0fb7d780b0b34636fbb2f",
-  "site/fr/marche-travail/figdata/smig.csv.yml": "s1:c7ac86c8ac2c97c9026de36ffe412d69fbecb845"
+  "site/fr/marche-travail/figdata/smig.csv": "s1:e52ffd0a7e3a4a0a0942bae3dd3aa212cec9663a",
+  "site/fr/marche-travail/figdata/smig.csv.yml": "s1:5df7c6ce26341b539348c39d7cb4feafe92c0d59"
  }
 }

@@ -15,10 +15,12 @@ Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal 
 ```{python}
 #| echo: false
 #| output: asis
-from socle import cache, figtools_riche as fr
+from socle import figtools_riche as fr, plan as _plan
 fr.charger_catalogue(racine() / "catalog.yml")
-ipc = {int(l["periode"]): float(l["valeur"])
-       for l in cache.lire("ml-ipc", racine() / "data" / "seriescache")}
+# IHPC base 2014 (DBnomics, jusqu'en 2024) prolongé par la variation de la base 2023 (EDEN, 2025).
+SERIES_IPC = ("ml-ipc", "ml-ipc-base2023")
+ipc = {int(a): v for a, v in
+       _plan.lire_indice_prix(list(SERIES_IPC), racine() / "data" / "seriescache").items()}
 fr.figure_escalier_csv(
     racine() / "data" / "smig.csv", "smig", "SMIG mensuel", slug="smig", fin=2026,
     caption="Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes",
@@ -27,11 +29,12 @@ fr.figure_escalier_csv(
     source_ligne="décrets fixant le SMIG (texte et publication de chacun dans l'onglet Données)",
     unite="FCFA par mois", ylabel="FCFA par mois",
     format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
-    constants=True, ipc=ipc, series_ipc=("ml-ipc",),
+    constants=True, ipc=ipc, series_ipc=SERIES_IPC,
     ylabel_constants="FCFA de {base} par mois",
     note_lecture=("Deux vues : montants en FCFA courants, fixés par chaque décret ; montants en FCFA "
                   "de la dernière année dont l'indice harmonisé des prix à la consommation (BCEAO) "
-                  "est publié, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
+                  "est publié (indice en base 2014 prolongé en 2025 par la variation de l'indice en base "
+                  "2023), moyenne annuelle des montants en vigueur au 1er de chaque mois, "
                   "déflatée par l'indice : valeurs calculées, non observées."),
     generated="{{< meta date >}}")
 ```

@@ -16,7 +16,8 @@ pivots:
     series: [ml-tofe-depenses]
   ihpc-bceao-ml:
     # IHPC annuel, base 2014 (EDEN A_5, DDDSR3017A0BP) via DBnomics ; cache identique au millésime.
-    # L'INSTAT publie depuis 2026 un IHPC base 2023 : non raccordé, pas un millésime de ce pivot.
+    # EDEN publie depuis 2026 un IHPC base 2023 (export direct du 2026-12-18, cache ml-ipc-base2023,
+    # hors pivot) : il prolonge ml-ipc en 2025 par sa variation (plans : prix: [ml-ipc, ml-ipc-base2023]).
     millesime: "2025-03-19"
     series: [ml-ipc]
   recettes-tofe-bceao-ml:

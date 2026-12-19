@@ -447,13 +447,15 @@ salaire minimum de 2016 (12 × 40 000 FCFA), donné comme repère : ce salaire n
 ### Le barème année par année, en FCFA constants {#sec-ir-bareme-annuel}
 
 @fig-its-bareme-reel suit, pour chaque année de revenus attestée, le barème en vigueur, ses seuils et le
-taux d'un même revenu réel : de 1999 à 2005 sous le barème de 1999, de 2016 à 2024 sous celui de
+taux d'un même revenu réel : de 1999 à 2005 sous le barème de 1999, de 2016 à 2025 sous celui de
 2015, premier barème appliqué à une année entière. Les années 2006 à 2015 restent vides, faute de
-barème établi (@sec-ir-2006). Les FCFA constants sont ceux de 2024, dernière année dont l'indice
-harmonisé des prix à la consommation est publié [@bceaoeden]. Les seuils restant fixes en francs
-courants, la fin de la tranche à taux nul passe de 307 200 FCFA de 2024 en 1999 à 269 400 en 2005,
-puis de 402 500 en 2016 à 330 000 en 2024 ; un revenu de 3 millions de FCFA de 2024 supporte un
-taux moyen de 11,8 % en 1999, de 13,4 % en 2005, de 15,1 % en 2016 et de 18,0 % en 2024. À revenu
+barème établi (@sec-ir-2006). Les FCFA constants sont ceux de 2025, dernière année dont l'indice
+harmonisé des prix à la consommation est publié [@bceaoeden] : l'indice en base 2014 s'arrête en
+2024, l'année 2025 le prolonge par la variation de l'indice en base 2023 que publie la BCEAO.
+Les seuils restant fixes en francs
+courants, la fin de la tranche à taux nul passe de 314 300 FCFA de 2025 en 1999 à 275 700 en 2005,
+puis de 411 800 en 2016 à 330 000 en 2025 ; un revenu de 3 millions de FCFA de 2025 supporte un
+taux moyen de 11,6 % en 1999, de 13,1 % en 2005, de 14,8 % en 2016 et de 18,0 % en 2025. À revenu
 réel égal, le barème de 2015, appliqué en 2016, pèse donc plus que celui de 1999 en 2005 : la baisse
 des taux ne compense pas la hausse des prix intervenue entre les deux.<!-- Choix des vues : un même revenu réel rend la dérive lisible par un taux ; les seuils en FCFA constants en montrent l'origine. -->
 

@@ -17,8 +17,8 @@ sections:
         parametre: bareme_its
         label: fig-its-bareme-reel
         revenus: [1200000, 3000000, 6000000]
-        prix: ml-ipc
-        annee_prix: 2024
+        prix: [ml-ipc, ml-ipc-base2023]   # IHPC base 2014 prolongé par la base 2023 (EDEN)
+        annee_prix: 2025
         plages: [[1999, 2005], [2016, 2026]]
         libelles:
           rr_u_courants: FCFA courants
@@ -30,5 +30,5 @@ sections:
           rr_revenu_ref: "Revenu de {r} FCFA de {base}"
           rr_c_marg_ref: "Taux marginal à {r} FCFA de {base}"
           rr_c_moyen_ref: "Taux moyen à {r} FCFA de {base}"
-        legende: "Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali"
-        note: "Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 millions de FCFA de 2024, convertis chaque année en FCFA courants par l'indice harmonisé des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est au-dessous des trois revenus. Vue « Seuils » : fin de la tranche à taux nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2024 et en tireté en FCFA courants. Le trait vertical marque 2016, première année entière du barème applicable à compter du 1er juillet 2015 ; les années 2006 à 2015, sans barème établi (celui du Code de 2006 n'est pas publié au Journal officiel), ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. Sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient plus élevés. L'indice n'étant pas publié pour 2025 et 2026, l'onglet « Données » ne donne ces années qu'en FCFA courants. Valeurs calculées, non observées."
+        legende: "Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali"
+        note: "Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 millions de FCFA de 2025, convertis chaque année en FCFA courants par l'indice harmonisé des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est au-dessous des trois revenus. Vue « Seuils » : fin de la tranche à taux nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2025 et en tireté en FCFA courants. Le trait vertical marque 2016, première année entière du barème applicable à compter du 1er juillet 2015 ; les années 2006 à 2015, sans barème établi (celui du Code de 2006 n'est pas publié au Journal officiel), ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. Sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient plus élevés. L'indice en base 2014 s'arrête en 2024 : 2025 le prolonge par la variation de l'indice en base 2023 de la BCEAO ; l'indice n'étant pas publié pour 2026, l'onglet « Données » ne donne cette année qu'en FCFA courants. Valeurs calculées, non observées."

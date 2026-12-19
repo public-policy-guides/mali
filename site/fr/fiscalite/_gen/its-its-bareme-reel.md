@@ -21,8 +21,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 .figure-svg g.infobulle { cursor: help; }
 .figure-svg g.infobulle:hover path, .figure-svg g.infobulle:hover use { fill-opacity: .12 !important; }
 </style>
-<div class="figure-svg" role="img" aria-label="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 676.643438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<div class="figure-svg" role="img" aria-label="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 674.651506 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -42,8 +42,8 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
  <g id="figure_1">
   <g id="patch_1">
    <path d="M -0 366.175505 
-L 676.643438 366.175505 
-L 676.643438 0 
+L 674.651506 366.175505 
+L 674.651506 0 
 L -0 0 
 z
 " style="fill: #ffffff"/>
@@ -51,23 +51,23 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 41.325781 291.31881 
-L 669.443437 291.31881 
-L 669.443437 7.2 
+L 666.300104 291.31881 
+L 666.300104 7.2 
 L 41.325781 7.2 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 452.018095 291.31881 
-L 452.018095 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
+    <path d="M 434.828133 291.31881 
+L 434.828133 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_2">
-      <path d="M 101.72171 291.31881 
-L 101.72171 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 99.193774 291.31881 
+L 99.193774 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_3">
       <defs>
@@ -76,12 +76,12 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m485372aa84" x="101.72171" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="99.193774" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 2001 -->
-      <g transform="translate(88.99671 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(86.468774 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
@@ -152,18 +152,18 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_4">
-      <path d="M 174.196824 291.31881 
-L 174.196824 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 168.635366 291.31881 
+L 168.635366 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m485372aa84" x="174.196824" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="168.635366" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2004 -->
-      <g transform="translate(161.471824 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(155.910366 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-17" d="M 2419 4116 
 L 825 1625 
@@ -194,18 +194,18 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_6">
-      <path d="M 246.671938 291.31881 
-L 246.671938 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 238.076957 291.31881 
+L 238.076957 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m485372aa84" x="246.671938" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="238.076957" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 2007 -->
-      <g transform="translate(233.946938 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(225.351957 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1a" d="M 525 4666 
 L 3525 4666 
@@ -227,18 +227,18 @@ z
     </g>
     <g id="xtick_4">
      <g id="line2d_8">
-      <path d="M 319.147052 291.31881 
-L 319.147052 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 307.518548 291.31881 
+L 307.518548 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m485372aa84" x="319.147052" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="307.518548" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 2010 -->
-      <g transform="translate(306.422052 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(294.793548 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
@@ -248,18 +248,18 @@ L 319.147052 7.2
     </g>
     <g id="xtick_5">
      <g id="line2d_10">
-      <path d="M 391.622166 291.31881 
-L 391.622166 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 376.96014 291.31881 
+L 376.96014 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m485372aa84" x="391.622166" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="376.96014" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 2013 -->
-      <g transform="translate(378.897166 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(364.23514 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
@@ -303,18 +303,18 @@ z
     </g>
     <g id="xtick_6">
      <g id="line2d_12">
-      <path d="M 464.097281 291.31881 
-L 464.097281 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 446.401731 291.31881 
+L 446.401731 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_13">
       <g>
-       <use xlink:href="#m485372aa84" x="464.097281" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="446.401731" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 2016 -->
-      <g transform="translate(451.372281 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(433.676731 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-19" d="M 2113 2584 
 Q 1688 2584 1439 2293 
@@ -356,18 +356,18 @@ z
     </g>
     <g id="xtick_7">
      <g id="line2d_14">
-      <path d="M 536.572395 291.31881 
-L 536.572395 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 515.843323 291.31881 
+L 515.843323 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_15">
       <g>
-       <use xlink:href="#m485372aa84" x="536.572395" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="515.843323" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 2019 -->
-      <g transform="translate(523.847395 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(503.118323 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1c" d="M 703 97 
 L 703 672 
@@ -409,18 +409,18 @@ z
     </g>
     <g id="xtick_8">
      <g id="line2d_16">
-      <path d="M 609.047509 291.31881 
-L 609.047509 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 585.284914 291.31881 
+L 585.284914 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_17">
       <g>
-       <use xlink:href="#m485372aa84" x="609.047509" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="585.284914" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 2022 -->
-      <g transform="translate(596.322509 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(572.559914 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -428,9 +428,57 @@ L 609.047509 7.2
       </g>
      </g>
     </g>
-    <g id="text_9">
+    <g id="xtick_9">
+     <g id="line2d_18">
+      <path d="M 654.726506 291.31881 
+L 654.726506 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m485372aa84" x="654.726506" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 2025 -->
+      <g transform="translate(642.001506 305.916466) scale(0.1 -0.1)">
+       <defs>
+        <path id="DejaVuSans-18" d="M 691 4666 
+L 3169 4666 
+L 3169 4134 
+L 1269 4134 
+L 1269 2991 
+Q 1406 3038 1543 3061 
+Q 1681 3084 1819 3084 
+Q 2600 3084 3056 2656 
+Q 3513 2228 3513 1497 
+Q 3513 744 3044 326 
+Q 2575 -91 1722 -91 
+Q 1428 -91 1123 -41 
+Q 819 9 494 109 
+L 494 744 
+Q 775 591 1075 516 
+Q 1375 441 1709 441 
+Q 2250 441 2565 725 
+Q 2881 1009 2881 1497 
+Q 2881 1984 2565 2268 
+Q 2250 2553 1709 2553 
+Q 1456 2553 1204 2497 
+Q 953 2441 691 2322 
+L 691 4666 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(190.875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_10">
      <!-- Année de revenus -->
-     <g transform="translate(310.044766 320.317247) scale(0.1 -0.1)">
+     <g transform="translate(308.473099 320.317247) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-24" d="M 2188 4044 
 L 1331 1722 
@@ -652,12 +700,12 @@ z
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_18">
+     <g id="line2d_20">
       <path d="M 41.325781 291.31881 
-L 669.443437 291.31881 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+L 666.300104 291.31881 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_19">
+     <g id="line2d_21">
       <defs>
        <path id="m61fc752449" d="M 0 0 
 L -3.5 0 
@@ -667,7 +715,7 @@ L -3.5 0
        <use xlink:href="#m61fc752449" x="41.325781" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_10">
+     <g id="text_11">
       <!-- 0 -->
       <g transform="translate(27.963281 295.117638) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-13"/>
@@ -675,82 +723,82 @@ L -3.5 0
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_20">
-      <path d="M 41.325781 230.579649 
-L 669.443437 230.579649 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_22">
+      <path d="M 41.325781 230.593684 
+L 666.300104 230.593684 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_21">
+     <g id="line2d_23">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="230.579649" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="230.593684" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_11">
+     <g id="text_12">
       <!-- 10 -->
-      <g transform="translate(21.600781 234.378477) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 234.392512) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-14"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_22">
-      <path d="M 41.325781 169.840488 
-L 669.443437 169.840488 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_24">
+      <path d="M 41.325781 169.868558 
+L 666.300104 169.868558 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_23">
+     <g id="line2d_25">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="169.840488" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="169.868558" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_12">
+     <g id="text_13">
       <!-- 20 -->
-      <g transform="translate(21.600781 173.639316) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 173.667386) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_24">
-      <path d="M 41.325781 109.101327 
-L 669.443437 109.101327 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_26">
+      <path d="M 41.325781 109.143431 
+L 666.300104 109.143431 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_25">
+     <g id="line2d_27">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="109.101327" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="109.143431" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_13">
+     <g id="text_14">
       <!-- 30 -->
-      <g transform="translate(21.600781 112.900155) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 112.942259) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-16"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_26">
-      <path d="M 41.325781 48.362166 
-L 669.443437 48.362166 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_28">
+      <path d="M 41.325781 48.418305 
+L 666.300104 48.418305 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_27">
+     <g id="line2d_29">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="48.362166" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="48.418305" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_14">
+     <g id="text_15">
       <!-- 40 -->
-      <g transform="translate(21.600781 52.160994) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 52.217133) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-17"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
-    <g id="text_15">
+    <g id="text_16">
      <!-- Taux du barème (%) -->
      <g transform="translate(15.198438 199.647686) rotate(-90) scale(0.1 -0.1)">
       <defs>
@@ -995,15 +1043,15 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
-    <path d="M 53.404967 262.779469 
-L 77.563338 262.061213 
-L 101.72171 259.572684 
-L 125.880081 257.321464 
-L 150.038453 257.908455 
-L 174.196824 259.381789 
-L 198.355195 256.580619 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2025</title>
+    <path d="M 52.89938 263.958387 
+L 76.046577 263.223597 
+L 99.193774 260.677784 
+L 122.340971 258.374742 
+L 145.488168 258.975246 
+L 168.635366 260.482494 
+L 191.782563 257.616844 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mff19124a9f" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -1017,86 +1065,90 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #bf8700"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mff19124a9f" x="53.404967" y="262.779469" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="77.563338" y="262.061213" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="101.72171" y="259.572684" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="125.880081" y="257.321464" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="150.038453" y="257.908455" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="174.196824" y="259.381789" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="198.355195" y="256.580619" style="fill: #bf8700; stroke: #bf8700"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mff19124a9f" x="52.89938" y="263.958387" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="76.046577" y="263.223597" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="99.193774" y="260.677784" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="122.340971" y="258.374742" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="145.488168" y="258.975246" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="168.635366" y="260.482494" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="191.782563" y="257.616844" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
-   <g id="line2d_28">
-    <path d="M 53.404967 212.357901 
-L 65.484153 212.357901 
-L 65.484153 212.357901 
-L 89.642524 212.357901 
-L 89.642524 212.357901 
-L 113.800895 212.357901 
-L 113.800895 212.357901 
-L 137.959267 212.357901 
-L 137.959267 212.357901 
-L 162.117638 212.357901 
-L 162.117638 212.357901 
-L 186.27601 212.357901 
-L 186.27601 212.357901 
-L 198.355195 212.357901 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+   <g id="line2d_30">
+    <path d="M 52.89938 212.376146 
+L 64.472978 212.376146 
+L 64.472978 212.376146 
+L 87.620176 212.376146 
+L 87.620176 212.376146 
+L 110.767373 212.376146 
+L 110.767373 212.376146 
+L 133.91457 212.376146 
+L 133.91457 212.376146 
+L 157.061767 212.376146 
+L 157.061767 212.376146 
+L 180.208964 212.376146 
+L 180.208964 212.376146 
+L 191.782563 212.376146 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
-    <path d="M 464.097281 253.610587 
-L 488.255652 252.789588 
-L 512.414023 252.144946 
-L 536.572395 253.19869 
-L 560.730766 253.030469 
-L 584.889138 251.737953 
-L 609.047509 248.794083 
-L 633.20588 248.193182 
-L 657.364252 246.560122 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mff19124a9f" x="464.097281" y="253.610587" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="488.255652" y="252.789588" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="512.414023" y="252.144946" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="536.572395" y="253.19869" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="560.730766" y="253.030469" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="584.889138" y="251.737953" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="609.047509" y="248.794083" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="633.20588" y="248.193182" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="657.364252" y="246.560122" style="fill: #bf8700; stroke: #bf8700"/>
+   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2025</title>
+    <path d="M 446.401731 254.437222 
+L 469.548928 253.597324 
+L 492.696126 252.937843 
+L 515.843323 254.015844 
+L 538.99052 253.84375 
+L 562.137717 252.521481 
+L 585.284914 249.509845 
+L 608.432111 248.895111 
+L 631.579308 247.957681 
+L 654.726506 246.570464 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mff19124a9f" x="446.401731" y="254.437222" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="469.548928" y="253.597324" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="492.696126" y="252.937843" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="515.843323" y="254.015844" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="538.99052" y="253.84375" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="562.137717" y="252.521481" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="585.284914" y="249.509845" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="608.432111" y="248.895111" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="631.579308" y="247.957681" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="654.726506" y="246.570464" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
-   <g id="line2d_29">
-    <path d="M 464.097281 218.431817 
-L 476.176466 218.431817 
-L 476.176466 218.431817 
-L 500.334838 218.431817 
-L 500.334838 218.431817 
-L 524.493209 218.431817 
-L 524.493209 218.431817 
-L 548.651581 218.431817 
-L 548.651581 218.431817 
-L 572.809952 218.431817 
-L 572.809952 218.431817 
-L 596.968323 218.431817 
-L 596.968323 218.431817 
-L 621.126695 218.431817 
-L 621.126695 218.431817 
-L 645.285066 218.431817 
-L 645.285066 181.98832 
-L 657.364252 181.98832 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+   <g id="line2d_31">
+    <path d="M 446.401731 218.448659 
+L 457.97533 218.448659 
+L 457.97533 218.448659 
+L 481.122527 218.448659 
+L 481.122527 218.448659 
+L 504.269724 218.448659 
+L 504.269724 218.448659 
+L 527.416921 218.448659 
+L 527.416921 218.448659 
+L 550.564118 218.448659 
+L 550.564118 218.448659 
+L 573.711316 218.448659 
+L 573.711316 218.448659 
+L 596.858513 218.448659 
+L 596.858513 218.448659 
+L 620.00571 218.448659 
+L 620.00571 218.448659 
+L 643.152907 218.448659 
+L 643.152907 182.013583 
+L 654.726506 182.013583 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
-    <path d="M 53.404967 219.862237 
-L 77.563338 219.149677 
-L 101.72171 216.011517 
-L 125.880081 211.493209 
-L 150.038453 212.67133 
-L 174.196824 215.628381 
-L 198.355195 210.006298 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2025</title>
+    <path d="M 52.89938 221.041776 
+L 76.046577 220.312813 
+L 99.193774 217.787187 
+L 122.340971 213.609868 
+L 145.488168 214.815108 
+L 168.635366 217.593446 
+L 191.782563 212.088729 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mb228244d69" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -1110,86 +1162,90 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #0969da"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mb228244d69" x="53.404967" y="219.862237" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="77.563338" y="219.149677" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="101.72171" y="216.011517" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="125.880081" y="211.493209" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="150.038453" y="212.67133" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="174.196824" y="215.628381" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="198.355195" y="210.006298" style="fill: #0969da; stroke: #0969da"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mb228244d69" x="52.89938" y="221.041776" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="76.046577" y="220.312813" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="99.193774" y="217.787187" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="122.340971" y="213.609868" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="145.488168" y="214.815108" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="168.635366" y="217.593446" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="191.782563" y="212.088729" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
-   <g id="line2d_30">
-    <path d="M 53.404967 169.840488 
-L 65.484153 169.840488 
-L 65.484153 169.840488 
-L 89.642524 169.840488 
-L 89.642524 121.249159 
-L 113.800895 121.249159 
-L 113.800895 121.249159 
-L 137.959267 121.249159 
-L 137.959267 121.249159 
-L 162.117638 121.249159 
-L 162.117638 121.249159 
-L 186.27601 121.249159 
-L 186.27601 121.249159 
-L 198.355195 121.249159 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+   <g id="line2d_32">
+    <path d="M 52.89938 169.868558 
+L 64.472978 169.868558 
+L 64.472978 169.868558 
+L 87.620176 169.868558 
+L 87.620176 169.868558 
+L 110.767373 169.868558 
+L 110.767373 121.288457 
+L 133.91457 121.288457 
+L 133.91457 121.288457 
+L 157.061767 121.288457 
+L 157.061767 169.868558 
+L 180.208964 169.868558 
+L 180.208964 121.288457 
+L 191.782563 121.288457 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
-    <path d="M 464.097281 199.316643 
-L 488.255652 197.069454 
-L 512.414023 195.304978 
-L 536.572395 198.189224 
-L 560.730766 197.728779 
-L 584.889138 194.19098 
-L 609.047509 186.133195 
-L 633.20588 184.488445 
-L 657.364252 181.980301 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mb228244d69" x="464.097281" y="199.316643" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="488.255652" y="197.069454" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="512.414023" y="195.304978" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="536.572395" y="198.189224" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="560.730766" y="197.728779" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="584.889138" y="194.19098" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="609.047509" y="186.133195" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="633.20588" y="184.488445" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="657.364252" y="181.980301" style="fill: #0969da; stroke: #0969da"/>
+   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2025</title>
+    <path d="M 446.401731 201.576669 
+L 469.548928 199.27775 
+L 492.696126 197.472657 
+L 515.843323 200.423297 
+L 538.99052 199.952253 
+L 562.137717 196.333017 
+L 585.284914 188.089746 
+L 608.432111 186.407135 
+L 631.579308 183.841255 
+L 654.726506 182.005565 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mb228244d69" x="446.401731" y="201.576669" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="469.548928" y="199.27775" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="492.696126" y="197.472657" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="515.843323" y="200.423297" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="538.99052" y="199.952253" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="562.137717" y="196.333017" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="585.284914" y="188.089746" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="608.432111" y="186.407135" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="631.579308" y="183.841255" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="654.726506" y="182.005565" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
-   <g id="line2d_31">
-    <path d="M 464.097281 103.027411 
-L 476.176466 103.027411 
-L 476.176466 103.027411 
-L 500.334838 103.027411 
-L 500.334838 103.027411 
-L 524.493209 103.027411 
-L 524.493209 103.027411 
-L 548.651581 103.027411 
-L 548.651581 103.027411 
-L 572.809952 103.027411 
-L 572.809952 103.027411 
-L 596.968323 103.027411 
-L 596.968323 103.027411 
-L 621.126695 103.027411 
-L 621.126695 103.027411 
-L 645.285066 103.027411 
-L 645.285066 103.027411 
-L 657.364252 103.027411 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+   <g id="line2d_33">
+    <path d="M 446.401731 103.070919 
+L 457.97533 103.070919 
+L 457.97533 103.070919 
+L 481.122527 103.070919 
+L 481.122527 103.070919 
+L 504.269724 103.070919 
+L 504.269724 103.070919 
+L 527.416921 103.070919 
+L 527.416921 103.070919 
+L 550.564118 103.070919 
+L 550.564118 103.070919 
+L 573.711316 103.070919 
+L 573.711316 103.070919 
+L 596.858513 103.070919 
+L 596.858513 103.070919 
+L 620.00571 103.070919 
+L 620.00571 103.070919 
+L 643.152907 103.070919 
+L 643.152907 103.070919 
+L 654.726506 103.070919 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
-    <path d="M 53.404967 160.993318 
-L 77.563338 159.908024 
-L 101.72171 154.647427 
-L 125.880081 149.579702 
-L 150.038453 150.90108 
-L 174.196824 154.217703 
-L 198.355195 147.911986 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2025</title>
+    <path d="M 52.89938 162.794828 
+L 76.046577 161.684551 
+L 99.193774 157.150187 
+L 122.340971 151.965806 
+L 145.488168 153.317601 
+L 168.635366 156.71057 
+L 191.782563 150.2597 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="m6496082c1a" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -1203,76 +1259,80 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #1a7f37"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#m6496082c1a" x="53.404967" y="160.993318" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="77.563338" y="159.908024" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="101.72171" y="154.647427" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="125.880081" y="149.579702" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="150.038453" y="150.90108" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="174.196824" y="154.217703" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="198.355195" y="147.911986" style="fill: #1a7f37; stroke: #1a7f37"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#m6496082c1a" x="52.89938" y="162.794828" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="76.046577" y="161.684551" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="99.193774" y="157.150187" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="122.340971" y="151.965806" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="145.488168" y="153.317601" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="168.635366" y="156.71057" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="191.782563" y="150.2597" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
-   <g id="line2d_32">
-    <path d="M 53.404967 84.805663 
-L 65.484153 84.805663 
-L 65.484153 84.805663 
-L 89.642524 84.805663 
-L 89.642524 48.362166 
-L 113.800895 48.362166 
-L 113.800895 48.362166 
-L 137.959267 48.362166 
-L 137.959267 48.362166 
-L 162.117638 48.362166 
-L 162.117638 48.362166 
-L 186.27601 48.362166 
-L 186.27601 48.362166 
-L 198.355195 48.362166 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+   <g id="line2d_34">
+    <path d="M 52.89938 84.853381 
+L 64.472978 84.853381 
+L 64.472978 84.853381 
+L 87.620176 84.853381 
+L 87.620176 48.418305 
+L 110.767373 48.418305 
+L 110.767373 48.418305 
+L 133.91457 48.418305 
+L 133.91457 48.418305 
+L 157.061767 48.418305 
+L 157.061767 48.418305 
+L 180.208964 48.418305 
+L 180.208964 48.418305 
+L 191.782563 48.418305 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
-    <path d="M 464.097281 140.611705 
-L 488.255652 138.884051 
-L 512.414023 137.52751 
-L 536.572395 139.744938 
-L 560.730766 139.390945 
-L 584.889138 136.671062 
-L 609.047509 130.476184 
-L 633.20588 129.211689 
-L 657.364252 127.283412 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#m6496082c1a" x="464.097281" y="140.611705" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="488.255652" y="138.884051" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="512.414023" y="137.52751" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="536.572395" y="139.744938" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="560.730766" y="139.390945" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="584.889138" y="136.671062" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="609.047509" y="130.476184" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="633.20588" y="129.211689" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="657.364252" y="127.283412" style="fill: #1a7f37; stroke: #1a7f37"/>
+   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2025</title>
+    <path d="M 446.401731 142.367707 
+L 469.548928 140.600284 
+L 492.696126 139.212516 
+L 515.843323 141.480987 
+L 538.99052 141.118845 
+L 562.137717 138.336353 
+L 585.284914 131.998873 
+L 608.432111 130.70527 
+L 631.579308 128.732605 
+L 654.726506 127.321315 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#m6496082c1a" x="446.401731" y="142.367707" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="469.548928" y="140.600284" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="492.696126" y="139.212516" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="515.843323" y="141.480987" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="538.99052" y="141.118845" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="562.137717" y="138.336353" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="585.284914" y="131.998873" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="608.432111" y="130.70527" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="631.579308" y="128.732605" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="654.726506" y="127.321315" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
-   <g id="line2d_33">
-    <path d="M 464.097281 66.583914 
-L 476.176466 66.583914 
-L 476.176466 66.583914 
-L 500.334838 66.583914 
-L 500.334838 66.583914 
-L 524.493209 66.583914 
-L 524.493209 66.583914 
-L 548.651581 66.583914 
-L 548.651581 66.583914 
-L 572.809952 66.583914 
-L 572.809952 66.583914 
-L 596.968323 66.583914 
-L 596.968323 66.583914 
-L 621.126695 66.583914 
-L 621.126695 66.583914 
-L 645.285066 66.583914 
-L 645.285066 66.583914 
-L 657.364252 66.583914 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+   <g id="line2d_35">
+    <path d="M 446.401731 66.635843 
+L 457.97533 66.635843 
+L 457.97533 66.635843 
+L 481.122527 66.635843 
+L 481.122527 66.635843 
+L 504.269724 66.635843 
+L 504.269724 66.635843 
+L 527.416921 66.635843 
+L 527.416921 66.635843 
+L 550.564118 66.635843 
+L 550.564118 66.635843 
+L 573.711316 66.635843 
+L 573.711316 66.635843 
+L 596.858513 66.635843 
+L 596.858513 66.635843 
+L 620.00571 66.635843 
+L 620.00571 66.635843 
+L 643.152907 66.635843 
+L 643.152907 66.635843 
+L 654.726506 66.635843 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
    <g id="patch_3">
     <path d="M 41.325781 291.31881 
@@ -1280,23 +1340,23 @@ L 41.325781 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 669.443437 291.31881 
-L 669.443437 7.2 
+    <path d="M 666.300104 291.31881 
+L 666.300104 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 41.325781 291.31881 
-L 669.443438 291.31881 
+L 666.300104 291.31881 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 41.325781 7.2 
-L 669.443438 7.2 
+L 666.300104 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_16">
+   <g id="text_17">
     <!-- Barème du 1er juillet 2015 -->
-    <g style="fill: #57606a" transform="translate(456.018095 17.198828) scale(0.075 -0.075)">
+    <g style="fill: #57606a" transform="translate(438.828133 17.198828) scale(0.075 -0.075)">
      <defs>
       <path id="DejaVuSans-25" d="M 1259 2228 
 L 1259 519 
@@ -1390,31 +1450,6 @@ L 594 4494
 L 1172 4494 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-18" d="M 691 4666 
-L 3169 4666 
-L 3169 4134 
-L 1269 4134 
-L 1269 2991 
-Q 1406 3038 1543 3061 
-Q 1681 3084 1819 3084 
-Q 2600 3084 3056 2656 
-Q 3513 2228 3513 1497 
-Q 3513 744 3044 326 
-Q 2575 -91 1722 -91 
-Q 1428 -91 1123 -41 
-Q 819 9 494 109 
-L 494 744 
-Q 775 591 1075 516 
-Q 1375 441 1709 441 
-Q 2250 441 2565 725 
-Q 2881 1009 2881 1497 
-Q 2881 1984 2565 2268 
-Q 2250 2553 1709 2553 
-Q 1456 2553 1204 2497 
-Q 953 2441 691 2322 
-L 691 4666 
-z
-" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-25"/>
      <use xlink:href="#DejaVuSans-44" transform="translate(68.609375 0)"/>
@@ -1445,18 +1480,18 @@ z
     </g>
    </g>
    <g id="legend_1">
-    <g id="line2d_34">
-     <path d="M 119.565234 339.053005 
-L 127.565234 339.053005 
-L 135.565234 339.053005 
+    <g id="line2d_36">
+     <path d="M 117.993568 339.053005 
+L 125.993568 339.053005 
+L 133.993568 339.053005 
 " style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mff19124a9f" x="127.565234" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
+      <use xlink:href="#mff19124a9f" x="125.993568" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
      </g>
     </g>
-    <g id="text_17">
-     <!-- Revenu de 1 200 000 FCFA de 2024 -->
-     <g transform="translate(141.965234 341.853005) scale(0.08 -0.08)">
+    <g id="text_18">
+     <!-- Revenu de 1 200 000 FCFA de 2025 -->
+     <g transform="translate(140.393568 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
@@ -1552,21 +1587,21 @@ z
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_35">
-     <path d="M 119.565234 351.05363 
-L 127.565234 351.05363 
-L 135.565234 351.05363 
+    <g id="line2d_37">
+     <path d="M 117.993568 351.05363 
+L 125.993568 351.05363 
+L 133.993568 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mb228244d69" x="127.565234" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#mb228244d69" x="125.993568" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
-    <g id="text_18">
-     <!-- Revenu de 3 000 000 FCFA de 2024 -->
-     <g transform="translate(141.965234 353.85363) scale(0.08 -0.08)">
+    <g id="text_19">
+     <!-- Revenu de 3 000 000 FCFA de 2025 -->
+     <g transform="translate(140.393568 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -1598,21 +1633,21 @@ L 135.565234 351.05363
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_36">
-     <path d="M 301.202734 339.053005 
-L 309.202734 339.053005 
-L 317.202734 339.053005 
+    <g id="line2d_38">
+     <path d="M 299.631068 339.053005 
+L 307.631068 339.053005 
+L 315.631068 339.053005 
 " style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m6496082c1a" x="309.202734" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
+      <use xlink:href="#m6496082c1a" x="307.631068" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
      </g>
     </g>
-    <g id="text_19">
-     <!-- Revenu de 6 000 000 FCFA de 2024 -->
-     <g transform="translate(323.602734 341.853005) scale(0.08 -0.08)">
+    <g id="text_20">
+     <!-- Revenu de 6 000 000 FCFA de 2025 -->
+     <g transform="translate(322.031068 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -1644,18 +1679,18 @@ L 317.202734 339.053005
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_37">
-     <path d="M 301.202734 351.05363 
-L 309.202734 351.05363 
-L 317.202734 351.05363 
+    <g id="line2d_39">
+     <path d="M 299.631068 351.05363 
+L 307.631068 351.05363 
+L 315.631068 351.05363 
 " style="fill: none; stroke: #57606a; stroke-width: 1.9; stroke-linecap: square"/>
     </g>
-    <g id="text_20">
+    <g id="text_21">
      <!-- taux moyen (trait plein) -->
-     <g transform="translate(323.602734 353.85363) scale(0.08 -0.08)">
+     <g transform="translate(322.031068 353.85363) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-52" d="M 1959 3097 
 Q 1497 3097 1228 2736 
@@ -1748,15 +1783,15 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1152.625 0)"/>
      </g>
     </g>
-    <g id="line2d_38">
-     <path d="M 482.840234 339.053005 
-L 490.840234 339.053005 
-L 498.840234 339.053005 
+    <g id="line2d_40">
+     <path d="M 481.268568 339.053005 
+L 489.268568 339.053005 
+L 497.268568 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
-    <g id="text_21">
+    <g id="text_22">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(505.240234 341.853005) scale(0.08 -0.08)">
+     <g transform="translate(503.668568 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -1821,8 +1856,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pdcda76a69c">
-   <rect x="41.325781" y="7.2" width="628.117656" height="284.11881"/>
+  <clipPath id="p9b0434140c">
+   <rect x="41.325781" y="7.2" width="624.974323" height="284.11881"/>
   </clipPath>
  </defs>
 </svg>
@@ -1834,13 +1869,13 @@ z
 
 ::: {.content-hidden when-format="html"}
 
-![](_gen/fig/its-bareme-reel.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant"}
+![](_gen/fig/its-bareme-reel.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant"}
 
 :::
 
-### Seuils en FCFA de 2024
+### Seuils en FCFA de 2025
 
-![](_gen/fig/its-bareme-reel-2.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Seuils en FCFA de 2024"}
+![](_gen/fig/its-bareme-reel-2.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Seuils en FCFA de 2025"}
 
 :::
 
@@ -1855,8 +1890,8 @@ z
 .figure-svg g.infobulle { cursor: help; }
 .figure-svg g.infobulle:hover path, .figure-svg g.infobulle:hover use { fill-opacity: .12 !important; }
 </style>
-<div class="figure-svg" role="img" aria-label="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 676.643438 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<div class="figure-svg" role="img" aria-label="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" style="width:100%;height:auto" viewBox="0 0 674.651506 366.175505" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1876,8 +1911,8 @@ z
  <g id="figure_1">
   <g id="patch_1">
    <path d="M -0 366.175505 
-L 676.643438 366.175505 
-L 676.643438 0 
+L 674.651506 366.175505 
+L 674.651506 0 
 L -0 0 
 z
 " style="fill: #ffffff"/>
@@ -1885,23 +1920,23 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 41.325781 291.31881 
-L 669.443437 291.31881 
-L 669.443437 7.2 
+L 666.300104 291.31881 
+L 666.300104 7.2 
 L 41.325781 7.2 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 452.018095 291.31881 
-L 452.018095 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
+    <path d="M 434.828133 291.31881 
+L 434.828133 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 2,2; stroke-dashoffset: 0; stroke: #57606a"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_2">
-      <path d="M 101.72171 291.31881 
-L 101.72171 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 99.193774 291.31881 
+L 99.193774 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_3">
       <defs>
@@ -1910,12 +1945,12 @@ L 0 3.5
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m485372aa84" x="101.72171" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="99.193774" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 2001 -->
-      <g transform="translate(88.99671 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(86.468774 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-15" d="M 1228 531 
 L 3431 531 
@@ -1986,18 +2021,18 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_4">
-      <path d="M 174.196824 291.31881 
-L 174.196824 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 168.635366 291.31881 
+L 168.635366 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m485372aa84" x="174.196824" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="168.635366" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2004 -->
-      <g transform="translate(161.471824 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(155.910366 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-17" d="M 2419 4116 
 L 825 1625 
@@ -2028,18 +2063,18 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_6">
-      <path d="M 246.671938 291.31881 
-L 246.671938 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 238.076957 291.31881 
+L 238.076957 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_7">
       <g>
-       <use xlink:href="#m485372aa84" x="246.671938" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="238.076957" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 2007 -->
-      <g transform="translate(233.946938 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(225.351957 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1a" d="M 525 4666 
 L 3525 4666 
@@ -2061,18 +2096,18 @@ z
     </g>
     <g id="xtick_4">
      <g id="line2d_8">
-      <path d="M 319.147052 291.31881 
-L 319.147052 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 307.518548 291.31881 
+L 307.518548 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_9">
       <g>
-       <use xlink:href="#m485372aa84" x="319.147052" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="307.518548" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 2010 -->
-      <g transform="translate(306.422052 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(294.793548 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-14" transform="translate(127.25 0)"/>
@@ -2082,18 +2117,18 @@ L 319.147052 7.2
     </g>
     <g id="xtick_5">
      <g id="line2d_10">
-      <path d="M 391.622166 291.31881 
-L 391.622166 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 376.96014 291.31881 
+L 376.96014 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_11">
       <g>
-       <use xlink:href="#m485372aa84" x="391.622166" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="376.96014" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 2013 -->
-      <g transform="translate(378.897166 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(364.23514 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-16" d="M 2597 2516 
 Q 3050 2419 3304 2112 
@@ -2137,18 +2172,18 @@ z
     </g>
     <g id="xtick_6">
      <g id="line2d_12">
-      <path d="M 464.097281 291.31881 
-L 464.097281 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 446.401731 291.31881 
+L 446.401731 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_13">
       <g>
-       <use xlink:href="#m485372aa84" x="464.097281" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="446.401731" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 2016 -->
-      <g transform="translate(451.372281 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(433.676731 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-19" d="M 2113 2584 
 Q 1688 2584 1439 2293 
@@ -2190,18 +2225,18 @@ z
     </g>
     <g id="xtick_7">
      <g id="line2d_14">
-      <path d="M 536.572395 291.31881 
-L 536.572395 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 515.843323 291.31881 
+L 515.843323 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_15">
       <g>
-       <use xlink:href="#m485372aa84" x="536.572395" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="515.843323" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 2019 -->
-      <g transform="translate(523.847395 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(503.118323 305.916466) scale(0.1 -0.1)">
        <defs>
         <path id="DejaVuSans-1c" d="M 703 97 
 L 703 672 
@@ -2243,18 +2278,18 @@ z
     </g>
     <g id="xtick_8">
      <g id="line2d_16">
-      <path d="M 609.047509 291.31881 
-L 609.047509 7.2 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 585.284914 291.31881 
+L 585.284914 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_17">
       <g>
-       <use xlink:href="#m485372aa84" x="609.047509" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m485372aa84" x="585.284914" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 2022 -->
-      <g transform="translate(596.322509 305.916466) scale(0.1 -0.1)">
+      <g transform="translate(572.559914 305.916466) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
        <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
@@ -2262,9 +2297,57 @@ L 609.047509 7.2
       </g>
      </g>
     </g>
-    <g id="text_9">
+    <g id="xtick_9">
+     <g id="line2d_18">
+      <path d="M 654.726506 291.31881 
+L 654.726506 7.2 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m485372aa84" x="654.726506" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 2025 -->
+      <g transform="translate(642.001506 305.916466) scale(0.1 -0.1)">
+       <defs>
+        <path id="DejaVuSans-18" d="M 691 4666 
+L 3169 4666 
+L 3169 4134 
+L 1269 4134 
+L 1269 2991 
+Q 1406 3038 1543 3061 
+Q 1681 3084 1819 3084 
+Q 2600 3084 3056 2656 
+Q 3513 2228 3513 1497 
+Q 3513 744 3044 326 
+Q 2575 -91 1722 -91 
+Q 1428 -91 1123 -41 
+Q 819 9 494 109 
+L 494 744 
+Q 775 591 1075 516 
+Q 1375 441 1709 441 
+Q 2250 441 2565 725 
+Q 2881 1009 2881 1497 
+Q 2881 1984 2565 2268 
+Q 2250 2553 1709 2553 
+Q 1456 2553 1204 2497 
+Q 953 2441 691 2322 
+L 691 4666 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#DejaVuSans-15"/>
+       <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
+       <use xlink:href="#DejaVuSans-15" transform="translate(127.25 0)"/>
+       <use xlink:href="#DejaVuSans-18" transform="translate(190.875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_10">
      <!-- Année de revenus -->
-     <g transform="translate(310.044766 320.317247) scale(0.1 -0.1)">
+     <g transform="translate(308.473099 320.317247) scale(0.1 -0.1)">
       <defs>
        <path id="DejaVuSans-24" d="M 2188 4044 
 L 1331 1722 
@@ -2486,12 +2569,12 @@ z
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_18">
+     <g id="line2d_20">
       <path d="M 41.325781 291.31881 
-L 669.443437 291.31881 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+L 666.300104 291.31881 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_19">
+     <g id="line2d_21">
       <defs>
        <path id="m61fc752449" d="M 0 0 
 L -3.5 0 
@@ -2501,7 +2584,7 @@ L -3.5 0
        <use xlink:href="#m61fc752449" x="41.325781" y="291.31881" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_10">
+     <g id="text_11">
       <!-- 0 -->
       <g transform="translate(27.963281 295.117638) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-13"/>
@@ -2509,82 +2592,82 @@ L -3.5 0
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_20">
-      <path d="M 41.325781 230.579649 
-L 669.443437 230.579649 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_22">
+      <path d="M 41.325781 230.593684 
+L 666.300104 230.593684 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_21">
+     <g id="line2d_23">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="230.579649" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="230.593684" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_11">
+     <g id="text_12">
       <!-- 10 -->
-      <g transform="translate(21.600781 234.378477) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 234.392512) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-14"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_22">
-      <path d="M 41.325781 169.840488 
-L 669.443437 169.840488 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_24">
+      <path d="M 41.325781 169.868558 
+L 666.300104 169.868558 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_23">
+     <g id="line2d_25">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="169.840488" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="169.868558" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_12">
+     <g id="text_13">
       <!-- 20 -->
-      <g transform="translate(21.600781 173.639316) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 173.667386) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-15"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_24">
-      <path d="M 41.325781 109.101327 
-L 669.443437 109.101327 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_26">
+      <path d="M 41.325781 109.143431 
+L 666.300104 109.143431 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_25">
+     <g id="line2d_27">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="109.101327" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="109.143431" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_13">
+     <g id="text_14">
       <!-- 30 -->
-      <g transform="translate(21.600781 112.900155) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 112.942259) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-16"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_26">
-      <path d="M 41.325781 48.362166 
-L 669.443437 48.362166 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     <g id="line2d_28">
+      <path d="M 41.325781 48.418305 
+L 666.300104 48.418305 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_27">
+     <g id="line2d_29">
       <g>
-       <use xlink:href="#m61fc752449" x="41.325781" y="48.362166" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m61fc752449" x="41.325781" y="48.418305" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_14">
+     <g id="text_15">
       <!-- 40 -->
-      <g transform="translate(21.600781 52.160994) scale(0.1 -0.1)">
+      <g transform="translate(21.600781 52.217133) scale(0.1 -0.1)">
        <use xlink:href="#DejaVuSans-17"/>
        <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
       </g>
      </g>
     </g>
-    <g id="text_15">
+    <g id="text_16">
      <!-- Taux du barème (%) -->
      <g transform="translate(15.198438 199.647686) rotate(-90) scale(0.1 -0.1)">
       <defs>
@@ -2829,15 +2912,15 @@ z
      </g>
     </g>
    </g>
-   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
-    <path d="M 53.404967 262.779469 
-L 77.563338 262.061213 
-L 101.72171 259.572684 
-L 125.880081 257.321464 
-L 150.038453 257.908455 
-L 174.196824 259.381789 
-L 198.355195 256.580619 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-0" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2025</title>
+    <path d="M 52.89938 263.958387 
+L 76.046577 263.223597 
+L 99.193774 260.677784 
+L 122.340971 258.374742 
+L 145.488168 258.975246 
+L 168.635366 260.482494 
+L 191.782563 257.616844 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mff19124a9f" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -2851,86 +2934,90 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #bf8700"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mff19124a9f" x="53.404967" y="262.779469" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="77.563338" y="262.061213" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="101.72171" y="259.572684" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="125.880081" y="257.321464" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="150.038453" y="257.908455" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="174.196824" y="259.381789" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="198.355195" y="256.580619" style="fill: #bf8700; stroke: #bf8700"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mff19124a9f" x="52.89938" y="263.958387" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="76.046577" y="263.223597" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="99.193774" y="260.677784" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="122.340971" y="258.374742" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="145.488168" y="258.975246" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="168.635366" y="260.482494" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="191.782563" y="257.616844" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
-   <g id="line2d_28">
-    <path d="M 53.404967 212.357901 
-L 65.484153 212.357901 
-L 65.484153 212.357901 
-L 89.642524 212.357901 
-L 89.642524 212.357901 
-L 113.800895 212.357901 
-L 113.800895 212.357901 
-L 137.959267 212.357901 
-L 137.959267 212.357901 
-L 162.117638 212.357901 
-L 162.117638 212.357901 
-L 186.27601 212.357901 
-L 186.27601 212.357901 
-L 198.355195 212.357901 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+   <g id="line2d_30">
+    <path d="M 52.89938 212.376146 
+L 64.472978 212.376146 
+L 64.472978 212.376146 
+L 87.620176 212.376146 
+L 87.620176 212.376146 
+L 110.767373 212.376146 
+L 110.767373 212.376146 
+L 133.91457 212.376146 
+L 133.91457 212.376146 
+L 157.061767 212.376146 
+L 157.061767 212.376146 
+L 180.208964 212.376146 
+L 180.208964 212.376146 
+L 191.782563 212.376146 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2024</title>
-    <path d="M 464.097281 253.610587 
-L 488.255652 252.789588 
-L 512.414023 252.144946 
-L 536.572395 253.19869 
-L 560.730766 253.030469 
-L 584.889138 251.737953 
-L 609.047509 248.794083 
-L 633.20588 248.193182 
-L 657.364252 246.560122 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mff19124a9f" x="464.097281" y="253.610587" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="488.255652" y="252.789588" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="512.414023" y="252.144946" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="536.572395" y="253.19869" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="560.730766" y="253.030469" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="584.889138" y="251.737953" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="609.047509" y="248.794083" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="633.20588" y="248.193182" style="fill: #bf8700; stroke: #bf8700"/>
-     <use xlink:href="#mff19124a9f" x="657.364252" y="246.560122" style="fill: #bf8700; stroke: #bf8700"/>
+   <g id="ib-1" class="infobulle"><title>Revenu de 1 200 000 FCFA de 2025</title>
+    <path d="M 446.401731 254.437222 
+L 469.548928 253.597324 
+L 492.696126 252.937843 
+L 515.843323 254.015844 
+L 538.99052 253.84375 
+L 562.137717 252.521481 
+L 585.284914 249.509845 
+L 608.432111 248.895111 
+L 631.579308 247.957681 
+L 654.726506 246.570464 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mff19124a9f" x="446.401731" y="254.437222" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="469.548928" y="253.597324" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="492.696126" y="252.937843" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="515.843323" y="254.015844" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="538.99052" y="253.84375" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="562.137717" y="252.521481" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="585.284914" y="249.509845" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="608.432111" y="248.895111" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="631.579308" y="247.957681" style="fill: #bf8700; stroke: #bf8700"/>
+     <use xlink:href="#mff19124a9f" x="654.726506" y="246.570464" style="fill: #bf8700; stroke: #bf8700"/>
     </g>
    </g>
-   <g id="line2d_29">
-    <path d="M 464.097281 218.431817 
-L 476.176466 218.431817 
-L 476.176466 218.431817 
-L 500.334838 218.431817 
-L 500.334838 218.431817 
-L 524.493209 218.431817 
-L 524.493209 218.431817 
-L 548.651581 218.431817 
-L 548.651581 218.431817 
-L 572.809952 218.431817 
-L 572.809952 218.431817 
-L 596.968323 218.431817 
-L 596.968323 218.431817 
-L 621.126695 218.431817 
-L 621.126695 218.431817 
-L 645.285066 218.431817 
-L 645.285066 181.98832 
-L 657.364252 181.98832 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
+   <g id="line2d_31">
+    <path d="M 446.401731 218.448659 
+L 457.97533 218.448659 
+L 457.97533 218.448659 
+L 481.122527 218.448659 
+L 481.122527 218.448659 
+L 504.269724 218.448659 
+L 504.269724 218.448659 
+L 527.416921 218.448659 
+L 527.416921 218.448659 
+L 550.564118 218.448659 
+L 550.564118 218.448659 
+L 573.711316 218.448659 
+L 573.711316 218.448659 
+L 596.858513 218.448659 
+L 596.858513 218.448659 
+L 620.00571 218.448659 
+L 620.00571 218.448659 
+L 643.152907 218.448659 
+L 643.152907 182.013583 
+L 654.726506 182.013583 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #bf8700; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
-    <path d="M 53.404967 219.862237 
-L 77.563338 219.149677 
-L 101.72171 216.011517 
-L 125.880081 211.493209 
-L 150.038453 212.67133 
-L 174.196824 215.628381 
-L 198.355195 210.006298 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-2" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2025</title>
+    <path d="M 52.89938 221.041776 
+L 76.046577 220.312813 
+L 99.193774 217.787187 
+L 122.340971 213.609868 
+L 145.488168 214.815108 
+L 168.635366 217.593446 
+L 191.782563 212.088729 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="mb228244d69" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -2944,86 +3031,90 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #0969da"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mb228244d69" x="53.404967" y="219.862237" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="77.563338" y="219.149677" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="101.72171" y="216.011517" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="125.880081" y="211.493209" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="150.038453" y="212.67133" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="174.196824" y="215.628381" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="198.355195" y="210.006298" style="fill: #0969da; stroke: #0969da"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mb228244d69" x="52.89938" y="221.041776" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="76.046577" y="220.312813" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="99.193774" y="217.787187" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="122.340971" y="213.609868" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="145.488168" y="214.815108" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="168.635366" y="217.593446" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="191.782563" y="212.088729" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
-   <g id="line2d_30">
-    <path d="M 53.404967 169.840488 
-L 65.484153 169.840488 
-L 65.484153 169.840488 
-L 89.642524 169.840488 
-L 89.642524 121.249159 
-L 113.800895 121.249159 
-L 113.800895 121.249159 
-L 137.959267 121.249159 
-L 137.959267 121.249159 
-L 162.117638 121.249159 
-L 162.117638 121.249159 
-L 186.27601 121.249159 
-L 186.27601 121.249159 
-L 198.355195 121.249159 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+   <g id="line2d_32">
+    <path d="M 52.89938 169.868558 
+L 64.472978 169.868558 
+L 64.472978 169.868558 
+L 87.620176 169.868558 
+L 87.620176 169.868558 
+L 110.767373 169.868558 
+L 110.767373 121.288457 
+L 133.91457 121.288457 
+L 133.91457 121.288457 
+L 157.061767 121.288457 
+L 157.061767 169.868558 
+L 180.208964 169.868558 
+L 180.208964 121.288457 
+L 191.782563 121.288457 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2024</title>
-    <path d="M 464.097281 199.316643 
-L 488.255652 197.069454 
-L 512.414023 195.304978 
-L 536.572395 198.189224 
-L 560.730766 197.728779 
-L 584.889138 194.19098 
-L 609.047509 186.133195 
-L 633.20588 184.488445 
-L 657.364252 181.980301 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#mb228244d69" x="464.097281" y="199.316643" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="488.255652" y="197.069454" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="512.414023" y="195.304978" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="536.572395" y="198.189224" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="560.730766" y="197.728779" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="584.889138" y="194.19098" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="609.047509" y="186.133195" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="633.20588" y="184.488445" style="fill: #0969da; stroke: #0969da"/>
-     <use xlink:href="#mb228244d69" x="657.364252" y="181.980301" style="fill: #0969da; stroke: #0969da"/>
+   <g id="ib-3" class="infobulle"><title>Revenu de 3 000 000 FCFA de 2025</title>
+    <path d="M 446.401731 201.576669 
+L 469.548928 199.27775 
+L 492.696126 197.472657 
+L 515.843323 200.423297 
+L 538.99052 199.952253 
+L 562.137717 196.333017 
+L 585.284914 188.089746 
+L 608.432111 186.407135 
+L 631.579308 183.841255 
+L 654.726506 182.005565 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#mb228244d69" x="446.401731" y="201.576669" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="469.548928" y="199.27775" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="492.696126" y="197.472657" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="515.843323" y="200.423297" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="538.99052" y="199.952253" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="562.137717" y="196.333017" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="585.284914" y="188.089746" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="608.432111" y="186.407135" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="631.579308" y="183.841255" style="fill: #0969da; stroke: #0969da"/>
+     <use xlink:href="#mb228244d69" x="654.726506" y="182.005565" style="fill: #0969da; stroke: #0969da"/>
     </g>
    </g>
-   <g id="line2d_31">
-    <path d="M 464.097281 103.027411 
-L 476.176466 103.027411 
-L 476.176466 103.027411 
-L 500.334838 103.027411 
-L 500.334838 103.027411 
-L 524.493209 103.027411 
-L 524.493209 103.027411 
-L 548.651581 103.027411 
-L 548.651581 103.027411 
-L 572.809952 103.027411 
-L 572.809952 103.027411 
-L 596.968323 103.027411 
-L 596.968323 103.027411 
-L 621.126695 103.027411 
-L 621.126695 103.027411 
-L 645.285066 103.027411 
-L 645.285066 103.027411 
-L 657.364252 103.027411 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
+   <g id="line2d_33">
+    <path d="M 446.401731 103.070919 
+L 457.97533 103.070919 
+L 457.97533 103.070919 
+L 481.122527 103.070919 
+L 481.122527 103.070919 
+L 504.269724 103.070919 
+L 504.269724 103.070919 
+L 527.416921 103.070919 
+L 527.416921 103.070919 
+L 550.564118 103.070919 
+L 550.564118 103.070919 
+L 573.711316 103.070919 
+L 573.711316 103.070919 
+L 596.858513 103.070919 
+L 596.858513 103.070919 
+L 620.00571 103.070919 
+L 620.00571 103.070919 
+L 643.152907 103.070919 
+L 643.152907 103.070919 
+L 654.726506 103.070919 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #0969da; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
-    <path d="M 53.404967 160.993318 
-L 77.563338 159.908024 
-L 101.72171 154.647427 
-L 125.880081 149.579702 
-L 150.038453 150.90108 
-L 174.196824 154.217703 
-L 198.355195 147.911986 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+   <g id="ib-4" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2025</title>
+    <path d="M 52.89938 162.794828 
+L 76.046577 161.684551 
+L 99.193774 157.150187 
+L 122.340971 151.965806 
+L 145.488168 153.317601 
+L 168.635366 156.71057 
+L 191.782563 150.2597 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
     <defs>
      <path id="m6496082c1a" d="M 0 1.4 
 C 0.371284 1.4 0.727412 1.252487 0.989949 0.989949 
@@ -3037,76 +3128,80 @@ C -0.727412 1.252487 -0.371284 1.4 0 1.4
 z
 " style="stroke: #1a7f37"/>
     </defs>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#m6496082c1a" x="53.404967" y="160.993318" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="77.563338" y="159.908024" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="101.72171" y="154.647427" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="125.880081" y="149.579702" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="150.038453" y="150.90108" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="174.196824" y="154.217703" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="198.355195" y="147.911986" style="fill: #1a7f37; stroke: #1a7f37"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#m6496082c1a" x="52.89938" y="162.794828" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="76.046577" y="161.684551" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="99.193774" y="157.150187" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="122.340971" y="151.965806" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="145.488168" y="153.317601" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="168.635366" y="156.71057" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="191.782563" y="150.2597" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
-   <g id="line2d_32">
-    <path d="M 53.404967 84.805663 
-L 65.484153 84.805663 
-L 65.484153 84.805663 
-L 89.642524 84.805663 
-L 89.642524 48.362166 
-L 113.800895 48.362166 
-L 113.800895 48.362166 
-L 137.959267 48.362166 
-L 137.959267 48.362166 
-L 162.117638 48.362166 
-L 162.117638 48.362166 
-L 186.27601 48.362166 
-L 186.27601 48.362166 
-L 198.355195 48.362166 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+   <g id="line2d_34">
+    <path d="M 52.89938 84.853381 
+L 64.472978 84.853381 
+L 64.472978 84.853381 
+L 87.620176 84.853381 
+L 87.620176 48.418305 
+L 110.767373 48.418305 
+L 110.767373 48.418305 
+L 133.91457 48.418305 
+L 133.91457 48.418305 
+L 157.061767 48.418305 
+L 157.061767 48.418305 
+L 180.208964 48.418305 
+L 180.208964 48.418305 
+L 191.782563 48.418305 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
-   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2024</title>
-    <path d="M 464.097281 140.611705 
-L 488.255652 138.884051 
-L 512.414023 137.52751 
-L 536.572395 139.744938 
-L 560.730766 139.390945 
-L 584.889138 136.671062 
-L 609.047509 130.476184 
-L 633.20588 129.211689 
-L 657.364252 127.283412 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
-    <g clip-path="url(#pdcda76a69c)">
-     <use xlink:href="#m6496082c1a" x="464.097281" y="140.611705" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="488.255652" y="138.884051" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="512.414023" y="137.52751" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="536.572395" y="139.744938" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="560.730766" y="139.390945" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="584.889138" y="136.671062" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="609.047509" y="130.476184" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="633.20588" y="129.211689" style="fill: #1a7f37; stroke: #1a7f37"/>
-     <use xlink:href="#m6496082c1a" x="657.364252" y="127.283412" style="fill: #1a7f37; stroke: #1a7f37"/>
+   <g id="ib-5" class="infobulle"><title>Revenu de 6 000 000 FCFA de 2025</title>
+    <path d="M 446.401731 142.367707 
+L 469.548928 140.600284 
+L 492.696126 139.212516 
+L 515.843323 141.480987 
+L 538.99052 141.118845 
+L 562.137717 138.336353 
+L 585.284914 131.998873 
+L 608.432111 130.70527 
+L 631.579308 128.732605 
+L 654.726506 127.321315 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
+    <g clip-path="url(#p9b0434140c)">
+     <use xlink:href="#m6496082c1a" x="446.401731" y="142.367707" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="469.548928" y="140.600284" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="492.696126" y="139.212516" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="515.843323" y="141.480987" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="538.99052" y="141.118845" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="562.137717" y="138.336353" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="585.284914" y="131.998873" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="608.432111" y="130.70527" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="631.579308" y="128.732605" style="fill: #1a7f37; stroke: #1a7f37"/>
+     <use xlink:href="#m6496082c1a" x="654.726506" y="127.321315" style="fill: #1a7f37; stroke: #1a7f37"/>
     </g>
    </g>
-   <g id="line2d_33">
-    <path d="M 464.097281 66.583914 
-L 476.176466 66.583914 
-L 476.176466 66.583914 
-L 500.334838 66.583914 
-L 500.334838 66.583914 
-L 524.493209 66.583914 
-L 524.493209 66.583914 
-L 548.651581 66.583914 
-L 548.651581 66.583914 
-L 572.809952 66.583914 
-L 572.809952 66.583914 
-L 596.968323 66.583914 
-L 596.968323 66.583914 
-L 621.126695 66.583914 
-L 621.126695 66.583914 
-L 645.285066 66.583914 
-L 645.285066 66.583914 
-L 657.364252 66.583914 
-" clip-path="url(#pdcda76a69c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
+   <g id="line2d_35">
+    <path d="M 446.401731 66.635843 
+L 457.97533 66.635843 
+L 457.97533 66.635843 
+L 481.122527 66.635843 
+L 481.122527 66.635843 
+L 504.269724 66.635843 
+L 504.269724 66.635843 
+L 527.416921 66.635843 
+L 527.416921 66.635843 
+L 550.564118 66.635843 
+L 550.564118 66.635843 
+L 573.711316 66.635843 
+L 573.711316 66.635843 
+L 596.858513 66.635843 
+L 596.858513 66.635843 
+L 620.00571 66.635843 
+L 620.00571 66.635843 
+L 643.152907 66.635843 
+L 643.152907 66.635843 
+L 654.726506 66.635843 
+" clip-path="url(#p9b0434140c)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #1a7f37; stroke-opacity: 0.9"/>
    </g>
    <g id="patch_3">
     <path d="M 41.325781 291.31881 
@@ -3114,23 +3209,23 @@ L 41.325781 7.2
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
-    <path d="M 669.443437 291.31881 
-L 669.443437 7.2 
+    <path d="M 666.300104 291.31881 
+L 666.300104 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 41.325781 291.31881 
-L 669.443438 291.31881 
+L 666.300104 291.31881 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 41.325781 7.2 
-L 669.443438 7.2 
+L 666.300104 7.2 
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_16">
+   <g id="text_17">
     <!-- Barème du 1er juillet 2015 -->
-    <g style="fill: #57606a" transform="translate(456.018095 17.198828) scale(0.075 -0.075)">
+    <g style="fill: #57606a" transform="translate(438.828133 17.198828) scale(0.075 -0.075)">
      <defs>
       <path id="DejaVuSans-25" d="M 1259 2228 
 L 1259 519 
@@ -3224,31 +3319,6 @@ L 594 4494
 L 1172 4494 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-18" d="M 691 4666 
-L 3169 4666 
-L 3169 4134 
-L 1269 4134 
-L 1269 2991 
-Q 1406 3038 1543 3061 
-Q 1681 3084 1819 3084 
-Q 2600 3084 3056 2656 
-Q 3513 2228 3513 1497 
-Q 3513 744 3044 326 
-Q 2575 -91 1722 -91 
-Q 1428 -91 1123 -41 
-Q 819 9 494 109 
-L 494 744 
-Q 775 591 1075 516 
-Q 1375 441 1709 441 
-Q 2250 441 2565 725 
-Q 2881 1009 2881 1497 
-Q 2881 1984 2565 2268 
-Q 2250 2553 1709 2553 
-Q 1456 2553 1204 2497 
-Q 953 2441 691 2322 
-L 691 4666 
-z
-" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-25"/>
      <use xlink:href="#DejaVuSans-44" transform="translate(68.609375 0)"/>
@@ -3279,18 +3349,18 @@ z
     </g>
    </g>
    <g id="legend_1">
-    <g id="line2d_34">
-     <path d="M 119.565234 339.053005 
-L 127.565234 339.053005 
-L 135.565234 339.053005 
+    <g id="line2d_36">
+     <path d="M 117.993568 339.053005 
+L 125.993568 339.053005 
+L 133.993568 339.053005 
 " style="fill: none; stroke: #bf8700; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mff19124a9f" x="127.565234" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
+      <use xlink:href="#mff19124a9f" x="125.993568" y="339.053005" style="fill: #bf8700; stroke: #bf8700"/>
      </g>
     </g>
-    <g id="text_17">
-     <!-- Revenu de 1 200 000 FCFA de 2024 -->
-     <g transform="translate(141.965234 341.853005) scale(0.08 -0.08)">
+    <g id="text_18">
+     <!-- Revenu de 1 200 000 FCFA de 2025 -->
+     <g transform="translate(140.393568 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-35" d="M 2841 2188 
 Q 3044 2119 3236 1894 
@@ -3386,21 +3456,21 @@ z
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_35">
-     <path d="M 119.565234 351.05363 
-L 127.565234 351.05363 
-L 135.565234 351.05363 
+    <g id="line2d_37">
+     <path d="M 117.993568 351.05363 
+L 125.993568 351.05363 
+L 133.993568 351.05363 
 " style="fill: none; stroke: #0969da; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#mb228244d69" x="127.565234" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
+      <use xlink:href="#mb228244d69" x="125.993568" y="351.05363" style="fill: #0969da; stroke: #0969da"/>
      </g>
     </g>
-    <g id="text_18">
-     <!-- Revenu de 3 000 000 FCFA de 2024 -->
-     <g transform="translate(141.965234 353.85363) scale(0.08 -0.08)">
+    <g id="text_19">
+     <!-- Revenu de 3 000 000 FCFA de 2025 -->
+     <g transform="translate(140.393568 353.85363) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -3432,21 +3502,21 @@ L 135.565234 351.05363
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_36">
-     <path d="M 301.202734 339.053005 
-L 309.202734 339.053005 
-L 317.202734 339.053005 
+    <g id="line2d_38">
+     <path d="M 299.631068 339.053005 
+L 307.631068 339.053005 
+L 315.631068 339.053005 
 " style="fill: none; stroke: #1a7f37; stroke-width: 1.9; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m6496082c1a" x="309.202734" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
+      <use xlink:href="#m6496082c1a" x="307.631068" y="339.053005" style="fill: #1a7f37; stroke: #1a7f37"/>
      </g>
     </g>
-    <g id="text_19">
-     <!-- Revenu de 6 000 000 FCFA de 2024 -->
-     <g transform="translate(323.602734 341.853005) scale(0.08 -0.08)">
+    <g id="text_20">
+     <!-- Revenu de 6 000 000 FCFA de 2025 -->
+     <g transform="translate(322.031068 341.853005) scale(0.08 -0.08)">
       <use xlink:href="#DejaVuSans-35"/>
       <use xlink:href="#DejaVuSans-48" transform="translate(65 0)"/>
       <use xlink:href="#DejaVuSans-59" transform="translate(126.53125 0)"/>
@@ -3478,18 +3548,18 @@ L 317.202734 339.053005
       <use xlink:href="#DejaVuSans-15" transform="translate(1535.96875 0)"/>
       <use xlink:href="#DejaVuSans-13" transform="translate(1599.59375 0)"/>
       <use xlink:href="#DejaVuSans-15" transform="translate(1663.21875 0)"/>
-      <use xlink:href="#DejaVuSans-17" transform="translate(1726.84375 0)"/>
+      <use xlink:href="#DejaVuSans-18" transform="translate(1726.84375 0)"/>
      </g>
     </g>
-    <g id="line2d_37">
-     <path d="M 301.202734 351.05363 
-L 309.202734 351.05363 
-L 317.202734 351.05363 
+    <g id="line2d_39">
+     <path d="M 299.631068 351.05363 
+L 307.631068 351.05363 
+L 315.631068 351.05363 
 " style="fill: none; stroke: #57606a; stroke-width: 1.9; stroke-linecap: square"/>
     </g>
-    <g id="text_20">
+    <g id="text_21">
      <!-- taux moyen (trait plein) -->
-     <g transform="translate(323.602734 353.85363) scale(0.08 -0.08)">
+     <g transform="translate(322.031068 353.85363) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-52" d="M 1959 3097 
 Q 1497 3097 1228 2736 
@@ -3582,15 +3652,15 @@ z
       <use xlink:href="#DejaVuSans-c" transform="translate(1152.625 0)"/>
      </g>
     </g>
-    <g id="line2d_38">
-     <path d="M 482.840234 339.053005 
-L 490.840234 339.053005 
-L 498.840234 339.053005 
+    <g id="line2d_40">
+     <path d="M 481.268568 339.053005 
+L 489.268568 339.053005 
+L 497.268568 339.053005 
 " style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #57606a"/>
     </g>
-    <g id="text_21">
+    <g id="text_22">
      <!-- taux marginal (tireté) -->
-     <g transform="translate(505.240234 341.853005) scale(0.08 -0.08)">
+     <g transform="translate(503.668568 341.853005) scale(0.08 -0.08)">
       <defs>
        <path id="DejaVuSans-4a" d="M 2906 1791 
 Q 2906 2416 2648 2759 
@@ -3655,8 +3725,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pdcda76a69c">
-   <rect x="41.325781" y="7.2" width="628.117656" height="284.11881"/>
+  <clipPath id="p9b0434140c">
+   <rect x="41.325781" y="7.2" width="624.974323" height="284.11881"/>
   </clipPath>
  </defs>
 </svg>
@@ -3668,7 +3738,7 @@ z
 
 ::: {.content-hidden when-format="html"}
 
-![](_gen/fig/its-bareme-reel.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant"}
+![](_gen/fig/its-bareme-reel.png){fig-alt="Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali — Taux d'un revenu réel constant"}
 
 :::
 
@@ -3677,7 +3747,7 @@ z
 
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
-Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 millions de FCFA de 2024, convertis chaque année en FCFA courants par l'indice harmonisé des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est au-dessous des trois revenus. Vue « Seuils » : fin de la tranche à taux nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2024 et en tireté en FCFA courants. Le trait vertical marque 2016, première année entière du barème applicable à compter du 1er juillet 2015 ; les années 2006 à 2015, sans barème établi (celui du Code de 2006 n'est pas publié au Journal officiel), ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. Sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient plus élevés. L'indice n'étant pas publié pour 2025 et 2026, l'onglet « Données » ne donne ces années qu'en FCFA courants. Valeurs calculées, non observées.
+Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 millions de FCFA de 2025, convertis chaque année en FCFA courants par l'indice harmonisé des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est au-dessous des trois revenus. Vue « Seuils » : fin de la tranche à taux nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2025 et en tireté en FCFA courants. Le trait vertical marque 2016, première année entière du barème applicable à compter du 1er juillet 2015 ; les années 2006 à 2015, sans barème établi (celui du Code de 2006 n'est pas publié au Journal officiel), ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. Sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient plus élevés. L'indice en base 2014 s'arrête en 2024 : 2025 le prolonge par la variation de l'indice en base 2023 de la BCEAO ; l'indice n'étant pas publié pour 2026, l'onglet « Données » ne donne cette année qu'en FCFA courants. Valeurs calculées, non observées.
 :::
 
 ## 📊 Données
@@ -3790,35 +3860,35 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
       <th style="border:1px solid #ddd;padding:8px">Barème</th>
       <th style="border:1px solid #ddd;padding:8px">Tranches (dont la tranche à taux nul)</th>
       <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (FCFA courants)</th>
-      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (FCFA de 2024)</th>
+      <th style="border:1px solid #ddd;padding:8px">Fin de la tranche à taux nul (FCFA de 2025)</th>
       <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (FCFA courants)</th>
-      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (FCFA de 2024)</th>
+      <th style="border:1px solid #ddd;padding:8px">Seuil du taux maximal (FCFA de 2025)</th>
       <th style="border:1px solid #ddd;padding:8px">Taux marginal maximal (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 1 200 000 FCFA de 2024 (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 1 200 000 FCFA de 2024 (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 3 000 000 FCFA de 2024 (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 3 000 000 FCFA de 2024 (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 6 000 000 FCFA de 2024 (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 6 000 000 FCFA de 2024 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 1 200 000 FCFA de 2025 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 1 200 000 FCFA de 2025 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 3 000 000 FCFA de 2025 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 3 000 000 FCFA de 2025 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux marginal à 6 000 000 FCFA de 2025 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux moyen à 6 000 000 FCFA de 2025 (%)</th>
       <th style="border:1px solid #ddd;padding:8px">Indice des prix</th>
     </tr></thead><tbody>
-<tr><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">307186</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">6143714</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">4.70</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">11.76</td><td style="border:1px solid #ddd;padding:8px">34.0</td><td style="border:1px solid #ddd;padding:8px">21.46</td><td style="border:1px solid #ddd;padding:8px">69.2</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">302810</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">6056197</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">4.82</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">11.88</td><td style="border:1px solid #ddd;padding:8px">34.0</td><td style="border:1px solid #ddd;padding:8px">21.64</td><td style="border:1px solid #ddd;padding:8px">70.2</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">287649</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5752977</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.23</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">12.40</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.50</td><td style="border:1px solid #ddd;padding:8px">73.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">273934</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5478673</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.60</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">13.14</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">23.34</td><td style="border:1px solid #ddd;padding:8px">77.6</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">277510</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5550196</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.50</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">12.95</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">23.12</td><td style="border:1px solid #ddd;padding:8px">76.6</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">286486</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5729717</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.26</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">12.46</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.57</td><td style="border:1px solid #ddd;padding:8px">74.2</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">269420</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5388403</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.72</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">13.39</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">23.61</td><td style="border:1px solid #ddd;padding:8px">78.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">402461</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4261365</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.21</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.15</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.81</td><td style="border:1px solid #ddd;padding:8px">99.6</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">393068</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4161914</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.34</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.52</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.10</td><td style="border:1px solid #ddd;padding:8px">102.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">385693</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4083825</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.45</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.81</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.32</td><td style="border:1px solid #ddd;padding:8px">103.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">397749</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4211470</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.28</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.33</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.95</td><td style="border:1px solid #ddd;padding:8px">100.8</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">395824</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4191093</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.30</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.41</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.01</td><td style="border:1px solid #ddd;padding:8px">101.3</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">381037</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4034524</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.52</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.99</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.46</td><td style="border:1px solid #ddd;padding:8px">105.2</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">347358</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3677920</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">7.00</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">17.32</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">26.48</td><td style="border:1px solid #ddd;padding:8px">115.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">340483</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3605130</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">7.10</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">17.59</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">26.69</td><td style="border:1px solid #ddd;padding:8px">117.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">18.0</td><td style="border:1px solid #ddd;padding:8px">7.37</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">18.00</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">27.01</td><td style="border:1px solid #ddd;padding:8px">121.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px"><NA></td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px"><NA></td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">1999</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">314330</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">6286591</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">4.51</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">11.57</td><td style="border:1px solid #ddd;padding:8px">34.0</td><td style="border:1px solid #ddd;padding:8px">21.16</td><td style="border:1px solid #ddd;padding:8px">69.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2000</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">309852</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">6197038</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">4.63</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">11.69</td><td style="border:1px solid #ddd;padding:8px">34.0</td><td style="border:1px solid #ddd;padding:8px">21.35</td><td style="border:1px solid #ddd;padding:8px">70.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2001</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">294338</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5886767</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.05</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">12.11</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.09</td><td style="border:1px solid #ddd;padding:8px">73.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2002</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">280304</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5606084</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.43</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">12.80</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.95</td><td style="border:1px solid #ddd;padding:8px">77.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2003</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">283964</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5679270</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.33</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">12.60</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.73</td><td style="border:1px solid #ddd;padding:8px">76.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2004</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">293148</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5862966</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.08</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">12.14</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">22.17</td><td style="border:1px solid #ddd;padding:8px">74.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">175000</td><td style="border:1px solid #ddd;padding:8px">275686</td><td style="border:1px solid #ddd;padding:8px">3500000</td><td style="border:1px solid #ddd;padding:8px">5513715</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">13.0</td><td style="border:1px solid #ddd;padding:8px">5.55</td><td style="border:1px solid #ddd;padding:8px">28.0</td><td style="border:1px solid #ddd;padding:8px">13.05</td><td style="border:1px solid #ddd;padding:8px">40.0</td><td style="border:1px solid #ddd;padding:8px">23.23</td><td style="border:1px solid #ddd;padding:8px">78.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">411820</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4360467</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.07</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">14.78</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.53</td><td style="border:1px solid #ddd;padding:8px">99.6</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">402209</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4258703</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.21</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.16</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.82</td><td style="border:1px solid #ddd;padding:8px">102.0</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">394663</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4178798</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.32</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.45</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.05</td><td style="border:1px solid #ddd;padding:8px">103.9</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">406999</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4309411</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.14</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">14.97</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.67</td><td style="border:1px solid #ddd;padding:8px">100.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">405029</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4288560</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.17</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.05</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">24.73</td><td style="border:1px solid #ddd;padding:8px">101.3</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">389898</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">4128351</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.39</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">15.64</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">25.19</td><td style="border:1px solid #ddd;padding:8px">105.2</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">355436</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3763453</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.88</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">17.00</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">26.24</td><td style="border:1px solid #ddd;padding:8px">115.4</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">348402</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3688970</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">6.99</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">17.28</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">26.45</td><td style="border:1px solid #ddd;padding:8px">117.7</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">337674</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3575389</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">12.0</td><td style="border:1px solid #ddd;padding:8px">7.14</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">17.70</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">26.77</td><td style="border:1px solid #ddd;padding:8px">121.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">18.0</td><td style="border:1px solid #ddd;padding:8px">7.37</td><td style="border:1px solid #ddd;padding:8px">31.0</td><td style="border:1px solid #ddd;padding:8px">18.00</td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">27.01</td><td style="border:1px solid #ddd;padding:8px">124.3</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2026</td><td style="border:1px solid #ddd;padding:8px">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006</td><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">330000</td><td style="border:1px solid #ddd;padding:8px"><NA></td><td style="border:1px solid #ddd;padding:8px">3494130</td><td style="border:1px solid #ddd;padding:8px"><NA></td><td style="border:1px solid #ddd;padding:8px">37.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
 </tbody></table></div><script>document.getElementById("itables_its_bareme_reel")?.removeAttribute("hidden");document.getElementById("itables_its_bareme_reel_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
@@ -3833,7 +3903,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [7, 8, 9, 10, 11, 12, 13, 14]}],
-          "data_json": "[[1999, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 307186, 3500000, 6143714, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"4.70\", 4.7], [\"20.0\", 20.0], [\"11.76\", 11.76], [\"34.0\", 34.0], [\"21.46\", 21.46], [\"69.2\", 69.2]], [2000, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 302810, 3500000, 6056197, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"4.82\", 4.82], [\"20.0\", 20.0], [\"11.88\", 11.88], [\"34.0\", 34.0], [\"21.64\", 21.64], [\"70.2\", 70.2]], [2001, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 287649, 3500000, 5752977, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.23\", 5.23], [\"28.0\", 28.0], [\"12.40\", 12.4], [\"40.0\", 40.0], [\"22.50\", 22.5], [\"73.9\", 73.9]], [2002, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 273934, 3500000, 5478673, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.60\", 5.6], [\"28.0\", 28.0], [\"13.14\", 13.14], [\"40.0\", 40.0], [\"23.34\", 23.34], [\"77.6\", 77.6]], [2003, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 277510, 3500000, 5550196, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.50\", 5.5], [\"28.0\", 28.0], [\"12.95\", 12.95], [\"40.0\", 40.0], [\"23.12\", 23.12], [\"76.6\", 76.6]], [2004, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 286486, 3500000, 5729717, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.26\", 5.26], [\"28.0\", 28.0], [\"12.46\", 12.46], [\"40.0\", 40.0], [\"22.57\", 22.57], [\"74.2\", 74.2]], [2005, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 269420, 3500000, 5388403, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.72\", 5.72], [\"28.0\", 28.0], [\"13.39\", 13.39], [\"40.0\", 40.0], [\"23.61\", 23.61], [\"78.9\", 78.9]], [2016, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 402461, 3494130, 4261365, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.21\", 6.21], [\"31.0\", 31.0], [\"15.15\", 15.15], [\"37.0\", 37.0], [\"24.81\", 24.81], [\"99.6\", 99.6]], [2017, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 393068, 3494130, 4161914, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.34\", 6.34], [\"31.0\", 31.0], [\"15.52\", 15.52], [\"37.0\", 37.0], [\"25.10\", 25.1], [\"102.0\", 102.0]], [2018, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 385693, 3494130, 4083825, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.45\", 6.45], [\"31.0\", 31.0], [\"15.81\", 15.81], [\"37.0\", 37.0], [\"25.32\", 25.32], [\"103.9\", 103.9]], [2019, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 397749, 3494130, 4211470, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.28\", 6.28], [\"31.0\", 31.0], [\"15.33\", 15.33], [\"37.0\", 37.0], [\"24.95\", 24.95], [\"100.8\", 100.8]], [2020, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 395824, 3494130, 4191093, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.30\", 6.3], [\"31.0\", 31.0], [\"15.41\", 15.41], [\"37.0\", 37.0], [\"25.01\", 25.01], [\"101.3\", 101.3]], [2021, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 381037, 3494130, 4034524, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.52\", 6.52], [\"31.0\", 31.0], [\"15.99\", 15.99], [\"37.0\", 37.0], [\"25.46\", 25.46], [\"105.2\", 105.2]], [2022, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 347358, 3494130, 3677920, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"7.00\", 7.0], [\"31.0\", 31.0], [\"17.32\", 17.32], [\"37.0\", 37.0], [\"26.48\", 26.48], [\"115.4\", 115.4]], [2023, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 340483, 3494130, 3605130, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"7.10\", 7.1], [\"31.0\", 31.0], [\"17.59\", 17.59], [\"37.0\", 37.0], [\"26.69\", 26.69], [\"117.7\", 117.7]], [2024, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 330000, 3494130, 3494130, [\"37.0\", 37.0], [\"18.0\", 18.0], [\"7.37\", 7.37], [\"31.0\", 31.0], [\"18.00\", 18.0], [\"37.0\", 37.0], [\"27.01\", 27.01], [\"121.5\", 121.5]], [2025, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, \"<NA>\", 3494130, \"<NA>\", [\"37.0\", 37.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]], [2026, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, \"<NA>\", 3494130, \"<NA>\", [\"37.0\", 37.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]]]",
+          "data_json": "[[1999, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 314330, 3500000, 6286591, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"4.51\", 4.51], [\"20.0\", 20.0], [\"11.57\", 11.57], [\"34.0\", 34.0], [\"21.16\", 21.16], [\"69.2\", 69.2]], [2000, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 309852, 3500000, 6197038, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"4.63\", 4.63], [\"20.0\", 20.0], [\"11.69\", 11.69], [\"34.0\", 34.0], [\"21.35\", 21.35], [\"70.2\", 70.2]], [2001, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 294338, 3500000, 5886767, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.05\", 5.05], [\"20.0\", 20.0], [\"12.11\", 12.11], [\"40.0\", 40.0], [\"22.09\", 22.09], [\"73.9\", 73.9]], [2002, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 280304, 3500000, 5606084, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.43\", 5.43], [\"28.0\", 28.0], [\"12.80\", 12.8], [\"40.0\", 40.0], [\"22.95\", 22.95], [\"77.6\", 77.6]], [2003, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 283964, 3500000, 5679270, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.33\", 5.33], [\"28.0\", 28.0], [\"12.60\", 12.6], [\"40.0\", 40.0], [\"22.73\", 22.73], [\"76.6\", 76.6]], [2004, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 293148, 3500000, 5862966, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.08\", 5.08], [\"20.0\", 20.0], [\"12.14\", 12.14], [\"40.0\", 40.0], [\"22.17\", 22.17], [\"74.2\", 74.2]], [2005, \"Loi n\\u00b099-011 du 1er avril 1999 portant modification du Code g\\u00e9n\\u00e9ral des imp\\u00f4ts\", 7, 175000, 275686, 3500000, 5513715, [\"40.0\", 40.0], [\"13.0\", 13.0], [\"5.55\", 5.55], [\"28.0\", 28.0], [\"13.05\", 13.05], [\"40.0\", 40.0], [\"23.23\", 23.23], [\"78.9\", 78.9]], [2016, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 411820, 3494130, 4360467, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.07\", 6.07], [\"31.0\", 31.0], [\"14.78\", 14.78], [\"37.0\", 37.0], [\"24.53\", 24.53], [\"99.6\", 99.6]], [2017, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 402209, 3494130, 4258703, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.21\", 6.21], [\"31.0\", 31.0], [\"15.16\", 15.16], [\"37.0\", 37.0], [\"24.82\", 24.82], [\"102.0\", 102.0]], [2018, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 394663, 3494130, 4178798, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.32\", 6.32], [\"31.0\", 31.0], [\"15.45\", 15.45], [\"37.0\", 37.0], [\"25.05\", 25.05], [\"103.9\", 103.9]], [2019, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 406999, 3494130, 4309411, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.14\", 6.14], [\"31.0\", 31.0], [\"14.97\", 14.97], [\"37.0\", 37.0], [\"24.67\", 24.67], [\"100.8\", 100.8]], [2020, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 405029, 3494130, 4288560, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.17\", 6.17], [\"31.0\", 31.0], [\"15.05\", 15.05], [\"37.0\", 37.0], [\"24.73\", 24.73], [\"101.3\", 101.3]], [2021, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 389898, 3494130, 4128351, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.39\", 6.39], [\"31.0\", 31.0], [\"15.64\", 15.64], [\"37.0\", 37.0], [\"25.19\", 25.19], [\"105.2\", 105.2]], [2022, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 355436, 3494130, 3763453, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.88\", 6.88], [\"31.0\", 31.0], [\"17.00\", 17.0], [\"37.0\", 37.0], [\"26.24\", 26.24], [\"115.4\", 115.4]], [2023, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 348402, 3494130, 3688970, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"6.99\", 6.99], [\"31.0\", 31.0], [\"17.28\", 17.28], [\"37.0\", 37.0], [\"26.45\", 26.45], [\"117.7\", 117.7]], [2024, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 337674, 3494130, 3575389, [\"37.0\", 37.0], [\"12.0\", 12.0], [\"7.14\", 7.14], [\"31.0\", 31.0], [\"17.70\", 17.7], [\"37.0\", 37.0], [\"26.77\", 26.77], [\"121.5\", 121.5]], [2025, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, 330000, 3494130, 3494130, [\"37.0\", 37.0], [\"18.0\", 18.0], [\"7.37\", 7.37], [\"31.0\", 31.0], [\"18.00\", 18.0], [\"37.0\", 37.0], [\"27.01\", 27.01], [\"124.3\", 124.3]], [2026, \"Loi n\\u00b02016-010 du 19 avril 2016 portant modification de la loi n\\u00b006-067 du 29 d\\u00e9cembre 2006\", 7, 330000, \"<NA>\", 3494130, \"<NA>\", [\"37.0\", 37.0], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
           "order": [],
@@ -3842,7 +3912,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "scrollX": true,
           "scrollY": "420px",
           "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
-          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA courants)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA de 2024)</th>\n      <th>Seuil du taux maximal (FCFA courants)</th>\n      <th>Seuil du taux maximal (FCFA de 2024)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 1 200 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 1 200 000 FCFA de 2024 (%)</th>\n      <th>Taux marginal \u00e0 3 000 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 3 000 000 FCFA de 2024 (%)</th>\n      <th>Taux marginal \u00e0 6 000 000 FCFA de 2024 (%)</th>\n      <th>Taux moyen \u00e0 6 000 000 FCFA de 2024 (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Ann\u00e9e de revenus</th>\n      <th>Bar\u00e8me</th>\n      <th>Tranches (dont la tranche \u00e0 taux nul)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA courants)</th>\n      <th>Fin de la tranche \u00e0 taux nul (FCFA de 2025)</th>\n      <th>Seuil du taux maximal (FCFA courants)</th>\n      <th>Seuil du taux maximal (FCFA de 2025)</th>\n      <th>Taux marginal maximal (%)</th>\n      <th>Taux marginal \u00e0 1 200 000 FCFA de 2025 (%)</th>\n      <th>Taux moyen \u00e0 1 200 000 FCFA de 2025 (%)</th>\n      <th>Taux marginal \u00e0 3 000 000 FCFA de 2025 (%)</th>\n      <th>Taux moyen \u00e0 3 000 000 FCFA de 2025 (%)</th>\n      <th>Taux marginal \u00e0 6 000 000 FCFA de 2025 (%)</th>\n      <th>Taux moyen \u00e0 6 000 000 FCFA de 2025 (%)</th>\n      <th>Indice des prix</th>\n    </tr>\n  </thead></table>",
           "text_in_header_can_be_selected": true
         };
         new ITable(table, dt_args);
@@ -3857,11 +3927,12 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - [Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11 ; art. 2 de la loi (effet au 1er janvier 1999 pour les traitements et salaires)](https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf) (J.O. de la République du Mali n°10 du 10 mai 1999, p. 363-364 (barème p. 364) et p. 392 (art. 2, effet))
 - [Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, art. 9 et 10 (nouveaux) du CGI](https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf) (J.O. de la République du Mali n°19 du 6 mai 2016, p. 723-724 (tableau du barème p. 724))
 - BCEAO, EDEN (tableau A_5, IHPC annuel), via DBnomics (BCEAO/IHPC, série DDDSR3017A0BP, indexée 2025-03-19)
+- BCEAO, EDEN (tableau 5, IHPC annuel, Mali, Ensemble, série DDDSR3017A0BP, base 2023), export direct du 2026-12-18
 :::
 
 :::
 
-Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali
+Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2025, revenus de 1999 à 2005 et de 2016 à 2026, Mali
 
 :::
 

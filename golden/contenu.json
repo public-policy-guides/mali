@@ -174,12 +174,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "17571aa6cbb4a269bf14d5b2ce72963998647b88",
-   "empreinte_cellules": "42ca13ecda161d5050b1a2debb664d5fa43d322d",
+   "empreinte": "c4b2735c69535a7dfec0f2fe44b3b1cb532be7d0",
+   "empreinte_cellules": "8ab57abafcd9ec3e7760372c74fa512819d16089",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
    "figures": 2,
-   "mots_prose": 4788,
-   "n_cellules": 663,
+   "mots_prose": 4848,
+   "n_cellules": 665,
    "titres": [
     "Table des matières",
     "1 L'impôt sur les traitements et salaires",
@@ -281,12 +281,12 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "36484ac889d8f990b6291494a34ad2b18476cf96",
-   "empreinte_cellules": "44370b2f26815a570da2f4428d0004ebcdff62f2",
+   "empreinte": "c767c4268e6b6f17a98ea840edc662015d074eb8",
+   "empreinte_cellules": "f29eeb3e4f7f0210dd9a0a9caf9e9331027bd69c",
    "empreinte_titres": "a0c71e34de80f9eadfcaa5b046d07a1b11eb8760",
    "figures": 1,
-   "mots_prose": 474,
-   "n_cellules": 126,
+   "mots_prose": 547,
+   "n_cellules": 131,
    "titres": [
     "Table des matières",
     "1 Le salaire minimum",
