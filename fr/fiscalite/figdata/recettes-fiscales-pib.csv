@@ -1,0 +1,15 @@
+# Figure-data — généré le 2026-12-09
+# séries : ml-recettes-fiscales, ml-pib-nominal
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Recettes fiscales de l'État en % du PIB (base PIB 2015)
+Année,Recettes fiscales (Md FCFA),PIB nominal (Md FCFA),En % du PIB
+2018,1125.8,11313.3,10.0
+2019,1495.5,11997.9,12.5
+2020,1442.4,11913.8,12.1
+2021,1641.2,12753.8,12.9
+2022,1590.7,14059.5,11.3
+2023,1901.7,15029.5,12.7
+2024,2185.4,15914.6,13.7
+2025,2466.1,18217.8,13.5

@@ -1,0 +1,73 @@
+# Figure-data — généré le 2026-12-09
+# séries : 
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : PIB nominal du Mali selon trois diffuseurs, 1960-2025, en milliards de FCFA (séries non raccordées)
+Année,BCEAO EDEN,Segment EDEN,Banque mondiale,FMI WEO
+1960,68.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1961,72.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1962,90.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1963,94.6,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1964,103.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1965,65.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1966,67.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",,
+1967,76.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",67.8,
+1968,83.5,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",85.1,
+1969,94.1,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",88.4,
+1970,96.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",99.4,
+1971,99.5,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",108.8,
+1972,136.5,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",122.6,
+1973,151.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",125.6,
+1974,197.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",129.7,
+1975,211.7,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",178.0,
+1976,260.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",224.4,
+1977,356.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",257.9,
+1978,378.6,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",275.9,
+1979,409.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",339.4,
+1980,465.6,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",571.4,571.4
+1981,531.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",607.2,607.2
+1982,551.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",552.2,552.2
+1983,586.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",570.3,570.3
+1984,590.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",606.4,606.4
+1985,551.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",716.3,716.3
+1986,586.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",738.6,736.2
+1987,590.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",732.4,735.9
+1988,585.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",807.8,807.8
+1989,644.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",901.1,901.1
+1990,743.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",884.4,884.4
+1991,848.5,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1009.0,1008.9
+1992,819.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",974.3,974.3
+1993,872.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1028.7,1028.7
+1994,1240.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1474.5,1474.4
+1995,1424.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1683.8,1650.8
+1996,1610.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1914.8,1890.0
+1997,1676.2,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",1993.2,1959.5
+1998,1932.1,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",2297.5,2277.6
+1999,2117.7,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",2518.2,2501.9
+2000,2103.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",2501.0,2471.9
+2001,2540.2,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",3020.6,2969.7
+2002,2711.1,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",3223.9,3214.8
+2003,2733.7,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",3250.7,3203.0
+2004,2876.2,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",3420.2,3380.9
+2005,3294.1,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",3917.0,3887.2
+2006,3607.8,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",4290.2,4224.1
+2007,3904.0,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",4642.3,4627.3
+2008,4366.5,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",5112.3,5117.9
+2009,4807.3,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",5716.5,5606.9
+2010,5288.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",6289.2,6149.3
+2011,6123.9,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",7282.1,7287.4
+2012,6352.4,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",7553.7,7559.6
+2013,6540.6,"ancienne base 1997 (SCN 93), non rebasée (saut 2013-2014)",7777.5,7780.4
+2014,8366.0,2015,8434.2,8440.8
+2015,9213.0,2015,9213.0,9217.5
+2016,9922.5,2015,9922.5,9937.8
+2017,10630.9,2015,10630.9,10649.3
+2018,11313.4,2015,11313.3,11335.8
+2019,11998.0,2015,11997.9,12023.0
+2020,11913.8,2015,11913.8,11941.4
+2021,12753.8,2015,12753.8,12781.0
+2022,13956.0,2015,14059.5,14102.3
+2023,14934.7,2015,15029.5,15050.8
+2024,15967.3,2015,16226.6,16232.6
+2025,,,17498.1,
