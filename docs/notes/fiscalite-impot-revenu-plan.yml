@@ -1,8 +1,9 @@
 # Plan du chapitre « L'impôt sur les traitements et salaires » (site/fr/fiscalite/_impot_revenu.qmd) :
 # seul le bloc `bareme_reel` est engendré (la page est rédigée). Barèmes datés :
 # dispositifs/impot-revenu.yml (`bareme_its`, 1999 et 1er juillet 2015). Le barème du Code de 2006
-# n'est pas publié au J.O. : la figure commence en 2015 pour ne pas prolonger celui de 1999 sur
-# 2007-2015 sans preuve.
+# n'est pas publié au J.O. : la figure trace deux plages (revenus 1999-2005 et 2016-2026) sans
+# prolonger celui de 1999 sur 2006-2015 ; 2015, année à deux barèmes, est omise. Remplace la figure
+# manuelle `fig-ir-annuel` (barèmes codés en dur dans le qmd), retirée le 19/12/2026.
 chapitre: {titre: L'impôt sur les traitements et salaires, ancre: sec-its, prefixe: its}
 dispositif: dispositifs/impot-revenu.yml
 qmd: site/fr/fiscalite/_impot_revenu.qmd
@@ -11,7 +12,13 @@ sections:
   - id: its
     titre: L'impôt sur les traitements et salaires
     blocs:
-      - {type: bareme_reel, id: its-bareme-reel, parametre: bareme_its, label: fig-its-bareme-reel,
-         revenus: [500000, 1500000, 3000000, 6000000], prix: ml-ipc, debut: 2015,
-         legende: "Barème de l'impôt sur les traitements et salaires lu année par année, 2015-2024 : taux de revenus de référence constants (FCFA de 2024) et seuils en monnaie constante",
-         note: "Revenus annuels imposables de référence, avant réductions pour charges de famille. Le barème de 1999 n'est pas repris : celui du Code de 2006 (2007 à juin 2015) n'est pas publié au Journal officiel."}
+      - type: bareme_reel
+        id: its-bareme-reel
+        parametre: bareme_its
+        label: fig-its-bareme-reel
+        revenus: [1200000, 3000000, 6000000]
+        prix: ml-ipc
+        annee_prix: 2024
+        plages: [[1999, 2005], [2016, 2026]]
+        legende: "Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2026, Mali"
+        note: "Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 millions de FCFA de 2024, convertis chaque année en FCFA courants par l'indice harmonisé des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est au-dessous des trois revenus. Vue « Seuils » : fin de la tranche à taux nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2024 et en tireté en FCFA courants. Le trait vertical marque 2016, première année entière du barème applicable à compter du 1er juillet 2015 ; les années 2006 à 2015, sans barème établi (celui du Code de 2006 n'est pas publié au Journal officiel), ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. Sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient plus élevés. L'indice n'étant pas publié pour 2025 et 2026, l'onglet « Données » ne donne ces années qu'en FCFA courants. Valeurs calculées, non observées."

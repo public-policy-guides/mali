@@ -174,12 +174,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "228b3e02794385def62107fb9da18c75336cd5fe",
-   "empreinte_cellules": "3517f034329bcb760a5d08f9a7a9083c240bdfd1",
+   "empreinte": "abaa94dcdd365be2f85d2ad6223b6b840a5bc57b",
+   "empreinte_cellules": "19cb157bd892736a0f29658faaea14f3a8c58260",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
-   "figures": 3,
-   "mots_prose": 5025,
-   "n_cellules": 850,
+   "figures": 2,
+   "mots_prose": 4788,
+   "n_cellules": 663,
    "titres": [
     "Table des matières",
     "1 L'impôt sur les traitements et salaires",

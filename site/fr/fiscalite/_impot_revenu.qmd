@@ -446,7 +446,7 @@ salaire minimum de 2016 (12 × 40 000 FCFA), donné comme repère : ce salaire n
 
 ### Le barème année par année, en FCFA constants {#sec-ir-bareme-annuel}
 
-@fig-ir-annuel suit, pour chaque année de revenus attestée, le barème en vigueur, ses seuils et le
+@fig-its-bareme-reel suit, pour chaque année de revenus attestée, le barème en vigueur, ses seuils et le
 taux d'un même revenu réel : de 1999 à 2005 sous le barème de 1999, de 2016 à 2024 sous celui de
 2015, premier barème appliqué à une année entière. Les années 2006 à 2015 restent vides, faute de
 barème établi (@sec-ir-2006). Les FCFA constants sont ceux de 2024, dernière année dont l'indice
@@ -457,63 +457,7 @@ taux moyen de 11,8 % en 1999, de 13,4 % en 2005, de 15,1 % en 2016 et de 18,0 % 
 réel égal, le barème de 2015, appliqué en 2016, pèse donc plus que celui de 1999 en 2005 : la baisse
 des taux ne compense pas la hausse des prix intervenue entre les deux.<!-- Choix des vues : un même revenu réel rend la dérive lisible par un taux ; les seuils en FCFA constants en montrent l'origine. -->
 
-```{python}
-#| label: fig-ir-annuel
-#| echo: false
-#| output: asis
-from socle import bareme_reel, cache
-from socle.quarto import racine
-fr.charger_catalogue(racine() / "catalog.yml")
-# Libellés du barème année par année en francs CFA (socle.bareme_reel, clés rr_*).
-fr.set_ui(
-    rr_vue_seuils={"fr": "Seuils en FCFA de {base}"},
-    rr_revenu_ref={"fr": "Revenu de {r} FCFA de {base}"},
-    rr_y_seuil={"fr": "Seuil (FCFA)"},
-    rr_courants={"fr": "FCFA courants"},
-    rr_constants={"fr": "FCFA de {base}"},
-    rr_c_marg_ref={"fr": "Taux marginal à {r} FCFA de {base}"},
-    rr_c_moyen_ref={"fr": "Taux moyen à {r} FCFA de {base}"},
-    rr_u_courants={"fr": "FCFA courants"},
-    rr_u_constants={"fr": "FCFA de {base}"},
-    # Le trait de rupture tombe entre 2015 et 2016 : il porte la date d'effet du barème.
-    rr_reforme={"fr": "Barème du 1er juillet 2015"})
-_ihpc = {int(l["periode"]): float(l["valeur"])
-         for l in cache.lire("ml-ipc", racine() / "data" / "seriescache")}
-_baremes_dates = {"1999-01-01": BAREME_1999, "2015-07-01": BAREME_2015}
-_revenus_ref = (1_200_000, 3_000_000, 6_000_000)  # FCFA de l'année de base
-_base = 2024  # dernière année dont l'IHPC est publié
-# Deux plages : le barème de 2006 à 2015 n'est pas établi ; 2015, année à deux barèmes, est omise.
-_lignes = [li for d, f in ((1999, 2005), (2016, 2026))
-           for li in bareme_reel.lignes_revenu_reel(_baremes_dates, debut=d, fin=f, indice=_ihpc,
-                                                    base=_base, revenus=_revenus_ref)]
-_tab = {"revenus": _revenus_ref, "base": _base, "base_indice": 2014,
-        "libelles_baremes": {"1999-01-01": "loi n°99-011", "2015-07-01": "loi n°2016-010"}}
-fr.figure_tabs(
-    bareme_reel.vues_revenu_reel(_lignes, revenus=_revenus_ref, base=_base, debut=1999),
-    bareme_reel.table_plate(bareme_reel.table_revenu_reel(_lignes, **_tab)),
-    "ir-bareme", "ml-ipc",
-    slug="ir-bareme-annuel", nominal=False,
-    caption=("Impôt sur les traitements et salaires, année par année : taux d'un même revenu réel "
-             "et seuils du barème en FCFA de 2024, revenus de 1999 à 2005 et de 2016 à 2024, Mali"),
-    note_lecture=(
-        "Vue « Taux d'un revenu réel constant » : trois revenus annuels imposables de 1,2, 3 et 6 "
-        "millions de FCFA de 2024, convertis chaque année en FCFA courants par l'indice harmonisé "
-        "des prix à la consommation (BCEAO, moyenne annuelle), puis imposés au barème de l'année ; "
-        "trait plein : taux moyen, droit rapporté au revenu, barème appliqué par tranche ; tireté : "
-        "taux marginal. Les taux s'entendent avant réduction pour charge de famille et, à partir "
-        "de 2008, avant réduction de deux points ; le salaire minimum, exonéré depuis 2004, est "
-        "au-dessous des trois revenus. Vue « Seuils en FCFA de 2024 » : fin de la tranche à taux "
-        "nul et début de la tranche au taux le plus élevé, en trait plein en FCFA de 2024 et en "
-        "tireté en FCFA courants. Le trait vertical marque le barème applicable à compter du "
-        "1er juillet 2015, dont 2016 est la première année entière ; les années 2006 à 2015, sans "
-        "barème établi, ne sont pas tracées, et aucun raccord n'est tracé entre deux barèmes. "
-        "Barèmes : @mali1999loi011, art. 10 nouveau ; @mali2016loi010, art. 10 nouveau. Indice : "
-        "@bceaoeden ; sur 1995-2014, l'indice de la Banque mondiale monte plus que celui de la "
-        "BCEAO (× 1,546 contre × 1,362) : avec lui, les montants constants de 1999 à 2005 seraient "
-        "plus élevés. L'indice n'étant pas publié pour 2025 et 2026, l'onglet « Données » ne donne "
-        "ces années qu'en FCFA courants. Valeurs calculées, non observées."),
-    generated="{{< meta date >}}")
-```
+{{< include _gen/its-its-bareme-reel.md >}}
 
 :::: {.chronologie-repliable titre="Impôt sur les traitements et salaires : registre des textes, avec leur portée, 1970-2026"}
 
@@ -563,8 +507,6 @@ Source : loi n°2016-010 du 19 avril 2016, art. 10 nouveau [@mali2016loi010, p. 
 
 Depuis 2015, les seuils du barème ne sont pas indexés : à revenu réel constant, le taux moyen
 monte avec les prix (@fig-its-bareme-reel).
-
-{{< include _gen/its-its-bareme-reel.md >}}
 
 - **Le barème** : sept tranches, de 0 % jusqu'à 330 000 FCFA à 37 % au-delà de 3 494 130 FCFA
   (@tbl-ir-bareme-2026).
