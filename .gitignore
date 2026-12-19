@@ -38,3 +38,4 @@ site/.figcache/
 site/fr/**/_site/
 site/fr/*.html
 site/fr/*_files/
+**/.render-times.json
