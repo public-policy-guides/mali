@@ -92,6 +92,7 @@ etapes:
           34 %).
 
   - periode: revenus 2007-2015
+    id: cgi-2006
     nature: >
       Le Code général des impôts de 2006 (loi n°06-067) institue « au profit du budget de l'État
       un Impôt sur les Traitements et Salaires » (article 1), abroge le CGI de 1970 (article 446)
@@ -164,3 +165,15 @@ parametres:
       # 2015 : loi 2016-010, art. 10 nouveau, J.O. 19 du 06-05-2016, p. 724 (couche texte, juriste 19/12)
       "2015-07-01": [[0, 0.0], [330000, 0.05], [578400, 0.12], [1176400, 0.18],
                      [1789733, 0.26], [2384195, 0.31], [3494130, 0.37]]
+
+  - id: reduction_points_employe
+    datation: paie
+    type: valeur
+    libelle: Réduction de l'impôt au profit de l'employé (art. 12 A et 12 B du CGI)
+    champ: points de pourcentage retranchés du taux réel (impôt liquidé rapporté au revenu imposable), soit 2 % du revenu imposable retranchés de l'impôt liquidé
+    unite: "%"
+    valeurs:
+      # loi 08-002, art. 12 A et 12 B nouveaux, J.O. 09 du 29-02-2008, p. 324 (« à compter du 1er janvier 2008 »)
+      "2008-01-01": 0.02
+    etapes:
+      "2008-01-01": "cgi-2006#2"
