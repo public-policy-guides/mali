@@ -10,12 +10,7 @@ La table donne les taux et droits fixés par le dernier texte publié qui les é
 
 {{< include _gen/enregistrement-historique.md >}}
 
-## Continuités et ruptures
-
-Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
-texte même sont signalées comme restant à reconstituer.
-
-{{< include _gen/enregistrement-chronologie.md >}}
+{{< include _gen/enregistrement-registre.md >}}
 
 ## Base législative {.unnumbered}
 
