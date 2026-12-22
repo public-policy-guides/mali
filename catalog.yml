@@ -185,3 +185,51 @@
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Proche de l''INSTAT base 2015 mais pas identique (2010 : 6 149 contre 6 289).'
+
+- id: ml.cn_instat_agregats
+  titre: Comptes nationaux INSTAT — valeur ajoutée par branche, PIB et emplois du PIB (base 2015, SCN 2008)
+  unite: milliards FCFA (prix courants)
+  perimetre: Mali, économie totale (S.1) ; consommation finale ventilée S.13 / S.14 / S.15 ; échanges avec le reste du monde (S.2)
+  frequence: A
+  base: "2015 (SCN 2008, rétropolation INSTAT 1980-2014)"
+  famille: comptes_nationaux
+  sources:
+    - nom: INSTAT — « Comptes nationaux 2023 selon le SCN 2008 », comptes-nationaux-scn2008_pub.xlsx (cellule A1 du 2026-01-21), feuille « PIB Courant » ; colonne `source` du cache = feuille et cellule
+      url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Snapshot data/seriescache/ml-cn-instat-agregats.csv (1980-2023, 2 552 valeurs), format long : colonnes code (SCN 2008 : B.1g, B.1*g, D.21-D.31, P.3, P.5, P.51, P.52, P.53, P.6, P.7, B.11), secteur, variable, branche, ligne_imprimee, edition. Produit par scripts/comptes_nationaux.py ; contrôles dans data/controles/ml-cn-controles.csv.'
+    - 'Une seule édition (classeur 2023). Aucun compte par secteur institutionnel dans ce classeur : S.13, S.14, S.15 n''y figurent que par la consommation finale (P.3). FBCF « privée » / « publique » : périmètre non précisé par l''INSTAT, secteur laissé vide.'
+    - '« PIB aux coûts des facteurs » (variable va_brute_totale) est la VA brute avant impôts nets sur produits (D.21-D.31) : PIB = VA brute + impôts nets. Les valeurs imprimées vont au million de FCFA dès 2015, au-delà de la décimale avant ; 1980-2014 = rétropolation (voir ml.pib_nominal). Prix courants seulement : la feuille « PIB Constant » n''est pas reprise.'
+    - 'Contrôles (identités comptables, 2 552 valeurs, 44 années) : branches = secteurs, secteurs = VA brute, VA + impôts = PIB, C = ménages + APU + ISBLSM, FBCF, investissements, solde extérieur, PIB emplois = PIB production : 484 contrôles dans l''arrondi, 0 écart.'
+
+- id: ml.cn_undata_agregats
+  titre: Comptes nationaux UNSD (UNdata) — emplois du PIB (table 1.1) et revenu, épargne, capacité de financement de la nation (table 1.3)
+  unite: milliards FCFA (prix courants)
+  perimetre: Mali, économie totale (S.1) et reste du monde (S.2)
+  frequence: A
+  base: "SNA 2008 (2015-2025 ; table 1.1 depuis 2019) et SNA 1993 en lignes séparées (colonne sna), jamais raccordées"
+  famille: comptes_nationaux
+  sources:
+    - nom: UNSD, National Accounts Official Country Data (UNdata), tables 1.1 (groupe 101) et 1.3 (groupe 103), Mali
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a103%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-cn-undata-agregats.csv, format long (table, code SCN, item, sna). Bruts : ~/data/policy-guides-sources/west-africa/corpus/mali/undata/ (22 pages HTML, SHA256SUMS). 2023 identique à l''INSTAT ; 2024-2025 (table 1.1) = seule source annuelle plus récente, provisoire (PIB 2025 : 18 180,6 Md, contre 18 217,8 pour la somme des trimestres INSTAT de ml.pib_nominal : millésimes différents, non tranchés).'
+    - 'La colonne UNdata dit « 1000 CFA franc » mais les valeurs sont en FCFA (2023 : P.3 = 12 983 831 000 000 = 12 983,831 Md INSTAT) : divisées par 1e9. La table 1.1 est lue de 2019 à 2025 seulement (3 pages sur 21 capturées) ; la table 1.3 complète du compte S.1 (B.5*g, B.6g, B.8g, B.9, D.1, D.4, D.9) n''existe qu''en 2015-2023 (2024-2025 : PIB seul).'
+    - 'Contrôle : B.5*g = B.1*g + D.1 net + D.4 net ; B.6g = B.5*g + transferts courants nets ; B.8g = B.6g − P.3 ; B.9 = B.8g + D.9 net − P.5 (écart exact de −8,000 Md en 2015 : poste non détaillé, expliqué dans data/controles/ml-cn-controles.csv) ; 1.1 : P.6, P.5, B.1*g = P.3+P.5+P.6−P.7 ; 2023 identique à l''INSTAT.'
+
+- id: ml.cn_undata_va_secteurs
+  titre: Valeur ajoutée brute par secteur institutionnel et par branche (UNSD, table 5.2)
+  unite: milliards FCFA (prix courants)
+  perimetre: Mali — S.1, S.11, S.12, S.13, S.14, S.15
+  frequence: A
+  base: "SNA 2008 ; 2015-2023 ; édition UNdata consultée le 2026-12-22"
+  famille: comptes_nationaux
+  sources:
+    - nom: UNSD, National Accounts Official Country Data (UNdata), table 5.2, Mali
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a502%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-cn-undata-va-secteurs.csv (459 valeurs). SEUL compte par secteur institutionnel trouvé pour le Mali : valeur ajoutée brute B.1g par secteur et branche (A, B+C+D+E dont C, F, G+H+I, J, K, L, M+N, O+P+Q, R+S+T). Les tables 4.x (groupes 401-409) renvoient 0 enregistrement : ni distribution du revenu, ni utilisation du revenu, ni TEE par secteur.'
+    - 'Provenance supposée : questionnaire INSTAT/UNSD (non vérifié). Années 2015-2020 : 52 valeurs par an ; 2021-2023 : 49 (S.13 : 8 branches au lieu de 11, cases non imprimées laissées vides). Contrôles : somme des branches = B.1g de chaque secteur ; S.11+S.12+S.13+S.14+S.15 = S.1 pour chaque branche ; B.1g S.1 = VA brute INSTAT (L46), 2015-2023 : 162 contrôles, 0 écart.'

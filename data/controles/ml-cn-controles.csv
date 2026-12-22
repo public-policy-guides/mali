@@ -1,0 +1,751 @@
+serie,regle,periode,ecart,tolerance,statut,references
+instat,VA secteur (3) = somme des branches,1980,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1980,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1980,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1980,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1980,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1980,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1980,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1980,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1980,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1980,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1980,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1981,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1981,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1981,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1981,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1981,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1981,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1981,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1981,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1981,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1981,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1981,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1982,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1982,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1982,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1982,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1982,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1982,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1982,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1982,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1982,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1982,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1982,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1983,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1983,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1983,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1983,-0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1983,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1983,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1983,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1983,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1983,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1983,-0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1983,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1984,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1984,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1984,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1984,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1984,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1984,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1984,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1984,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1984,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1984,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1984,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1985,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1985,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1985,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1985,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1985,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1985,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1985,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1985,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1985,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1985,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1985,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1986,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1986,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1986,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1986,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1986,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1986,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1986,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1986,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1986,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1986,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1986,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1987,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1987,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1987,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1987,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1987,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1987,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1987,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1987,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1987,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1987,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1987,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1988,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1988,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1988,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1988,-0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1988,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1988,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1988,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1988,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1988,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1988,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1988,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1989,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1989,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1989,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1989,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1989,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1989,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1989,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1989,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1989,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1989,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1989,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1990,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1990,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1990,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1990,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1990,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1990,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1990,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1990,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1990,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1990,-0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1990,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1991,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1991,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1991,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1991,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1991,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1991,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1991,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1991,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1991,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1991,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1991,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1992,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1992,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1992,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1992,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1992,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1992,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1992,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1992,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1992,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1992,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1992,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1993,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1993,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1993,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1993,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1993,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1993,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1993,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1993,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1993,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1993,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1993,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1994,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1994,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1994,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1994,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1994,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1994,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1994,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1994,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1994,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1994,-0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1994,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1995,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1995,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1995,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1995,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1995,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1995,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1995,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1995,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1995,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1995,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1995,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1996,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1996,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1996,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1996,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1996,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1996,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1996,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1996,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1996,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1996,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1996,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1997,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1997,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1997,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1997,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1997,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1997,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1997,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1997,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1997,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1997,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1997,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1998,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1998,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1998,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1998,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1998,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1998,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1998,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1998,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1998,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1998,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1998,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,1999,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,1999,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,1999,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,1999,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,1999,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,1999,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,1999,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,1999,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,1999,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,1999,-0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),1999,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2000,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2000,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2000,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2000,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2000,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2000,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2000,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2000,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2000,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2000,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2000,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2001,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2001,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2001,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2001,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2001,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2001,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2001,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2001,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2001,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2001,-0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2001,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2002,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2002,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2002,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2002,-0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2002,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2002,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2002,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2002,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2002,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2002,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2002,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2003,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2003,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2003,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2003,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2003,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2003,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2003,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2003,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2003,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2003,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2003,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2004,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2004,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2004,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2004,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2004,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2004,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2004,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2004,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2004,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2004,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2004,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2005,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2005,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2005,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2005,-0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2005,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2005,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2005,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2005,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2005,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2005,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2005,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2006,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2006,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2006,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2006,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2006,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2006,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2006,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2006,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2006,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2006,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2006,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2007,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2007,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2007,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2007,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2007,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2007,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2007,-0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2007,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2007,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2007,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2007,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2008,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2008,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2008,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2008,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2008,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2008,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2008,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2008,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2008,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2008,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2008,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2009,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2009,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2009,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2009,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2009,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2009,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2009,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2009,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2009,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2009,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2009,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2010,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2010,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2010,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2010,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2010,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2010,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2010,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2010,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2010,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2010,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2010,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2011,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2011,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2011,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2011,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2011,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2011,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2011,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2011,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2011,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2011,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2011,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2012,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2012,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2012,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2012,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2012,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2012,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2012,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2012,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2012,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2012,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2012,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2013,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2013,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2013,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2013,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2013,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2013,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2013,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2013,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2013,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2013,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2013,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2014,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2014,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2014,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2014,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2014,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2014,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2014,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2014,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2014,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2014,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2014,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2015,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2015,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2015,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2015,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2015,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2015,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2015,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2015,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2015,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2015,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2015,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2016,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2016,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2016,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2016,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2016,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2016,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2016,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2016,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2016,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2016,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2016,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2017,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2017,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2017,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2017,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2017,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2017,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2017,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2017,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2017,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2017,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2017,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2018,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2018,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2018,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2018,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2018,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2018,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2018,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2018,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2018,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2018,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2018,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2019,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2019,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2019,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2019,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2019,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2019,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2019,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2019,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2019,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2019,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2019,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2020,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2020,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2020,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2020,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2020,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2020,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2020,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2020,-0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2020,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2020,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2020,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2021,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2021,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2021,-0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2021,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2021,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2021,-0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2021,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2021,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2021,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2021,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2021,-0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2022,-0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2022,0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2022,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2022,0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2022,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2022,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2022,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2022,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2022,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2022,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2022,0.000000,0.001000,ok,L48=L64
+instat,VA secteur (3) = somme des branches,2023,0.000000,0.003500,ok,L3=ΣL4-9
+instat,VA secteur (11) = somme des branches,2023,-0.000000,0.009000,ok,L11=ΣL12-28
+instat,VA secteur (30) = somme des branches,2023,0.000000,0.008000,ok,L30=ΣL31-45
+instat,VA brute (L46) = secteurs primaire+secondaire+tertiaire,2023,-0.000000,0.002000,ok,L46=L3+L11+L30
+instat,PIB (L48) = VA brute + impôts nets sur produits,2023,0.000000,0.001500,ok,L48=L46+L47
+instat,consommation finale (L51) = ménages+APU+ISBLSM,2023,0.000000,0.002000,ok,L51=L52+L53+L54
+instat,FBCF (L56) = privée+publique,2023,0.000000,0.001500,ok,L56=L57+L58
+instat,investissements (L55) = FBCF+stocks+objets de valeur,2023,0.000000,0.002000,ok,L55=L56+L59+L60
+instat,solde extérieur (L61) = exportations − importations,2023,0.000000,0.001500,ok,L61=L62-L63
+instat,PIB emplois (L64) = C + I + solde extérieur,2023,0.000000,0.002000,ok,L64=L51+L55+L61
+instat,PIB production (L48) = PIB emplois (L64),2023,0.000000,0.001000,ok,L48=L64
+undata,1.1 P.6 = P.61+P.62,2019,-0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2019,0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2019,0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2020,0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2020,0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2020,0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2021,0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2021,-0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2021,0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2022,-0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2022,0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2022,-0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2023,-0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2023,-0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2023,0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2024,-0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2024,0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2024,-0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.1 P.6 = P.61+P.62,2025,-0.000000,0.001500,ok,"P.6,P.61,P.62"
+undata,1.1 P.5 = P.51+P.52+P.53,2025,-0.000000,0.002000,ok,"P.5,P.51-53"
+undata,1.1 B.1*g = P.3+P.5+P.6−P.7,2025,-0.000000,0.002000,ok,"B.1*g,P.3,P.5,P.6,P.7"
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2015,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2015,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2015,-0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2015,-8.000000,0.002000,expliqué,"B.9 ; écart de exactement −8,000 Md : poste non détaillé par UNdata (acquisitions nettes d'actifs non produits NP, K.2) ou incohérence de la publication ; non résolu faute de détail"
+undata,1.3 D.1 net = reçu − versé,2015,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2015,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2015,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2016,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2016,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2016,-0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2016,0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2016,-0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2016,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2016,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2017,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2017,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2017,0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2017,0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2017,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2017,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2017,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2018,-0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2018,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2018,-0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2018,0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2018,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2018,-0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2018,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2019,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2019,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2019,-0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2019,0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2019,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2019,-0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2019,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2020,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2020,-0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2020,0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2020,-0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2020,-0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2020,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2020,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2021,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2021,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2021,-0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2021,0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2021,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2021,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2021,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2022,-0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2022,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2022,0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2022,-0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2022,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2022,0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2022,0.000000,0.000600,ok,L48
+undata,1.3 B.5*g = B.1*g + D.1 net + D.4 net,2023,0.000000,0.002000,ok,B.5*g
+undata,1.3 B.6g = B.5*g + transferts courants nets,2023,0.000000,0.001500,ok,B.6g
+undata,1.3 B.8g = B.6g − P.3,2023,0.000000,0.001500,ok,B.8g
+undata,1.3 B.9 = B.8g + D.9 net − P.5,2023,-0.000000,0.002000,ok,B.9
+undata,1.3 D.1 net = reçu − versé,2023,0.000000,0.001500,ok,D.1
+undata,1.3 transferts courants net = reçu − versé,2023,-0.000000,0.001500,ok,D5+D61+D62
+undata,1.3 B.1*g (UNdata) = PIB INSTAT,2023,0.000000,0.000600,ok,L48
+undata,1.1 P.3 (UNdata) = INSTAT L51,2019,0.000000,0.000600,ok,L51
+undata,1.1 P.5 (UNdata) = INSTAT L55,2019,0.000000,0.000600,ok,L55
+undata,1.1 P.51 (UNdata) = INSTAT L56,2019,0.000000,0.000600,ok,L56
+undata,1.1 P.6 (UNdata) = INSTAT L62,2019,0.000000,0.000600,ok,L62
+undata,1.1 P.3 (UNdata) = INSTAT L51,2020,0.000000,0.000600,ok,L51
+undata,1.1 P.5 (UNdata) = INSTAT L55,2020,0.000000,0.000600,ok,L55
+undata,1.1 P.51 (UNdata) = INSTAT L56,2020,0.000000,0.000600,ok,L56
+undata,1.1 P.6 (UNdata) = INSTAT L62,2020,0.000000,0.000600,ok,L62
+undata,1.1 P.3 (UNdata) = INSTAT L51,2021,0.000000,0.000600,ok,L51
+undata,1.1 P.5 (UNdata) = INSTAT L55,2021,-0.000000,0.000600,ok,L55
+undata,1.1 P.51 (UNdata) = INSTAT L56,2021,0.000000,0.000600,ok,L56
+undata,1.1 P.6 (UNdata) = INSTAT L62,2021,0.000000,0.000600,ok,L62
+undata,1.1 P.3 (UNdata) = INSTAT L51,2022,0.000000,0.000600,ok,L51
+undata,1.1 P.5 (UNdata) = INSTAT L55,2022,0.000000,0.000600,ok,L55
+undata,1.1 P.51 (UNdata) = INSTAT L56,2022,0.000000,0.000600,ok,L56
+undata,1.1 P.6 (UNdata) = INSTAT L62,2022,0.000000,0.000600,ok,L62
+undata,1.1 P.3 (UNdata) = INSTAT L51,2023,0.000000,0.000600,ok,L51
+undata,1.1 P.5 (UNdata) = INSTAT L55,2023,0.000000,0.000600,ok,L55
+undata,1.1 P.51 (UNdata) = INSTAT L56,2023,0.000000,0.000600,ok,L56
+undata,1.1 P.6 (UNdata) = INSTAT L62,2023,0.000000,0.000600,ok,L62
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2015,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2016,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2016,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2016,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2016,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2016,-0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2016,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2017,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2018,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2019,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2019,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2019,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2019,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2019,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2019,-0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.005000,ok,"S13,B.1g,9 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2020,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2021,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2021,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2021,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2021,0.000000,0.004000,ok,"S13,B.1g,7 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2021,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2021,-0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.004000,ok,"S13,B.1g,7 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2022,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 S1 : B.1g = somme des branches (hors « dont » C),2023,0.000000,0.005500,ok,"S1,B.1g,10 branches"
+undata-5.2,5.2 S11 : B.1g = somme des branches (hors « dont » C),2023,0.000000,0.005000,ok,"S11,B.1g,9 branches"
+undata-5.2,5.2 S12 : B.1g = somme des branches (hors « dont » C),2023,0.000000,0.001000,ok,"S12,B.1g,1 branches"
+undata-5.2,5.2 S13 : B.1g = somme des branches (hors « dont » C),2023,0.000000,0.004000,ok,"S13,B.1g,7 branches"
+undata-5.2,5.2 S14 : B.1g = somme des branches (hors « dont » C),2023,-0.000000,0.005500,ok,"S14,B.1g,10 branches"
+undata-5.2,5.2 S15 : B.1g = somme des branches (hors « dont » C),2023,0.000000,0.002000,ok,"S15,B.1g,3 branches"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2015,-0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2015,-0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2015,-0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2015,-0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2015,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2015,-0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2016,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2017,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2018,-0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2018,-0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2018,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2019,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"B+C+D+E,3 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"C,3 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2020,-0.000000,0.002000,ok,"F,3 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2020,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.001500,ok,"B+C+D+E,2 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.001500,ok,"C,2 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.001500,ok,"F,2 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2021,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.001500,ok,"B+C+D+E,2 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.001500,ok,"C,2 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.001500,ok,"F,2 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2022,-0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2022,0.000000,0.003000,ok,"B.1g,5 secteurs"
+undata-5.2,5.2 A : S1 = S11+S12+S13+S14+S15,2023,-0.000000,0.002000,ok,"A,3 secteurs"
+undata-5.2,5.2 B+C+D+E : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.001500,ok,"B+C+D+E,2 secteurs"
+undata-5.2,5.2 C : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.001500,ok,"C,2 secteurs"
+undata-5.2,5.2 F : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.001500,ok,"F,2 secteurs"
+undata-5.2,5.2 G+H+I : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002000,ok,"G+H+I,3 secteurs"
+undata-5.2,5.2 J : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002000,ok,"J,3 secteurs"
+undata-5.2,5.2 K : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.001500,ok,"K,2 secteurs"
+undata-5.2,5.2 L : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002000,ok,"L,3 secteurs"
+undata-5.2,5.2 M+N : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002500,ok,"M+N,4 secteurs"
+undata-5.2,5.2 O+P+Q : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002500,ok,"O+P+Q,4 secteurs"
+undata-5.2,5.2 R+S+T : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.002500,ok,"R+S+T,4 secteurs"
+undata-5.2,5.2 B.1g : S1 = S11+S12+S13+S14+S15,2023,0.000000,0.003000,ok,"B.1g,5 secteurs"
