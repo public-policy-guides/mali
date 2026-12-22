@@ -13,7 +13,7 @@ site:
   include_after_body:
   - _glossaire.infobulles.html
   pied_de_page: '[Accueil](../index.html) · [Comment ce guide est constitué](../comment-constitue.html)
-    · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+    · [Contribuer](../contribute.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:
   - references.json
   objet: 'Ce guide documente, dispositif par dispositif, la fiscalité du Mali : son histoire, les
@@ -25,6 +25,7 @@ site:
   pages_generales:
   - index
   - comment-constitue
+  - {id: contribute, menu: true}
   number_depth: 4
   toc_depth: 4
   freeze: true
