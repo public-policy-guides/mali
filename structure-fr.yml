@@ -77,7 +77,7 @@ parties:
     titre: Les cotisations sociales
     resume: 'Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites
       des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte
-      au Journal officiel, et ce qui reste à reconstituer.'
+      au Journal officiel, avec les taux qu''aucun texte identifié ne fixe encore.'
     chapitres:
     - index.qmd
     - _cotisations_sociales_salaries_du_secteur_prive.qmd

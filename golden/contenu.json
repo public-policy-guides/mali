@@ -293,17 +293,18 @@
       ]
     },
     "fr/index.html": {
-      "empreinte": "36399d59bc9ae4214afeabb3f3a8b522386370eb",
+      "empreinte": "6d4dc9a4cf73bcd7d15eb248c992016673884ddb",
       "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "018d3a4b53675077515c760159e4993261a72fb2",
+      "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
       "figures": 0,
-      "mots_prose": 264,
+      "mots_prose": 265,
       "n_cellules": 0,
       "titres": [
         "Guide des politiques publiques — Mali",
         "Les parties",
         "III. Les revenus du travail et de l'activité",
-        "IV. Impôts, cotisations et prestations"
+        "IV. Impôts, cotisations et prestations",
+        "Autres pages"
       ]
     },
     "fr/marche-travail/_salaire_minimum.html": {
