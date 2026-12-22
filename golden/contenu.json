@@ -73,11 +73,11 @@
       ]
     },
     "fr/cotisations-sociales/index.html": {
-      "empreinte": "83af8fe85117b567a6ae3ddf5234dfe25aaf8cb2",
-      "empreinte_cellules": "e2b56709b00b3688c2955f6944faec472766867f",
+      "empreinte": "ee705962031dceab857d4224c7da356af6ba342e",
+      "empreinte_cellules": "64bb2641861787140333c6fe3a2e8e440e8cf16f",
       "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
       "figures": 0,
-      "mots_prose": 171,
+      "mots_prose": 205,
       "n_cellules": 18,
       "titres": [
         "Table des matières",
@@ -253,11 +253,11 @@
       ]
     },
     "fr/fiscalite/index.html": {
-      "empreinte": "63714af294ba63dc0dac9666bcaca36ec60decb1",
-      "empreinte_cellules": "00bc267621d1d6669f98a18d6b9a4a425793a344",
+      "empreinte": "77d12b198506418f07eeea0a5a3d28a3bd72a77d",
+      "empreinte_cellules": "bfb9794b101a96d306cd2797caff8ac5f83497b7",
       "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
       "figures": 0,
-      "mots_prose": 266,
+      "mots_prose": 320,
       "n_cellules": 38,
       "titres": [
         "Table des matières",
@@ -298,11 +298,11 @@
       ]
     },
     "fr/marche-travail/index.html": {
-      "empreinte": "094adac7d6ea6f671148e541f4f9c55f50fe8a68",
-      "empreinte_cellules": "53bce7eb0cd969ba9bbde703e57b105868aa3ca9",
+      "empreinte": "4894e28e8d8c8cfe80c03e2ca519a43674379688",
+      "empreinte_cellules": "8ea7c48b9abdb929491611d3d33881443fdcf2f8",
       "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
       "figures": 0,
-      "mots_prose": 127,
+      "mots_prose": 132,
       "n_cellules": 14,
       "titres": [
         "Table des matières",
@@ -342,11 +342,11 @@
       ]
     },
     "fr/retraites/index.html": {
-      "empreinte": "320657132c9f56a1e27323237e2ad75fd14bf939",
-      "empreinte_cellules": "2970ba00d6247e9a81e9d501f3d4fbc625e9242f",
+      "empreinte": "b41e5f9d2ce97e3677bf156395a0c667748f9cd9",
+      "empreinte_cellules": "b986867e115c3708c538adcd213cccfdbdbdeb2a",
       "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
       "figures": 0,
-      "mots_prose": 148,
+      "mots_prose": 166,
       "n_cellules": 12,
       "titres": [
         "Table des matières",
