@@ -2,9 +2,11 @@
 
 Ce volume présente les **cotisations sociales** du Mali : ce que versent employeurs, salariés et
 agents publics au titre de l'assurance maladie obligatoire, des retraites, des accidents du travail
-et de la politique de l'emploi. Chaque taux est rattaché au texte qui le fixe, cité dans le
-*Journal officiel de la République du Mali* avec son numéro et sa page. Ce qui n'a pas pu être
-établi sur le Journal officiel est signalé comme restant à reconstituer.
+et de la politique de l'emploi, pour les salariés du secteur privé, les non-salariés et les agents
+publics, de la fin des années 1990 à 2026. Il s'adresse à qui doit connaître, à une date donnée, le
+taux applicable et le texte qui le fonde : chaque taux est rattaché au texte qui le fixe, cité dans
+le *Journal officiel de la République du Mali* avec son numéro et sa page, et une période sans texte
+identifié est présentée comme telle.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -12,10 +14,10 @@ et de la politique de l'emploi. Chaque taux est rattaché au texte qui le fixe, 
 
 ## Le plan du volume {#sec-cotisations-sociales-plan}
 
-- @sec-cotisations_sociales-salaries_du_secteur_prive — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-cotisations_sociales-non_salaries_et_regimes_universels — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-cotisations_sociales-agents_publics — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-pf — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-cotisations_sociales-salaries_du_secteur_prive — L'assurance maladie obligatoire, instituée par la loi du 26 juin 2009 et financée depuis 2010 par une cotisation sans plafond de 3,06 % pour le salarié et de 3,50 % pour l'employeur privé, qui intègre les 2 % de l'ancienne branche maladie de l'INPS ; la cotisation patronale de 1 % de la masse salariale qui finance l'ANPE et l'ONEF depuis l'ordonnance du 24 décembre 2020 ; la cotisation forfaitaire de 2 % sur les allocations des apprentis, depuis 2024.
+- @sec-cotisations_sociales-non_salaries_et_regimes_universels — L'assurance volontaire des non-salariés à l'INPS, ouverte par la loi du 28 décembre 1999 et organisée en 2004 : cinq classes de revenu forfaitaire et une cotisation de 19 % entièrement à la charge de l'assuré (8 % pour les prestations familiales, 2 % pour la maladie, 9 % pour la vieillesse, l'invalidité et le décès). Le régime d'assurance maladie universelle, institué en 2018, reçoit en 2022 son assiette mais aucun taux : les derniers taux publiés restent ceux de l'assurance maladie obligatoire de 2010.
+- @sec-cotisations_sociales-agents_publics — La cotisation de pension des fonctionnaires passe d'une contribution de 12 % (4 % de retenue, 8 % à la charge de l'employeur), attestée en 2004 et en 2013, à une retenue de 4 % et un abondement de l'État de 13 % au 1^er^ janvier 2019 (12 % et 16 % pour les parlementaires), complétés en 2021 d'une retraite complémentaire par capitalisation de 1 % à la charge de l'assuré. Depuis 2017, une cotisation patronale de 1,5 % finance la branche accidents du travail et maladies professionnelles des agents publics.
+- @sec-pf — Les allocations familiales : 1 000 FCFA par mois à l'INPS en avril 2003, avec la prime de premier établissement et les allocations prénatale et de maternité ; 1 500 FCFA par enfant en 2008, par un décret visant les fonctionnaires ; 3 500 FCFA par enfant et 4 000 FCFA par enfant vivant avec un handicap depuis le 1^er^ juillet 2015, pour le secteur public comme pour les allocataires de l'INPS. Le chapitre précise aussi les conditions d'attribution fixées en 2003 et 2004.
 
 {{< include _gen/overview-families.md >}}
 

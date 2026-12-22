@@ -1,8 +1,9 @@
 # Présentation {.unnumbered}
 
 Ce volume présente les principaux prélèvements du Mali : l'impôt sur le revenu des personnes
-physiques — l'impôt sur les traitements et salaires —, puis les impôts indirects — la taxe sur la
-valeur ajoutée et les droits de douane. Chaque dispositif est présenté dans sa durée, de ses
+physiques — l'impôt sur les traitements et salaires —, les impôts indirects — la taxe sur la
+valeur ajoutée et les droits de douane —, l'impôt sur les sociétés, les droits d'enregistrement, la
+taxe foncière et les droits d'accises. Chaque dispositif est présenté dans sa durée, de ses
 origines à son état actuel, avec les textes qui le régissent et les chiffres quand des barèmes ou
 des séries existent.
 
@@ -21,14 +22,14 @@ fiscale rapportée au PIB. Un [glossaire](_glossaire.html) réunit les notions e
 
 ## Le plan du volume {#sec-fiscalite-plan}
 
-- @sec-ir — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-indirects — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-is — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-enregistrement — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-foncier — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-accises — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-comptes-nation — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-lois-finances — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-ir — L'impôt sur les traitements et salaires, impôt unique sur les salaires et les pensions depuis la refonte de 1999, retenu chaque mois par l'employeur. Le chapitre date ses ruptures — barème de 1999 à sept tranches de 0 % à 40 %, exonération du salaire minimum en 2004, réduction de deux points en 2008, barème applicable au 1^er^ juillet 2015 qui porte le seuil d'imposition de 175 000 à 330 000 FCFA et ramène le taux supérieur à 37 % — et suit le barème année par année en FCFA constants.
+- @sec-indirects — La taxe sur la valeur ajoutée, instituée fin 1990 en remplacement des taxes sur le chiffre d'affaires, à taux unique de 18 % depuis la loi du 1^er^ avril 1999 et complétée en 2012 d'un taux réduit de 5 %, et les droits de douane, passés du tarif extérieur commun de l'UEMOA (2000) à celui de la CEDEAO, à cinq bandes de 0 % à 35 %, au 1^er^ janvier 2015. Le chapitre rapporte les recettes fiscales du TOFE aux recettes totales et au PIB.
+- @sec-is — L'impôt sur les sociétés au taux de 35 % depuis la loi du 18 janvier 2002, et son minimum forfaitaire de 0,75 % du chiffre d'affaires hors taxes, dû même en cas de déficit, depuis les exercices clos en 1998. Le chapitre retrace aussi les taux réduits dérogatoires accordés de 2004 à 2024.
+- @sec-enregistrement — Les droits sur les actes et les mutations, du Code général des impôts de 1970 à aujourd'hui : droit fixe de 6 000 FCFA sur les actes de sociétés (1999), 3 % sur les baux (2001), barème de 2 % à 15 % sur les logements (décembre 2001), 15 % sur les mutations d'immeubles et 7 % au taux réduit (juillet 2010), timbre proportionnel de 0,6 % (2015) et timbre sur les intentions d'exportation de produits miniers et de coton (2025).
+- @sec-foncier — La taxe foncière, créée en 2011 pour l'imposition de 2012 au taux de 3 % de la valeur locative annuelle des immeubles bâtis et de certains terrains nus ; auparavant, les propriétés relevaient de l'impôt d'État sur les revenus fonciers et de la taxe des biens de mainmorte. Son produit, partagé entre collectivités depuis 2011, revient depuis le 11 septembre 2026 pour 75 % à la commune et pour 25 % à la région, hors District de Bamako.
+- @sec-accises — L'impôt spécial sur certains produits, réécrit en 1999 ; depuis 2001, la loi en fixe les fourchettes et le décret les taux, et les carburants en sortent la même année pour la taxe intérieure sur les produits pétroliers. Le chapitre donne les taux du décret du 20 septembre 2022 — 50 % sur les boissons alcoolisées, 37 % sur les tabacs, 10 % sur le café, les bouillons et les produits de beauté — et date les extensions successives de 2012, 2015 et 2022.
+- @sec-comptes-nation — Le PIB nominal du Mali en base 2015 (SCN 2008), rétropolé par l'INSTAT jusqu'en 1980, et ses bases successives (1987, 1997, 2015) : le passage à la base 2015 relève le PIB de 18,9 %. L'annexe rapporte au PIB les recettes fiscales — la pression fiscale — et les recettes totales de l'État, et présente côte à côte, sans raccord, trois séries longues de PIB.
+- @sec-lois-finances — La chronologie des lois de finances initiales, rectificatives et de règlement de 1997 à 2026, chacune renvoyée à son numéro du Journal officiel, avec les recettes et les dépenses quand le texte les donne. Avant la réforme de 2013, les recettes des lois de règlement incluent les prêts extérieurs, après non : les deux séries ne s'enchaînent pas sans retraitement.
 
 {{< include _gen/overview-families.md >}}
 

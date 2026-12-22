@@ -1,6 +1,6 @@
 # Présentation {.unnumbered}
 
-Ce volume présente les **retraites** : conditions d'âge et de durée, mode de calcul des pensions, pension minimale et revalorisations, pour les salariés et pour les agents publics. Chaque règle est rattachée au texte officiel qui la fixe ; ce qui n'a pu être établi sur un texte national est signalé comme restant à reconstituer.
+Ce volume présente les **retraites** : conditions d'âge et de durée, mode de calcul des pensions, pension minimale et revalorisations, pour les salariés et pour les agents publics. Il couvre le régime de l'INPS depuis la réforme de 2003 et celui des fonctionnaires, des militaires et des parlementaires, de la Caisse des retraites du Mali au Code des pensions de 2018. Chaque règle est rattachée au texte officiel qui la fixe ; une règle sans texte national identifié est présentée comme telle.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -8,8 +8,8 @@ Ce volume présente les **retraites** : conditions d'âge et de durée, mode de 
 
 ## Le plan du volume {#sec-retraites-plan}
 
-- @sec-retraites-salaries_du_secteur_prive — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-retraites-agents_publics — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-retraites-salaries_du_secteur_prive — La pension de l'INPS telle que la réécrit la loi du 30 décembre 2003 : 26 % du salaire moyen des huit dernières années, majoré par année d'assurance supplémentaire, liquidée à 58 ans pour l'assuré comptant au moins treize années cotisées, sans abattement dès 55 ans depuis la loi de 2006, avec une réversion de 50 %. Le chapitre met cet âge en regard de ceux du Code du travail (2012 et 2019 : 60 ans pour la catégorie A, 58 ans pour les autres) et date les revalorisations décidées par décret en 2005, 2008, 2015 et de 2019 à 2021.
+- @sec-retraites-agents_publics — Le passage du régime de la Caisse des retraites du Mali, fondé sur les ordonnances de 1971 et de 1979, au Code des pensions de 2018, géré par la CMSS et en vigueur au 1^er^ janvier 2019 : 2 % de la rémunération brute moyenne des cinq dernières années par annuité, 27 ans de service pour la pension d'ancienneté des fonctionnaires (25 pour les militaires), 40 annuités au plus. Les limites d'âge des fonctionnaires, de 55 à 62 ans selon la catégorie en 2002, passent de 58 à 65 ans en 2019 ; une retraite complémentaire par capitalisation s'ajoute en 2021.
 
 {{< include _gen/overview-families.md >}}
 

@@ -1,6 +1,6 @@
 # Présentation {.unnumbered}
 
-Ce volume présente les institutions du **marché du travail**, à commencer par le **salaire minimum interprofessionnel garanti** (SMIG) : ses montants successifs et les textes qui les fixent.
+Ce volume présente les institutions du **marché du travail**, à commencer par le **salaire minimum interprofessionnel garanti** (SMIG) : ses montants successifs depuis 2004, en FCFA courants et constants, et les décrets qui les fixent.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -8,7 +8,7 @@ Ce volume présente les institutions du **marché du travail**, à commencer par
 
 ## Le plan du volume {#sec-marche-travail-plan}
 
-- @sec-smig — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-smig — Le salaire minimum interprofessionnel garanti, distinct du salaire minimum agricole jusqu'au décret du 5 juillet 2004, qui fixe un montant unique de 28 460 FCFA par mois ; le décret du 19 mai 2015 le porte à 35 000 FCFA au 1^er^ janvier 2015, puis à 40 000 FCFA au 1^er^ janvier 2016, dernier montant fixé par décret. Le chapitre suit ce montant en FCFA courants et en FCFA constants.
 
 {{< include _gen/overview-families.md >}}
 
