@@ -12,18 +12,19 @@ etapes:
   - periode: avant décembre 1994
     nature: >
       SMIG (secteurs non agricoles) et salaire minimum agricole garanti (SMAG) distincts, fixés par
-      décret en application du Code du travail. Montants et textes antérieurs à 1994 absents du
-      corpus local (Journaux officiels lisibles à partir de 1997).
+      décret en application du Code du travail. Les montants et les textes antérieurs à 1994 ne sont
+      pas identifiés ici.
+    # TODO : décrets SMIG/SMAG antérieurs à 1994 (JO numérisés à partir de 1997 seulement) à retrouver.
     statut: a_reconstituer
     textes:
-      - titre: Décrets de fixation du SMIG et du SMAG antérieurs à 1994 — références à reconstituer
+      - titre: Décrets de fixation du SMIG et du SMAG antérieurs à 1994 (non identifiés)
 
   - periode: décembre 1994 - juillet 2004
     nature: >
       Le décret n°94-383/P-RM du 2 décembre 1994 fixe « le salaire minimum interprofessionnel garanti
       et le salaire minimum agricole garanti ». Son existence est attestée par les visas (J.O. n°10 de
-      2003) et par l'article 4 du décret n°04-253 qui l'abroge ; ses montants ne figurent pas dans le
-      corpus (décret antérieur à 1997). SMIG et SMAG coexistent encore en 2001 (loi pénitentiaire :
+      2003) et par l'article 4 du décret n°04-253 qui l'abroge ; ses montants ne sont pas identifiés
+      ici. SMIG et SMAG coexistent encore en 2001 (loi pénitentiaire :
       rémunération des détenus « au moins égale au SMIG ou au SMAG »).
     date_effet: "1994-12-02"
     statut: a_reconstituer
@@ -39,8 +40,7 @@ etapes:
       **taux horaire 164,19 FCFA, taux mensuel 28 460 FCFA**, « toutes les augmentations légales
       antérieures, y compris l'indemnité spéciale de solidarité » comprises. Le salaire minimum n'est
       pas soumis à l'impôt sur les traitements et salaires (art. 2). Effet à la date de signature
-      (5 juillet 2004). Aucun décret intermédiaire n'a été trouvé dans le corpus entre 2004 et 2015 ;
-      le décret de 2015 abroge nommément le décret n°04-253, ce qui conforte la continuité.
+      (5 juillet 2004). Aucun décret intermédiaire n'est identifié entre 2004 et 2015 ; le décret de 2015 abroge nommément le décret n°04-253, ce qui conforte la continuité.
     date_effet: "2004-07-05"
     rupture: true
     statut: verifie
@@ -89,10 +89,10 @@ etapes:
 
   - periode: 2016-2026 (veille)
     nature: >
-      Aucun décret fixant le SMIG postérieur au décret n°2015-0363 n'a été trouvé dans les fascicules
-      indexés jusqu'en 2026. Le corpus est toutefois incomplet après 2019 (de 13 à 34 numéros absents
-      par an selon l'année) : une revalorisation non vue reste possible et doit être recherchée dans
-      les numéros manquants.
+      Aucun décret fixant le SMIG postérieur au décret n°2015-0363 n'est identifié jusqu'en 2026.
+      Plusieurs numéros du Journal officiel manquent toutefois après 2019 : la continuité du montant
+      de 2016 n'est donc pas établie au-delà.
+    # TODO : rechercher une revalorisation du SMIG dans les numéros manquants du JO après 2019 (13 à 34 numéros absents par an).
     statut: a_reconstituer
     textes:
-      - titre: Décrets éventuels de revalorisation du SMIG 2016-2026 — fascicules absents du corpus local
+      - titre: Décrets éventuels de revalorisation du SMIG 2016-2026 (non identifiés)

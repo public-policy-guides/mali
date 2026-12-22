@@ -11,8 +11,9 @@ etapes:
     nature: >
       Fiscalité directe coloniale du Soudan français, territoire de l'Afrique occidentale française :
       impôt de capitation (forfait par tête), puis apparition d'impôts cédulaires sur les revenus.
-      Barèmes et textes précis à reconstituer dans les Journaux officiels de l'AOF et du Soudan
-      français ; le Journal officiel de la République du Mali en ligne ne remonte pas à cette période.
+      Les barèmes et les textes de cette période ne sont pas identifiés ici ; ils relèvent des
+      Journaux officiels de l'AOF et du Soudan français.
+    # TODO : barèmes et textes coloniaux (capitation, impôts cédulaires) à reconstituer dans les JO de l'AOF et du Soudan français.
     statut: a_reconstituer
     textes: []
 
@@ -31,8 +32,9 @@ etapes:
       fiscalité directe jusqu'à fin 2006. Sous son empire coexistent, sur les salaires, un impôt
       cédulaire sur les traitements et salaires (ITS) et un impôt général sur le revenu (IGR) dont
       une fraction est « due au titre des traitements et salaires » (IGR/salaires) : les deux
-      impôts apparaissent côte à côte dans le corpus 1996-1997. Les barèmes de l'époque ne
-      figurent pas dans le corpus (le CGI de 1970 lui-même est antérieur au corpus).
+      impôts apparaissent côte à côte au Journal officiel en 1996-1997. Les barèmes de l'époque,
+      comme le texte du CGI de 1970, ne sont pas identifiés ici.
+    # TODO : texte du CGI de 1970 et barèmes ITS/IGR antérieurs à 1999 à retrouver.
     statut: verifie
     textes:
       - titre: Ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts
@@ -48,16 +50,17 @@ etapes:
         jo: J.O. de la République du Mali n°15 du 15 août 1997, p. 634
         fascicule: mali-1997-15
 
-  - periode: disparition de l'IGR sur les salaires (1999, très probable)
+  - periode: disparition de l'IGR sur les salaires (1999)
     nature: >
-      Dans le corpus, les exonérations citent « l'IGR dû au titre des traitements et salaires »
+      Au Journal officiel, les exonérations citent « l'IGR dû au titre des traitements et salaires »
       jusqu'au J.O. n°15 de 1999, puis uniquement « l'impôt sur les traitements et salaires ». La
       loi n°99-011 du 1er avril 1999 refond le Code général des impôts : elle institue un impôt sur
       les traitements et salaires unique, applicable à « toutes les sommes payées dans l'année aux
       salariés par les employeurs publics et privés » (art. 1er nouveau), et abroge les articles 35
       à 56, soit l'ancienne section II du chapitre des impôts sur le revenu (J.O. n°10 du 10 mai
-      1999, p. 362 et 366). Que ces articles abrogés aient porté l'IGR sur les salaires est très
-      probable mais non prouvé : le J.O. n'en reproduit pas le contenu (Code de 1970, hors corpus).
+      1999, p. 362 et 366). Le J.O. ne reproduit pas le contenu de ces articles abrogés du Code de
+      1970 : qu'ils aient porté l'IGR sur les salaires n'est donc pas établi par un texte identifié.
+    # TODO : vérifier sur le CGI de 1970 que les art. 35 à 56 portaient l'IGR sur les salaires.
     statut: a_reconstituer
     textes:
       - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
@@ -99,7 +102,7 @@ etapes:
       un Impôt sur les Traitements et Salaires » (article 1), abroge le CGI de 1970 (article 446)
       et codifie l'ITS aux articles 1 et suivants. Le J.O. n°05 du 20 février 2007 ne publie le
       code que par extrait (articles 1, 2, 444 à 446) : le barème initial de l'article 10 n'y
-      figure pas et reste à reconstituer (numéro spécial probable, absent du corpus). La loi
+      figure pas et n'est pas identifié ici. La loi
       n°08-002 du 8 février 2008 insère les articles 12 A et 12 B : l'impôt calculé est réduit de
       deux points de pourcentage au profit de l'employé à compter du 1er janvier 2008. Le code n'a
       pas de clause d'effet : rattaché aux salaires de 2007 (convention du guide, règle 2).
@@ -143,11 +146,11 @@ etapes:
 
   - periode: revenus 2016-2026 (veille)
     nature: >
-      Aucune modification des articles 1 à 13 du CGI (ITS) n'apparaît dans les fascicules indexés
-      de 2016 à septembre 2026 : les textes modifiant le CGI repérés (loi n°2018-009, art. 253 C ;
+      Aucun texte identifié de 2016 à septembre 2026 ne modifie les articles 1 à 13 du CGI (ITS) :
+      les textes modifiant le CGI (loi n°2018-009, art. 253 C ;
       loi n°2023-048 ; ordonnances n°2025-006, art. 253 AE, et n°2025-015, art. 425) ne touchent
-      pas l'ITS. Le barème de la loi n°2016-010 est donc celui du 1er janvier 2026. Voir
-      docs/notes/depouillement-its.md (complément du 2026-12-04).
+      pas l'ITS. Le barème de la loi n°2016-010 est donc celui du 1er janvier 2026.
+    # Trace de recherche : docs/notes/depouillement-its.md (complément du 2026-12-04).
     statut: verifie
     textes: []
 parametres:

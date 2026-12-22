@@ -4,7 +4,10 @@ Les **droits d'accises** sont des taxes spécifiques qui frappent certains produ
 
 ## Les derniers taux publiés {#sec-accises-taux}
 
-La table donne les taux de l'impôt spécial sur certains produits fixés par le décret n°2022-0555. Le décret n°2025-0732 les a remplacés, mais son annexe n'est pas publiée : les taux qu'il fixe restent à reconstituer. Les taux de la taxe intérieure sur les produits pétroliers, fixés par arrêté, ne sont pas repris ici.
+La table donne les taux de l'impôt spécial sur certains produits fixés par le décret n°2022-0555. Le décret n°2025-0732 les a remplacés, mais son annexe, qui porte les taux, n'est pas publiée au Journal officiel : les taux en vigueur depuis 2025 ne sont donc pas donnés ici.
+
+<!-- TODO (juriste) : annexe du décret n°2025-0732 (taux ISCP 2025) non publiée au JO ; chercher l'annexe (DGI, CGI à jour). -->
+ Les taux de la taxe intérieure sur les produits pétroliers, fixés par arrêté, ne sont pas repris ici.
 
 {{< include _gen/accises-valeurs.md >}}
 

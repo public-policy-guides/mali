@@ -16,8 +16,9 @@ etapes:
     nature: >
       Avant la création de la taxe foncière, le CGI comporte une « taxe sur les biens de
       mainmorte », attestée seulement par les arrêtés d'agrément au Code des investissements
-      (1997-2007) qui en exonèrent les constructions nouvelles pendant cinq ans. Assiette, taux et
-      redevables non publiés dans le corpus.
+      (1997-2007) qui en exonèrent les constructions nouvelles pendant cinq ans. Son assiette, son
+      taux et ses redevables ne sont pas identifiés ici.
+    # TODO : texte de la taxe sur les biens de mainmorte (CGI de 1970) à retrouver.
     statut: a_reconstituer
     textes:
       - titre: Arrêtés d'agrément au Code des investissements (exonération de l'impôt sur les revenus fonciers et de la taxe sur les biens de mainmorte)
@@ -33,7 +34,7 @@ etapes:
       par leur propriétaire exemptés, art. 82). Taux sur le revenu brut foncier : **15 %** pour les
       immeubles en dur et semi-dur, **10 %** pour les immeubles en banco (art. 102). Effet : revenus
       fonciers perçus en 1998 (art. 2). C'était la seule imposition périodique du foncier bâti
-      documentée dans le corpus avant 2011. La loi n°00-044 du 7 juillet 2000 sur les ressources
+      documentée au Journal officiel avant 2011. La loi n°00-044 du 7 juillet 2000 sur les ressources
       fiscales des communes, cercles et régions ne range aucune taxe foncière parmi les impôts
       transférés aux collectivités (art. 5).
     date_effet: "1998-01-01"
@@ -99,7 +100,7 @@ etapes:
     nature: >
       La loi n°2018-062 du 5 novembre 2018 modifie les articles 9, 10 et 13 de la loi n°2011-036
       (administration des taxes et abrogations) sans toucher à la répartition de l'article 11 ni au
-      taux de 3 %, qu'aucun texte du corpus ne modifie.
+      taux de 3 %, qu'aucun texte identifié ne modifie.
     date_effet: "2018-11-19"   # règle 3 : publication au J.O. (loi du 5 novembre 2018)
     statut: verifie
     textes:
@@ -129,10 +130,11 @@ etapes:
 
   - periode: taux et valeurs locatives après 2011 (veille)
     nature: >
-      Aucun texte du corpus ne modifie le taux de 3 % (art. 185-L) ni ne publie l'arrêté sur les
+      Aucun texte identifié ne modifie le taux de 3 % (art. 185-L) ni ne publie l'arrêté sur les
       terrains nus (art. 185-F) ou l'arrêté interministériel sur la valeur locative (art. 185-I) ;
-      plusieurs fascicules 2019-2026 sont absents du corpus, la continuité du taux n'est donc pas
-      prouvée au-delà de 2018.
+      plusieurs numéros du Journal officiel de 2019 à 2026 manquent, et la continuité du taux n'est
+      donc pas établie au-delà de 2018.
+    # TODO : numéros manquants du JO 2019-2026 (taux de la taxe foncière, arrêtés art. 185-F et 185-I).
     statut: a_reconstituer
     textes: []
 

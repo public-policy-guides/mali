@@ -11,8 +11,9 @@ etapes:
       Tarif extérieur commun de l'UEMOA (union douanière des huit États membres) : droit de douane
       sur les importations hors zone, à quatre taux (0, 5, 10 et 20 %), auquel s'ajoutent la
       redevance statistique et le prélèvement communautaire de solidarité. La bande de 35 %
-      n'apparaît qu'avec le TEC de la CEDEAO (2015). Les quotités et leur date d'entrée en vigueur
-      au Mali restent à reconstituer sur source primaire.
+      n'apparaît qu'avec le TEC de la CEDEAO (2015). Le texte qui fixe les quotités et leur date
+      d'entrée en vigueur au Mali n'est pas identifié ici.
+    # TODO : quotités du TEC UEMOA et date d'entrée en vigueur au Mali à établir sur source primaire.
     date_effet: "2000-01-01"
     rupture: true
     statut: a_reconstituer

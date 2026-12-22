@@ -14,9 +14,10 @@ etapes:
   - periode: INPS, avant 2003 (Code de prévoyance sociale de 1999 et régime antérieur)
     regime: salariés du secteur privé
     nature: >
-      Le Code de prévoyance sociale (loi n°99-041 du 12 août 1999) n'est pas publié dans le corpus
-      (seuls des visas le citent). Rédaction initiale des articles 143 à 158 (âge, durée d'assurance,
-      formule de la pension) et régime antérieur à 1999 : à reconstituer.
+      Le Code de prévoyance sociale (loi n°99-041 du 12 août 1999) n'est connu que par les visas
+      d'autres textes : la rédaction initiale des articles 143 à 158 (âge, durée d'assurance,
+      formule de la pension) et le régime antérieur à 1999 ne sont pas identifiés ici.
+    # TODO : texte du Code de prévoyance sociale de 1999 (art. 143-158) et régime antérieur à 1999 à reconstituer.
     statut: a_reconstituer
     textes:
       - titre: Loi n°99-041 du 12 août 1999 portant Code de prévoyance sociale en République du Mali
@@ -119,8 +120,8 @@ etapes:
       +5 % au 1er janvier 2008 (y compris les travailleurs atteints par la limite d'âge au 31 décembre
       2007) ; +5 % au 1er avril 2015 (pensions en service et droits consolidés au 31 décembre 2014) ;
       +5 % au 1er janvier 2019, +5 % au 1er janvier 2020 et +5 % au 1er janvier 2021 (pensions et
-      rentes acquises avant le 31 décembre 2018). Aucune règle d'indexation automatique n'a été
-      trouvée : revalorisations discrétionnaires par décret.
+      rentes acquises avant le 31 décembre 2018). Aucun texte identifié ne prévoit d'indexation
+      automatique : les revalorisations se font par décret.
     date_effet: "2008-01-01"
     statut: verifie
     textes:
@@ -145,9 +146,10 @@ etapes:
     regime: agents publics
     nature: >
       Les textes de base (ordonnance n°79-7/CMLN du 18 janvier 1979, pensions des fonctionnaires ;
-      ordonnance n°33/CMLN du 30 septembre 1971, pensions militaires) ne sont pas au corpus : durée de
-      service, annuités, taux et salaire de référence du régime CRM sont à reconstituer. Seules
-      modifications trouvées : paiement mensuel à terme échu (lois n°04-015 et 04-016 de 2004). Âges :
+      ordonnance n°33/CMLN du 30 septembre 1971, pensions militaires) ne sont pas identifiés ici :
+      durée de service, annuités, taux et salaire de référence du régime CRM ne sont donc pas donnés.
+      Seules modifications identifiées : paiement mensuel à terme échu (lois n°04-015 et 04-016 de
+      2004). Âges :
       le Statut général des fonctionnaires de 2002 fixe la limite d'âge à 55, 58, 59 ou 62 ans selon la
       catégorie C, B1, B2 ou A (art. 111), et la retraite sur demande à 52, 55, 56 ou 58 ans (art. 112).
     statut: a_reconstituer
@@ -232,8 +234,9 @@ etapes:
   - periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; militaires (limites d'âge par grade)
     regime: agents publics
     nature: >
-      Aucun texte du corpus ne fixe de pension minimale ni de revalorisation des pensions des agents
+      Aucun texte identifié ne fixe de pension minimale ni de revalorisation des pensions des agents
       publics (CRM ou CMSS) ; les limites d'âge des militaires par grade (statut général des
-      militaires) restent à reconstituer.
+      militaires) ne sont pas identifiées ici.
+    # TODO : pension minimale et revalorisations CRM/CMSS ; limites d'âge des militaires par grade (statut général des militaires).
     statut: a_reconstituer
     textes: []

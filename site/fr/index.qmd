@@ -36,7 +36,7 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
-  Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte au Journal officiel, et ce qui reste à reconstituer.
+  Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte au Journal officiel, avec les taux qu'aucun texte identifié ne fixe encore.
 
 - [Les retraites](./retraites/)
 

@@ -15,8 +15,9 @@ etapes:
     nature: >
       Instauration de la taxe sur la valeur ajoutée au Mali, en remplacement des taxes sur le chiffre
       d'affaires, dans le cadre des réformes fiscales engagées depuis le début des années 1990. Les
-      taux d'origine et leur évolution jusqu'à la codification de 2006 restent à reconstituer sur le
-      Journal officiel.
+      textes qui fixent les taux d'origine et leur évolution jusqu'à la codification de 2006 ne
+      sont pas tous identifiés ici.
+    # TODO : taux de TVA d'origine (1991) et évolution jusqu'en 2006 à reconstituer sur le Journal officiel.
     date_effet: "1991-01-01"
     rupture: true
     statut: annonce
@@ -158,8 +159,7 @@ etapes:
 
   - periode: 2008-2021 (maintien du taux de 18 %, mesures ciblées)
     nature: >
-      Aucune loi modifiant le CGI de 2006 repérée dans les fascicules indexés jusqu'en 2021 ne touche
-      au taux normal de la TVA (lois n°08-001, 08-002, 08-020, 2011-034, 2015-012, 2015-013, 2016-010,
+      Aucune loi identifiée modifiant le CGI de 2006 jusqu'en 2021 ne touche au taux normal de la TVA (lois n°08-001, 08-002, 08-020, 2011-034, 2015-012, 2015-013, 2016-010,
       2018-009 ; ordonnances de 2015). Le taux de 18 % reste attesté par les grilles tarifaires
       d'électricité publiées en 2009 et 2019, qui maintiennent l'exonération des 100 premiers kWh du
       tarif social déjà prévue en 2001. La politique de TVA passe par des suspensions et exonérations

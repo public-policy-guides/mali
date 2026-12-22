@@ -20,10 +20,12 @@ etapes:
   - periode: avant 1999
     nature: >
       L'ISCP existe avant 1999 (cité dans des arrêtés de régime fiscal de 1997), mais son texte
-      d'institution et ses taux antérieurs (CGI de 1970 et lois des années 1990) ne sont pas au corpus.
+      d'institution et ses taux antérieurs (CGI de 1970 et lois des années 1990) ne sont pas
+      identifiés ici ; aucun taux n'est donc donné avant 1999.
+    # TODO : texte d'institution de l'ISCP et taux antérieurs à 1999 à retrouver.
     statut: a_reconstituer
     textes:
-      - titre: Texte d'institution de l'ISCP et taux antérieurs à 1999 — à retrouver
+      - titre: Texte d'institution de l'ISCP et taux antérieurs à 1999 (non identifiés)
 
   - periode: à partir d'avril 1999 (loi n°99-012)
     nature: >
@@ -138,7 +140,9 @@ etapes:
       cigarillos, cigarettes de gamme 1 et de luxe, tabacs homogénéisés et autres), cigarettes de
       gamme 2 : 20 %, de gamme 3 : 15 % ; armes et munitions 40 % ; produits miniers 3 %. Le décret
       n°07-370 reprend les mêmes taux sous le CGI de 2006 (article 240) et ajoute les armes de guerre
-      (40 %). Le texte de l'article 240 du CGI de 2006 n'est pas au corpus (CGI publié par extrait).
+      (40 %). Le texte de l'article 240 du CGI de 2006 n'est pas identifié ici, le Code n'étant publié
+      au Journal officiel que par extrait.
+    # TODO : article 240 du CGI de 2006 (texte intégral du Code) à retrouver.
     date_effet: "2005-05-20"   # règle 3 (décret du 27 janvier 2005)
     statut: verifie
     textes:
@@ -159,7 +163,8 @@ etapes:
       Taux 2007 maintenus (cola 20 %, boissons gazeuses 10 %, alcools 45 %, tabacs 25/20/15 %, armes et
       munitions 40 %) ; nouveaux produits : sachets en matière plastique 5 %, marbres 5 %, lingots d'or
       5 %, véhicules de tourisme d'au moins 13 chevaux 5 %. Le décret vise un « article 240 (nouveau) »
-      du CGI dont la loi modificative n'est pas au corpus.
+      du CGI dont la loi modificative n'est pas identifiée ici.
+    # TODO : loi ayant créé l'« article 240 (nouveau) » du CGI (avant juin 2012) à retrouver.
     date_effet: "2012-06-15"   # règle 3 (décret du 13 juin 2012)
     statut: verifie
     textes:
@@ -239,7 +244,8 @@ etapes:
       lingots d'or 5 % ; véhicules de tourisme (position 87.03) 10 % ; bouillons alimentaires 10 % ;
       café 10 % ; produits de beauté, préparations capillaires et de toilette 10 %. Le décret vise les
       articles 240 (nouveau) et 240 A du CGI ; la loi ayant étendu l'article 240 au café, aux bouillons
-      et aux cosmétiques n'a pas été trouvée au corpus.
+      et aux cosmétiques n'est pas identifiée ici.
+    # TODO : loi étendant l'article 240 du CGI au café, aux bouillons et aux cosmétiques (avant septembre 2022) à retrouver.
     date_effet: "2022-09-30"   # règle 3 (décret du 20 septembre 2022)
     rupture: true
     statut: verifie
@@ -259,8 +265,9 @@ etapes:
       5-10 % ; marbres, lingots d'or et autres produits miniers 3-15 % ; véhicules de tourisme 5-10 %
       (les tabacs relèvent de l'article 240 A). Le décret n°2025-0732 fixe de nouveaux taux « en
       annexe », réduit de 2 points le taux applicable aux produits miniers des sociétés ayant conclu un
-      protocole d'accord avec l'État et abroge le décret n°2022-0555 ; son annexe n'est pas publiée dans
-      le fascicule : taux 2025 à reconstituer.
+      protocole d'accord avec l'État et abroge le décret n°2022-0555 ; son annexe n'est pas publiée au
+      Journal officiel, et les taux fixés en 2025 ne sont donc pas connus ici.
+    # TODO : annexe du décret n°2025-0732 (taux ISCP 2025) à retrouver.
     date_effet: "2025-03-21"   # règle 3 (ordonnance du 17 mars 2025)
     statut: a_reconstituer
     textes:
@@ -270,20 +277,22 @@ etapes:
         fascicule: mali-2025-09
         url: https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf
       - titre: Décret n°2025-0732/PT-RM du 29 octobre 2025 fixant les taux en matière d'impôt spécial sur certains produits (ISCP)
-        article: art. 1er-3 (annexe non publiée dans le fascicule)
+        article: art. 1er-3 (annexe non publiée au Journal officiel)
         jo: J.O. de la République du Mali n°31 du 21 novembre 2025, p. 1310
         fascicule: mali-2025-31
         url: https://sgg-mali.ml/JO/2025/mali-jo-2025-31.pdf
 
   - periode: TIPP — taux fixés par arrêté (2001-2020)
     nature: >
-      Premier barème au corpus (arrêté n°01-1958 du 10 août 2001) : taux en F CFA par kilogramme net,
+      Premier barème publié (arrêté n°01-1958 du 10 août 2001) : taux en F CFA par kilogramme net,
       différenciés par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou) et selon la sortie de
       dépôt ou la livraison en droiture ; ex. sortie de dépôt, axe Dakar : supercarburant 147,55,
       essence ordinaire 137,75, carburéacteur 86,10, gazole 32,08, pétrole lampant 15,12, fuel
       domestique 12,70 ; axe Cotonou : gazole 0. Ces barèmes sont révisés par de nombreux arrêtés
       (2003-2020, jusqu'à onze axes en 2020) dont les annexes ne sont pas toujours publiées (arrêté
-      n°2020-2177 du 10 juin 2020 publié sans annexe). Série à reconstituer.
+      n°2020-2177 du 10 juin 2020 publié sans annexe) ; la série des taux après 2001 n'est donc pas
+      donnée ici.
+    # TODO : série des taux de la TIPP 2003-2020 (arrêtés successifs, annexes souvent non publiées) à reconstituer.
     date_effet: "2001-08-10"   # règle 1 : l'arrêté prend effet à sa date de signature (art. 4)
     statut: a_reconstituer
     textes:

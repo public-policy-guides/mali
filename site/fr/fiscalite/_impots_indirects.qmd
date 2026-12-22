@@ -90,14 +90,17 @@ hors taxes, distincte de la TVA mais déclarée et payée avec elle.
 
 {{< include _gen/indirects-tva-chronologie.md >}}
 
-::: {.callout-note title="Ce que prouve le Journal officiel, et ce qui reste à reconstituer"}
+::: {.callout-note title="Ce que le Journal officiel établit sur la TVA, 1997-2021"}
 Le Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance
 importante : **aucune loi fixant un taux de TVA n'y est lisible**. Le taux de **18 %** est attesté
 de façon continue de 2001 à 2021, mais par des **textes d'application** (prix des produits
-pétroliers, tarifs d'électricité) qui l'appliquent, non par le texte qui l'institue. Restent **à
-reconstituer** : les taux de 1991 à 2000 et le texte fixant 18 % ; l'article 229 du Code de 2006 et la liste du **taux réduit de 5 %**, absents du
-Journal officiel publié par extrait ; les textes de 2022 à 2026.
+pétroliers, tarifs d'électricité) qui l'appliquent, non par le texte qui l'institue. Les taux de 1991
+à 2000, le texte qui fixe 18 %, l'article 229 du Code de 2006 et la liste du **taux réduit de
+5 %** ne sont pas identifiés ici, pas plus que les textes de 2022 à 2026 ; ces taux ne sont donc
+rattachés à aucun texte dans ce chapitre.
 :::
+
+<!-- TODO (juriste) : taux de TVA 1991-2000 et texte fixant 18 % ; art. 229 du CGI 2006 et liste du taux réduit de 5 % (Code publié au JO par extrait seulement) ; textes 2022-2026 (corpus JO lacunaire). -->
 
 ## Les droits de douane
 
@@ -176,13 +179,15 @@ provisoire) [@mali2026plf2027] ; 2024 et 2025 incluent des paiements miniers exc
 
 {{< include _gen/indirects-tva-rendement.md >}}
 
-::: {.callout-note title="Séries de rendement à reconstituer"}
+::: {.callout-note title="Rendement des droits de douane"}
 La sous-ligne *Impôts sur le commerce extérieur* figure à zéro dans EDEN pour le Mali : le
-rendement propre des droits de douane n'y est **pas isolable** — **à reconstituer**, à
-reprendre d'une source budgétaire plus fine (lois de règlement, DGD). Le rapport des recettes
+rendement propre des droits de douane n'y est **pas isolable**, et aucune série n'en est donc
+présentée ici. Le rapport des recettes
 fiscales au PIB — la [pression fiscale](#g-pression-fiscale) — est présenté dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
 :::
+
+<!-- TODO (juriste) : rendement propre des droits de douane à reconstituer d'une source budgétaire plus fine (lois de règlement, DGD) ; sous-ligne EDEN « Impôts sur le commerce extérieur » à zéro pour le Mali. -->
 
 ## Base législative {.unnumbered}
 

@@ -17,4 +17,4 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - [Ordonnance n°2019-022/P-RM du 27 septembre 2019 portant Code minier, art. 117 (IBIC-IS à 25 % pendant trois ans)](https://sgg-mali.ml/JO/2019/mali-jo-2019-36.pdf) (J.O. de la République du Mali n°36 du 30 octobre 2019, p. 1397)
 - [Loi n°2023-040 du 29 août 2023 portant Code minier, art. 139 (IBIC ou IS à 25 % pendant trois ans)](https://sgg-mali.ml/JO/2023/mali-jo-2023-22.pdf) (J.O. de la République du Mali n°22 du 1er septembre 2023, p. 881)
 - [Ordonnance n°2025-006/PT-RM du 7 février 2025 portant modification de la loi n°06-067 (contribution spéciale de solidarité), art. 1er à 4 et 6 (CSS de 0,5 % du chiffre d'affaires HT des entreprises à l'IBIC ou à l'IS)](https://sgg-mali.ml/JO/2025/mali-jo-2025-03.pdf) (J.O. de la République du Mali n°03 du 7 février 2025, p. 89-90)
-- Texte intégral du CGI 2006 (taux de l'IS, minimum forfaitaire) et modifications ultérieures — à retrouver
+- Texte intégral du CGI 2006 (taux de l'IS, minimum forfaitaire) et modifications ultérieures (non identifiés)

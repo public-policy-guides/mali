@@ -17,11 +17,13 @@ etapes:
       la loi n°99-041 du 12 août 1999 portant Code de prévoyance sociale, modifiée. Les taux par
       branche (prestations familiales, accidents du travail et maladies professionnelles, assurance
       vieillesse-invalidité-décès, protection contre la maladie), leur partage employeur/salarié et
-      l'éventuel plafond de l'assiette ne figurent dans AUCUN fascicule du corpus local : le Code de
-      1999 n'y est pas publié (les J.O. n°20 à 33 de 1999, août-décembre, ne le contiennent pas) et
-      ses deux lois modificatives retrouvées (03-036 et 06-008) ne touchent que les pensions. Seul
-      élément national : la protection contre la maladie servie par l'INPS était financée par une
-      cotisation patronale de 2 %, intégrée en 2010 dans le taux AMO patronal (voir l'étape AMO).
+      l'éventuel plafond de l'assiette ne sont fixés par aucun texte identifié : le Code de 1999
+      n'est pas publié dans les numéros disponibles du Journal officiel, et ses deux lois
+      modificatives (03-036 et 06-008) ne touchent que les pensions. Seul élément national : la
+      protection contre la maladie servie par l'INPS était financée par une cotisation patronale de
+      2 %, intégrée en 2010 dans le taux AMO patronal (voir l'étape AMO).
+    # TODO : Code de prévoyance sociale de 1999 absent des J.O. n°20 à 33 de 1999 (août-décembre) ;
+    # taux par branche, partage et plafond à reconstituer sur le Code et son décret de taux.
     statut: a_reconstituer
     textes:
       - titre: Loi n°99-041 du 12 août 1999 portant Code de prévoyance sociale
@@ -106,8 +108,9 @@ etapes:
       (art. 41). Le décret n°2022-0018/PT-RM du 28 janvier 2022 reprend l'assiette (ensemble des
       rémunérations, plancher SMIG, art. 107), la cotisation en deux parts avec part ouvrière ≤ 50 %
       (art. 121) et abroge le décret n°09-552 (art. 133), mais ne fixe pas de taux. Aucun décret de taux
-      RAMU n'a été trouvé dans le corpus : les taux du décret n°10-578 (non abrogé nommément)
-      restent, en l'état du corpus, les derniers taux publiés.
+      RAMU n'est identifié : les taux du décret n°10-578 (non abrogé nommément) restent les
+      derniers taux publiés.
+    # TODO : rechercher un décret de taux RAMU postérieur au décret n°2022-0018 (JO lacunaire).
     statut: verifie
     textes:
       - titre: Loi n°2018-074 du 31 décembre 2018 portant institution du régime d'assurance maladie universelle
@@ -123,12 +126,13 @@ etapes:
   - periode: pensions des fonctionnaires (Caisse des retraites du Mali), jusqu'en 2018
     regime: agents publics
     nature: >
-      Sous l'ordonnance n°79-7/CMLN du 18 janvier 1979 (régime des pensions des fonctionnaires, hors
-      corpus), le corpus atteste, par les arrêtés de détachement, une « contribution de 12 % prévue par
+      Sous l'ordonnance n°79-7/CMLN du 18 janvier 1979 (régime des pensions des fonctionnaires), le
+      Journal officiel atteste, par les arrêtés de détachement, une « contribution de 12 % prévue par
       la réglementation en vigueur, dont 4 % de retenue sur son traitement et 8 % à la charge de
       l'organisme employeur », versée à la Caisse des retraites du Mali (CRM, devenue CMSS par la loi
-      n°10-029 du 12 juillet 2010). Le texte réglementaire fixant ces taux n'est pas au corpus :
-      attestation indirecte mais nationale et répétée (2004, 2013).
+      n°10-029 du 12 juillet 2010). Le texte réglementaire fixant ces taux n'est pas identifié ici :
+      l'attestation est indirecte, mais nationale et répétée (2004, 2013).
+    # TODO : ordonnance n°79-7/CMLN et texte réglementaire fixant la contribution de 12 % (4 + 8) à retrouver.
     statut: verifie
     textes:
       - titre: Arrêté de détachement du 28 juillet 2004 (ministère de l'Éducation nationale)
@@ -199,8 +203,9 @@ etapes:
       L'ordonnance n°2020-015/PT-RM du 24 décembre 2020 crée, au profit de l'ANPE et de l'ONEF, une
       cotisation à la charge des employeurs de 1 % de la masse salariale, recouvrée par l'INPS selon les
       règles d'assiette des cotisations familiales ; elle abroge l'ordonnance n°1/PG-RM du 7 février
-      1961 relative au financement de l'Office national de la main-d'œuvre (hors corpus, taux antérieur
-      à reconstituer).
+      1961 relative au financement de l'Office national de la main-d'œuvre, dont le taux n'est pas
+      identifié ici.
+    # TODO : ordonnance n°1/PG-RM du 7 février 1961 (ONMO) et son taux, à retrouver.
     date_effet: "2020-12-24"
     statut: verifie
     textes:

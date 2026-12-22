@@ -12,9 +12,10 @@ etapes:
   - periode: 1970 - exercices 1997
     nature: >
       Sous le Code général des impôts de 1970 (ordonnance n°6/CMLN du 27 février 1970), le régime
-      d'imposition des bénéfices des sociétés n'est pas publié dans le corpus (CGI de 1970 hors
-      corpus). Seule y est attestée l'existence d'un « impôt minimum forfaitaire (IMF) » : un arrêté
-      de 1997 en exonère la société PMU-Mali. Taux et assiette de l'époque à reconstituer.
+      d'imposition des bénéfices des sociétés n'est pas identifié ici. Seule est attestée
+      l'existence d'un « impôt minimum forfaitaire (IMF) » : un arrêté de 1997 en exonère la société
+      PMU-Mali. Le taux et l'assiette de l'époque ne sont donc pas donnés.
+    # TODO : articles du CGI de 1970 sur l'IBIC/IS et le minimum forfaitaire (taux, assiette) à retrouver.
     statut: a_reconstituer
     textes:
       - titre: Ordonnance n°6/CMLN du 27 février 1970 portant Code général des impôts
@@ -164,14 +165,14 @@ etapes:
 
   - periode: après 2006 — taux de droit commun et minimum forfaitaire
     nature: >
-      Aucune modification du taux de l'IS ni du minimum forfaitaire n'a été trouvée dans les lois
-      modifiant le CGI 2006 présentes au corpus (08-001, 08-002, 08-020, 10-014, 2015-012, 2015-013,
-      ord. 2015-019 et 2015-024, 2016-010, 2018-009, 2023-048, ord. 2025-006 et 2025-015) ni dans les
-      lois de finances (qui ne portent pas de dispositions fiscales dans le corpus). L'ordonnance
+      Aucune des lois identifiées modifiant le CGI 2006 (08-001, 08-002, 08-020, 10-014, 2015-012,
+      2015-013, ord. 2015-019 et 2015-024, 2016-010, 2018-009, 2023-048, ord. 2025-006 et 2025-015)
+      ne modifie le taux de l'IS ni le minimum forfaitaire, et les lois de finances publiées ne
+      portent pas de dispositions fiscales. L'ordonnance
       n°2025-006 crée une contribution spéciale de solidarité de 0,5 % du chiffre d'affaires des
-      entreprises à l'IBIC ou à l'IS, déductible du bénéfice (distincte de l'IS). Taux de l'IS et
-      minimum forfaitaire en vigueur de 2007 à 2026 : à reconstituer sur le texte intégral du CGI
-      2006 et ses éditions successives.
+      entreprises à l'IBIC ou à l'IS, déductible du bénéfice (distincte de l'IS). Le taux de l'IS et
+      le minimum forfaitaire en vigueur de 2007 à 2026 ne sont pas identifiés ici.
+    # TODO : taux de l'IS et minimum forfaitaire 2007-2026 à reconstituer sur le texte intégral du CGI 2006 et ses éditions.
     statut: a_reconstituer
     textes:
       - titre: Ordonnance n°2025-006/PT-RM du 7 février 2025 portant modification de la loi n°06-067 (contribution spéciale de solidarité)
@@ -179,7 +180,7 @@ etapes:
         jo: J.O. de la République du Mali n°03 du 7 février 2025, p. 89-90
         fascicule: mali-2025-03
         url: https://sgg-mali.ml/JO/2025/mali-jo-2025-03.pdf
-      - titre: Texte intégral du CGI 2006 (taux de l'IS, minimum forfaitaire) et modifications ultérieures — à retrouver
+      - titre: Texte intégral du CGI 2006 (taux de l'IS, minimum forfaitaire) et modifications ultérieures (non identifiés)
 
 # Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
 # foi), chacune datée par la date_effet de l'étape qui l'atteste. 35 % : loi n°99-011 (exercices

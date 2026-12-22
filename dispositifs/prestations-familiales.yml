@@ -14,8 +14,8 @@ etapes:
     nature: >
       Régime des prestations familiales servies par l'Institut National de Prévoyance Sociale
       (INPS) sous le Code de prévoyance sociale (loi n°99-041 du 12 août 1999, et textes
-      antérieurs) : montants, limite d'âge et conditions du régime général non publiés dans le
-      corpus (le Code de 1999 n'est cité que par visas). Seul fait daté : depuis 1999, le CGI
+      antérieurs) : montants, limite d'âge et conditions du régime général ne sont pas identifiés ici
+      (le Code de 1999 n'est connu que par les visas d'autres textes). Seul fait daté : depuis 1999, le CGI
       affranchit de l'impôt sur les traitements et salaires « les allocations familiales et les
       allocations d'assistance à la famille versées par l'Etat et les Organismes de Prévoyance
       Sociale » (art. 3 nouveau).
@@ -53,7 +53,8 @@ etapes:
       l'INPS : prime de premier établissement **9 155 FCFA** ; allocation prénatale **915 FCFA par
       mois** ; allocation de maternité **915 FCFA par mois** ; allocation familiale **1 000 FCFA
       par mois** (le texte ne précise pas « par enfant »). Effet au 1er avril 2003 (art. 2). Les
-      montants antérieurs ne sont pas au corpus.
+      montants antérieurs ne sont pas identifiés ici.
+    # TODO : montants des prestations familiales INPS antérieurs à avril 2003 à retrouver.
     date_effet: "2003-04-01"
     rupture: true
     statut: verifie
@@ -159,10 +160,10 @@ etapes:
 
   - periode: après 2015 (veille) et prestations de maternité après 2003
     nature: >
-      Aucun texte ultérieur au décret n°2015-0362 n'a été trouvé dans le corpus (recherche plein
-      texte 2016-2026) ; mais de nombreux fascicules 2019-2026 sont absents du corpus, la
-      continuité à 3 500 / 4 000 FCFA n'est donc pas prouvée. Les montants des allocations
-      prénatales, de maternité et de la prime de premier établissement après 2003 ne figurent dans
-      aucun texte du corpus.
+      Aucun texte postérieur au décret n°2015-0362 n'est identifié ; plusieurs numéros du Journal
+      officiel de 2019 à 2026 manquent toutefois, et la continuité à 3 500 / 4 000 FCFA n'est donc
+      pas établie. Les montants des allocations prénatales, de maternité et de la prime de premier
+      établissement après 2003 ne sont fixés par aucun texte identifié.
+    # TODO : rechercher dans les numéros manquants du JO 2019-2026 une revalorisation des prestations familiales (et les montants de maternité/prénatales après 2003).
     statut: a_reconstituer
     textes: []

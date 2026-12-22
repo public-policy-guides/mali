@@ -35,7 +35,7 @@ md = ["| Année | Loi | Numéro | Journal officiel | Recettes (Mds FCFA) | Dépe
       "|---|---|---|---|--:|--:|"]
 for r in lignes:
     if r["statut"] != "verifie":
-        md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | *à reconstituer* | | | |")
+        md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | *texte non identifié* | | | |")
         continue
     jo = f"n°{r['jo_numero']} du {r['jo_date']}, p. {r['page']}"
     md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | {r['numero_loi']} | {jo} | "
@@ -44,11 +44,12 @@ Markdown("\n".join(md) + "\n\n: Les lois de finances du Mali, 1997-2026. Source 
          "officiel de la République du Mali*. {#tbl-lois-finances}")
 ```
 
-::: {.callout-important title="Ce qui reste à reconstituer"}
+::: {.callout-important title="Lois de finances dont le texte n'est pas identifié"}
 Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement
-(2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans les
-numéros disponibles du Journal officiel. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de
-2020 à 2022, le Journal officiel atteste seulement l'inscription du projet de loi à l'ordre du
-jour d'une session extraordinaire. Ces lois restent à chercher dans d'autres sources (Assemblée nationale, direction
-générale du budget).
+(2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues, mais leur texte n'est pas
+identifié ici ; leur numéro et leurs montants ne figurent donc pas au tableau. Pour quatre de ces
+lois de règlement (2010, 2011, 2012, 2014), comme pour celles de 2020 à 2022, le Journal officiel
+atteste seulement l'inscription du projet de loi à l'ordre du jour d'une session extraordinaire.
 :::
+
+<!-- TODO (juriste) : textes de 5 LFR (2014, 2017, 2019, 2021, 2025) et 11 lois de règlement (2008, 2010-2015, 2020-2022, 2024) absents des numéros disponibles du JO ; chercher auprès de l'Assemblée nationale et de la direction générale du budget. -->

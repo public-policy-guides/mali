@@ -19,8 +19,9 @@ etapes:
     nature: >
       Sous le Code général des impôts de 1970 (ordonnance n°6/CMLN du 27 février 1970), les
       droits d'enregistrement figurent au CGI (articles 596 et suivants), mais la rédaction
-      d'origine et ses modifications antérieures à 1999 ne sont pas publiées dans le corpus. Taux
-      des mutations, baux et actes de sociétés de cette période à reconstituer.
+      d'origine et ses modifications antérieures à 1999 ne sont pas identifiées ici ; les taux des
+      mutations, baux et actes de sociétés de cette période ne sont donc pas donnés.
+    # TODO : livre de l'enregistrement et du timbre du CGI de 1970 et taux antérieurs à 1999 à retrouver.
     statut: a_reconstituer
     textes:
       - titre: Ordonnance n°6/CMLN du 27 février 1970 portant Code général des impôts
@@ -114,9 +115,10 @@ etapes:
     nature: >
       Le CGI de 2006 (loi n°06-067) recodifie l'enregistrement et le timbre (mutations : art. 270 et
       suivants ; timbre : art. 373 et suivants), mais le J.O. n°05 de 2007 ne le publie que par
-      extrait. Taux des baux, des actes de sociétés et sort du barème « habitation » de la loi
-      n°01-105 dans le nouveau code : à reconstituer. Le code n'ayant pas de clause d'effet, la date
-      retenue est celle de sa publication au J.O.
+      extrait : les taux des baux et des actes de sociétés, comme le sort du barème « habitation »
+      de la loi n°01-105 dans le nouveau code, ne sont pas identifiés ici. Le code n'ayant pas de
+      clause d'effet, la date retenue est celle de sa publication au J.O.
+    # TODO : taux des baux, actes de sociétés et barème « habitation » dans le CGI 2006 (texte intégral) à retrouver.
     date_effet: "2007-02-20"   # règle 3 (loi du 29 décembre 2006)
     statut: a_reconstituer
     textes:
