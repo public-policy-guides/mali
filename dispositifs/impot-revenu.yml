@@ -16,11 +16,12 @@ etapes:
     statut: a_reconstituer
     textes: []
 
+  # Lecture (interne) : textes antérieurs au CGI de 1970 hors du corpus JO local (couche texte
+  # à partir de 1997).
   - periode: revenus 1960-1970
     nature: >
       Après l'indépendance (1960), le Mali hérite puis refond son dispositif d'imposition des
-      salaires. Les textes antérieurs au Code général des impôts de 1970 sont hors du corpus JO
-      local (qui commence en 1997 pour la couche texte).
+      salaires. Les textes antérieurs au Code général des impôts de 1970 ne sont pas détaillés ici.
     statut: a_reconstituer
     textes: []
 
