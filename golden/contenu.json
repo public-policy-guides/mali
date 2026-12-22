@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "n_pages": 23,
+  "n_pages": 24,
   "pages": {
     "fr/comment-constitue.html": {
       "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
@@ -14,6 +14,30 @@
         "Les sources",
         "La datation : continuités et ruptures",
         "Les barèmes et les séries chiffrées"
+      ]
+    },
+    "fr/contribute.html": {
+      "empreinte": "51259ada38c042775f74a9771c94937d18935521",
+      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "empreinte_titres": "e8b2192403015cb27f59fe02b838f15d8bd60570",
+      "figures": 0,
+      "mots_prose": 1545,
+      "n_cellules": 0,
+      "titres": [
+        "Contribuer",
+        "Comment contribuer",
+        "Les textes recherchés",
+        "Salaire minimum interprofessionnel garanti (SMIG)",
+        "Impôt sur les traitements et salaires (ITS)",
+        "Taxe sur la valeur ajoutée (TVA)",
+        "Droits de douane (tarif extérieur commun)",
+        "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
+        "Droits d'enregistrement (mutations, baux, actes de sociétés) et droits de timbre",
+        "Taxe foncière (foncier bâti et terrains) et impositions foncières antérieures",
+        "Droits d'accises — Impôt spécial sur certains produits (ISCP) et taxe intérieure sur les produits pétroliers (TIPP)",
+        "Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)",
+        "Prestations familiales (allocations familiales, prénatales et de maternité)",
+        "Pensions de retraite — régime général INPS et régime des fonctionnaires, militaires et parlementaires (CRM puis CMSS)"
       ]
     },
     "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
@@ -269,17 +293,18 @@
       ]
     },
     "fr/index.html": {
-      "empreinte": "36399d59bc9ae4214afeabb3f3a8b522386370eb",
+      "empreinte": "6d4dc9a4cf73bcd7d15eb248c992016673884ddb",
       "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "018d3a4b53675077515c760159e4993261a72fb2",
+      "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
       "figures": 0,
-      "mots_prose": 264,
+      "mots_prose": 265,
       "n_cellules": 0,
       "titres": [
         "Guide des politiques publiques — Mali",
         "Les parties",
         "III. Les revenus du travail et de l'activité",
-        "IV. Impôts, cotisations et prestations"
+        "IV. Impôts, cotisations et prestations",
+        "Autres pages"
       ]
     },
     "fr/marche-travail/_salaire_minimum.html": {
