@@ -21,14 +21,14 @@ fiscale rapportée au PIB. Un [glossaire](_glossaire.html) réunit les notions e
 
 ## Le plan du volume {#sec-fiscalite-plan}
 
-- @sec-ir. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-indirects. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-is. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-enregistrement. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-foncier. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-accises. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-comptes-nation. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-lois-finances. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-ir — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-indirects — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-is — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-enregistrement — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-foncier — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-accises — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-comptes-nation — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-lois-finances — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
 
 {{< include _gen/overview-families.md >}}
 

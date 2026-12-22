@@ -12,10 +12,10 @@ et de la politique de l'emploi. Chaque taux est rattaché au texte qui le fixe, 
 
 ## Le plan du volume {#sec-cotisations-sociales-plan}
 
-- @sec-cotisations_sociales-salaries_du_secteur_prive. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-cotisations_sociales-non_salaries_et_regimes_universels. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-cotisations_sociales-agents_publics. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
-- @sec-pf. <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-cotisations_sociales-salaries_du_secteur_prive — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-cotisations_sociales-non_salaries_et_regimes_universels — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-cotisations_sociales-agents_publics — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
+- @sec-pf — <!-- PROSE (rédacteur) : une à trois phrases : ce que le chapitre établit -->
 
 {{< include _gen/overview-families.md >}}
 
