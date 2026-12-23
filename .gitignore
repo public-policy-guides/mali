@@ -34,8 +34,11 @@ site/.figcache/
 .pi/settings.json
 .pi/ghost-autocomplete/
 
-# Sorties de rendu (réécrites par ppg-assemble ; les _freeze/ restent versionnés)
+# Sorties de rendu (réécrites par ppg-assemble)
 site/fr/**/_site/
 site/fr/*.html
 site/fr/*_files/
 **/.render-times.json
+
+# cache d'exécution Quarto : non versionné, la CI rend à froid (règle du socle, 23/12/2026)
+**/_freeze/
