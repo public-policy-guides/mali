@@ -13,7 +13,7 @@ import csv
 import sys
 from pathlib import Path
 
-import socle.frise as frise
+import ppg_core.frise as frise
 
 RACINE = Path(__file__).resolve().parent.parent
 
