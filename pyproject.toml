@@ -26,7 +26,7 @@ package = false
 [tool.uv.sources]
 # Le cœur est un dépôt privé : on le tire par git (SSH). Pour un dev hors-ligne, remplacer par
 # { path = "../../socle-socio-fiscal", editable = true }.
-ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/public-policy-guides/core.git", branch = "main" }
 ppg-core-uemoa = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git", branch = "main" }
 
 [tool.ruff]
