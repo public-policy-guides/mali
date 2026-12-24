@@ -16,7 +16,7 @@ import csv
 import os
 from pathlib import Path
 
-from socle import cache
+from ppg_core import cache
 
 RACINE = Path(__file__).resolve().parent.parent
 EXPORT = (Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources"))

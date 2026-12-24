@@ -2,8 +2,8 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
-from socle.quarto import racine
+from ppg_core import dispositif
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
@@ -15,7 +15,7 @@ Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal 
 ```{python}
 #| echo: false
 #| output: asis
-from socle import figtools_riche as fr, plan as _plan
+from ppg_core import figtools_riche as fr, plan as _plan
 fr.charger_catalogue(racine() / "catalog.yml")
 # IHPC base 2014 (DBnomics, jusqu'en 2024) prolongé par la variation de la base 2023 (EDEN, 2025).
 SERIES_IPC = ("ml-ipc", "ml-ipc-base2023")

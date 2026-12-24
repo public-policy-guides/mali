@@ -20,9 +20,9 @@ Le PIB nominal du Mali en base 2015, tel que publié par l'INSTAT, qui a reconst
 #| output: asis
 import sys; sys.path.insert(0, ".")
 import pandas as pd
-from socle import cache, quarto
-from socle import figtools_riche as fr
-from socle.quarto import racine
+from ppg_core import cache, quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 
 fr.charger_catalogue(racine() / "catalog.yml")
@@ -68,7 +68,7 @@ séries existent.
 ```{python}
 #| echo: false
 #| output: asis
-from socle import plan as _p
+from ppg_core import plan as _p
 
 p = _p.charger(racine() / "plan-macro.yml")
 base = racine() / "data" / "seriescache"
@@ -171,7 +171,7 @@ PIB.
 ```{python}
 #| echo: false
 #| output: asis
-from socle import dispositif
+from ppg_core import dispositif
 disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
 Markdown(dispositif.chronologie_md(disp))
 ```

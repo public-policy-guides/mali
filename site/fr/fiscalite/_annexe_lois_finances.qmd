@@ -19,7 +19,7 @@ après non : les deux séries ne s'enchaînent pas sans retraitement.
 #| echo: false
 #| output: asis
 import csv
-from socle.quarto import racine
+from ppg_core.quarto import racine
 from IPython.display import Markdown
 
 TYPES = {"initiale": "initiale", "rectificative": "rectificative", "reglement": "de règlement"}
