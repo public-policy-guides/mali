@@ -80,7 +80,7 @@
       url: https://edenpub.bceao.int/
       consulte_le: 2026-11-27
   caveats:
-    - 'Snapshot : data/seriescache/ml-tofe-depenses.csv (1967-2024), écrit par socle.connecteurs.interface.vers_cache avec socle_uemoa.dbnomics_bceao.connecteur("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022.'
+    - 'Snapshot : data/seriescache/ml-tofe-depenses.csv (1967-2024), écrit par socle.connecteurs.interface.vers_cache avec ppg_core_uemoa.dbnomics_bceao.connector("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022.'
     - 'Dénominateur depenses_etat de plan-macro.yml. Même périmètre large que ml.tofe_recettes : comprend la dépense miroir des ressources propres des EPN (« autres dépenses (divers) »), contrepartie des « recettes en capital » (450 Md en 2020, 697 en 2022). Les parts d''un impôt dans ces dépenses en sont minorées d''autant.'
     - 'Millésimes EDEN antérieurs non comparés (ruptures de format du TOFE, dont le nouveau format de 2015, non recherchées) ; 2023-2024 provisoires dans ce millésime.'
 
