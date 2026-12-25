@@ -17,11 +17,11 @@
    ]
   },
   "fr/compensation/_carburants.html": {
-   "empreinte": "a1a9e636a24caa9edf3f57c53eb075015e41dd58",
-   "empreinte_cellules": "3e9ac49e249a5936a5cca21dd2566bce73de45d5",
+   "empreinte": "fae20758dd630e6f813073eca3f577e579255771",
+   "empreinte_cellules": "6cdd592e4553fcb6602ef8047182a4bff08c4687",
    "empreinte_titres": "79adf307a4ab55d4234363ca486e6e0831f9cdb0",
    "figures": 3,
-   "mots_prose": 5533,
+   "mots_prose": 5289,
    "n_cellules": 221,
    "titres": [
     "Table des matières",
@@ -45,11 +45,11 @@
    ]
   },
   "fr/compensation/_denrees_intrants.html": {
-   "empreinte": "287d9b26120693dc141e8d1e5f745045f0b0c620",
-   "empreinte_cellules": "ceb021b6656bc5f621f883876d4f12948676655c",
+   "empreinte": "07407e123746f6f4868da7adea9ed3cd223b8579",
+   "empreinte_cellules": "9a5d20bd9df71c62cfd26d6db27e1713e9e79015",
    "empreinte_titres": "dabd1806faba3b1131b44cdfa527e90af0c32f73",
    "figures": 4,
-   "mots_prose": 4506,
+   "mots_prose": 4376,
    "n_cellules": 213,
    "titres": [
     "Table des matières",
@@ -71,11 +71,11 @@
    ]
   },
   "fr/compensation/_electricite.html": {
-   "empreinte": "20fdd2aaf55fcc78994345415cc318012c03c568",
-   "empreinte_cellules": "4ae2ad3b4b680c9def48182f8dea480f10dc2602",
+   "empreinte": "6c65c09ae18d137c70ba34e42dbde1523bd50f6f",
+   "empreinte_cellules": "f2f5bccb1da934ee4af3d0b583f1d683435efe74",
    "empreinte_titres": "04d78e4e280ac067aefabe3338686b87b68d1610",
    "figures": 5,
-   "mots_prose": 8557,
+   "mots_prose": 8112,
    "n_cellules": 402,
    "titres": [
     "Table des matières",
@@ -161,8 +161,8 @@
    ]
   },
   "fr/compensation/index.html": {
-   "empreinte": "f65ab1b8d86775ef3cc34185a42e0db3e28235fb",
-   "empreinte_cellules": "ff5643088870e87ebd9703c31e013c2e97715dba",
+   "empreinte": "be104c88c74a6354f7a20147bc19c98df574b1e1",
+   "empreinte_cellules": "f9f723ff9673100c1400f74ebbc530dbc25cf37e",
    "empreinte_titres": "7014d34e6039dafcce6cf26ae20d5df5bdc6656f",
    "figures": 0,
    "mots_prose": 515,
@@ -393,11 +393,11 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "e18d30cdedf3d4b6834846b81c384442747d37c9",
-   "empreinte_cellules": "9df11dc68cf15b427a3e96b7b30f7fb71acebc90",
+   "empreinte": "cae5b684bb25d19e26282af514b128680d392846",
+   "empreinte_cellules": "a5bbf5030b15b24ecedb18f130419ee6b74c135d",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
    "figures": 5,
-   "mots_prose": 5584,
+   "mots_prose": 5447,
    "n_cellules": 695,
    "titres": [
     "Table des matières",
@@ -457,11 +457,11 @@
    ]
   },
   "fr/fiscalite/_patente_synthetique.html": {
-   "empreinte": "367f1610a3a5195e2f00f9ff7d8955018d9efa84",
-   "empreinte_cellules": "0768b53e644b1b0e0169211708574635678550ac",
+   "empreinte": "8dca51e74f481f75f708ccf7374763a9dba7cedf",
+   "empreinte_cellules": "42821edbadf01e1f70c132828e9ca1ee9b88c8c1",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 0,
-   "mots_prose": 6854,
+   "mots_prose": 6381,
    "n_cellules": 381,
    "titres": [
     "Table des matières",
@@ -500,8 +500,8 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "881e10258622b530a755b5aa54714e786b1df3a2",
-   "empreinte_cellules": "ac62e4260f4dcb27b030c5e3022730f52bc7de85",
+   "empreinte": "bd7cf6ce597eeb0dd79508d683068eebbd55971a",
+   "empreinte_cellules": "6a90dcf466745ff91359dc18eec83950543062b1",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
    "mots_prose": 1475,
