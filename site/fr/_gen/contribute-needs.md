@@ -25,7 +25,6 @@ Pour chaque dispositif, les étapes dont le texte n'a pas encore été trouvé, 
 
 ### Droits de douane (tarif extérieur commun)
 
-- *Texte non établi* — **à partir de 2000** : Tarif extérieur commun de l'UEMOA (union douanière des huit États membres) : droit de douane sur les importations hors zone, à quatre taux (0, 5, 10 et 20 %), auquel s'ajoutent la redevance statistique et le prélèvement communautaire de… ([transmettre un document](https://github.com/public-policy-guides/mali/issues/new?template=document.yml&title=Document+%3A+Droits+de+douane+%28tarif+ext%C3%A9rieur+commun%29+%E2%80%94+%C3%A0+partir+de+2000&interet=Texte+recherch%C3%A9+pour+%C2%AB+Droits+de+douane+%28tarif+ext%C3%A9rieur+commun%29+%C2%BB%2C+%C3%A0+partir+de+2000.))
 - *Texte officiel à retrouver* — **à compter de 2025** : Après l'annonce de leur retrait de la CEDEAO, le Mali, le Niger et le Burkina Faso instituent au sein de la confédération de l'Alliance des États du Sahel (AES) un prélèvement confédéral de solidarité (PC-AES) de 0,5 % de la valeur en… ([transmettre un document](https://github.com/public-policy-guides/mali/issues/new?template=document.yml&title=Document+%3A+Droits+de+douane+%28tarif+ext%C3%A9rieur+commun%29+%E2%80%94+%C3%A0+compter+de+2025&interet=Texte+recherch%C3%A9+pour+%C2%AB+Droits+de+douane+%28tarif+ext%C3%A9rieur+commun%29+%C2%BB%2C+%C3%A0+compter+de+2025.))
 
 ### Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)

@@ -213,7 +213,17 @@ _metadonnees:
           tourisme, position 87.03), J.O. n°31 du 30 septembre 2022, p. 1242-1245
   droits-douane.bandes:
     reference:
-    - https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+    - href: https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+      title: OMC, Examen des politiques commerciales, WT/TPR/S/362, annexe 5 – Mali
+        (2017), § 3.16 et 3.17, p. 347
+    - href: https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+      title: Règlement n°02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif
+        extérieur commun de l'UEMOA (taux en vigueur le 1er janvier 2000)
+    - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
+      title: Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République
+        du Mali, art. 5 à 7 (le tarif des douanes est le tarif extérieur commun de
+        la CEDEAO, dont le Conseil des ministres de la CEDEAO fixe les taux), J.O.
+        spécial n°09 du 7 juillet 2022
   droits-douane.prelevement_communautaire_cedeao:
     reference:
       '2015-01-01':
@@ -222,6 +232,20 @@ _metadonnees:
           Mali (2017), § 3.16 et 3.17, p. 347 : « le prélèvement communautaire de
           la CEDEAO (PC) de 0,5% pour le compte de ladite communauté », aux côtés
           du TEC de la CEDEAO appliqué depuis le 1er janvier 2015'
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
+        title: Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République
+          du Mali, art. 5 à 7 (le tarif des douanes est le tarif extérieur commun
+          de la CEDEAO, dont le Conseil des ministres de la CEDEAO fixe les taux),
+          J.O. spécial n°09 du 7 juillet 2022
+  droits-douane.redevance_statistique:
+    reference:
+      '2000-01-01':
+      - href: https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+        title: Règlement n°02/97/CM/UEMOA du 28 novembre 1997 portant adoption du
+          tarif extérieur commun de l'UEMOA, art. 8 (« Le Taux de la Redevance Statistique
+          (RS) est fixé à 1% ») et art. 14 (en vigueur le 1er janvier 2000) ; taux
+          maintenu par le règlement n°02/2000/CM/UEMOA du 29 juin 2000 (art. 8 nouveau,
+          exonérations)
   droits-enregistrement.actes_societes:
     reference:
       '1999-04-01':
@@ -441,25 +465,25 @@ droits-douane.bandes:
   biens_specifiques:
     '2015-01-01': 0.35
   consommation_finale:
-    '2007-01-01': 0.2
+    '2000-01-01': 0.2
   consommation_intermediaire:
-    '2007-01-01': 0.1
+    '2000-01-01': 0.1
   equipements:
-    '2007-01-01': 0.05
+    '2000-01-01': 0.05
   exonere:
-    '2007-01-01': 0
+    '2000-01-01': 0
   prelevement_communautaire_cedeao:
     '2015-01-01': 0.005
   prelevement_communautaire_de_solidarite:
     '2007-01-01': 0.01
   redevance_statistique:
-    '2007-01-01': 0.01
+    '2000-01-01': 0.01
 droits-douane.prelevement_communautaire_cedeao:
   '2015-01-01': 0.005
 droits-douane.prelevement_communautaire_solidarite:
   '2007-01-01': 0.01
 droits-douane.redevance_statistique:
-  '2007-01-01': 0.01
+  '2000-01-01': 0.01
 droits-enregistrement.actes_societes:
   '1999-04-01': 6000
 droits-enregistrement.baux:
