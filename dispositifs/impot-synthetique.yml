@@ -1,0 +1,180 @@
+# Dispositif « impôt synthétique » du Mali (régime forfaitaire des exploitants individuels) — étapes
+# datées. Validé par ppg_core.dispositif. statut : verifie | annonce | a_reconstituer.
+# Source unique : docs/notes/depouillement-patente-synthetique.md (S0-S7 ; « P2 » = relu sur
+# l'image) ; plan : docs/notes/plan-patente-synthetique.md (§ 0, § 2, § 6).
+# Dates : la clause d'effet fait foi ; à défaut, publication au J.O. (règle 3), la date de signature
+# restant dans le titre. Loi n°99-011, art. 2 : 1er janvier 1999 « pour […] l'impôt synthétique ».
+# Décision provisoire Q1 (plan § 7) : règle 3 pour les tarifs sans clause (2008, 2010).
+# Le réel simplifié (loi n°05-048, art. 185-1 s.) a son domicile dans dispositifs/impot-societes.yml ;
+# l'étape de 2005 ne le décrit ici que comme frontière du régime.
+# Plafond de 50 M F et taux de 3 % (L.F. 2014 et 2015) : connus par la seule copie consolidée de la
+# DGI, non datés au J.O. : ligne signalée, sans date ni portée, non saisie en paramètre (Q6).
+# Les clés `fascicule` et `note` sont des compléments de traçabilité, ignorés par le modèle.
+
+id: impot-synthetique
+titre: Impôt synthétique (régime forfaitaire des exploitants individuels)
+etapes:
+  - id: synth-creation
+    periode: avant 1999 — création du régime
+    nature: >
+      L'article 174 du Code général des impôts est dit « nouveau » en 1999 : le régime de l'impôt
+      synthétique lui préexiste. Le texte qui le crée n'est pas identifié.
+    # RECHERCHE synthetique-origine : texte de création de l'impôt synthétique.
+    statut: a_reconstituer
+    textes: []
+
+  - id: synth-refonte-1999
+    periode: à compter du 1er janvier 1999 — refonte du régime
+    nature: >
+      Deux régimes d'imposition des bénéfices industriels et commerciaux : l'impôt synthétique et
+      le bénéfice réel (art. 173). **Champ** (art. 174) : exploitants individuels réalisant au plus
+      **30 millions F** de chiffre d'affaires annuel hors taxes ; exclus : import-export, personnes
+      au bénéfice réel, activités du tarif des patentes (art. 276), exploitants de plusieurs
+      établissements. Au-delà du plafond : bascule au réel, retour après deux ans sous 30 M
+      (art. 175). **Effet libératoire** (art. 176) : l'impôt libère de tous les impôts et taxes
+      des titres I et II du CGI pour l'activité visée ; la fraction acquittée devient acompte en cas
+      de bascule. **Tarif** (art. 177) par activité, tranche de chiffre d'affaires et zone, de
+      10 585 F à 1 200 000 F ; commerçants de 120 000 F (2,5-5 M) à 900 000 F (20-30 M) ;
+      artisans de 50 000 F (moins de 2 ouvriers) à 300 000 F (plus de 10). Paiement annuel avant le
+      31 mars, constaté par une **vignette** (art. 178-182) ; amende de 25 % et fermeture
+      (art. 184). Exemption de patente (art. 242-3°) et de licence (art. 274 bis).
+    date_effet: "1999-01-01"   # clause : art. 2 de la loi n°99-011
+    portee: rupture
+    ce_que_cherche:
+      citation: portant modification du Code général des impôts
+      texte: intitulé de la loi n°99-011
+    population: exploitants individuels dont le chiffre d'affaires annuel hors taxes n'excède pas 30 millions F, hors exclusions de l'art. 174
+    avant: régime antérieur à 1999, non identifié
+    apres: plafond de 30 M F ; forfait libératoire par activité, tranche et zone ; vignette avant le 31 mars
+    statut: verifie
+    textes:
+      - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        article: art. 173 à 185 nouveaux du CGI ; art. 2 de la loi (effet)
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 373-380 et 392
+        fascicule: mali-1999-10
+        url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        cle: mali1999loi011
+        note: Tarif relu sur l'image p. 374-376 et 379 ; p. 377-378 non relues.
+
+  - id: synth-arrete-1999
+    periode: 1999 — fraction de chaque impôt dans le forfait (arrêté du 18 mai 1999)
+    nature: >
+      Selon la copie consolidée de la DGI (note sous l'art. 73), l'arrêté n°99-0893/MF-SG répartit
+      le forfait entre neuf impôts : IBIC 50,90 %, TVA 33 %, patente 10,45 %, contribution
+      forfaitaire des employeurs 2,47 %, cotisation à la chambre de commerce 1,10 %, retenues d'ITS
+      1 %, taxe de voirie 0,55 %, taxe de logement 0,35 %, taxe de formation professionnelle
+      0,18 %. L'art. 176 de 1999 renvoie à cet arrêté. Arrêté non publié au J.O. lu.
+    # RECHERCHE synthetique-arrete-1999 : arrêté 99-0893 au J.O.
+    portee: etape
+    rupture_de: synth-refonte-1999
+    statut: annonce
+    textes:
+      - titre: Arrêté n°99-0893/MF-SG du 18 mai 1999 déterminant la fraction de chaque impôt dans le montant de l'impôt synthétique
+        article: reproduit en note sous l'art. 73 du CGI consolidé
+        cle: maliDgiCgiConsolide
+
+  - id: synth-reel-simplifie-2005
+    periode: à compter du 31 octobre 2005 — naissance du réel simplifié
+    nature: >
+      L'art. 174 est réécrit (plafond de 30 M F inchangé). Un **mode réel simplifié** est créé
+      (art. 185-1 s.) pour les exploitants individuels de 30 à 100 M F (vente de marchandises,
+      logement) ou de 30 à 50 M F (autres activités), sur option avant le 1er novembre, irrévocable
+      trois ans, au taux de 35 % ; retour à l'impôt synthétique après trois exercices sous la limite
+      (art. 185-2). Pas de clause d'effet : date de publication.
+    date_effet: "2005-10-31"   # règle 3 (loi du 18 août 2005)
+    portee: rupture            # un dispositif naît à la frontière (domicile : impot-societes.yml)
+    ce_que_cherche:
+      citation: portant modification du Code général des impôts
+      texte: intitulé de la loi n°05-048
+    avant: au-delà de 30 M F, bénéfice réel ; retour après deux ans sous le plafond
+    apres: de 30 à 100 M F (ou 30 à 50 M F), réel simplifié sur option ; retour après trois exercices
+    statut: verifie
+    textes:
+      - titre: Loi n°05-048 du 18 août 2005 portant modification du Code général des impôts
+        article: art. 1 à 3 (art. 173, 174, 185, 185-1 s. du CGI)
+        jo: J.O. de la République du Mali n°30 du 31 octobre 2005, p. 1171-1174
+        fascicule: mali-2005-30
+        cle: mali2005loi048
+
+  - id: synth-cgi-2006
+    periode: à compter du 20 février 2007 — tarif à l'art. 74 (CGI de 2006)
+    nature: >
+      Le tarif passe à l'art. 74 du Code général des impôts de 2006. Le barème de 2006-2007 n'est
+      pas identifié.
+    # RECHERCHE synthetique-bareme-2006 : barème du CGI de 2006.
+    date_effet: "2007-02-20"   # règle 3, comme tva.yml
+    portee: etape
+    rupture_de: synth-refonte-1999
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 70 à 74
+        cle: mali2006cgi
+
+  - id: synth-tarif-2008
+    periode: à compter du 28 mars 2008 — nouveau tarif
+    nature: >
+      Nouveau tarif (art. 74). Commerçants en gros, demi-gros ou détail, huit tranches : 55 000 F
+      (2-3 M) ; 85 000 (3-4) ; 120 000 (4-5) ; 180 000 (5-10) ; 300 000 (10-15) ; 500 000 (15-20) ;
+      700 000 (20-25) ; 900 000 (25-30). Revendeurs : 14 700 F (au plus 1 M) et 36 750 F (1-2 M).
+      Artisans, six classes selon le nombre d'ouvriers : sans ouvrier 14 700 F ; 1 : 36 750 ;
+      2 : 50 000 ; 3-5 : 120 000 ; 6-10 : 180 000 ; plus de 10 : 300 000. Ateliers de couture selon
+      le nombre de machines (14 700 à 250 000 F). Pas de clause d'effet : date de publication.
+    date_effet: "2008-03-28"   # règle 3 (loi du 28 février 2008) ; Q1
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Loi n°08-009 du 28 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: article unique (art. 74 nouveau du CGI)
+        jo: J.O. de la République du Mali n°13 du 28 mars 2008, p. 485-490 et suivantes
+        fascicule: mali-2008-13
+        cle: mali2008loi009
+        note: Relu sur l'image p. 485-490 ; p. 491 s. non relues.
+
+  - id: synth-tarif-2010
+    periode: à compter du 9 juillet 2010 — tarif des artisans et de la couture
+    nature: >
+      Nouvel art. 74. Artisans, sept classes : sans ouvrier 14 700 F ; 1 : 36 750 ; 2-3 : 55 000 ;
+      4-5 : 85 000 ; 6-7 : 120 000 ; 8-9 : 180 000 ; au moins 10 : 300 000. Ateliers de couture
+      désormais par tranche de chiffre d'affaires (14 700 F sous 1 M à 900 000 F pour 25-30 M).
+      Grille des commerçants identique à celle de 2008. Pas de clause d'effet : date de
+      publication.
+    date_effet: "2010-07-09"   # règle 3 (loi du 31 mai 2010) ; Q1
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Loi n°10-014 du 31 mai 2010 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 74 nouveau du CGI
+        jo: J.O. de la République du Mali n°28 du 9 juillet 2010, p. 1082-1091
+        fascicule: mali-2010-28
+        cle: mali2010loi014
+        note: Artisans, couture, commerçants relus sur l'image (p. 1085, 1089) ; p. 1090-1091 par OCR.
+
+  - id: synth-plafond-50m-taux-3
+    periode: date non établie au J.O. — plafond de 50 M F et taux de 3 % (lois de finances 2014 et 2015)
+    nature: >
+      Selon le Code consolidé publié par la DGI (art. 70 à 74, annotés « L.F. 2014 » et
+      « L.F. 2015 »), l'impôt synthétique est dû par les entreprises réalisant moins de 50 M F de
+      chiffre d'affaires, la première année civile d'activité est exonérée et l'impôt est égal à
+      3 % du chiffre d'affaires hors taxes ; le tarif par activité disparaît. Les articles des lois
+      de finances 2014 et 2015 ne sont pas identifiés au J.O. ; seule la loi de ratification
+      n°2014-020 y figure par son titre.
+    # RECHERCHE synthetique-lf-2014-2015 : textes des lois de finances 2014 et 2015.
+    statut: annonce
+    textes:
+      - titre: Code général des impôts, copie consolidée de la Direction générale des impôts
+        article: art. 70 à 74
+        cle: maliDgiCgiConsolide
+      - titre: Ordonnance n°2013-021/P-RM du 3 décembre 2013 portant loi de finances pour 2014, ratifiée par la loi n°2014-020
+        note: Titre de la loi de ratification seul au J.O. (mali-2014-32, sommaire p. 1245).
+
+# Paramètres chiffrés d'après les textes des étapes (ils font foi). Plafond de 50 M F et taux de 3 % :
+# non saisis (statut annonce, non datés). Tarifs forfaitaires : non saisis (grilles reproduites au
+# chapitre et dans site/fr/fiscalite/figdata/patente-synthetique-commercants.csv).
+parametres:
+  - id: plafond_ca
+    libelle: Plafond de chiffre d'affaires annuel hors taxes de l'impôt synthétique
+    champ: exploitants individuels
+    unite: FCFA
+    valeurs: {"1999-01-01": 30000000}
+    etapes: {"1999-01-01": synth-refonte-1999}

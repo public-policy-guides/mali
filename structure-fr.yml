@@ -79,6 +79,7 @@ parties:
     - _impot_societes.qmd
     - _droits_enregistrement.qmd
     - _taxe_fonciere.qmd
+    - _patente_synthetique.qmd
     - _droits_accises.qmd
     annexes:
     - _annexe_comptes_nation.qmd

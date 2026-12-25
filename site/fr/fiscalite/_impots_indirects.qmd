@@ -79,7 +79,7 @@ Sont assujettis de plein droit, au-delà de **50 millions de FCFA** de chiffre d
 les revendeurs, producteurs, entrepreneurs de travaux, fournisseurs d'eau, d'électricité, de gaz et
 de télécommunications, et les prestataires de services ; les importateurs le sont quel que soit leur
 chiffre d'affaires (article 192 du CGI). En deçà du seuil, le contribuable relève de l'impôt
-synthétique et ne peut facturer de TVA.
+synthétique et ne peut facturer de TVA ; voir le chapitre sur [la patente et l'impôt synthétique](_patente_synthetique.qmd).
 
 Depuis 2025 s'y ajoute une **contribution spéciale de solidarité** de 0,5 % du chiffre d'affaires
 hors taxes, distincte de la TVA mais déclarée et payée avec elle.

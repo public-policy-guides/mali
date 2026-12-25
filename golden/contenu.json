@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 29,
+ "n_pages": 30,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
@@ -103,11 +103,11 @@
    ]
   },
   "fr/compensation/_glossaire.html": {
-   "empreinte": "aff5763d22a40e1d804cdd64823d46ca16b33c5a",
+   "empreinte": "814cd4df82ce21cc517ae4910f0a5e96f6571fb8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c8a4ef86d21363f7c5b5a9ef898c459d0cc168ed",
+   "empreinte_titres": "2c4f8456f63d6942df2b5e33c7cb8d098847482c",
    "figures": 0,
-   "mots_prose": 1551,
+   "mots_prose": 2120,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -117,13 +117,21 @@
     "Axe d'approvisionnement",
     "Basse tension et moyenne tension",
     "Changement de base",
+    "Classe exceptionnelle (patente)",
+    "Collectivités territoriales",
     "Commission de régulation de l'électricité et de l'eau (CREE)",
     "Compteur prépayé",
     "Concession (contrat de concession d'EDM-SA)",
+    "Contribution des patentes",
+    "Droit fixe",
+    "Droit proportionnel",
+    "Effet libératoire",
     "Fait générateur",
     "Impôt cédulaire",
     "Impôt de capitation",
     "Impôt sur les traitements et salaires (ITS)",
+    "Impôt synthétique",
+    "Licence",
     "Livraison en droiture",
     "Office national puis Office malien des produits pétroliers (ONAP / OMAP)",
     "Péréquation tarifaire",
@@ -133,6 +141,7 @@
     "Prix de cession des engrais",
     "Prix plafond",
     "Réduction pour charge de famille",
+    "Réel simplifié",
     "Soudan français",
     "Subvention croisée",
     "Subvention d'exploitation",
@@ -141,9 +150,13 @@
     "Tarif extérieur commun (TEC)",
     "Tarif social de l'électricité",
     "Taux réduit (TVA)",
+    "Taxe de voirie",
     "Taxe intérieure sur les produits pétroliers (TIPP)",
     "Taxe sur la valeur ajoutée (TVA)",
-    "Valeurs mercuriales"
+    "Valeur locative",
+    "Valeurs mercuriales",
+    "Vignette (impôt synthétique)",
+    "Zone (tarif des patentes)"
    ]
   },
   "fr/compensation/index.html": {
@@ -163,23 +176,28 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "51259ada38c042775f74a9771c94937d18935521",
+   "empreinte": "6805231ac6714002f4fcb325efc7f7a0b9e43fe8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "e8b2192403015cb27f59fe02b838f15d8bd60570",
+   "empreinte_titres": "754f41c6779108b4aabbbf3bb02b184b66f826ec",
    "figures": 0,
-   "mots_prose": 1492,
+   "mots_prose": 2626,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
     "Comment contribuer",
     "Les textes recherchés",
     "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Tarifs réglementés de l'électricité et compensation de l'État à EDM-SA",
+    "Fiscalité modulable des produits pétroliers (TIPP) et modération des prix des carburants",
+    "Administration des prix des denrées de base, allègements fiscaux à l'importation et subvention des engrais",
     "Impôt sur les traitements et salaires (ITS)",
     "Taxe sur la valeur ajoutée (TVA)",
     "Droits de douane (tarif extérieur commun)",
     "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
     "Droits d'enregistrement (mutations, baux, actes de sociétés) et droits de timbre",
     "Taxe foncière (foncier bâti et terrains) et impositions foncières antérieures",
+    "Contribution des patentes et licences",
+    "Impôt synthétique (régime forfaitaire des exploitants individuels)",
     "Droits d'accises — Impôt spécial sur certains produits (ISCP) et taxe intérieure sur les produits pétroliers (TIPP)",
     "Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)",
     "Prestations familiales (allocations familiales, prénatales et de maternité)",
@@ -289,16 +307,16 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "55faf183d06f3b47150d751fe5fc58d9fe0d7b3c",
+   "empreinte": "b32df01d63468b1aa2b70a4b91405f1fca4e4091",
    "empreinte_cellules": "a9dc61c889c13dacdb2c044cce9a0bac01cdf05c",
-   "empreinte_titres": "7d4be885667abfc78ee53c746259a760574d3e62",
+   "empreinte_titres": "1beb3e2e1358f4c42d8edd5f68c6d543c3026ff6",
    "figures": 0,
    "mots_prose": 890,
    "n_cellules": 274,
    "titres": [
     "Table des matières",
-    "6 Les droits d'accises",
-    "6.1 Les derniers taux publiés",
+    "7 Les droits d'accises",
+    "7.1 Les derniers taux publiés",
     "Base législative"
    ]
   },
@@ -317,11 +335,11 @@
    ]
   },
   "fr/fiscalite/_glossaire.html": {
-   "empreinte": "aff5763d22a40e1d804cdd64823d46ca16b33c5a",
+   "empreinte": "814cd4df82ce21cc517ae4910f0a5e96f6571fb8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c8a4ef86d21363f7c5b5a9ef898c459d0cc168ed",
+   "empreinte_titres": "2c4f8456f63d6942df2b5e33c7cb8d098847482c",
    "figures": 0,
-   "mots_prose": 1547,
+   "mots_prose": 2116,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -331,13 +349,21 @@
     "Axe d'approvisionnement",
     "Basse tension et moyenne tension",
     "Changement de base",
+    "Classe exceptionnelle (patente)",
+    "Collectivités territoriales",
     "Commission de régulation de l'électricité et de l'eau (CREE)",
     "Compteur prépayé",
     "Concession (contrat de concession d'EDM-SA)",
+    "Contribution des patentes",
+    "Droit fixe",
+    "Droit proportionnel",
+    "Effet libératoire",
     "Fait générateur",
     "Impôt cédulaire",
     "Impôt de capitation",
     "Impôt sur les traitements et salaires (ITS)",
+    "Impôt synthétique",
+    "Licence",
     "Livraison en droiture",
     "Office national puis Office malien des produits pétroliers (ONAP / OMAP)",
     "Péréquation tarifaire",
@@ -347,6 +373,7 @@
     "Prix de cession des engrais",
     "Prix plafond",
     "Réduction pour charge de famille",
+    "Réel simplifié",
     "Soudan français",
     "Subvention croisée",
     "Subvention d'exploitation",
@@ -355,9 +382,13 @@
     "Tarif extérieur commun (TEC)",
     "Tarif social de l'électricité",
     "Taux réduit (TVA)",
+    "Taxe de voirie",
     "Taxe intérieure sur les produits pétroliers (TIPP)",
     "Taxe sur la valeur ajoutée (TVA)",
-    "Valeurs mercuriales"
+    "Valeur locative",
+    "Valeurs mercuriales",
+    "Vignette (impôt synthétique)",
+    "Zone (tarif des patentes)"
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
@@ -424,6 +455,35 @@
     "Base législative"
    ]
   },
+  "fr/fiscalite/_patente_synthetique.html": {
+   "empreinte": "367f1610a3a5195e2f00f9ff7d8955018d9efa84",
+   "empreinte_cellules": "0768b53e644b1b0e0169211708574635678550ac",
+   "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
+   "figures": 0,
+   "mots_prose": 6854,
+   "n_cellules": 381,
+   "titres": [
+    "Table des matières",
+    "6 La contribution des patentes et l'impôt synthétique",
+    "6.1 Vue d'ensemble",
+    "6.2 La mise en place : le tarif de 1999 et ce qui le précède",
+    "6.2.1 Ce qui existait avant 1999",
+    "6.2.2 Ce que pose la loi de 1999",
+    "6.3 Comment se calcule la patente",
+    "6.4 De 1999 à aujourd'hui : ce qui a changé",
+    "6.5 L'état du droit au 1 er janvier 2026",
+    "6.6 L'impôt synthétique",
+    "6.6.1 Le régime de 1999",
+    "6.6.2 Le réel simplifié, 2005",
+    "6.6.3 Les tarifs de 2008 et 2010",
+    "6.6.4 Le plafond de 50 millions et le taux de 3 %",
+    "6.7 La licence",
+    "6.8 Ce que l'impôt rapporte, et à qui",
+    "6.8.1 À qui va le produit",
+    "6.8.2 Le rendement",
+    "Base législative"
+   ]
+  },
   "fr/fiscalite/_taxe_fonciere.html": {
    "empreinte": "371fe23e6b0eb2cbe3a5282e2b297db52fb2c90b",
    "empreinte_cellules": "74062c0983e0a30e5b125d0a050c835558096068",
@@ -439,12 +499,12 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "443b12ef09ebbb3e95cc5c3cf6471e6c731fd924",
-   "empreinte_cellules": "2aa895a9f630deb961df6d719266190adb38a48f",
+   "empreinte": "881e10258622b530a755b5aa54714e786b1df3a2",
+   "empreinte_cellules": "ac62e4260f4dcb27b030c5e3022730f52bc7de85",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
-   "mots_prose": 1362,
-   "n_cellules": 83,
+   "mots_prose": 1475,
+   "n_cellules": 91,
    "titres": [
     "Table des matières",
     "Fiscalité",

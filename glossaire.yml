@@ -423,3 +423,167 @@ entries:
         Prix auquel les producteurs achètent l'engrais subventionné, annoncé pour chaque campagne
         agricole et inférieur au prix du marché.
       synonymes: [prix de cession]
+
+  - id: patente
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 276"}
+    references: [maliDgiCgiConsolide]
+    voir_aussi: [droit-fixe, droit-proportionnel, licence, impot-synthetique, collectivites-territoriales]
+    fr:
+      terme: Contribution des patentes
+      definition: >
+        Impôt annuel et personnel dû par toute personne exerçant au Mali un commerce, une industrie
+        ou une profession, composé d'un droit fixe tiré d'un tarif et d'un droit proportionnel à la
+        valeur locative des locaux. Son produit revient aux collectivités territoriales.
+      synonymes: [patente, contribution des patentes et licences]
+
+  - id: droit-fixe
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 276"}
+    voir_aussi: [patente, zone-tarif, classe-exceptionnelle]
+    fr:
+      terme: Droit fixe
+      definition: >
+        Part de la patente lue dans un tarif, selon l'activité, le chiffre d'affaires et la zone
+        d'exercice ; elle ne dépend pas des locaux occupés.
+      synonymes: []
+
+  - id: droit-proportionnel
+    acronyme: null
+    statut: valide
+    source_definition: {ref: maliDgiCgiConsolide, locator: "art. 144"}
+    voir_aussi: [patente, valeur-locative]
+    fr:
+      terme: Droit proportionnel
+      definition: >
+        Part de la patente égale à 10 % de la valeur locative des locaux professionnels, sans pouvoir
+        être inférieure au quart du droit fixe.
+      synonymes: []
+
+  - id: valeur-locative
+    acronyme: null
+    statut: valide
+    source_definition: {ref: maliDgiCgiConsolide, locator: "art. 134 et 140"}
+    voir_aussi: [droit-proportionnel]
+    fr:
+      terme: Valeur locative
+      definition: >
+        Loyer annuel que l'on tirerait d'un local professionnel, qui sert d'assiette au droit
+        proportionnel de la patente ; à défaut d'appréciation par le loyer, elle est fixée à 5 % de
+        la valeur d'acquisition.
+      synonymes: []
+
+  - id: classe-exceptionnelle
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 276, tableau A"}
+    voir_aussi: [droit-fixe, zone-tarif]
+    fr:
+      terme: Classe exceptionnelle (patente)
+      definition: >
+        Classe la plus élevée du tableau A du tarif des patentes, réservée aux plus gros chiffres
+        d'affaires et à certaines activités (banques, assurances, hôtels de quatre étoiles, loto) ;
+        son droit fixe va de 300 000 F à 1 000 000 F selon la zone et le chiffre d'affaires.
+      synonymes: []
+
+  - id: zone-tarif
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 276"}
+    voir_aussi: [droit-fixe, classe-exceptionnelle]
+    fr:
+      terme: Zone (tarif des patentes)
+      definition: >
+        Découpage du territoire utilisé par le tarif : la 1re zone est le District de Bamako, la 2e
+        les chefs-lieux de région, la 3e les autres localités. Le droit fixe baisse de la 1re à la
+        3e zone.
+      synonymes: []
+
+  - id: licence
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 274 et 274 bis"}
+    voir_aussi: [patente, impot-synthetique]
+    fr:
+      terme: Licence
+      definition: >
+        Droit annuel dû par ceux qui vendent des boissons alcooliques ou fermentées. Elle est
+        indépendante de la patente, et les assujettis à l'impôt synthétique en sont exemptés.
+      synonymes: []
+
+  - id: impot-synthetique
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 173-178"}
+    voir_aussi: [effet-liberatoire, vignette, reel-simplifie, patente]
+    fr:
+      terme: Impôt synthétique
+      definition: >
+        Régime forfaitaire des exploitants individuels dont le chiffre d'affaires annuel hors taxes
+        ne dépasse pas 30 millions de francs CFA : une somme fixée par un tarif, payée avant le
+        31 mars, remplace la patente et les autres impôts de l'activité.
+      synonymes: []
+
+  - id: effet-liberatoire
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 176"}
+    voir_aussi: [impot-synthetique]
+    fr:
+      terme: Effet libératoire
+      definition: >
+        Propriété du forfait de l'impôt synthétique : son paiement libère l'exploitant des impôts et
+        taxes des titres I et II du Code général des impôts pour l'activité visée.
+      synonymes: [forfait libératoire]
+
+  - id: vignette
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali1999loi011, locator: "art. 178-182"}
+    voir_aussi: [impot-synthetique]
+    fr:
+      terme: Vignette (impôt synthétique)
+      definition: >
+        Reçu et timbre adhésif délivrés par les receveurs contre le paiement du forfait de l'impôt
+        synthétique, qui constatent la perception.
+      synonymes: []
+
+  - id: reel-simplifie
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali2005loi048, locator: "art. 2 (art. 185-1 s. du CGI)"}
+    voir_aussi: [impot-synthetique]
+    fr:
+      terme: Réel simplifié
+      definition: >
+        Régime d'imposition des bénéfices créé en 2005 pour les exploitants individuels situés entre
+        l'impôt synthétique et le réel normal ; on y entre sur option, au taux de 35 %.
+      synonymes: [mode réel simplifié]
+
+  - id: taxe-de-voirie
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali2011loi036, locator: "art. 3 et 11"}
+    references: [mali2026ord022]
+    voir_aussi: [patente, collectivites-territoriales]
+    fr:
+      terme: Taxe de voirie
+      definition: >
+        Taxe locale due par les assujettis à la patente, au plus 5 % de la patente ou un forfait par
+        famille (3 000 F en 2026), qui revient aux collectivités.
+      synonymes: []
+
+  - id: collectivites-territoriales
+    acronyme: null
+    statut: valide
+    source_definition: {ref: mali2019dec0587, locator: "art. 49"}
+    references: [mali2026ord022]
+    voir_aussi: [patente, taxe-de-voirie]
+    fr:
+      terme: Collectivités territoriales
+      definition: >
+        Communes, cercles, régions et District de Bamako, qui disposent de budgets et de ressources
+        fiscales propres ; la patente leur est affectée depuis 1997.
+      synonymes: [collectivités, collectivités locales]

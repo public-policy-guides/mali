@@ -1,0 +1,14 @@
+series: [patente-synthetique-commercants, ml-ipc, ml-ipc-base2023]
+sources:
+  - "Loi n°99-011 du 1er avril 1999, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379), relu sur l'image [@mali1999loi011]"
+  - "Loi n°08-009 du 28 février 2008, article unique, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490), relu sur l'image [@mali2008loi009]"
+  - "IHPC annuel (BCEAO, EDEN, via DBnomics), base 2014 prolongé en 2025 par la base 2023 : data/seriescache/ml-ipc.csv et ml-ipc-base2023.csv"
+fiches: [docs/notes/depouillement-patente-synthetique.md (S1, S5, S6), docs/notes/plan-patente-synthetique.md (§ 5, figure 1)]
+caveats:
+  - "Forfait annuel de l'impôt synthétique dû par un commerçant (gros, demi-gros, détail) ou un revendeur, selon la tranche de chiffre d'affaires annuel hors taxes (bornes en millions de FCFA, ca_min exclu, ca_max inclus, telles que la note les donne)."
+  - "Montant individuel : forfait_fcfa en FCFA courants (texte) ; forfait_fcfa_2025 en FCFA de 2025 = forfait × IHPC 2025 / IHPC de l'année du tarif (1999 : 69,2 ; 2008 : 88,8 ; 2025 : 124,29, base 2014) : valeurs calculées, non observées."
+  - "Zones : en 1999 le revendeur paie selon trois zones ; pour le commerçant, la note ne relève qu'une valeur par tranche ; en 2008, une seule valeur relevée (question Q7 du plan : les zones disparaissent-elles ?)."
+  - "La grille des commerçants de la loi n°10-014 (2010) est identique à celle de 2008 (S6) ; non répétée."
+  - "Tarif de 1999, p. 377-378, et loi 08-009, p. 491 et suivantes : non relus (autres rubriques)."
+  - "En 1999 le commerçant n'a pas de tranche sous 2,5 M F : sous ce seuil, seule la rubrique « revendeur » est relevée."
+generated: 2026-12-24

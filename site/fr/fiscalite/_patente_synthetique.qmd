@@ -1,0 +1,641 @@
+# La contribution des patentes et l'impôt synthétique {#sec-patente .domicile-unique}
+
+```{python}
+#| echo: false
+from pathlib import Path
+from IPython.display import Markdown
+from ppg_core import dispositif
+from ppg_core.quarto import racine
+PATENTE = dispositif.charger(racine() / "dispositifs" / "patente.yml")
+SYNTH = dispositif.charger(racine() / "dispositifs" / "impot-synthetique.yml")
+```
+
+La **[contribution des patentes](#g-patente)** est l'impôt que paie, chaque année, toute personne qui exerce au
+Mali un commerce, une industrie ou une profession. Elle est « annuelle et personnelle » et se
+compose de deux éléments : un **[droit fixe](#g-droit-fixe)**, lu dans un tarif selon l'activité, le chiffre
+d'affaires et le lieu d'exercice, et un **[droit proportionnel](#g-droit-proportionnel)** égal à 10 % de la [valeur locative](#g-valeur-locative)
+des locaux professionnels [@mali1999loi011, art. 276 ; @maliDgiCgiConsolide, art. 130 et 134]. Elle
+s'accompagne d'une **[licence](#g-licence)**, due par ceux qui vendent des boissons alcooliques ou fermentées.
+Depuis 1997, son produit ne va pas au budget de l'État mais à celui des [collectivités territoriales](#g-collectivites-territoriales) :
+communes, cercles, régions et District de Bamako [@mali1996loi058, art. 1 et 5 ; @mali1996loi051,
+art. 5].
+
+L'**[impôt synthétique](#g-impot-synthetique)** est l'autre face du même champ. C'est un régime forfaitaire réservé aux
+exploitants individuels dont le chiffre d'affaires reste sous un plafond (30 millions de francs CFA
+en 1999). L'exploitant y acquitte, en une seule fois et avant le 31 mars, une somme fixée par un
+tarif, qui le libère de la patente, de la licence, de la [taxe sur la valeur ajoutée](#g-tva) et des
+autres impôts de son activité [@mali1999loi011, art. 173-178]. L'impôt synthétique exempte donc de
+la patente ceux qu'il frappe, et il en reprend une fraction dans son forfait. C'est pourquoi les
+deux impôts se présentent ensemble : la patente est l'impôt de droit commun de l'activité, l'impôt
+synthétique la forme qu'elle prend pour les plus petits.
+
+Le texte fondateur du régime tel qu'on peut le lire est la loi n°99-011 du 1^er^ avril 1999, qui
+réécrit à la fois le tarif des patentes et les articles de l'impôt synthétique [@mali1999loi011].
+Le Code général des impôts de 2006 en reprend la substance sous une nouvelle numérotation
+[@mali2006cgi].
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une réforme est datée par sa **date d'effet** : celle que fixe le texte lui-même quand il comporte
+une clause d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel* ; la date
+de signature reste dans le titre du texte. La loi n°99-011 porte une telle clause, qui donne deux
+dates : le **1^er^ janvier 1999** « pour l'imposition des traitements et salaires, l'impôt
+synthétique et l'impôt sur les revenus des valeurs mobilières », et la **date de promulgation**,
+soit le [1^er^ avril 1999]{.insecable}, « pour les autres impôts et taxes », dont la patente
+[@mali1999loi011, art. 2, p. 392]. Les autres textes du chapitre n'ont pas de clause d'effet : la
+loi du 18 août 2005 s'applique à compter de sa publication, le [31 octobre 2005]{.insecable}
+[@mali2005loi048], l'ordonnance du 4 septembre 2026 à compter du [11 septembre 2026]{.insecable}
+[@mali2026ord022, art. 24]. Les tarifs de 2008 et de 2010 sont datés de la même façon, bien que
+l'impôt synthétique se paie avant le 31 mars : aucun texte identifié ne rattache ces tarifs au
+1^er^ janvier de l'année.
+:::
+
+## Vue d'ensemble {#sec-patente-vue}
+
+La patente est due par toute personne qui exerce un commerce, une industrie ou une profession, sauf
+exemption ; parmi les exemptés figurent, depuis 1999, les assujettis à l'impôt synthétique
+[@mali1999loi011, art. 242]. Les uns paient un droit fixe et un droit proportionnel à une
+collectivité territoriale ; les autres paient un forfait unique qui couvre l'ensemble de leurs
+impôts. Trois ruptures organisent l'histoire que les textes permettent de suivre
+(@tbl-patente-ruptures).
+
+: Les trois ruptures de la patente et de l'impôt synthétique, 1997-2005 {#tbl-patente-ruptures}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [15 janvier 1997]{.insecable} et [31 janvier 1997]{.insecable}, lois n°96-058 et n°96-051 du 16 octobre 1996 ([District](#r-patente-affectation-1997), [communes](#r-patente-affectation-communes-1997)) | intitulés non relevés | attributaire antérieur non établi → District de Bamako 60 % et communes du District 40 % ; communes hors Bamako 100 % | le produit des patentes et licences devient une ressource des budgets locaux |
+| [1^er^ janvier 1999]{.insecable} (impôt synthétique) et [1^er^ avril 1999]{.insecable} (patente), loi n°99-011 ([patente](#r-patente-tarif-1999), [impôt synthétique](#r-synth-refonte-1999)) | « portant modification du Code général des impôts » | tarif du Code de 1970, non identifié → tarif en trois zones, droit fixe par classe et droit proportionnel de 10 % ; impôt synthétique plafonné à 30 M F, libératoire | le régime tel qu'il se lit aujourd'hui, avec l'exemption réciproque des deux impôts |
+| [31 octobre 2005]{.insecable}, loi n°05-048 du 18 août 2005 ([texte](#r-synth-reel-simplifie-2005)) | « portant modification du Code général des impôts » | au-delà de 30 M F, bénéfice réel → entre 30 et 100 M F (ou 50 M F), réel simplifié sur option | un régime intermédiaire entre le forfait et le bénéfice réel |
+
+Note de lecture : aucune de ces lois ne comporte d'exposé des motifs identifié ; la deuxième
+colonne cite l'intitulé. Les intitulés exacts des lois de 1996 ne sont pas relevés.
+<!-- TODO (documentaliste) : intitulés exacts des lois n°96-058 et n°96-051 et attributaire du
+produit avant 1996 (plan, Q2). -->
+
+Trois traits résument le régime.
+
+- **La patente associe un droit fixe et un droit proportionnel.** Le droit fixe dépend de la
+  classe, déterminée par l'activité et le chiffre d'affaires, et de la [zone](#g-zone-tarif) : 350 000 F en
+  1^re^ classe à Bamako, 252 000 F dans les petites localités, selon le tarif de 1999. Le droit
+  proportionnel prend 10 % de la valeur locative des locaux [@mali1999loi011, art. 276].
+- **L'impôt synthétique est un forfait libératoire.** L'exploitant individuel sous le plafond ne
+  paie ni patente, ni licence, ni [TVA](#g-tva) sur son activité, mais une somme annuelle qui les
+  remplace toutes [@mali1999loi011, art. 176].
+- **Le produit de la patente est local.** Depuis 1997, il est réparti entre les collectivités
+  territoriales selon des clés fixées par la loi, revues en 2000, 2011 et 2026.
+
+Le poids de ces deux impôts dans les recettes publiques n'est pas chiffré : aucune série de
+rendement de la patente ni de l'impôt synthétique n'est identifiée dans les comptes publics ou les
+budgets locaux (@sec-patente-rendement).
+<!-- RECHERCHE patente-rendement : rendement de la patente et de l'impôt synthétique (voir
+docs/notes/depouillement-patente-synthetique.md, § 5) -->
+<!-- TODO (figures) : frise des textes de la patente et de l'impôt synthétique, 1997-2026. -->
+
+Le chapitre suit l'ordre des dates. Il présente ce qui précède 1999 et le régime posé cette année-là
+(@sec-patente-mise-en-place), le calcul de la patente et du forfait (@sec-patente-calcul), ce qui a
+changé depuis (@sec-patente-etapes), l'état du droit au 1^er^ janvier 2026
+(@sec-patente-etat-du-droit), puis les deux dispositifs secondaires, l'impôt synthétique
+(@sec-patente-synthetique) et la licence (@sec-patente-licence), et enfin la destination du produit
+(@sec-patente-rendement).
+
+## La mise en place : le tarif de 1999 et ce qui le précède {#sec-patente-mise-en-place}
+
+### Ce qui existait avant 1999 {#sec-patente-antecedents}
+
+La patente est un impôt ancien en Afrique de l'Ouest. Dans les colonies de
+l'[Afrique occidentale française](#g-aof), elle alimente les budgets locaux avec les licences : les
+comptes définitifs du budget local du Sénégal enregistrent, de 1925 à 1936, des lignes « Patentes »
+et « Licences » [@senegal1927comptedefinitif], et un arrêté du 22 mai 1901 établit en Côte d'Ivoire
+une patente des colporteurs [@civ1901arretecolportage]. Ces sources, qui concernent d'autres
+colonies, ne donnent que le cadre. Le texte qui institue la patente au
+[Soudan français](#g-soudan-francais) n'est pas identifié ; le régime colonial du territoire n'a
+donc, en l'état des textes identifiés, ni date ni tarif.
+<!-- RECHERCHE patente-origine : texte colonial de la patente au Soudan français (voir
+docs/notes/depouillement-patente-synthetique.md, P0 et § 7) -->
+
+Après l'indépendance, le Code général des impôts de 1970 comporte une « contribution des patentes
+et licences », avec un tarif en tableaux A à D. Son existence est attestée par les arrêtés
+d'agrément au Code des investissements, qui de 1997 à 2007 exonèrent les entreprises agréées de « la
+contribution des patentes » pendant cinq à dix exercices, et par les lois de 1996 qui en affectent
+le produit [@mali1996loi058, art. 1]. Le tarif de ce code n'est pas identifié : on ne peut dire si
+les zones et les classes de 1999 sont nouvelles ou reprises.
+<!-- RECHERCHE patente-tarif-1970 : tarif des patentes du CGI de 1970 (voir
+docs/notes/depouillement-patente-synthetique.md, P1 ; plan, Q3) -->
+
+L'impôt synthétique lui aussi précède 1999 : la loi de cette année-là présente l'article 174, qui
+en définit le champ, comme un article « nouveau » [@mali1999loi011, art. 174]. Le texte qui le crée
+n'est pas identifié, ni sa date.
+<!-- RECHERCHE synthetique-origine : texte de création de l'impôt synthétique (voir
+docs/notes/depouillement-patente-synthetique.md, S0) -->
+
+La première rupture datée tient à la destination du produit plutôt qu'à l'impôt lui-même. Le
+[15 janvier 1997](#r-patente-affectation-1997), la loi du 16 octobre 1996 sur le District de Bamako
+attribue au District 60 % des « contributions des patentes et licences » et 40 % aux communes qui le
+composent [@mali1996loi058, art. 1 et 5] ; le
+[31 janvier 1997](#r-patente-affectation-communes-1997), la loi du même jour sur les ressources
+fiscales des communes donne aux communes situées hors de Bamako la totalité du produit perçu sur
+leur territoire [@mali1996loi051, art. 5]. Cette rupture est décrite avec ses suites en
+@sec-patente-produit.
+
+### Ce que pose la loi de 1999 {#sec-patente-1999}
+
+La loi n°99-011 du 1^er^ avril 1999 réécrit les deux impôts dans un même mouvement. Pour la
+patente, elle redéfinit d'abord les exemptions. Ne sont pas imposables l'État et les collectivités
+pour leurs services publics, les personnes morales exonérées de l'impôt sur les bénéfices
+industriels et commerciaux, les associés de sociétés, les exportateurs de bétail et **les
+assujettis à l'impôt synthétique** [@mali1999loi011, art. 242, p. 383]. Elle règle ensuite les
+rôles supplémentaires, la cession de fonds de commerce et l'affichage de la patente
+[@mali1999loi011, art. 262, 262 bis et 264, pp. 383-384].
+
+Le cœur de la loi est le nouvel article 276, qui fixe le **tarif des patentes**. Le territoire est
+divisé en trois zones : le District de Bamako (1^re^ zone), les chefs-lieux de région (2^e^ zone)
+et les autres localités (3^e^ zone). Le **tableau A**, qui vaut pour la généralité des activités,
+combine un droit fixe par classe et un droit proportionnel de 10 % de la valeur locative. Le
+**tableau B** taxe les titulaires de marchés et d'adjudications sur leurs encaissements annuels :
+2 F pour 100 F pour les travaux publics et le transport des dépêches, 2,5 F pour 100 F pour les
+fournitures de services ; sa seconde partie fixe des taxes déterminées et variables pour les
+transports, l'eau ou l'électricité. Le tableau C, propre à l'importation et à l'exportation, est
+maintenu « sans changement » ; le tableau D est abrogé [@mali1999loi011, art. 276, pp. 384-390].
+
+: Droit fixe de la patente selon la classe et la zone, tableau A de 1999 (FCFA par an) {#tbl-patente-tarif-1999}
+
+| Classe | 1^re^ zone<br>(District de Bamako) | 2^e^ zone<br>(chefs-lieux de région) | 3^e^ zone<br>(autres localités) |
+|---|---:|---:|---:|
+| Classe exceptionnelle, chiffre d'affaires de plus de 1 milliard | 1 000 000 | 800 000 | 600 000 |
+| Classe exceptionnelle, chiffre d'affaires de 150 à 300 millions | 500 000 | 400 000 | 300 000 |
+| 1^re^ classe | 350 000 | 315 000 | 252 000 |
+| 2^e^ classe | 185 000 | 166 500 | 133 200 |
+| 3^e^ classe | 125 000 | 112 500 | 90 200 |
+| 4^e^ classe | 65 000 | 58 500 | 44 500 |
+
+Source : [@mali1999loi011, art. 276, tableau A] (J.O. n°10 du [10 mai 1999]{.insecable},
+pp. 384-389).
+
+Note de lecture : le droit fixe s'ajoute au droit proportionnel de 10 % de la valeur locative des
+locaux professionnels. La [classe exceptionnelle](#g-classe-exceptionnelle) comporte des paliers intermédiaires entre les deux
+lignes données ici, pour les commerçants, fabricants, entreprises de bâtiment et travaux publics,
+installateurs et imprimeurs ; les banques et assurances, les hôtels de quatre étoiles, le loto et
+le PMU paient le palier haut quel que soit leur chiffre d'affaires, et les « autres professions »
+le palier bas. Pour les entreprises de bâtiment et travaux publics, la tranche de 300 à 600 millions
+porte en 3^e^ zone le chiffre de « 60 000 » au *Journal officiel*, là où la grille appelle 360 000.
+<!-- TODO (documentaliste) : paliers intermédiaires de la classe exceptionnelle (pp. 384-386),
+relevés seulement par leurs bornes. -->
+
+La licence est réécrite par le même texte : elle est « indépendante » de la patente et de l'impôt
+synthétique, et les assujettis à l'impôt synthétique en sont exempts [@mali1999loi011, art. 274 et
+274 bis, p. 384] ; elle est présentée en @sec-patente-licence.
+
+Pour l'impôt synthétique, la loi réécrit les articles 173 à 185 du code. Elle pose deux régimes
+d'imposition des bénéfices industriels et commerciaux, l'impôt synthétique et le bénéfice réel ;
+elle fixe le plafond à 30 millions de francs de chiffre d'affaires hors taxes ; elle donne au
+forfait un **[effet libératoire](#g-effet-liberatoire)** et organise sa perception par **[vignette](#g-vignette)** [@mali1999loi011,
+art. 173-184, pp. 373-380]. Ce régime est présenté en @sec-patente-synthetique.
+
+La loi entre en vigueur à deux dates : le [1^er^ janvier 1999](#r-synth-refonte-1999) pour l'impôt
+synthétique et le [1^er^ avril 1999](#r-patente-tarif-1999), jour de sa promulgation, pour la
+patente [@mali1999loi011, art. 2]. Faute de connaître le tarif antérieur, cette réécriture est
+classée ici en rupture ; si les zones et les classes existaient déjà dans le Code de 1970, elle
+n'en serait qu'une étape.
+
+::: {.chronologie-repliable titre="Loi de 1999 sur la patente et l'impôt synthétique : articles réécrits, un par un"}
+
+| Article du CGI (1999) | Objet | Page du J.O. n°10 de 1999 |
+|---|---|---|
+| 173 | deux régimes d'imposition des bénéfices : impôt synthétique et bénéfice réel | 373 |
+| 174 | champ de l'impôt synthétique : exploitants individuels, au plus 30 M F de chiffre d'affaires hors taxes ; exclusions | 373 |
+| 175 | dépassement du plafond, bascule au réel, retour après deux ans | 373-374 |
+| 176 | effet libératoire ; fraction acquittée imputée en cas de bascule ; arrêté de répartition du produit | 374 |
+| 177 | tarif par activité, tranche de chiffre d'affaires et zone | 374-379 |
+| 178-182 | paiement annuel avant le 31 mars, vignette, vente par les receveurs | 380 |
+| 184 | sanctions : amende de 25 % et fermeture | 380 |
+| 242 | exemptions de patente, dont les assujettis à l'impôt synthétique | 383 |
+| 262, 262 bis, 264 | rôles supplémentaires, cession de fonds, affichage | 383-384 |
+| 274, 274 bis | licence indépendante de la patente ; assujettis à l'impôt synthétique exempts | 384 |
+| 276 | tarif des patentes : trois zones, tableaux A et B, tableau C maintenu, tableau D abrogé | 384-390 |
+| art. 2 de la loi | entrée en vigueur : 1^er^ janvier 1999 et date de promulgation | 392 |
+
+Source : [@mali1999loi011].
+
+:::
+
+## Comment se calcule la patente {#sec-patente-calcul}
+
+La patente d'un redevable se détermine en trois étapes [@mali1999loi011, art. 242 et 276].
+
+1. **Le redevable.** Est imposable toute personne qui exerce un commerce, une industrie ou une
+   profession, sauf exemption : l'État et les collectivités pour leurs services publics, les
+   personnes morales exonérées de l'impôt sur les bénéfices, les associés de sociétés, les
+   exportateurs de bétail et les assujettis à l'impôt synthétique.
+2. **Le droit fixe.** Il se lit dans l'un des tableaux du tarif. Au tableau A, l'activité et le
+   chiffre d'affaires donnent la classe, le lieu d'exercice donne la zone (@tbl-patente-tarif-1999).
+   Le titulaire de marchés publics ou d'adjudications relève du tableau B, qui prend 2 F ou 2,5 F
+   pour 100 F encaissés dans l'année ; l'importateur-exportateur relève du tableau C.
+3. **Le droit proportionnel.** Il est égal à 10 % de la valeur locative des locaux professionnels.
+
+::: {.callout-note title="La patente en symboles"}
+Pour un redevable du tableau A de classe $c$ établi dans la zone $z$, dont les locaux
+professionnels ont une valeur locative annuelle $VL$ :
+
+$$P = DF(c, z) + 0{,}10 \times VL$$
+
+où $P$ est la patente annuelle et $DF(c, z)$ le droit fixe du tableau A (1999 : de 44 500 F en
+4^e^ classe et 3^e^ zone à 1 000 000 F en classe exceptionnelle et 1^re^ zone ;
+@tbl-patente-tarif-1999). Selon le Code consolidé publié par la Direction générale des impôts, le
+droit proportionnel n'est jamais inférieur au quart du droit fixe, et la valeur locative ne peut être
+inférieure à 5 % de la valeur d'acquisition des locaux lorsqu'elle est appréciée directement
+[@maliDgiCgiConsolide, art. 140 et 144] ; le texte qui a fixé ces deux règles n'est pas identifié.
+Plusieurs de ces valeurs ont changé depuis 1999 : la grille actuelle est donnée en
+@sec-patente-etat-du-droit.
+:::
+
+L'exploitant individuel dont le chiffre d'affaires reste sous le plafond n'entre pas dans ce
+calcul : il paie le forfait de l'impôt synthétique, fixé par un tarif selon l'activité et la tranche
+de chiffre d'affaires, et versé avant le 31 mars contre une vignette (@sec-patente-synthetique). Le
+vendeur de boissons alcooliques ou fermentées acquitte en outre la licence (@sec-patente-licence).
+
+## De 1999 à aujourd'hui : ce qui a changé {#sec-patente-etapes}
+
+Aucun texte identifié ne modifie, après 1999, le cœur de la patente, c'est-à-dire ses redevables,
+son droit fixe ou son droit proportionnel. Les changements datés portent sur la numérotation du code,
+sur la destination du produit et sur son recouvrement.
+
+**Entre 1999 et 2007**, le tarif de l'article 276 s'applique sans modification identifiée. Le
+[20 février 2007](#r-patente-cgi-2006), date de publication du Code général des impôts de 2006, le
+régime change de numérotation : la patente passe aux articles 130 à 144-A, la licence aux articles
+145 à 149-C, et l'article 276 devient l'article 144-A [@mali2006cgi]. Ce code n'est connu que par la
+copie consolidée de la Direction générale des impôts ; les barèmes qu'il contenait en 2006 et 2007 ne
+sont pas identifiés.
+<!-- RECHERCHE patente-cgi-2006 : texte du CGI de 2006 en fascicule (voir
+docs/notes/depouillement-patente-synthetique.md, P5) -->
+
+**Entre 2007 et 2026**, deux textes touchent la gestion de l'impôt sans en changer le montant. Le
+[2 septembre 2011](#r-patente-affectation-2011), la loi relative aux ressources fiscales des
+collectivités reconduit les clés de répartition [@mali2011loi036, art. 3 et 11]. Le
+[30 août 2019](#r-patente-recouvrement-2019), un décret sur le régime financier des collectivités
+charge la Direction générale des impôts de l'assiette, de la liquidation et du recouvrement de la
+« Contribution des Patentes et Licences » pour leur compte [@mali2019dec0587, art. 49] ; sa clause
+d'effet n'est pas relevée, et la date retenue est celle de sa publication.
+<!-- TODO (documentaliste) : clause d'effet du décret n°2019-0587 (plan, Q4). -->
+
+Le tarif, lui, n'est connu qu'à ses deux extrémités. Les montants des classes 1 à 4 sont les mêmes
+en 1999 et dans le Code consolidé actuel, de 350 000 F à 65 000 F en 1^re^ zone ; mais aucun texte
+intermédiaire n'est identifié, et la continuité de ces montants n'est donc pas établie année par
+année. Entre-temps, le tableau A est passé de quatre à neuf classes, et la classe exceptionnelle
+commence désormais à 300 millions de francs de chiffre d'affaires au lieu de 150 millions
+[@maliDgiCgiConsolide, art. 144-A] ; la date et le texte de cet élargissement ne sont pas identifiés.
+<!-- RECHERCHE patente-neuf-classes : texte et date du tarif à neuf classes (voir
+docs/notes/depouillement-patente-synthetique.md, § 2, « Écart avec 1999 ») -->
+
+Deux naissances se produisent à la frontière de la patente. Le
+[31 octobre 2005](#r-synth-reel-simplifie-2005), un régime [réel simplifié](#g-reel-simplifie) s'ouvre entre l'impôt
+synthétique et le bénéfice réel (@sec-patente-synthetique et @sec-is). De 1997 à 2026, la
+répartition du produit entre collectivités est revue trois fois (@sec-patente-produit).
+
+```{python}
+#| output: asis
+Markdown(dispositif.registre_md(
+    PATENTE, "Contribution des patentes et licences : textes datés, 1997-2026", ancres="all"))
+```
+
+## L'état du droit au 1^er^ janvier 2026 {#sec-patente-etat-du-droit}
+
+En janvier 2026, selon le Code consolidé publié par la Direction générale des impôts, la patente est
+régie par les articles 130 à 144-A du Code général des impôts [@maliDgiCgiConsolide, art. 130-144-A].
+Elle est due par toute personne exerçant un commerce, une industrie ou une profession, et reste
+annuelle et personnelle (art. 130). En sont exemptés l'État et les collectivités, les sociétés
+exonérées de l'impôt sur les bénéfices, les assujettis à l'impôt synthétique, les associés et les
+exportateurs de bétail ; l'entreprise nouvelle qui ne relève pas d'un code sectoriel est exonérée
+pour sa première année civile d'activité (art. 131). La patente associe toujours un droit fixe et un
+droit proportionnel de 10 % de la valeur locative, ce dernier jamais inférieur au quart du droit
+fixe (art. 134 et 144).
+
+: Droit fixe de la patente selon la classe et la zone, tableau A du Code consolidé, janvier 2026 (FCFA par an) {#tbl-patente-tarif-actuel}
+
+| Classe | Bamako | Chefs-lieux<br>de région | Autres<br>localités |
+|---|---:|---:|---:|
+| Classe exceptionnelle, chiffre d'affaires d'au moins 1 milliard | 1 000 000 | 800 000 | 600 000 |
+| 1^re^ classe | 350 000 | 315 000 | 252 000 |
+| 2^e^ classe | 185 000 | 166 500 | 133 200 |
+| 3^e^ classe | 125 000 | 112 500 | 90 200 |
+| 4^e^ classe | 65 000 | 58 500 | 44 500 |
+| 5^e^ classe | 55 000 | 45 000 | 30 000 |
+| 6^e^ classe | 45 000 | 33 500 | 25 000 |
+| 7^e^ classe | 35 000 | 22 500 | 15 500 |
+| 8^e^ classe | 25 000 | 18 500 | 10 500 |
+| 9^e^ classe | 19 500 | 12 500 | 10 000 |
+
+Source : [@maliDgiCgiConsolide, art. 144-A], copie consolidée consultée le
+[24 décembre 2026]{.insecable}.
+
+Note de lecture : la classe exceptionnelle comporte des paliers à 600 et 300 millions de francs de
+chiffre d'affaires. Les classes 1 à 4 portent les montants du tableau A de 1999
+(@tbl-patente-tarif-1999) ; les classes 5 à 9 n'y figuraient pas.
+
+Le tableau B continue de taxer les marchés et adjudications, et sa seconde partie le chemin de fer,
+le carburant, l'eau, l'électricité et le transport aérien. Le tableau C fixe la patente
+d'importation-exportation par un droit fixe de 400 000 à 2 400 000 F en cinq classes, aux seuils de
+100 millions, 250 millions, 500 millions et 1 milliard de francs d'opérations annuelles
+[@maliDgiCgiConsolide, art. 144-A].
+
+Pour l'impôt synthétique, le même Code consolidé fixe le plafond à 50 millions de francs de chiffre
+d'affaires, exonère la première année civile d'activité et établit l'impôt à 3 % du chiffre
+d'affaires hors taxes, le tarif par activité ayant disparu [@maliDgiCgiConsolide, art. 70-74]
+(@sec-patente-synthetique-2014).
+
+**Cet état du droit repose sur la seule copie consolidée de la Direction générale des impôts.** Les
+lois de finances pour 2014 et 2015, auxquelles cette copie rattache le plafond de 50 millions et le
+taux de 3 %, ne sont pas identifiées au *Journal officiel*, pas plus que le texte qui porte le
+tarif des patentes à neuf classes. Ces règles n'ont donc, en l'état des textes identifiés, pas de
+date d'effet.
+<!-- RECHERCHE synthetique-lf-2014-2015 : textes des lois de finances 2014 et 2015 (voir
+docs/notes/depouillement-patente-synthetique.md, S7 et § 8) -->
+
+Postérieure à cette date, l'ordonnance du 4 septembre 2026 laisse les tarifs au Code général des
+impôts et revoit la répartition du produit à compter du
+[11 septembre 2026](#r-patente-affectation-2026) (@sec-patente-produit).
+
+Le nombre de redevables de la patente et d'assujettis à l'impôt synthétique n'est pas connu.
+<!-- TODO (données) : population couverte (nombre de patentés et d'assujettis à l'impôt
+synthétique). -->
+
+```{python}
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(PATENTE, "2026-01-01"))
+```
+
+## L'impôt synthétique {#sec-patente-synthetique}
+
+L'impôt synthétique est le régime forfaitaire d'imposition des petits exploitants individuels. Il
+relève de l'imposition des bénéfices industriels et commerciaux, dont il constitue l'un des deux
+régimes à côté du bénéfice réel [@mali1999loi011, art. 173], mais il remplace aussi, pour ceux
+qu'il frappe, la patente, la licence et la [TVA](#g-tva) : c'est à ce titre qu'il est présenté dans
+ce chapitre. Le régime réel simplifié, qui en est issu, a son domicile au chapitre sur l'impôt sur
+les sociétés (@sec-is).
+
+### Le régime de 1999 {#sec-patente-synthetique-1999}
+
+Le régime précède 1999, mais son texte de création n'est pas identifié (@sec-patente-antecedents).
+La loi n°99-011 le refond à compter du [1^er^ janvier 1999](#r-synth-refonte-1999)
+[@mali1999loi011, art. 2]. Elle en fixe le **champ** : l'impôt synthétique s'applique aux
+exploitants individuels qui réalisent au plus 30 millions de francs de chiffre d'affaires annuel
+hors taxes. En sont exclus les entreprises d'importation et d'exportation, les personnes soumises
+au bénéfice réel (personnes morales, professions libérales, exploitants au-dessus de 30 millions ou
+qui optent pour le réel), les activités visées au tarif des patentes et les exploitants de plusieurs
+établissements [@mali1999loi011, art. 173-174, p. 373]. L'exploitant qui dépasse le plafond bascule
+au bénéfice réel ; il peut revenir à l'impôt synthétique si son chiffre d'affaires repasse sous
+30 millions pendant deux ans [@mali1999loi011, art. 175].
+
+La loi définit ensuite l'**effet libératoire** du forfait : son paiement libère de tous les impôts
+et taxes des titres I et II du Code pour l'activité visée. En cas de bascule au réel, la fraction
+acquittée devient un acompte sur les impôts dus [@mali1999loi011, art. 176, p. 374]. Le même article
+renvoie à un arrêté du ministre des Finances « portant répartition du produit de l'impôt
+synthétique ». Selon la copie consolidée de la Direction générale des impôts, l'arrêté du 18 mai
+1999 répartit le forfait entre neuf impôts : l'impôt sur les bénéfices pour 50,90 %, la TVA pour
+33 %, la patente pour 10,45 %, la contribution forfaitaire des employeurs pour 2,47 %, la cotisation
+à la chambre de commerce pour 1,10 %, les retenues d'impôt sur les traitements et salaires pour 1 %,
+la [taxe de voirie](#g-taxe-de-voirie) pour 0,55 %, la taxe de logement pour 0,35 % et la taxe de formation
+professionnelle pour 0,18 % [@maliDgiCgiConsolide, note sous l'art. 73]. Cet arrêté n'est pas publié
+au *Journal officiel* identifié ; ses fractions ne sont donc établies que par la copie consolidée.
+<!-- RECHERCHE synthetique-arrete-1999 : arrêté n°99-0893/MF-SG au J.O. (voir
+docs/notes/depouillement-patente-synthetique.md, S2 et § 8) -->
+
+Le **tarif** de 1999 fixe le forfait par activité, par tranche de chiffre d'affaires et, pour
+certaines rubriques, par zone : de 10 585 F pour le revendeur de la 3^e^ zone dont le chiffre
+d'affaires ne dépasse pas 1 million, à 1 200 000 F pour les rubriques les plus imposées, comme les
+agences de publicité ou de voyage, les cinémas, les boîtes de nuit ou les transporteurs routiers
+[@mali1999loi011, art. 177, pp. 374-379]. Le commerçant en gros, demi-gros ou détail paie de
+120 000 F, entre 2,5 et 5 millions de chiffre d'affaires, à 900 000 F, entre 20 et 30 millions ;
+l'artisan paie selon le nombre de ses ouvriers, de 50 000 F à 300 000 F (@tbl-patente-artisans).
+L'impôt se paie chaque année avant le 31 mars ; il est constaté par une **vignette**, reçu assorti
+d'un timbre adhésif vendu par les receveurs. Le défaut de paiement expose à une amende de 25 % et à
+la fermeture de l'établissement [@mali1999loi011, art. 178-184, p. 380].
+
+### Le réel simplifié, 2005 {#sec-patente-synthetique-2005}
+
+**Entre 1999 et 2005**, le régime ne connaît pas de modification identifiée. Le
+[31 octobre 2005](#r-synth-reel-simplifie-2005), la loi du 18 août 2005 réécrit l'article 174 en
+conservant le plafond de 30 millions, et crée au-dessus de lui un **mode réel simplifié** : les
+exploitants individuels dont le chiffre d'affaires est compris entre 30 et 100 millions de francs
+pour la vente de marchandises et le logement, ou entre 30 et 50 millions pour les autres activités,
+peuvent y opter avant le 1^er^ novembre, pour trois ans irrévocables, au taux de 35 %
+[@mali2005loi048, art. 1-2]. L'exploitant au réel qui repasse sous la limite revient à l'impôt
+synthétique après trois exercices, et non plus après deux ans. La loi ne comporte pas de clause
+d'effet ; elle s'applique à compter de sa publication. Le réel simplifié, avec la TVA qui lui est
+associée [@mali2005loi048, art. 3], est présenté au chapitre sur l'impôt sur les sociétés
+(@sec-is).
+
+### Les tarifs de 2008 et 2010 {#sec-patente-synthetique-tarifs}
+
+**Entre 2005 et 2008**, le tarif passe à l'article 74 du Code général des impôts de 2006
+([20 février 2007](#r-synth-cgi-2006)) ; le barème en vigueur en 2006 et 2007 n'est pas identifié.
+<!-- RECHERCHE synthetique-bareme-2006 : barème de l'art. 74 du CGI de 2006 (voir
+docs/notes/depouillement-patente-synthetique.md, S4) -->
+
+Le [28 mars 2008](#r-synth-tarif-2008), une loi du 28 février 2008 remplace le tarif
+[@mali2008loi009, art. unique]. Le commerçant en gros, demi-gros ou détail est désormais imposé sur
+huit tranches, de 55 000 F entre 2 et 3 millions de chiffre d'affaires à 900 000 F entre 25 et
+30 millions ; le revendeur paie 14 700 F jusqu'à 1 million et 36 750 F entre 1 et 2 millions
+(@tbl-patente-commercants). L'artisan est imposé en six classes selon le nombre de ses ouvriers,
+de 14 700 F sans ouvrier à 300 000 F au-delà de dix ; l'atelier de couture, selon le nombre de ses
+machines, de 14 700 F à 250 000 F.
+
+Le [9 juillet 2010](#r-synth-tarif-2010), une loi du 31 mai 2010 réécrit encore l'article 74
+[@mali2010loi014, art. 74]. Elle ne touche que les artisans et les ateliers de couture : l'artisan
+est classé en sept catégories, de 14 700 F sans ouvrier à 300 000 F à partir de dix ouvriers ;
+l'atelier de couture est désormais imposé selon son chiffre d'affaires, de 14 700 F sous 1 million à
+900 000 F entre 25 et 30 millions. La grille des commerçants est celle de 2008.
+
+: Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010 (FCFA courants par an) {#tbl-patente-artisans .controle-source}
+
+| Nombre d'ouvriers | 1999 | 2008 | 2010 |
+|---|---:|---:|---:|
+| Aucun | 50 000 (moins de 2) | 14 700 | 14 700 |
+| 1 | 50 000 | 36 750 | 36 750 |
+| 2 | 120 000 (2 à 5) | 50 000 | 55 000 (2 à 3) |
+| 3 | 120 000 | 120 000 (3 à 5) | 55 000 |
+| 4 à 5 | 120 000 | 120 000 | 85 000 |
+| 6 à 7 | 180 000 (6 à 10) | 180 000 (6 à 10) | 120 000 |
+| 8 à 9 | 180 000 | 180 000 | 180 000 |
+| 10 | 180 000 | 180 000 | 300 000 (au moins 10) |
+| Plus de 10 | 300 000 | 300 000 | 300 000 |
+
+Source : [@mali1999loi011, art. 177, p. 374] ; [@mali2008loi009, art. 74, p. 486] ;
+[@mali2010loi014, art. 74, p. 1085].
+
+Note de lecture : entre parenthèses, la classe du texte quand elle couvre plusieurs lignes du
+tableau. En 1999, l'artisan sans ouvrier relève de la classe « moins de 2 ouvriers » ; la ligne
+« aucun » n'apparaît qu'en 2008. Montants en francs courants.
+
+: Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, 1999 et 2008 (FCFA courants et FCFA de 2025 par an) {#tbl-patente-commercants .controle-source}
+
+| Chiffre d'affaires annuel hors taxes<br>(millions de FCFA) | 1999<br>(courants) | 1999<br>(FCFA de 2025) | 2008<br>(courants) | 2008<br>(FCFA de 2025) |
+|---|---:|---:|---:|---:|
+| Au plus 1 (revendeur) | 14 700 | 26 400 | 14 700 | 20 600 |
+| 1 à 2 (revendeur) | 36 750 | 66 000 | 36 750 | 51 400 |
+| 2 à 2,5 | 36 750 (revendeur) | 66 000 | 55 000 | 77 000 |
+| 2,5 à 3 | 120 000 | 215 500 | 55 000 | 77 000 |
+| 3 à 4 | 120 000 | 215 500 | 85 000 | 119 000 |
+| 4 à 5 | 120 000 | 215 500 | 120 000 | 168 000 |
+| 5 à 10 | 180 000 | 323 300 | 180 000 | 251 900 |
+| 10 à 15 | 300 000 | 538 800 | 300 000 | 419 900 |
+| 15 à 20 | 600 000 | 1 077 700 | 500 000 | 699 800 |
+| 20 à 25 | 900 000 | 1 616 500 | 700 000 | 979 800 |
+| 25 à 30 | 900 000 | 1 616 500 | 900 000 | 1 259 700 |
+
+Source : [@mali1999loi011, art. 177, pp. 374-379] ; [@mali2008loi009, art. 74, pp. 486-490] ;
+indice harmonisé des prix à la consommation (BCEAO).
+
+Note de lecture : en 1999, le commerçant n'a pas de tranche sous 2,5 millions, et le revendeur
+paie selon la zone ; le tableau donne la 1^re^ zone (Bamako), les 2^e^ et 3^e^ zones payant
+13 230 F et 10 585 F jusqu'à 1 million, 33 075 F et 25 725 F entre 1 et 2,5 millions. Pour le
+commerçant de 1999 et pour le revendeur de 2008, une seule valeur par tranche est relevée. La grille
+de 2010 est identique à celle de 2008. Les montants en FCFA de 2025 multiplient le montant courant
+par le rapport entre l'indice harmonisé des prix à la consommation de 2025 et celui de l'année du
+tarif (base 2014 prolongée en 2025 par la variation de l'indice en base 2023), arrondis à la
+centaine : valeurs calculées, non observées.
+
+**Entre 1999 et 2008, le forfait du commerçant baisse en termes réels dans toutes les tranches
+que les deux tarifs ont en commun, et en francs courants au milieu de la grille.** Le haut de la grille reste à 900 000 F courants, soit
+environ 1 616 500 F de 2025 en 1999 et 1 259 700 F de 2025 en 2008 ; entre 15 et 25 millions de
+chiffre d'affaires, le forfait courant passe de 600 000 F et 900 000 F à 500 000 F et 700 000 F ;
+entre 2,5 et 4 millions, il passe de 120 000 F à 55 000 F ou 85 000 F (@tbl-patente-commercants).
+Les montants courants des tranches inférieures (14 700 F et 36 750 F) sont ceux que payait en 1999
+le revendeur de la 1^re^ zone. Entre 2 et 2,5 millions, le commerçant reçoit en 2008 une tranche
+propre, à 55 000 F, là où le tarif de 1999 ne connaissait que la rubrique du revendeur.
+<!-- TODO (figures) : figure 1 du plan, escalier du forfait du commerçant selon le chiffre
+d'affaires, 1999 contre 2008, en FCFA de 2025 (données :
+site/fr/fiscalite/figdata/patente-synthetique-commercants.csv) ; fonction du socle à choisir
+(l'axe est le chiffre d'affaires, pas le temps). -->
+<!-- TODO (documentaliste) : les zones du tarif disparaissent-elles en 2008 pour les revendeurs ?
+(plan, Q7) ; relire le tarif de 1999 pp. 377-378, la loi n°08-009 p. 491 et suivantes et la loi
+n°10-014 pp. 1090-1091. -->
+
+### Le plafond de 50 millions et le taux de 3 % {#sec-patente-synthetique-2014}
+
+Selon le Code consolidé publié par la Direction générale des impôts, dont les articles 70 à 74
+portent les mentions « L.F. 2014 » et « L.F. 2015 », l'impôt synthétique est dû par les entreprises
+qui réalisent moins de 50 millions de francs de chiffre d'affaires ; la première année civile
+d'activité est exonérée, et l'impôt est égal à 3 % du chiffre d'affaires hors taxes, payé par reçu
+informatique avant le 31 mars [@maliDgiCgiConsolide, art. 70-74]. Le forfait par activité, tranche
+et zone disparaît : le régime passe d'un tarif à un taux.
+<!-- TODO (bibliographe) : notice du rapport du FMI de 2016 qui mentionne le relèvement du seuil de
+30 à 50 M F en 2014 (rapport pays n°16/83 selon la note de dépouillement, non lu) ; la clé
+imf2016mali désigne le rapport n°16/149, autre document. À citer ici une fois la notice versée. -->
+Les articles des lois de finances pour 2014 et 2015 ne sont pas identifiés au *Journal officiel*,
+où seule figure, par son titre, la loi n°2014-020 qui ratifie l'ordonnance portant loi de finances
+pour 2014. Le plafond de 50 millions et le taux de 3 % n'ont donc, en l'état des textes identifiés,
+pas de date d'effet. Faute d'un barème de 3 % daté, le passage du tarif au taux est signalé au
+registre sans être classé.
+<!-- RECHERCHE synthetique-lf-2014-2015 : articles des lois de finances 2014 et 2015 (voir
+docs/notes/depouillement-patente-synthetique.md, S7 et § 8) -->
+
+```{python}
+#| output: asis
+Markdown(dispositif.registre_md(
+    SYNTH, "Impôt synthétique : textes datés et tarifs, 1999-2015", ancres="all"))
+```
+
+## La licence {#sec-patente-licence}
+
+La **licence** est un droit dû par ceux qui vendent des boissons alcooliques ou fermentées. Depuis
+1999, elle est « indépendante » de la patente : le débitant paie les deux. Les assujettis à
+l'impôt synthétique en sont exempts [@mali1999loi011, art. 274 et 274 bis, p. 384]. La loi de
+1999 rappelle que la licence relève d'un tableau E, dont elle ne donne pas les montants ; le tarif
+de la licence en 1999 n'est donc pas établi.
+<!-- RECHERCHE patente-licence-1999 : montants du tableau E de la licence en 1999 (voir
+docs/notes/depouillement-patente-synthetique.md, P3 et § 2) -->
+
+Selon le Code consolidé publié par la Direction générale des impôts, la licence est réglée aux
+articles 145 à 149-C ; elle se compose d'un droit fixe en quatre classes selon la nature des
+opérations de vente, et les assujettis à l'impôt synthétique en restent exempts (art. 148)
+[@maliDgiCgiConsolide, art. 145-149-C].
+
+: Droit fixe de la licence selon la classe et la zone, tableau D du Code consolidé, janvier 2026 (FCFA par an) {#tbl-patente-licence}
+
+| Classe | Bamako | Autres<br>chefs-lieux | Autres<br>localités |
+|---|---:|---:|---:|
+| 1^re^ classe | 150 000 | 125 000 | 75 000 |
+| 2^e^ classe | 100 000 | 62 500 | 37 500 |
+| 3^e^ classe | 50 000 | 37 500 | 18 000 |
+| 4^e^ classe | 25 000 | 12 500 | 9 000 |
+
+Source : [@maliDgiCgiConsolide, art. 145-149-C, tableau D].
+
+Note de lecture : le texte qui a fixé ces montants n'est pas identifié au *Journal officiel*.
+
+## Ce que l'impôt rapporte, et à qui {#sec-patente-rendement}
+
+### À qui va le produit {#sec-patente-produit}
+
+La patente et la licence sont des impôts d'État par leur assiette et leur tarif, fixés par le Code
+général des impôts, mais leur produit revient aux collectivités territoriales. Ce partage ne change
+pas l'impôt dû ; il en change le bénéficiaire.
+
+Le [15 janvier 1997](#r-patente-affectation-1997), la loi sur le District de Bamako attribue au
+District 60 % des « contributions des patentes et licences » et aux communes du District 40 %
+[@mali1996loi058, art. 1 et 5] ; le [31 janvier 1997](#r-patente-affectation-communes-1997), les
+communes situées hors de Bamako reçoivent la totalité du produit [@mali1996loi051, art. 5]. Le
+bénéficiaire antérieur n'est pas établi.
+
+**Entre 1997 et 2000**, ces clés s'appliquent. Le [20 juillet 2000](#r-patente-affectation-2000),
+la loi du 7 juillet 2000 sur les ressources fiscales des communes, des cercles et des régions fait
+entrer les deux autres niveaux de collectivités : hors de Bamako, le produit va pour 60 % aux
+communes, 25 % aux cercles et 15 % aux régions [@mali2000loi044, art. 5].
+
+**Entre 2000 et 2011**, la clé ne change pas. Le [2 septembre 2011](#r-patente-affectation-2011),
+la loi du 15 juillet 2011 reconduit le partage de 60 %, 25 % et 15 %, ainsi que celui de 60 % et
+40 % dans le District de Bamako, et abroge la loi de 2000 [@mali2011loi036, art. 3, 11 et 13]. Le
+[30 août 2019](#r-patente-recouvrement-2019), le recouvrement est confié à la Direction générale
+des impôts pour le compte des collectivités [@mali2019dec0587, art. 49].
+
+**Entre 2011 et 2026**, aucune autre modification de la clé n'est identifiée. Le
+[11 septembre 2026](#r-patente-affectation-2026), l'ordonnance du 4 septembre 2026 « déterminant
+les ressources fiscales des collectivités territoriales » retire les cercles du partage : le
+produit revient pour 75 % aux communes et pour 25 % aux régions. Dans le District de Bamako, la
+répartition de 60 % au District et 40 % aux communes est maintenue à titre transitoire. L'ordonnance
+abroge la loi de 2011 et celle de 1996 sur le District [@mali2026ord022, art. 3, 11, 19 et 23].
+
+: Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%) {#tbl-patente-repartition .controle-source}
+
+| Bénéficiaire | 1997<br>(lois de 1996) | 2000<br>(loi de 2000) | 2011<br>(loi de 2011) | 2026<br>(ordonnance de 2026) |
+|---|---:|---:|---:|---:|
+| *Hors District de Bamako* | | | | |
+| Communes | 100 | 60 | 60 | 75 |
+| Cercles | — | 25 | 25 | — |
+| Régions | — | 15 | 15 | 25 |
+| *District de Bamako* | | | | |
+| District | 60 | 60 | 60 | 60 (transitoire) |
+| Communes du District | 40 | 40 | 40 | 40 (transitoire) |
+
+Source : [@mali1996loi058, art. 1 et 5] ; [@mali1996loi051, art. 5] ; [@mali2000loi044, art. 5] ;
+[@mali2011loi036, art. 3 et 11] ; [@mali2026ord022, art. 11 et 19].
+
+Note de lecture : la colonne 2000 reporte pour le District les clés de 1997, que la loi de 2000 ne
+mentionne pas et que la loi de 2011 reconduit. « — » : collectivité absente de la clé.
+
+Une **taxe de voirie** s'ajoute à la patente au profit des collectivités : au plus 5 % de la
+patente, ou un forfait par famille porté de 2 000 F en 2011 à 3 000 F en 2026 [@mali2011loi036,
+art. 11 ; @mali2026ord022]. C'est un impôt distinct, qui n'est pas présenté dans ce volume.
+
+### Le rendement {#sec-patente-rendement-montants}
+
+Le produit de la patente et celui de l'impôt synthétique ne sont pas chiffrés : aucune série n'est
+identifiée dans le tableau des opérations financières de l'État, dans les lois de règlement ni dans
+les comptes des collectivités. Seuls des montants ponctuels figurent dans les rapports du
+Vérificateur général, qui relèvent des irrégularités sans constituer une série. Le poids de ces
+impôts dans les recettes de l'État, du produit intérieur brut ou des budgets locaux n'est donc pas
+établi.
+<!-- RECHERCHE patente-rendement : rendement de la patente et de l'impôt synthétique (voir
+docs/notes/depouillement-patente-synthetique.md, § 5) -->
+<!-- TODO (données) : série du rendement (part des recettes de l'État, puis du PIB par segments de
+base) ; pistes : TOFE (BCEAO, EDEN), lois de règlement, budgets communaux, annexe des dépenses
+fiscales de la loi de finances 2019 (plan, figure 2). -->
+<!-- TODO (économiste) : aucune fiche « eco-patente » datée ; pas de section « Ce qu'en dit
+l'économie » tant qu'elle n'existe pas. -->
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown("**Contribution des patentes et licences**\n\n" + dispositif.base_legislative_md(PATENTE)
+         + "\n\n**Impôt synthétique**\n\n" + dispositif.base_legislative_md(SYNTH))
+```

@@ -1,0 +1,14 @@
+# Plan de la page « La contribution des patentes et l'impôt synthétique »
+# (site/fr/fiscalite/_patente_synthetique.qmd). La page appelle ppg_core.dispositif dans ses propres
+# cellules : ce plan ne déclare aucun bloc engendré ; il sert à rattacher les deux dispositifs au volume
+# (carte des dispositifs de index.qmd). Plan rédactionnel : docs/notes/plan-patente-synthetique.md.
+chapitre:
+  titre: La contribution des patentes et l'impôt synthétique
+  ancre: sec-patente
+  prefixe: patente
+dispositif: dispositifs/patente.yml
+qmd: site/fr/fiscalite/_patente_synthetique.qmd
+date_etat: '2026-01-01'
+sections: []
+base_legislative:
+- dispositifs/impot-synthetique.yml

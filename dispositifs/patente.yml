@@ -1,0 +1,259 @@
+# Dispositif « contribution des patentes et licences » du Mali — étapes datées.
+# Validé par ppg_core.dispositif. statut : verifie | annonce | a_reconstituer.
+# Source unique : docs/notes/depouillement-patente-synthetique.md (deux passes ; « P2 » = relu sur
+# l'image) ; plan : docs/notes/plan-patente-synthetique.md (§ 0, § 2, § 6).
+# Dates : convention de date des repères (10/12/2026) : la clause d'effet du texte fait foi ; à
+# défaut, date de publication au J.O. (règle 3), la date de signature restant dans le titre. La loi
+# n°99-011 (art. 2) fait courir les « autres impôts et taxes », dont la patente, « à compter de la
+# date de promulgation » : 1er avril 1999. Décision provisoire Q1 (plan § 7) : règle 3 pour les
+# textes sans clause, en attendant l'arbitrage humain.
+# Q5 (provisoire) : l'ordonnance n°2026-022 est classée ici en ÉTAPE de la rupture d'affectation
+# de 1997 (aucun bénéficiaire nouveau) ; dispositifs/taxe-fonciere.yml la classe en rupture et n'a
+# pas été modifié : désaccord de volume à trancher par l'humain.
+# Les clés `fascicule` et `note` sont des compléments de traçabilité, ignorés par le modèle.
+# Aucun `chemin` : aucun paramètre du modèle n'est connu pour cet impôt. Sources nationales ; le
+# contexte colonial (comptes du Sénégal, arrêté de Côte d'Ivoire) n'est que du contexte.
+
+id: patente
+titre: Contribution des patentes et licences
+etapes:
+  - id: patente-coloniale
+    periode: époque coloniale — patente et licences de l'AOF
+    nature: >
+      La patente et les licences sont perçues dans les colonies de l'Afrique occidentale française
+      au profit des budgets locaux (comptes définitifs du Sénégal, 1925-1936, lignes « Patentes »
+      et « Licences » ; patente des colporteurs en Côte d'Ivoire, arrêté du 22 mai 1901). Le texte
+      qui l'institue au Soudan français n'est pas identifié.
+    # RECHERCHE patente-origine : texte colonial de la patente au Soudan français.
+    statut: a_reconstituer
+    textes: []
+
+  - id: patente-cgi-1970
+    periode: avant 1999 — CGI de 1970, contribution des patentes et licences (tableaux A à D)
+    nature: >
+      Le Code général des impôts antérieur comporte une « contribution des patentes et licences »
+      avec un tarif en tableaux A à D, attestée par les arrêtés d'agrément au Code des
+      investissements (exonération de 5 à 10 exercices, 1997-2007) et par les lois d'affectation
+      de 1996. Le tarif d'avant 1999 n'est pas identifié.
+    # RECHERCHE patente-tarif-1970 : tarif d'avant 1999 (Q3 du plan).
+    statut: a_reconstituer
+    textes:
+      - titre: Arrêtés d'agrément au Code des investissements (exonération de la contribution des patentes)
+        fascicule: mali-1997-04
+        note: Atteste l'existence de l'impôt ; aucun tarif.
+
+  - id: patente-affectation-1997
+    periode: à compter du 15 janvier 1997 — affectation au District de Bamako et à ses communes
+    nature: >
+      Le produit des « contributions des patentes et licences » est transféré aux budgets locaux :
+      **60 %** au District de Bamako (art. 1), **40 %** aux communes du District (art. 5). Taxe
+      de voirie : 5 % de la patente ou forfait par famille. Pas de clause d'effet lue : date de
+      publication.
+    date_effet: "1997-01-15"   # règle 3 (loi du 16 octobre 1996)
+    portee: rupture
+    avant: attributaire du produit non établi
+    apres: District de Bamako 60 %, communes du District 40 %
+    statut: verifie
+    textes:
+      - titre: Loi n°96-058/AN-RM du 16 octobre 1996 (District de Bamako)
+        article: art. 1 et 5
+        jo: J.O. de la République du Mali n°1 du 15 janvier 1997, p. 2-3
+        fascicule: mali-1997-01
+        cle: mali1996loi058
+        note: Intitulé exact non relevé (Q2 du plan).
+
+  - id: patente-affectation-communes-1997
+    periode: à compter du 31 janvier 1997 — affectation aux communes hors Bamako
+    nature: >
+      Hors du District de Bamako, le produit des patentes et licences revient pour **100 %** aux
+      communes (art. 5). Pas de clause d'effet lue : date de publication.
+    date_effet: "1997-01-31"   # règle 3 (loi du 16 octobre 1996)
+    portee: etape
+    rupture_de: patente-affectation-1997
+    apres: communes hors Bamako 100 %
+    statut: verifie
+    textes:
+      - titre: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes
+        article: art. 5
+        jo: J.O. de la République du Mali n°2 du 31 janvier 1997, p. 45-46
+        fascicule: mali-1997-02
+        cle: mali1996loi051
+        note: La notice de references.json donne p. 44-45 ; la note de dépouillement p. 45-46 (à rapprocher).
+
+  - id: patente-tarif-1999
+    periode: à compter du 1er avril 1999 — tarif des patentes réécrit
+    nature: >
+      La loi réécrit le régime. Ne sont pas imposables l'État et les collectivités pour les
+      services publics, les personnes morales exonérées de BIC, **les assujettis à l'impôt
+      synthétique**, les associés de sociétés, les exportateurs de bétail (art. 242). Tarif
+      (art. 276) en **trois zones** (District de Bamako ; chefs-lieux de région ; autres localités).
+      **Tableau A** : droit fixe par classe (classe exceptionnelle de 500 000 à 1 000 000 F en
+      1re zone selon le chiffre d'affaires ; 1re classe 350 000 / 315 000 / 252 000 F ;
+      2e 185 000 / 166 500 / 133 200 ; 3e 125 000 / 112 500 / 90 200 ; 4e 65 000 / 58 500 /
+      44 500) et **droit proportionnel de 10 %** de la valeur locative. **Tableau B** : marchés et
+      adjudications, 2 F ou 2,5 F pour 100 F encaissés. Tableau C sans changement ; tableau D
+      abrogé. La licence est indépendante de la patente et de l'impôt synthétique (art. 274) ; les
+      assujettis à l'impôt synthétique en sont exempts (art. 274 bis). Effet à la promulgation
+      (art. 2).
+    date_effet: "1999-04-01"   # clause : art. 2, « à compter de la date de promulgation pour les autres impôts et taxes »
+    portee: rupture            # autre lecture : étape d'un régime de 1970 réécrit (Q3)
+    ce_que_cherche:
+      citation: portant modification du Code général des impôts
+      texte: intitulé de la loi n°99-011
+    avant: tarif du CGI de 1970 (tableaux A à D), non identifié
+    apres: trois zones ; tableau A (classe exceptionnelle et classes 1 à 4, droit proportionnel de 10 %) ; tableau B ; tableau D abrogé
+    statut: verifie
+    textes:
+      - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        article: art. 242, 262, 262 bis, 264, 274, 274 bis et 276 nouveaux du CGI ; art. 2 de la loi (effet)
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 383-392
+        fascicule: mali-1999-10
+        url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        cle: mali1999loi011
+        note: Montants du tableau A relus sur l'image (p. 384-389). Coquille du J.O. p. 385 (BTP, 3e zone, 300-600 M) « 60 000 » pour 360 000.
+
+  - id: patente-affectation-2000
+    periode: à compter du 20 juillet 2000 — communes, cercles et régions
+    nature: >
+      Le produit des « contributions des patentes et licences » est réparti : communes **60 %**,
+      cercles **25 %**, régions **15 %** (art. 5). Pas de clause d'effet lue : date de publication.
+    date_effet: "2000-07-20"   # règle 3 (loi du 7 juillet 2000)
+    portee: etape              # autre lecture : rupture (nouveaux bénéficiaires)
+    rupture_de: patente-affectation-1997
+    avant: communes hors Bamako 100 %
+    apres: communes 60 %, cercles 25 %, régions 15 %
+    statut: verifie
+    textes:
+      - titre: Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions
+        article: art. 5
+        jo: J.O. de la République du Mali n°20 du 20 juillet 2000, p. 785-786
+        fascicule: mali-2000-20
+        url: https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf
+        cle: mali2000loi044
+
+  - id: patente-cgi-2006
+    periode: à compter du 20 février 2007 — recodification (CGI de 2006)
+    nature: >
+      Le Code général des impôts de 2006 renumérote le régime : patente aux art. 130 à 144-A,
+      licence aux art. 145 à 149-C ; l'art. 276 de 1999 devient l'art. 144-A. Le texte du code
+      n'est connu que par la copie consolidée de la DGI ; les barèmes de 2006-2007 ne sont pas
+      identifiés.
+    date_effet: "2007-02-20"   # règle 3, comme tva.yml
+    portee: etape
+    rupture_de: patente-tarif-1999
+    statut: annonce
+    textes:
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 130 à 149-C (numérotation de la copie consolidée de la DGI)
+        jo: J.O. de la République du Mali n°05 de 2007
+        cle: mali2006cgi
+        note: Fascicule non indexé ; structure lue sur la copie DGI.
+
+  - id: patente-affectation-2011
+    periode: à compter du 2 septembre 2011 — ressources fiscales des collectivités
+    nature: >
+      Mêmes clés : communes 60 %, cercles 25 %, régions 15 % ; District de Bamako 60 %, communes du
+      District 40 %. Taxe de voirie due par les assujettis à la patente, au plus 5 % de la patente
+      ou 2 000 F par famille (art. 3, 11). La loi abroge la loi n°00-044 (art. 13). Pas de clause
+      d'effet : date de publication.
+    date_effet: "2011-09-02"   # règle 3 (loi du 15 juillet 2011), comme taxe-fonciere.yml
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions
+        article: art. 3, 11, 12 et 13
+        jo: J.O. de la République du Mali n°35 du 2 septembre 2011, p. 1365-1368
+        fascicule: mali-2011-35
+        url: https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf
+        cle: mali2011loi036
+
+  - id: patente-recouvrement-2019
+    periode: à compter du 30 août 2019 — recouvrement par la DGI
+    nature: >
+      La Direction générale des impôts assure l'assiette, la liquidation et le recouvrement de la
+      « Contribution des Patentes et Licences » pour le compte des collectivités territoriales
+      (art. 49). Ni l'impôt ni l'attributaire ne changent. Clause d'effet non relevée : date de
+      publication, sous réserve.
+    date_effet: "2019-08-30"   # règle 3, sous réserve (Q4 : clause d'effet non lue)
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Décret n°2019-0587/P-RM du 31 juillet 2019 portant régime financier spécifique des collectivités territoriales
+        article: art. 49
+        jo: J.O. de la République du Mali n°28 du 30 août 2019, p. 1065-1072 (art. 49 p. 1071)
+        fascicule: mali-2019-28
+        cle: mali2019dec0587
+
+  - id: patente-affectation-2026
+    periode: à compter du 11 septembre 2026 — communes et régions
+    nature: >
+      Le produit des patentes et licences revient aux communes pour **75 %** et aux régions pour
+      **25 %** ; les cercles sortent de la clé. Dans le District de Bamako, la répartition de
+      60 % au District et 40 % aux communes est maintenue à titre transitoire (art. 19). Taxe de
+      voirie : au plus 5 % de la patente ou 3 000 F par famille. L'ordonnance abroge la loi
+      n°2011-036 et la loi n°96-058 (art. 23). Pas de clause d'effet (art. 24 : « sera
+      enregistrée et publiée ») : date de publication.
+    date_effet: "2026-09-11"   # règle 3 (ordonnance du 4 septembre 2026)
+    portee: etape              # Q5 : taxe-fonciere.yml la classe en rupture (non modifié)
+    rupture_de: patente-affectation-1997
+    avant: communes 60 %, cercles 25 %, régions 15 %
+    apres: communes 75 %, régions 25 % ; District de Bamako 60 % et communes du District 40 % (transitoire)
+    statut: verifie
+    textes:
+      - titre: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales
+        article: art. 3, 11, 19, 21 à 24
+        jo: J.O. de la République du Mali n°21 du 11 septembre 2026, p. 863-869
+        fascicule: mali-2026-21
+        url: https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf
+        cle: mali2026ord022
+
+  - id: patente-neuf-classes
+    periode: date non établie — tarif à neuf classes et classe exceptionnelle à partir de 300 M F
+    nature: >
+      Selon le Code consolidé publié par la DGI (art. 144-A), le tableau A compte neuf classes sous
+      la classe exceptionnelle, qui commence à 300 millions de francs de chiffre d'affaires ; les
+      montants des classes 1 à 4 sont ceux de 1999. Le texte et la date de cet élargissement ne
+      sont pas identifiés.
+    # RECHERCHE patente-neuf-classes : texte et date du tarif à neuf classes.
+    statut: a_reconstituer
+    textes:
+      - titre: Code général des impôts, copie consolidée de la Direction générale des impôts
+        article: art. 130 à 149-C (tarif à l'art. 144-A)
+        cle: maliDgiCgiConsolide
+
+# Paramètres chiffrés, saisis d'après les textes des étapes (ils font foi). Droit fixe par classe et
+# zone : non saisi (grille reproduite au tableau 1 du chapitre). Neuf classes et tableau D de la
+# licence (copie DGI) : non saisis (Q6 : état du droit signalé dans le texte, non saisi).
+# Part du District de Bamako : 60 % (40 % aux communes du District), reconduite en 2011 et, à titre
+# transitoire, en 2026 (art. 19).
+parametres:
+  - id: droit_proportionnel
+    libelle: Droit proportionnel de la patente
+    champ: valeur locative des locaux professionnels (tableau A)
+    unite: "%"
+    valeurs: {"1999-04-01": 0.10}
+    etapes: {"1999-04-01": patente-tarif-1999}
+  - id: part_commune
+    libelle: Part du produit revenant aux communes
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"1997-01-31": 1.00, "2000-07-20": 0.60, "2011-09-02": 0.60, "2026-09-11": 0.75}
+    etapes: {"1997-01-31": patente-affectation-communes-1997, "2000-07-20": patente-affectation-2000, "2011-09-02": patente-affectation-2011, "2026-09-11": patente-affectation-2026}
+  - id: part_cercle
+    libelle: Part du produit revenant aux cercles
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"2000-07-20": 0.25, "2011-09-02": 0.25, "2026-09-11": null}
+    etapes: {"2000-07-20": patente-affectation-2000, "2011-09-02": patente-affectation-2011, "2026-09-11": patente-affectation-2026}
+  - id: part_region
+    libelle: Part du produit revenant aux régions
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"2000-07-20": 0.15, "2011-09-02": 0.15, "2026-09-11": 0.25}
+    etapes: {"2000-07-20": patente-affectation-2000, "2011-09-02": patente-affectation-2011, "2026-09-11": patente-affectation-2026}
+  - id: part_district
+    libelle: Part du produit revenant au District de Bamako
+    champ: District de Bamako (le complément revient aux communes du District)
+    unite: "%"
+    valeurs: {"1997-01-15": 0.60, "2011-09-02": 0.60, "2026-09-11": 0.60}
+    etapes: {"1997-01-15": patente-affectation-1997, "2011-09-02": patente-affectation-2011, "2026-09-11": patente-affectation-2026}
