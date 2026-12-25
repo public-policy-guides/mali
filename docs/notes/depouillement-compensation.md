@@ -348,7 +348,8 @@ Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme
 - **Requêtes (25/12/2026)** : `"energie du mali" AND (exoneration OR hydrocarbures OR "gas-oil" OR "fuel")` ; `"tarif social"` (rappel : 12 fascicules).
 - **Couverture** : 1997-2026 ; `mali-1999-28` contient des tarifs hors TVA (eau, électricité), non lus pour cette série.
 - **Résultat** : texte présent au corpus, lecture non faite (report) ; pas de trouvaille nouvelle.
-- **Prochaine piste** : lire les deux fascicules et compléter la série du § 1.2.
+- **Lu (25/12/2026)** : `mali-1998-12` (J.O. n°12 du 30 juin 1998, pp. 259-261) : **arrêté interministériel n°98-0501/MME-MICA-MF du 10 avril 1998** (abroge les arrêtés n°94-1089 du 9/3/1994 et n°94-442 du 31/1/1994 ; effet à la signature ; tarification applicable à toutes les localités, loi 62-58) ; tableau E1 p. 260 : social (2 fils 5 A) 58 / 90 / 105 F/kWh (0-50, 51-200, >200) ; normal 90 / 105 (0-200, >200) ; éclairage public 90 / 62 ; TVA 10 % en sus ; E2 MT : monôme 81, binôme pointe 81, pleines 58, creuses 36, prime fixe 13 890 F/kW/an. `mali-1999-28` (J.O. n°28 du 10 novembre 1999, pp. 1105-1108) : **arrêté interministériel n°99-0503/MME-MICA-MDRE-MF du 24 mars 1999** (abroge le 98-0501 ; effet à la signature) ; tableau E1 p. 1106 : social 64 / 99 / 115 ; normal (2 fils > 5 A et 4 fils) 99 / 115 ; éclairage public 99 / 68 ; TVA 10 % en sus ; E2 MT : monôme 89, pointe 89, pleines 64, creuses 40, prime fixe 15 251. Arrêté jumeau n°99-0504 (eau). Versé au chapitre (tableau des grilles, § cadre de 2000) et au registre (`bt-1998`, `bt-1999`).
+- **Prochaine piste** : arrêtés de 1994 (n°94-1089 et 94-442 : antérieurs au corpus FTS, qui commence en 1997) ; directive 03-003/C-CREE (grille 2003).
 
 ### electricite-contrat-2000
 - **Question** : texte du contrat de concession du 21 novembre 2000 et son article 54.

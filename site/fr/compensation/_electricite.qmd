@@ -53,7 +53,7 @@ ou l'ajustent. Le @tbl-electricite-etapes en présente la loi fondatrice et les 
 | Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
 |---|---|---|---|
 | [15 mars 2000]{.insecable}, ordonnances n°00-019 et n°00-021 ; contrat de concession du [21 novembre 2000]{.insecable} ([registre](#r-cadre-2000)) [@mali2000ord019 ; @mali2000ord021] | tarifs réglementés comme « prix plafonds » fondés sur les coûts budgétisés (art. 42) ; « toute forme de compensation appropriée » au profit de l'opérateur (contrat, art. 54) | tarification nationale hors d'un cadre de régulation identifié → État maître d'ouvrage, grilles approuvées par la CREE, compensation de l'opérateur prévue | le tarif réglementé et sa compensation |
-| [1^er^ janvier 2004]{.insecable}, directive n°04-0003/C-CREE ([registre](#r-tarifs-2004)) [@cree2004dir0003] | objet non relevé ; les considérants rappellent l'accord de 2001 « pour la compensation de EDM-S.A par l'État » | grille antérieure non établie → tarif social à quatre tranches (59 à 105 F/kWh), tarif normal à deux tranches (101 et 118 F/kWh) | le premier tarif social lu |
+| [1^er^ janvier 2004]{.insecable}, directive n°04-0003/C-CREE ([registre](#r-tarifs-2004)) [@cree2004dir0003] | objet non relevé ; les considérants rappellent l'accord de 2001 « pour la compensation de EDM-S.A par l'État » | grille de 2003 non établie (1999 : social 64-99-115, normal 99-115 F/kWh) → tarif social à quatre tranches (59 à 105 F/kWh), tarif normal à deux tranches (101 et 118 F/kWh) | la première grille de la CREE lue ; un tarif social à quatre tranches |
 | [1^er^ février 2013]{.insecable}, directive n°13-001/C-CREE ([registre](#r-tarifs-2013)) [@cree2013dir001] | objet non relevé ; subvention d'exploitation de 2,3 milliards pour 2013 « à titre provisoire » (art. 2) | social 59-91-94-108, normal 106-124 → social 59-94-109-130, normal 109-130 (F/kWh) | la grille basse tension encore appliquée en 2024 ; une subvention inscrite dans une directive |
 | [1^er^ juillet 2014]{.insecable}, directive n°14-001/C-CREE, abandonnée au [1^er^ décembre 2014]{.insecable} ([registre](#r-plafond-social-2014)) [@cree2014dir001 ; @cree2014dir002] | « éviter toute capture injustifiée de subventions croisées » (considérants) | tarif social sur toute la consommation → sur les 100 premiers kWh, puis retour à l'état antérieur | le ciblage du tarif social par la quantité, aussitôt retiré |
 | [1^er^ août 2019]{.insecable}, directive n°19-001/C-CREE ([registre](#r-tarifs-2019)) [@cree2019dir001] | tarifs basse tension « maintenus à leur niveau de 2014 » (art. 2) | moyenne tension avec heures creuses → +3,16 %, heures creuses supprimées ; basse tension inchangée | l'indexation de la moyenne tension sur les prix à la consommation |
@@ -91,12 +91,19 @@ d'hydrocarbures d'EDM-SA (@sec-electricite-exoneration) et la TVA sur les premie
 
 ## La mise en place du cadre de 2000 {#sec-electricite-mise-en-place}
 
-Avant 2000, des tableaux de « tarification nationale basse tension » paraissent au Journal officiel,
-en 1998 et en 1999 ([registre](#r-bt-1998)). Leur contenu (nombre de tranches, prix, existence d'une
-tranche sociale) n'est pas établi ici ; on ne sait donc pas ce que le cadre de 2000 reprend de la
-tarification antérieure ni ce qu'il en écarte.
-<!-- RECHERCHE electricite-bt-1998 : tableaux EI de tarification nationale basse tension,
-mali-1998-12 et mali-1999-28 (voir docs/notes/depouillement-compensation.md, Reports 2) -->
+Avant 2000, les tarifs de l'électricité sont fixés par arrêté interministériel, sous le régime de la
+convention de 1961 entre le Gouvernement et la société Énergie du Mali et des cahiers des charges de
+1962. L'arrêté n°98-0501 du 10 avril 1998 révise les tarifs « hors TVA » et les applique « à toutes
+les localités de la République du Mali » : c'est une **tarification nationale**, un même prix sur
+tout le territoire [@mali1998arr0501, art. 2 et 3] ([10 avril 1998](#r-bt-1998)). Son tableau E1
+distingue déjà un **tarif social**, réservé aux compteurs 2 fils de 5 ampères, à trois tranches de
+consommation mensuelle (58, 90 et 105 F CFA par kWh pour 0-50, 51-200 et plus de 200 kWh), et un
+tarif normal à deux tranches (90 et 105 F pour 0-200 et plus de 200 kWh), la TVA de 10 % étant
+facturée en sus [@mali1998arr0501, tableau E1]. L'arrêté n°99-0503 du 24 mars 1999 relève ces prix
+d'environ 10 % : 64, 99 et 115 F au tarif social, 99 et 115 F au tarif normal
+[@mali1999arr0503, tableau E1] ([24 mars 1999](#r-bt-1999)). Le cadre de 2000 hérite donc d'une
+grille nationale qui comporte déjà un tarif social défini par la puissance du compteur ; il en
+transfère l'approbation à la CREE (@sec-electricite-cadre).
 <!-- TODO (documentaliste) : histoire du service public de l'électricité de la période coloniale à
 2000, statut juridique et création d'EDM-SA, privatisation de 1999-2000 (dépouillement, Reports 7). -->
 
@@ -283,18 +290,22 @@ valeurs sont celles de 2024 ; $S$ et $Q_f$ changent chaque année. La répartiti
 catégories d'abonnés est présentée en @sec-electricite-social.
 :::
 
-## Les grilles tarifaires, de 2004 à 2019 {#sec-electricite-etapes}
+## Les grilles tarifaires, de 1998 à 2019 {#sec-electricite-etapes}
 
-Les grilles basse tension se lisent dans les tableaux E1 et E2 annexés aux directives de la CREE.
+Les grilles basse tension se lisent dans les tableaux E1 et E2 annexés aux arrêtés interministériels
+de 1998 et de 1999, puis aux directives de la CREE.
 Le **tarif social** s'applique à tout abonné équipé d'un compteur 2 fils de 5 ampères, sans
-condition de revenu ; il compte quatre tranches de consommation mensuelle. Le **tarif normal**
+condition de revenu ; il compte trois tranches de consommation mensuelle en 1998 et en 1999, quatre
+à partir de 2004. Le **tarif normal**
 s'applique aux autres abonnés basse tension ; il en compte deux. Le @tbl-electricite-grilles réunit les grilles lues.
 <!-- TODO (documentaliste) : mode d'application des tranches (prix par tranche ou prix unique selon la consommation) non relevé dans le dépouillement. -->
 
-: Tarif social et tarif normal en basse tension, grilles des directives CREE, 2004-2019 (F CFA courants par kWh, hors TVA) {#tbl-electricite-grilles .controle-source}
+: Tarif social et tarif normal en basse tension, grilles des arrêtés de 1998-1999 et des directives CREE, 1998-2019 (F CFA courants par kWh, hors TVA) {#tbl-electricite-grilles .controle-source}
 
 | Date d'effet et texte | Social<br>0-50 kWh | Social<br>51-100 kWh | Social<br>101-200 kWh | Social<br>plus de 200 kWh | Normal<br>0-200 kWh | Normal<br>plus de 200 kWh |
 |---|---|---|---|---|---|---|
+| [10 avril 1998]{.insecable}, arrêté n°98-0501 | 58 | 90 | 90 | 105 | 90 | 105 |
+| [24 mars 1999]{.insecable}, arrêté n°99-0503 | 64 | 99 | 99 | 115 | 99 | 115 |
 | [1^er^ janvier 2004]{.insecable}, directive n°04-0003 | 59 | 91 | 91 | 105 | 101 | 118 |
 | [1^er^ juillet 2009]{.insecable}, directive n°09-001 | 59 | 91 | 94 | 108 | 106 | 124 |
 | [1^er^ février 2013]{.insecable}, directive n°13-001 | 59 | 94 | 109 | 130 | 109 | 130 |
@@ -303,7 +314,9 @@ s'applique aux autres abonnés basse tension ; il en compte deux. Le @tbl-electr
 | [1^er^ août 2019]{.insecable}, directive n°19-001 | 59 | 94 | 109 | 130 | 109 | 130 |
 | [1^er^ septembre 2019]{.insecable}, directive n°19-002 | 59 | 94 | 109 | 130 | 109 | 130 |
 
-Source : directive n°04-0003/C-CREE, art. 4 et tableau E1 [@cree2004dir0003, pp. 47-49] (J.O.
+Source : arrêté interministériel n°98-0501 du 10 avril 1998, tableau E1 [@mali1998arr0501, p. 260]
+(J.O. n°12, 30 juin 1998) ; arrêté interministériel n°99-0503 du 24 mars 1999, tableau E1
+[@mali1999arr0503, p. 1106] (J.O. n°28, 10 novembre 1999) ; directive n°04-0003/C-CREE, art. 4 et tableau E1 [@cree2004dir0003, pp. 47-49] (J.O.
 spécial n°7, octobre 2004) ; directive n°09-001/C-CREE, art. 3 et tableau E1 [@cree2009dir001,
 pp. 921-923] (J.O. n°23, 5 juin 2009) ; directive n°13-001/C-CREE, art. 2-3 et tableau E1
 [@cree2013dir001, pp. 2-5] (J.O. spécial n°2, février 2013) ; directive n°14-001/C-CREE, art. 2
@@ -317,16 +330,21 @@ normal : autres abonnés basse tension. Tranches de consommation mensuelle. « t
 1^er^ juillet au 30 novembre 2014, la consommation des compteurs sociaux au-delà de 100 kWh est
 facturée au tarif normal. Les directives de 2014 (décembre) et de 2019 reproduisent la grille de
 2013 sans la modifier. Montants en F CFA courants : la grille étant inchangée en valeur nominale
-depuis 2013, sa valeur réelle baisse avec la hausse des prix (@sec-electricite-calcul). Les grilles
-antérieures à 2004 ne sont pas établies.
+depuis 2013, sa valeur réelle baisse avec la hausse des prix (@sec-electricite-calcul). En 1998 et
+en 1999, le tarif social n'a que trois tranches (0-50, 51-200, plus de 200 kWh) : le prix de la
+tranche 51-200 kWh est reporté dans les deux colonnes correspondantes ; la TVA, de 10 %, est
+facturée en sus. La grille de 2003 (directive n°03-003/C-CREE) n'est pas établie.
 
 ### La grille de 2004 et la première compensation écrite {#sec-electricite-2004}
 
 La directive n°04-0003/C-CREE du 18 mai 2004 fixe, à compter du 1^er^ janvier 2004, la première
-grille basse tension lue [@cree2004dir0003, art. 4] ([1^er^ janvier 2004](#r-tarifs-2004)). Le
+grille de la CREE lue [@cree2004dir0003, art. 4] ([1^er^ janvier 2004](#r-tarifs-2004)). Le
 tarif social y compte quatre tranches, à 59, 91, 91 et 105 F CFA par kWh hors TVA ; le tarif normal
-deux, à 101 et 118 F. La directive ne crée pas le tarif social : faute de lecture des grilles de
-1998 et de 1999, sa date de naissance n'est pas établie. Ses considérants rappellent l'accord de
+deux, à 101 et 118 F. La directive ne crée pas le tarif social, qui figure déjà dans l'arrêté de
+1998 ; elle découpe sa tranche de 51 à 200 kWh en deux tranches, au même prix en 2004. Par rapport
+à la grille de 1999, les prix du tarif social sont plus bas (59 F au lieu de 64, 91 au lieu de 99,
+105 au lieu de 115) et ceux du tarif normal plus hauts (101 au lieu de 99, 118 au lieu de 115) ; la
+grille intermédiaire de 2003 n'est pas établie (@sec-electricite-2003). Ses considérants rappellent l'accord de
 compensation de 2001 (@sec-electricite-2001).
 
 **Entre 2004 et 2009**, les tarifs ne bougent pas. Selon les considérants de la directive de 2009,

@@ -1057,6 +1057,42 @@
       "container-title": "Journal officiel de la République du Mali, n°11 de 2004",
       "page": "436-437",
       "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-11.pdf"
+    },
+    {
+      "id": "mali1998arr0501",
+      "type": "legislation",
+      "title": "Arrêté interministériel n°98-0501/MME-MICA-MF du 10 avril 1998 abrogeant et remplaçant les arrêtés n°94-1089/MMIH-MFC du 9 mars 1994 et n°94-442/MMHE-MCTI du 31 janvier 1994 portant fixation des tarifs d'électricité",
+      "issued": {
+        "date-parts": [
+          [
+            1998,
+            4,
+            10
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°12 de 1998",
+      "page": "259-261",
+      "URL": "https://sgg-mali.ml/JO/1998/mali-jo-1998-12.pdf"
+    },
+    {
+      "id": "mali1999arr0503",
+      "type": "legislation",
+      "title": "Arrêté interministériel n°99-0503/MME-MICA-MDRE-MF du 24 mars 1999 abrogeant et remplaçant l'arrêté n°98-0501/MME-MICA-MF du 10 avril 1998 portant fixation des tarifs d'électricité",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            3,
+            24
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°28 de 1999",
+      "page": "1105-1108",
+      "URL": "https://sgg-mali.ml/JO/1999/mali-jo-1999-28.pdf"
     }
   ]
 }
