@@ -440,6 +440,492 @@
           ]
         ]
       }
+    },
+    {
+      "id": "mali2000ord019",
+      "type": "legislation",
+      "title": "Ordonnance n°00-019/P-RM du 15 mars 2000",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            3,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 du 7 juin 2011",
+      "page": "4-13",
+      "URL": "https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf"
+    },
+    {
+      "id": "mali2000ord021",
+      "type": "legislation",
+      "title": "Ordonnance n°00-021/P-RM du 15 mars 2000 instituant la Commission de régulation de l'électricité et de l'eau",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            3,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 du 7 juin 2011",
+      "URL": "https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf"
+    },
+    {
+      "id": "cree2004dir0003",
+      "type": "legislation",
+      "title": "Directive n°04-0003/C-CREE du 18 mai 2004",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            5,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°7 d'octobre 2004",
+      "page": "47-49",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf"
+    },
+    {
+      "id": "cree2009dir001",
+      "type": "legislation",
+      "title": "Directive n°09-001/C-CREE du 26 mai 2009",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            5,
+            26
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°23 du 5 juin 2009",
+      "page": "921-923",
+      "URL": "https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf"
+    },
+    {
+      "id": "cree2013dir001",
+      "type": "legislation",
+      "title": "Directive n°13-001/C-CREE du 6 février 2013",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            2,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°2 de février 2013",
+      "page": "2-5",
+      "URL": "https://sgg-mali.ml/JO/2013/mali-jo-2013-02-sp.pdf"
+    },
+    {
+      "id": "cree2014dir001",
+      "type": "legislation",
+      "title": "Directive n°14-001/C-CREE du 20 juin 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            6,
+            20
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°27 du 4 juillet 2014",
+      "page": "1060-1063",
+      "URL": "https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf"
+    },
+    {
+      "id": "cree2014dir002",
+      "type": "legislation",
+      "title": "Directive n°14-002/C-CREE du 25 novembre 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            11,
+            25
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°49 du 5 décembre 2014",
+      "page": "1957-1958",
+      "URL": "https://sgg-mali.ml/JO/2014/mali-jo-2014-49.pdf"
+    },
+    {
+      "id": "cree2019dir001",
+      "type": "legislation",
+      "title": "Directive n°19-001/C-CREE du 23 juillet 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            23
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°22 de 2019",
+      "page": "842-844",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-22.pdf"
+    },
+    {
+      "id": "cree2019dir002",
+      "type": "legislation",
+      "title": "Directive n°19-002/C-CREE du 8 août 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            8,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°37 du 5 novembre 2019",
+      "page": "1454-1455",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf"
+    },
+    {
+      "id": "mali2022loi051",
+      "type": "legislation",
+      "title": "Loi n°2022-051 du 13 décembre 2022 (loi de finances pour 2023)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            13
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°39 de 2022",
+      "page": "1550",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf"
+    },
+    {
+      "id": "mali2025plf2026",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali"
+        }
+      ],
+      "title": "Projet de loi de finances 2026 (DPBEP 2026-2028 et annexes, dont l'état Q des subventions à EDM-SA)",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            26
+          ]
+        ]
+      },
+      "URL": "https://finances.ml/sites/default/files/2025-10/PLF%202026_CNT_v_26-09-2025.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mali2021dpbep2022",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali, Direction générale du budget"
+        }
+      ],
+      "title": "Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2022-2024",
+      "publisher": "Direction générale du budget",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            4
+          ]
+        ]
+      },
+      "note": "URL de publication à retrouver (copie du corpus : dpbep-2022-2024-mali.pdf)."
+    },
+    {
+      "id": "amap2022viechere",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Agence malienne de presse et de publicité"
+        }
+      ],
+      "title": "Mali : le gouvernement étale ses efforts contre la vie chère",
+      "container-title": "Agence malienne de presse et de publicité (AMAP)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            12
+          ]
+        ]
+      },
+      "URL": "https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/",
+      "note": "Compte rendu de la conférence de presse des ministres du Commerce et des Finances du 11 août 2022."
+    },
+    {
+      "id": "mali2001loi064",
+      "type": "legislation",
+      "title": "Loi n°01-064 du 9 juillet 2001 modifiant le Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2001,
+            7,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 de mars 2004",
+      "page": "6",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-04-sp.pdf",
+      "note": "Intitulé exact et pagination complète à vérifier sur le fascicule (mali-2004-104)."
+    },
+    {
+      "id": "mali2000arr2780",
+      "type": "legislation",
+      "title": "Arrêté n°00-2780/MEF-SG du 9 octobre 2000 fixant les valeurs mercuriales à l'importation des hydrocarbures, et note de l'Office national des produits pétroliers « Incidence des prix fournisseurs » (septembre-octobre 2000)",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            10,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°6 du 28 février 2003",
+      "page": "2039-2040",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-06.pdf",
+      "note": "Intitulé de l'arrêté reconstitué d'après son objet ; à vérifier."
+    },
+    {
+      "id": "mali2003arr0232",
+      "type": "legislation",
+      "title": "Arrêté n°03-0232/MEF-SG du 14 février 2003 fixant les taux de la taxe intérieure sur les produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            2,
+            14
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°9 du 31 mars 2004",
+      "page": "328",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-09.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "mali2020arr2177",
+      "type": "legislation",
+      "title": "Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la taxe intérieure sur les produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            6,
+            10
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°19 du 28 juillet 2020",
+      "page": "776-777",
+      "URL": "https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "mali2022loi053",
+      "type": "legislation",
+      "title": "Loi n°2022-053 du 22 décembre 2022 portant création de l'Office malien des produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°39 du 23 décembre 2022",
+      "page": "1551",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "amap2022prixpompe",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Office national des produits pétroliers"
+        }
+      ],
+      "title": "Communiqué relatif au réajustement tarifaire des prix à la pompe",
+      "container-title": "Agence malienne de presse et de publicité (AMAP)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            8
+          ]
+        ]
+      },
+      "URL": "https://amap.ml/2022/06/08/communique-relatif-au-reajustement-tarifaire-des-prix-a-la-pompe/",
+      "note": "Communiqué du directeur général de l'ONAP, Bamako, 7 juin 2022."
+    },
+    {
+      "id": "mali2023courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport sur l'exécution des lois de finances — exercice 2023",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2023.pdf"
+    },
+    {
+      "id": "mali2002dec483",
+      "type": "legislation",
+      "title": "Décret n°02-483/P-RM du 7 octobre 2002 portant suspension de la perception de la TVA sur certains produits",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            10,
+            7
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°28 du 10 octobre 2002",
+      "page": "1094",
+      "URL": "https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf"
+    },
+    {
+      "id": "mali2021arr4712",
+      "type": "legislation",
+      "title": "Arrêté n°2021-4712/MIC-SG du 15 novembre 2021 portant administration des prix du riz brisure non parfumé, de l'huile alimentaire, du sucre et du pain",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°35 du 19 novembre 2021",
+      "page": "1411",
+      "URL": "https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf"
+    },
+    {
+      "id": "mali2022arr0865",
+      "type": "legislation",
+      "title": "Arrêté n°2022-0865/MIC-SG du 6 avril 2022 portant administration des prix de certaines marchandises",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°11 du 29 avril 2022",
+      "page": "447",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-11.pdf"
+    },
+    {
+      "id": "kone2019engrais",
+      "type": "report",
+      "author": [
+        {
+          "family": "Koné"
+        },
+        {
+          "family": "Thériault"
+        },
+        {
+          "family": "Kergna"
+        },
+        {
+          "family": "Smale"
+        }
+      ],
+      "title": "La subvention des engrais au Mali : origines, contexte et évolution",
+      "genre": "Document de recherche",
+      "number": "142",
+      "publisher": "Feed the Future Innovation Lab for Food Security Policy (FSP), Michigan State University",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            8
+          ]
+        ]
+      },
+      "language": "fr",
+      "note": "TODO (bibliographe) : prénoms des auteurs et URL stable (copie lue sur ofvi-abc.nl)."
+    },
+    {
+      "id": "infomatin2023csa",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Info-Matin"
+        }
+      ],
+      "title": "Conseil supérieur de l'agriculture du 5 juin 2023 : prix de cession des engrais pour la campagne 2023-2024",
+      "container-title": "Info-Matin",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "language": "fr",
+      "note": "TODO (bibliographe) : titre exact de l'article, date de parution et URL (titre ici descriptif)."
     }
   ]
 }

@@ -180,35 +180,53 @@
       "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf"
     },
     {
-      "id": "maliPlf2026",
+      "id": "mali2025plf2026",
       "type": "report",
       "author": [
         {
           "literal": "Ministère de l'Économie et des Finances du Mali"
         }
       ],
-      "title": "Projet de loi de finances 2026 — annexe « État Q » : subventions à Énergie du Mali (EDM-SA)",
-      "note": "Annexe lue p. 795-799 (pagination imprimée)"
+      "title": "Projet de loi de finances 2026 (annexes, dont l'état Q des subventions à EDM-SA)",
+      "issued": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "language": "fr",
+      "note": "TODO (bibliographe) : date de dépôt et URL (fichier plf-2026-mali.pdf du corpus west-africa). Clé à harmoniser avec les autres chapitres du volume."
     },
     {
-      "id": "maliDpbep20222024",
+      "id": "mali2021dpbep2022",
       "type": "report",
       "author": [
         {
-          "literal": "Ministère de l'Économie et des Finances du Mali"
+          "literal": "Ministère de l'Économie et des Finances du Mali, Direction générale du budget"
         }
       ],
-      "title": "Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2022-2024"
+      "title": "Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2022-2024",
+      "publisher": "Direction générale du budget",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            4
+          ]
+        ]
+      },
+      "note": "URL de publication à retrouver (copie du corpus : dpbep-2022-2024-mali.pdf)."
     },
     {
-      "id": "amap2022vieChere",
+      "id": "amap2022viechere",
       "type": "article-newspaper",
       "author": [
         {
-          "literal": "Agence malienne de presse (AMAP)"
+          "literal": "Agence malienne de presse et de publicité (AMAP)"
         }
       ],
-      "title": "Mali : le gouvernement étale ses efforts contre la vie chère",
+      "title": "Mali : le Gouvernement étale ses efforts contre la vie chère",
       "container-title": "AMAP",
       "issued": {
         "date-parts": [
@@ -219,7 +237,9 @@
           ]
         ]
       },
-      "URL": "https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/"
+      "URL": "https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/",
+      "language": "fr",
+      "note": "Compte rendu de la conférence de presse des ministres du Commerce et des Finances du 11 août 2022."
     }
   ]
 }

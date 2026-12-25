@@ -9,12 +9,15 @@
 # socle.dispositif. La compensation des carburants est une perte de recettes (TIPP modulée par
 # arrêté), non une dépense : aucune subvention budgétaire explicite n'est fixée par un texte
 # identifié (note, § 2.2).
+# Régimes (filtre des registres du chapitre) : « taxe intérieure sur les produits pétroliers »
+# (cœur), « opérateur public et structure des prix », « gaz butane » (secondaires).
 
 id: carburants
 titre: Fiscalité modulable des produits pétroliers (TIPP) et modération des prix des carburants
 etapes:
   - id: onap-1992
     periode: 27 août 1992
+    regime: opérateur public et structure des prix
     nature: >
       L'État crée l'Office national des produits pétroliers (ONAP), opérateur public du secteur.
       Ses missions et ses ressources ne sont pas établies par un texte identifié ici ; la loi de
@@ -31,6 +34,7 @@ etapes:
 
   - id: mercuriales-2000
     periode: 9 octobre 2000
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       Le ministre chargé des Finances fixe des « valeurs mercuriales » à l'importation des
       hydrocarbures (axe Dakar, sortie de dépôt : super 230 F, ordinaire 141,51 F, gas-oil 9,33 F
@@ -48,6 +52,7 @@ etapes:
 
   - id: structures-2001
     periode: 6 avril 2001 - novembre 2003
+    regime: opérateur public et structure des prix
     nature: >
       Des arrêtés publient la structure indicative des prix des carburants : prix fournisseurs,
       frais d'approche, droits de porte, taxe intérieure, TVA, marges « consensuelles » et prix
@@ -65,6 +70,7 @@ etapes:
 
   - id: tipp-2001
     periode: 9 juillet 2001
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       L'État insère au Code général des impôts une « taxe frappant les produits pétroliers »
       (art. 593-1 à 593-6) : essences, carburéacteur, pétrole lampant, gas-oil, fuel-oils et
@@ -89,6 +95,7 @@ etapes:
 
   - id: taux-2003
     periode: 14 février 2003
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       Le ministre chargé des Finances fixe les taux de la taxe en francs CFA par kilo net, par
       produit et par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou), pour les produits
@@ -110,6 +117,7 @@ etapes:
 
   - id: taux-2003-2014
     periode: 2003-2014
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       Une série d'arrêtés du ministre chargé des Finances révise les taux de la taxe ; deux
       d'entre eux ouvrent de nouveaux axes : les importations en provenance de Mauritanie (2009)
@@ -127,6 +135,7 @@ etapes:
 
   - id: taux-2020
     periode: 10 juin 2020
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       Le ministre chargé des Finances fixe les taux de la taxe selon onze sources
       d'approvisionnement : Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema,
@@ -148,6 +157,7 @@ etapes:
 
   - id: butane-2022
     periode: fin mai 2022
+    regime: gaz butane
     nature: >
       Le butane, à taux de taxe nul depuis 2003, est subventionné ; lors de leur conférence de
       presse du 11 août 2022, les ministres du Commerce et des Finances indiquent que cette
@@ -165,6 +175,7 @@ etapes:
 
   - id: moderation-2022
     periode: 8 juin 2022
+    regime: taxe intérieure sur les produits pétroliers
     nature: >
       Selon le communiqué de l'ONAP du 7 juin 2022, le prix du litre passe de 762 à 811 F pour
       le super et de 760 à 809 F pour le gas-oil à compter du 8 juin 2022, contre des prix de
@@ -186,6 +197,7 @@ etapes:
 
   - id: omap-2022
     periode: 22 décembre 2022
+    regime: opérateur public et structure des prix
     nature: >
       L'Office malien des produits pétroliers (OMAP), établissement public à caractère
       industriel et commercial, succède à l'ONAP, dont il reprend le patrimoine. Il est chargé de
@@ -194,7 +206,6 @@ etapes:
       budget d'État ». La loi abroge la loi de 1992 (art. 6).
     date_effet: "2022-12-22"
     portee: etape
-    rupture_de: tipp-2001
     statut: verifie
     avant: Office national des produits pétroliers (loi de 1992)
     apres: Office malien des produits pétroliers, EPIC dont les ressources comprennent une « subvention du budget d'État »

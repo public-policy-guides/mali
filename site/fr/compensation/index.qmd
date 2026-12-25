@@ -4,7 +4,23 @@ Ce volume présente les **subventions aux prix** au Mali : celles qui abaissent 
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : plan du volume, une fois les chapitres rédigés (électricité, carburants, denrées et intrants). -->
+Le volume suit trois manières dont l'État malien abaisse un prix. L'**électricité** est le seul cas d'une
+subvention budgétaire inscrite chaque année et chiffrée : le tarif fixé par la Commission de régulation
+de l'électricité et de l'eau reste inférieur au coût de production, et l'État compense Énergie du Mali.
+Le chapitre suit les grilles tarifaires depuis 2004, le tarif social et la série de la subvention depuis
+2010. Pour les **carburants**, la compensation passe par l'impôt : la taxe intérieure sur les produits
+pétroliers, créée en 2001 avec des taux fixés par arrêté, est réduite quand les cours montent ; son
+rendement en donne la mesure, comme en 2022. Le dernier chapitre réunit les **denrées de base**
+(prix plafonds fixés par arrêté, allègements de droits à l'importation) et les **intrants agricoles**,
+dont la subvention des engrais, instaurée en 2008. Les chiffres viennent des lois de finances, en premier
+lieu de l'état annexé sur les subventions à Énergie du Mali ; quand les sources divergent, le texte le
+signale plutôt que de trancher.
+
+## Le plan du volume {#sec-compensation-plan}
+
+- @sec-electricite — Le tarif de l'électricité fixé sous le coût de production et la compensation que l'État verse chaque année à Énergie du Mali, inscrite dans un état annexé à la loi de finances ; le tarif social des petits compteurs ; l'exonération des achats d'hydrocarbures d'Énergie du Mali. Le chapitre suit les grilles tarifaires depuis 2004 et la série de la subvention depuis 2010.
+- @sec-carburants — La taxe intérieure sur les produits pétroliers, créée en 2001 avec des taux fixés par arrêté, dont la réduction amortit la hausse des cours : la compensation y est une perte de recettes et non une dépense. Le chapitre donne son rendement, dont celui de 2022, et les prix à la pompe annoncés cette année-là.
+- @sec-denrees — Les prix plafonds des denrées de base fixés par arrêté, les allègements de droits à l'importation, dont la suspension de la TVA sur le riz et le sel en 2002, et la subvention des engrais, instaurée en 2008 selon les études faute de texte identifié.
 
 {{< include _gen/overview-families.md >}}
 

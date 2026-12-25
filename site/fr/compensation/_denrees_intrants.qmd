@@ -20,8 +20,8 @@ ENGRAIS = "engrais"
 Ce chapitre réunit deux politiques par lesquelles l'État malien abaisse le prix de produits de
 première nécessité. La première s'adresse aux **consommateurs** de denrées de base : le riz, le
 sucre, l'huile alimentaire, le pain et, depuis 2022, la farine de blé, l'aliment bétail et le
-ciment. Elle ne passe par aucune dépense inscrite au budget. L'État fixe par arrêté des prix
-plafonds, à tous les stades de la commercialisation, et renonce en contrepartie à une partie des
+ciment. Elle ne passe par aucune dépense inscrite au budget. L'État fixe par arrêté des [prix
+plafonds](#g-prix-plafond), à tous les stades de la commercialisation, et renonce en contrepartie à une partie des
 droits et taxes perçus à l'importation. La seconde s'adresse aux **producteurs agricoles** : depuis
 la campagne 2008-2009, l'État subventionne les engrais, que les producteurs achètent à un prix de
 cession inférieur à leur prix de marché. Cette fois, il s'agit d'un transfert budgétaire.
@@ -97,7 +97,7 @@ Le chapitre suit les deux politiques l'une après l'autre. Pour les denrées : l
 de 2002 (@sec-denrees-2002), le fonctionnement des prix plafonds (@sec-denrees-plafonds), les
 arrêtés de novembre 2021 et d'avril 2022 (@sec-denrees-2021-2022), l'état du droit au 29 avril 2022
 (@sec-denrees-etat) et les allègements fiscaux à l'importation (@sec-denrees-allegements). Pour les
-engrais : l'origine de la subvention en 2008 (@sec-denrees-engrais-origine), le prix de cession
+engrais : l'origine de la subvention en 2008 (@sec-denrees-engrais-origine), le [prix de cession](#g-prix-de-cession)
 (@sec-denrees-engrais-cession), la situation récente et ses montants discordants
 (@sec-denrees-engrais-etat) et la prise en charge des crédits d'intrants cotonniers
 (@sec-denrees-engrais-coton). La série de la subvention des engrais de 2008 à 2017 vient en fin de
@@ -383,8 +383,6 @@ Markdown(dispositif.registre_md(
 Une seule famille de chiffres décrit ces politiques sur plusieurs années : celle des études. Aucune
 série budgétaire (lois de finances, tableau des opérations financières de l'État) n'isole la
 subvention des engrais ou le coût des allègements sur les denrées dans les documents relevés.
-
-### La subvention des engrais selon Koné et al. (2019), campagnes 2008-2009 à 2017-2018 {#sec-denrees-longue-kone}
 
 L'étude de Koné, Thériault, Kergna et Smale reproduit, dans son tableau 2, les quantités d'engrais
 subventionnées et le montant de la subvention pour chaque campagne de 2008-2009 à 2017-2018, d'après

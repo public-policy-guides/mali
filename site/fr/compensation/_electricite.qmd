@@ -1,0 +1,636 @@
+# L'électricité {#sec-electricite}
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+import pandas as pd
+from IPython.display import Markdown
+from ppg_core import dispositif, quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
+
+fr.set_cache_dir(".figcache")
+fr.charger_catalogue(racine() / "catalog.yml")
+disp = dispositif.charger(racine() / "dispositifs" / "electricite.yml")
+SOCIAL = "tarif social (compteurs 2 fils 5 A)"
+```
+
+Au Mali, l'électricité distribuée par la société Énergie du Mali (EDM-SA) se vend à des tarifs
+fixés par l'autorité publique, et ces tarifs sont inférieurs à ce que coûte le kilowattheure. L'État
+comble une partie de l'écart en versant chaque année à l'opérateur une [subvention d'exploitation](#g-subvention-exploitation).
+C'est ce mécanisme, un tarif réglementé fixé sous le coût et une compensation versée par l'État à
+l'opérateur, que décrit ce chapitre. Il profite à tous les abonnés : aux ménages raccordés en [basse
+tension](#g-basse-moyenne-tension), qu'ils relèvent du [tarif social](#g-tarif-social) ou du tarif normal, comme aux industriels raccordés en
+moyenne tension.
+
+Le cadre actuel date de 2000. Par l'ordonnance n°00-019/P-RM du 15 mars 2000, l'État se fait maître
+d'ouvrage du service public de l'électricité et pose que les tarifs réglementés sont des
+**[prix plafonds](#g-prix-plafond)** fondés sur les coûts budgétisés [@mali2000ord019, art. 7 et 42]. La même année,
+une commission de régulation reçoit le pouvoir d'approuver les grilles tarifaires
+[@mali2000ord021, art. 4], et le contrat de [concession](#g-concession) conclu avec EDM-SA prévoit qu'une hausse
+brusque des tarifs peut être refusée moyennant « toute forme de compensation appropriée » au profit
+de l'opérateur (art. 54, cité par [@cree2009dir001, p. 921]).
+
+::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
+Les directives de la [Commission de régulation de l'électricité et de l'eau](#g-cree) (CREE) portent chacune
+une date d'effet, écrite dans leur dispositif : c'est elle qui date les grilles tarifaires (la
+directive du 6 février 2013 vaut ainsi à compter du [1^er^ février 2013]{.insecable}). Pour
+l'ordonnance de 2000 et pour l'avenant de 2013 au contrat de concession, faute de clause d'effet
+relevée, la date retenue est celle de leur signature. Les textes ont été recherchés au Journal
+officiel jusqu'à la fin de 2022 ; le dernier texte tarifaire identifié est la directive n°19-002,
+applicable au [1^er^ septembre 2019]{.insecable}. Les chiffres de la subvention, eux, se datent par
+année civile et viennent de l'annexe budgétaire « État Q » du projet de loi de finances pour 2026,
+qui couvre 2015 à 2024 [@mali2025plf2026, pp. 795-799].
+:::
+
+## Vue d'ensemble {#sec-electricite-vue}
+
+Le dispositif ne compte qu'un texte fondateur lu, celui de 2000 ; les textes suivants l'appliquent
+ou l'ajustent. Le @tbl-electricite-etapes en présente la loi fondatrice et les principales étapes.
+
+: L'électricité : la loi fondatrice et les principales étapes, 2000-2019 {#tbl-electricite-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [15 mars 2000]{.insecable}, ordonnances n°00-019 et n°00-021 ; contrat de concession du [21 novembre 2000]{.insecable} ([registre](#r-cadre-2000)) [@mali2000ord019 ; @mali2000ord021] | tarifs réglementés comme « prix plafonds » fondés sur les coûts budgétisés (art. 42) ; « toute forme de compensation appropriée » au profit de l'opérateur (contrat, art. 54) | tarification nationale hors d'un cadre de régulation identifié → État maître d'ouvrage, grilles approuvées par la CREE, compensation de l'opérateur prévue | le tarif réglementé et sa compensation |
+| [1^er^ janvier 2004]{.insecable}, directive n°04-0003/C-CREE ([registre](#r-tarifs-2004)) [@cree2004dir0003] | objet non relevé ; les considérants rappellent l'accord de 2001 « pour la compensation de EDM-S.A par l'État » | grille antérieure non établie → tarif social à quatre tranches (59 à 105 F/kWh), tarif normal à deux tranches (101 et 118 F/kWh) | le premier tarif social lu |
+| [1^er^ février 2013]{.insecable}, directive n°13-001/C-CREE ([registre](#r-tarifs-2013)) [@cree2013dir001] | objet non relevé ; subvention d'exploitation de 2,3 milliards pour 2013 « à titre provisoire » (art. 2) | social 59-91-94-108, normal 106-124 → social 59-94-109-130, normal 109-130 (F/kWh) | la grille basse tension encore appliquée en 2024 ; une subvention inscrite dans une directive |
+| [1^er^ juillet 2014]{.insecable}, directive n°14-001/C-CREE, abandonnée au [1^er^ décembre 2014]{.insecable} ([registre](#r-plafond-social-2014)) [@cree2014dir001 ; @cree2014dir002] | « éviter toute capture injustifiée de subventions croisées » (considérants) | tarif social sur toute la consommation → sur les 100 premiers kWh, puis retour à l'état antérieur | le ciblage du tarif social par la quantité, aussitôt retiré |
+| [1^er^ août 2019]{.insecable}, directive n°19-001/C-CREE ([registre](#r-tarifs-2019)) [@cree2019dir001] | tarifs basse tension « maintenus à leur niveau de 2014 » (art. 2) | moyenne tension avec heures creuses → +3,16 %, heures creuses supprimées ; basse tension inchangée | l'indexation de la moyenne tension sur les prix à la consommation |
+
+Trois traits ressortent de ce tableau et des chiffres de l'annexe budgétaire.
+
+- **La grille basse tension n'a pas changé depuis février 2013.** Le tarif social va de 59 à 130 F
+  CFA par kWh hors TVA et le tarif normal de 109 à 130 F ; en 2019, l'État les maintient
+  expressément « à leur niveau de 2014 » [@cree2013dir001 ; @cree2019dir001, art. 2].
+- **Tous les abonnés sont subventionnés, pas seulement le tarif social.** En 2024, la subvention de
+  60 milliards de F CFA représente 40,72 F par kWh facturé ; tous les prix de vente étant inférieurs
+  aux 136,35 F de recette par kWh qui en résultent, « tous les clients ont bénéficié de la
+  subvention » [@mali2025plf2026, pp. 796-798]. Le tarif social en reçoit 39,58 %
+  (@sec-electricite-social).
+- **Le tarif social est majoritaire parmi les abonnés.** Fin 2024, 531 250 des 915 282 clients
+  d'EDM-SA, soit 58,04 %, relèvent du tarif social, accordé à tout compteur 2 fils 5 ampères sans
+  condition de revenu [@mali2025plf2026, p. 798].
+
+**Ce que pèse la subvention.** En 2024, les 60 milliards de F CFA versés à EDM-SA représentent
+1,75 % des dépenses totales et prêts nets de l'État retracés au
+[tableau des opérations financières de l'État](#g-tofe) et 0,38 % du PIB (base 2015). De 2015 à
+2024, la subvention varie entre 30 milliards (2020) et 75 milliards (2019), soit entre 1,10 % (2023)
+et 3,20 % (2019) de la dépense de l'État (@fig-electricite-subvention). Ces parts sont calculées,
+non observées ; la subvention elle-même est celle de l'annexe « État Q » [@mali2025plf2026, p. 796].
+
+Le chapitre présente d'abord la mise en place du cadre de 2000 et la première compensation
+(@sec-electricite-mise-en-place), puis la manière dont se forme la subvention, de l'écart entre
+coût et prix de vente au montant versé (@sec-electricite-calcul). Il suit ensuite les grilles
+tarifaires de 2004 à 2019 (@sec-electricite-etapes) et donne l'état du droit au 1^er^ septembre 2019
+(@sec-electricite-etat). Trois aménagements viennent après : le tarif social et la répartition de
+la subvention entre catégories d'abonnés (@sec-electricite-social), l'exonération des achats
+d'hydrocarbures d'EDM-SA (@sec-electricite-exoneration) et la TVA sur les premiers kWh
+(@sec-electricite-tva). La série de la subvention, de 2010 à 2024, vient en fin de chapitre
+(@sec-electricite-longue).
+
+## La mise en place du cadre de 2000 {#sec-electricite-mise-en-place}
+
+Avant 2000, des tableaux de « tarification nationale basse tension » paraissent au Journal officiel,
+en 1998 et en 1999 ([registre](#r-bt-1998)). Leur contenu (nombre de tranches, prix, existence d'une
+tranche sociale) n'est pas établi ici ; on ne sait donc pas ce que le cadre de 2000 reprend de la
+tarification antérieure ni ce qu'il en écarte.
+<!-- RECHERCHE electricite-bt-1998 : tableaux EI de tarification nationale basse tension,
+mali-1998-12 et mali-1999-28 (voir docs/notes/depouillement-compensation.md, Reports 2) -->
+<!-- TODO (documentaliste) : histoire du service public de l'électricité de la période coloniale à
+2000, statut juridique et création d'EDM-SA, privatisation de 1999-2000 (dépouillement, Reports 7). -->
+
+### Un service public concédé et régulé {#sec-electricite-cadre}
+
+Le cadre de 2000 tient en trois textes et un contrat. L'ordonnance n°00-019/P-RM du 15 mars 2000
+fait de l'État le **maître d'ouvrage** du service public de l'électricité : c'est lui qui en
+organise la fourniture, qu'il confie à un opérateur [@mali2000ord019, art. 7]
+([15 mars 2000](#r-cadre-2000)). Elle pose que les tarifs réglementés sont des **prix plafonds**
+fondés sur les coûts budgétisés, c'est-à-dire des prix maximaux calculés à partir des coûts
+prévisionnels du service [@mali2000ord019, art. 42]. Elle admet la **[péréquation tarifaire](#g-perequation-tarifaire)** dans le
+périmètre concédé, un même tarif s'appliquant quel que soit le coût local de desserte, et crée un
+fonds d'électrification rurale [@mali2000ord019, art. 50].
+
+L'ordonnance n°00-021/P-RM du même jour institue la Commission de régulation de l'électricité et de
+l'eau (CREE), ratifiée par la loi n°00-080 du 22 décembre 2000. La CREE approuve les grilles
+tarifaires, veille à l'équilibre du secteur et défend les intérêts des usagers [@mali2000ord021,
+art. 4]. C'est elle qui, par ses directives publiées au Journal officiel, fixe désormais les prix du
+kWh ; les directives de 2004, 2009, 2014 et 2019 rappellent cette compétence dans leurs visas
+[@cree2004dir0003, pp. 47-48 ; @cree2019dir001, p. 842].
+
+Le contrat de concession du 21 novembre 2000, approuvé par le décret n°00-580/P-RM du
+22 novembre 2000, lie l'État à EDM-SA [@cree2019dir001, p. 842]. Son article 54 contient le
+mécanisme qui fonde la subvention : la CREE peut s'opposer à une hausse brusque des tarifs et fixe
+alors, avec le maître d'ouvrage, « toute forme de compensation appropriée » au profit de
+l'opérateur. Cet article n'est connu que par sa citation dans les directives de 2009 et de 2014
+[@cree2009dir001, p. 921 ; @cree2014dir001, p. 1060] ; le contrat lui-même n'est pas lu.
+<!-- RECHERCHE electricite-contrat-2000 : texte du contrat de concession du 21 novembre 2000 et de
+son article 54 (voir docs/notes/depouillement-compensation.md, § 1.1) -->
+
+Aucun texte n'institue en tant que telle une « subvention à EDM » : la compensation naît de cet
+article du contrat et se lit ensuite dans les directives de la CREE et dans les lois de finances
+[@mali2025plf2026, p. 796].
+
+### La première compensation, 2001 {#sec-electricite-2001}
+
+La compensation joue dès la première année du cadre. Selon les considérants de la directive de 2004,
+l'indexation des tarifs aurait dû les faire monter de 26,5 % en 2001 ; la hausse appliquée a été de
+5 %, « le solde ayant fait l'objet d'un accord pour la compensation de EDM-S.A par l'État »
+[@cree2004dir0003, p. 48] ([2001](#r-compensation-2001)). L'accord lui-même n'est connu que par ce
+considérant : ni son montant ni sa durée ne sont établis ici. Dès 2001, le partage est donc posé :
+l'État retient la hausse des tarifs que l'indexation commande et prend à sa charge, au profit de
+l'opérateur, la part non répercutée.
+<!-- RECHERCHE electricite-accord-2001 : accord de compensation État – EDM-SA de 2001 (voir
+docs/notes/depouillement-compensation.md, § 1.2) -->
+
+## Comment se forme la subvention {#sec-electricite-calcul}
+
+La subvention compense l'écart entre ce que coûte l'électricité et ce que les tarifs rapportent.
+L'annexe « État Q » en donne les deux termes, année par année, de 2015 à 2024 : le **coût moyen de
+production**, par kWh produit, et le **prix moyen de vente**, par kWh vendu, ce dernier « sans les
+primes fixes, pénalités, majoration, minoration de la moyenne tension » [@mali2025plf2026, p. 796].
+Les deux grandeurs ne portent pas sur la même quantité : entre le kWh produit et le kWh vendu
+s'interposent les pertes de distribution, de 17,9 % en 2024 [@mali2025plf2026, p. 799].
+
+```{python}
+#| label: fig-electricite-cout-prix
+#| echo: false
+#| output: asis
+# Données : PLF 2026, état Q, p. 796 ; IHPC BCEAO ; conversion en F CFA de 2025 précalculée dans
+# le figdata (la cellule ne calcule rien).
+df = pd.read_csv("figdata/electricite-etat-q-2015-2024.csv", comment="#")
+fr.register_provenance(
+    "electricite-etat-q",
+    titre="EDM-SA : subvention, résultats, coût moyen de production et prix moyen de vente, 2015-2024",
+    sources=["mali2025plf2026"], unite="millions de F CFA ; F CFA par kWh", perimetre="Mali",
+    caveats="Annexe « État Q » du PLF 2026, tableau des données historiques, p. 796.")
+annees = df["annee"].tolist()
+v_courant = quarto.figure_series(
+    annees, {"Coût moyen de production (par kWh produit)": df["cout_moyen_production_fcfa_kwh"].tolist(),
+             "Prix moyen de vente (par kWh vendu)": df["prix_moyen_vente_fcfa_kwh"].tolist()},
+    xlabel="Année", ylabel="F CFA courants par kWh")
+v_constant = quarto.figure_series(
+    annees, {"Coût moyen de production (par kWh produit)": df["cout_moyen_fcfa2025_kwh"].tolist(),
+             "Prix moyen de vente (par kWh vendu)": df["prix_moyen_fcfa2025_kwh"].tolist()},
+    xlabel="Année", ylabel="F CFA de 2025 par kWh")
+for v in (v_courant, v_constant):
+    v.axes[0].axvline(2019, color="grey", linestyle="--", linewidth=0.8)
+tab = df[["annee", "cout_moyen_production_fcfa_kwh", "prix_moyen_vente_fcfa_kwh",
+          "cout_moyen_fcfa2025_kwh", "prix_moyen_fcfa2025_kwh"]].rename(columns={
+    "annee": "Année",
+    "cout_moyen_production_fcfa_kwh": "Coût moyen de production<br>(F CFA courants/kWh)",
+    "prix_moyen_vente_fcfa_kwh": "Prix moyen de vente<br>(F CFA courants/kWh)",
+    "cout_moyen_fcfa2025_kwh": "Coût moyen de production<br>(F CFA de 2025/kWh)",
+    "prix_moyen_fcfa2025_kwh": "Prix moyen de vente<br>(F CFA de 2025/kWh)"})
+Markdown(quarto.figure_tabs(
+    [("F CFA courants", v_courant), ("F CFA de 2025", v_constant)],
+    tab, slug="electricite-cout-prix",
+    series_ids=("electricite-etat-q", "ml.ipc", "ml.ipc_base2023"),
+    generated="{{< meta date >}}",
+    caption=("EDM-SA : coût moyen de production et prix moyen de vente de l'électricité, "
+             "2015-2024 (F CFA courants et F CFA de 2025 par kWh)"),
+    sources_md=("- Coût moyen de production et prix moyen de vente : projet de loi de finances "
+                "pour 2026, annexe « État Q », données historiques [@mali2025plf2026, p. 796].\n"
+                "- Indice des prix : BCEAO, indice harmonisé des prix à la consommation, base 2014, "
+                "prolongé en 2025 par l'indice base 2023 [@bceaoeden]."),
+    note_lecture=(
+        "Le coût moyen est rapporté au kWh produit, le prix moyen au kWh vendu ; les pertes de "
+        "distribution (17,9 % en 2024) séparent les deux quantités. Le prix moyen de vente "
+        "s'entend sans les primes fixes, pénalités, majoration et minoration de la moyenne "
+        "tension. F CFA de 2025 : valeur courante multipliée par le rapport de l'indice des prix "
+        "de 2025 à celui de l'année ; valeurs calculées, non observées. Trait vertical : "
+        "directive n°19-001 (1er août 2019), qui maintient la basse tension et indexe la moyenne "
+        "tension. La grille basse tension est inchangée sur toute la période (directive de 2013)."),
+))
+```
+
+**L'écart entre coût et prix se creuse à partir de 2019.** De 2015 à 2018, le coût moyen de
+production reste entre 102 et 104 F CFA par kWh et le prix moyen de vente entre 95 et 97 F ; l'écart
+est d'environ 6 à 8 F. Il atteint 30 F en 2019, puis 65 F en 2022, quand le coût monte à 168 F pour un prix
+de 103,26 F, et reste proche de 60 F en 2024 (155 F contre 95,63 F) (@fig-electricite-cout-prix).
+**En monnaie constante, le prix baisse.** Exprimé en F CFA de 2025, le prix moyen de vente passe de
+118,2 F en 2015 à 97,9 F en 2024, tandis que le coût passe de 127,5 à 158,6 F : à grille nominale
+inchangée, la hausse des prix à la consommation réduit d'année en année la valeur réelle du tarif
+(@fig-electricite-cout-prix).
+
+L'annexe présente le résultat d'EDM-SA avant et après subvention. La subvention de l'année est
+égale à leur différence ; l'annexe le vérifie pour 2019 (75 milliards) et pour 2024 (60 milliards)
+[@mali2025plf2026, p. 796]. Elle ne couvre jamais tout le déficit : de 2015 à 2024, EDM-SA reste en
+perte après subvention chaque année (@fig-electricite-subvention, @sec-electricite-longue-etatq).
+Rapportée au résultat avant subvention, elle en couvre 76 % en 2015, 63 % en 2019, 18 % en 2022 et
+49 % en 2024 (parts calculées, non observées).
+
+Le montant de la subvention n'est fixé par aucune formule identifiée. L'ordonnance de 2000 dit
+comment se fixent les tarifs (des plafonds fondés sur les coûts budgétisés) et le contrat dit que
+la part non répercutée peut être compensée, mais aucun texte identifié ne dit comment cette part se
+calcule. En 2013, l'État et EDM-SA ajoutent au contrat de concession, par un avenant n°1 approuvé
+par le décret n°2013-703/P-RM du 2 septembre 2013, une formule d'indexation annuelle des tarifs
+[@cree2014dir001, p. 1060] ([2 septembre 2013](#r-indexation-2013)) ; cette formule n'est pas
+relevée ici.
+<!-- RECHERCHE electricite-indexation-2013 : formule d'indexation de l'avenant n°1 (décret
+n°2013-703/P-RM du 2 septembre 2013) (voir docs/notes/depouillement-compensation.md, § 1.1) -->
+
+::: {.callout-note title="Encadré — La subvention par kWh facturé"}
+L'annexe « État Q » rapporte la subvention de l'année à l'énergie facturée :
+
+$$s = \frac{S}{Q_f}$$
+
+où $S$ est la subvention versée à EDM-SA dans l'année (en F CFA), $Q_f$ l'énergie facturée aux
+abonnés (en kWh) et $s$ la subvention par kWh facturé. En 2024, $S$ = 60 milliards de F CFA et
+$Q_f$ = 1 473,5 GWh, d'où $s$ = 40,72 F CFA par kWh. Ajoutée au prix moyen de vente de 95,63 F,
+elle porte la recette d'EDM-SA à 136,35 F par kWh facturé [@mali2025plf2026, pp. 796-797]. Ces
+valeurs sont celles de 2024 ; $S$ et $Q_f$ changent chaque année. La répartition de $S$ entre
+catégories d'abonnés est présentée en @sec-electricite-social.
+:::
+
+## Les grilles tarifaires, de 2004 à 2019 {#sec-electricite-etapes}
+
+Les grilles basse tension se lisent dans les tableaux E1 et E2 annexés aux directives de la CREE.
+Le **tarif social** s'applique à tout abonné équipé d'un compteur 2 fils de 5 ampères, sans
+condition de revenu ; il compte quatre tranches de consommation mensuelle. Le **tarif normal**
+s'applique aux autres abonnés basse tension ; il en compte deux. Le @tbl-electricite-grilles réunit les grilles lues.
+<!-- TODO (documentaliste) : mode d'application des tranches (prix par tranche ou prix unique selon la consommation) non relevé dans le dépouillement. -->
+
+: Tarif social et tarif normal en basse tension, grilles des directives CREE, 2004-2019 (F CFA courants par kWh, hors TVA) {#tbl-electricite-grilles .controle-source}
+
+| Date d'effet et texte | Social<br>0-50 kWh | Social<br>51-100 kWh | Social<br>101-200 kWh | Social<br>plus de 200 kWh | Normal<br>0-200 kWh | Normal<br>plus de 200 kWh |
+|---|---|---|---|---|---|---|
+| [1^er^ janvier 2004]{.insecable}, directive n°04-0003 | 59 | 91 | 91 | 105 | 101 | 118 |
+| [1^er^ juillet 2009]{.insecable}, directive n°09-001 | 59 | 91 | 94 | 108 | 106 | 124 |
+| [1^er^ février 2013]{.insecable}, directive n°13-001 | 59 | 94 | 109 | 130 | 109 | 130 |
+| [1^er^ juillet 2014]{.insecable}, directive n°14-001 | 59 | 94 | tarif normal | tarif normal | 109 | 130 |
+| [1^er^ décembre 2014]{.insecable}, directive n°14-002 | 59 | 94 | 109 | 130 | 109 | 130 |
+| [1^er^ août 2019]{.insecable}, directive n°19-001 | 59 | 94 | 109 | 130 | 109 | 130 |
+| [1^er^ septembre 2019]{.insecable}, directive n°19-002 | 59 | 94 | 109 | 130 | 109 | 130 |
+
+Source : directive n°04-0003/C-CREE, art. 4 et tableau E1 [@cree2004dir0003, pp. 47-49] (J.O.
+spécial n°7, octobre 2004) ; directive n°09-001/C-CREE, art. 3 et tableau E1 [@cree2009dir001,
+pp. 921-923] (J.O. n°23, 5 juin 2009) ; directive n°13-001/C-CREE, art. 2-3 et tableau E1
+[@cree2013dir001, pp. 2-5] (J.O. spécial n°2, février 2013) ; directive n°14-001/C-CREE, art. 2
+[@cree2014dir001, pp. 1060-1063] (J.O. n°27, 4 juillet 2014) ; directive n°14-002/C-CREE, art. 3
+et tableau E2 [@cree2014dir002, pp. 1957-1958] (J.O. n°49, 5 décembre 2014) ; directive
+n°19-001/C-CREE, art. 2 [@cree2019dir001, pp. 842-844] (J.O. n°22, 19 juillet 2019) ; directive
+n°19-002/C-CREE, tableau E2 [@cree2019dir002, pp. 1454-1455] (J.O. n°37, 5 novembre 2019).
+
+*Note de lecture.* Tarif social : compteurs 2 fils 5 ampères, sans condition de revenu ; tarif
+normal : autres abonnés basse tension. Tranches de consommation mensuelle. « tarif normal » : du
+1^er^ juillet au 30 novembre 2014, la consommation des compteurs sociaux au-delà de 100 kWh est
+facturée au tarif normal. Les directives de 2014 (décembre) et de 2019 reproduisent la grille de
+2013 sans la modifier. Montants en F CFA courants : la grille étant inchangée en valeur nominale
+depuis 2013, sa valeur réelle baisse avec la hausse des prix (@sec-electricite-calcul). Les grilles
+antérieures à 2004 ne sont pas établies.
+
+### La grille de 2004 et la première compensation écrite {#sec-electricite-2004}
+
+La directive n°04-0003/C-CREE du 18 mai 2004 fixe, à compter du 1^er^ janvier 2004, la première
+grille basse tension lue [@cree2004dir0003, art. 4] ([1^er^ janvier 2004](#r-tarifs-2004)). Le
+tarif social y compte quatre tranches, à 59, 91, 91 et 105 F CFA par kWh hors TVA ; le tarif normal
+deux, à 101 et 118 F. La directive ne crée pas le tarif social : faute de lecture des grilles de
+1998 et de 1999, sa date de naissance n'est pas établie. Ses considérants rappellent l'accord de
+compensation de 2001 (@sec-electricite-2001).
+
+**Entre 2004 et 2009**, les tarifs ne bougent pas. Selon les considérants de la directive de 2009,
+ils restent gelés de 2005 à 2008 pendant que les prix des hydrocarbures montent
+[@cree2009dir001, pp. 921-922].
+
+### Le relèvement de 2009 {#sec-electricite-2009}
+
+La directive n°09-001/C-CREE du 26 mai 2009 relève, à compter du 1^er^ juillet 2009, les tranches
+supérieures des deux tarifs [@cree2009dir001, art. 3] ([1^er^ juillet 2009](#r-tarifs-2009)). Au
+tarif social, les deux premières tranches restent à 59 et 91 F ; la troisième passe de 91 à 94 F,
+la quatrième de 105 à 108 F. Au tarif normal, les deux tranches passent de 101 à 106 F et de 118 à
+124 F. Dans le même texte, la CREE fait état de l'exonération des achats d'hydrocarbures d'EDM-SA
+(art. 2), traitée en @sec-electricite-exoneration.
+
+**Entre 2009 et 2013**, aucune grille nouvelle n'est identifiée. En 2011, un numéro spécial du
+Journal officiel republie les textes du cadre de 2000 et les directives de 2004 et de 2009 ; il ne
+porte pas de tarif nouveau [@mali2000ord019].
+
+### La grille de 2013, toujours appliquée {#sec-electricite-2013}
+
+La directive n°13-001/C-CREE du 6 février 2013 fixe, à compter du 1^er^ février 2013, la grille
+basse tension encore appliquée en 2024 [@cree2013dir001, art. 2-3] ([1^er^ février 2013](#r-tarifs-2013)) :
+59, 94, 109 et 130 F CFA par kWh au tarif social, 109 et 130 F au tarif normal. La deuxième tranche
+sociale passe de 91 à 94 F, la troisième de 94 à 109 F, la quatrième de 108 à 130 F ; les deux
+tarifs ont désormais les mêmes prix au-delà de 100 kWh. C'est aussi la première directive lue qui
+chiffre la subvention : ses considérants font état d'une subvention d'exploitation de 20 milliards
+de F CFA pour 2012, et son article 2 en inscrit une de 2,3 milliards pour 2013 « à titre provisoire »
+[@cree2013dir001, p. 3].
+
+**Entre 2013 et 2019**, la grille basse tension reste celle de 2013, à l'exception des cinq mois de
+2014 où la tranche sociale est plafonnée à 100 kWh (@sec-electricite-plafond-2014).
+
+### Le gel de la basse tension et l'indexation de la moyenne tension, 2019 {#sec-electricite-2019}
+
+La directive n°19-001/C-CREE du 23 juillet 2019, applicable au 1^er^ août 2019, maintient les tarifs
+basse tension « à leur niveau de 2014 » [@cree2019dir001, art. 2] ([1^er^ août 2019](#r-tarifs-2019)).
+Elle relève en revanche de 3,16 % les tarifs de la moyenne tension et la première tranche de
+l'éclairage public, par indexation sur l'indice harmonisé des prix à la consommation, et supprime
+les heures creuses. Ses considérants indiquent que le Gouvernement « envisage à l'avenir d'éliminer
+l'attribution de subventions d'exploitation » et mentionnent une étude de restructuration de la
+dette d'EDM-SA conduite par la Banque mondiale [@cree2019dir001, p. 843]. Cette intention est un
+considérant, non une règle : aucun texte identifié ne la met en œuvre. Le 1^er^ septembre 2019, la
+directive n°19-002/C-CREE remplace le tableau de l'éclairage public et reproduit sans changement la
+grille des abonnés [@cree2019dir002, p. 1455] ([1^er^ septembre 2019](#r-eclairage-2019)).
+
+En 2023, l'État ajoute un instrument de transparence : la loi de finances pour 2023 prévoit qu'un
+état des subventions à EDM-SA, l'« État Q », est annexé au budget [@mali2022loi051, art. 43]
+([1^er^ janvier 2023](#r-etat-q-2023)). C'est cette annexe, dans le projet de loi de finances pour
+2026, qui fournit les chiffres de ce chapitre.
+
+::: {.callout-warning title="Des sources qui ne concordent pas"}
+Plusieurs écarts entre les sources sont signalés ici sans être tranchés.
+
+- **La deuxième tranche sociale.** La grille de 2004 et celle de 2009 la fixent à 91 F CFA par kWh,
+  celle de 2013 à 94 F [@cree2004dir0003, p. 49 ; @cree2013dir001, p. 5]. Le texte de l'annexe
+  « État Q » décrit le tarif social comme allant de « 59 à 109 F/kWh », alors que la grille qu'elle
+  reproduit va de 59 à 130 F [@mali2025plf2026, p. 797].
+- **La subvention de 2012 et de 2013.** La directive de 2013 donne 20 milliards de F CFA pour 2012
+  et 2,3 milliards « à titre provisoire » pour 2013 [@cree2013dir001, p. 3] ; la ligne 36 des
+  indicateurs de l'annexe « État Q » donne 30 000 et 59 248,6 millions [@mali2025plf2026, p. 799].
+  Les deux sources ne portent sans doute pas sur le même stade (montant provisoire, montant
+  exécuté), ce qu'aucune ne précise.
+:::
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Tarifs de l'électricité et compensation de l'État à EDM-SA : les textes, date par date, 1998-2023",
+    ancres=True))
+```
+
+## L'état du droit au 1^er^ septembre 2019 {#sec-electricite-etat}
+
+Au [1^er^ septembre 2019]{.insecable}, date du dernier texte tarifaire identifié, les abonnés basse
+tension paient, hors TVA, 59, 94, 109 et 130 F CFA par kWh au tarif social (compteurs 2 fils
+5 ampères, tranches de 0-50, 51-100, 101-200 et plus de 200 kWh par mois) et 109 et 130 F au tarif
+normal (0-200 et plus de 200 kWh) [@cree2013dir001 ; @cree2019dir002, p. 1455]. Les abonnés en
+moyenne tension paient un tarif relevé de 3,16 % au 1^er^ août 2019, sans heures creuses
+[@cree2019dir001, art. 2] ; en 2024, l'annexe « État Q » donne pour eux 113 F par kWh en heures de
+pointe et 77 F en heures pleines [@mali2025plf2026, p. 797]. L'État compense l'opérateur au titre de
+l'article 54 du contrat de concession. Aucun texte tarifaire postérieur n'est identifié au Journal
+officiel jusqu'à la fin de 2022 ; l'annexe « État Q » reproduit la même grille basse tension pour
+2024 [@mali2025plf2026, p. 797].
+<!-- RECHERCHE electricite-apres-2019 : directives CREE postérieures à septembre 2019 (J.O. 2023 et
+après non interrogés) (voir docs/notes/depouillement-compensation.md, Recherches et couverture) -->
+
+**La population couverte.** Fin 2024, EDM-SA compte 915 282 clients : 531 250 au tarif social
+(58,04 %), 380 765 au tarif normal (41,60 %) et 3 267 en moyenne tension (0,36 %)
+[@mali2025plf2026, p. 798]. 77,9 % des clients sont équipés d'un [compteur prépayé](#g-compteur-prepaye) ; le nombre de
+clients atteint 934 151 au 30 juin 2025 [@mali2025plf2026, p. 799].
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(
+    disp, "2019-09-01",
+    legende="Tarifs de l'électricité : les textes en vigueur au 1er septembre 2019 "
+            "{#tbl-electricite-etat}"))
+```
+
+## Le tarif social et la répartition de la subvention {#sec-electricite-social}
+
+Le tarif social aménage le tarif réglementé pour un public : les abonnés équipés d'un compteur
+2 fils de 5 ampères, sans condition de revenu [@cree2013dir001]. Le ciblage repose donc sur la puissance souscrite, non
+sur la situation du ménage. La subvention qu'il reçoit passe par deux canaux : la subvention de
+l'État, qui profite à tous les abonnés, et une **[subvention croisée](#g-subvention-croisee)**, financée par les abonnés des
+autres catégories, qui paient le kWh plus cher.
+
+### Le plafond de 100 kWh, juillet-novembre 2014 {#sec-electricite-plafond-2014}
+
+En 2014, l'État tente de restreindre le tarif social par la quantité. La directive n°14-001/C-CREE
+du 20 juin 2014 réserve, à compter du 1^er^ juillet 2014, les prix sociaux aux 100 premiers kWh du
+mois ; au-delà, la consommation des compteurs 2 fils 5 ampères est facturée au tarif normal
+[@cree2014dir001, art. 2] ([1^er^ juillet 2014](#r-plafond-social-2014)). La CREE dit vouloir ainsi
+éviter « toute capture injustifiée de subventions croisées » [@cree2014dir001, p. 1061]. Jusque-là,
+les prix sociaux s'appliquent à toute la consommation des compteurs 2 fils 5 ampères, quelle qu'en
+soit la quantité.
+
+La mesure dure cinq mois. La directive n°14-002/C-CREE du 25 novembre 2014 rapporte, pour la basse
+tension, l'article 2 de la directive de juin et rétablit à compter du 1^er^ décembre 2014 le tarif
+social sur toute la consommation ; le maître d'ouvrage compense le « manque à gagner » de
+l'opérateur [@cree2014dir002, art. 3] ([1^er^ décembre 2014](#r-abandon-plafond-2014)). Les motifs
+de ce retour ne sont pas relevés ici.
+
+### Qui reçoit la subvention en 2024 {#sec-electricite-repartition}
+
+L'annexe « État Q » répartit la subvention de 2024 entre les trois catégories d'abonnés de deux
+façons [@mali2025plf2026, pp. 797-798]. La **répartition uniforme** attribue à chaque catégorie une
+part de la subvention égale à sa part de la consommation facturée. La **répartition différenciée**
+attribue à chaque tranche de consommation la quantité facturée multipliée par l'écart entre la
+recette par kWh subvention comprise (136,35 F) et le prix de la tranche : plus le prix de la tranche
+est bas, plus la subvention par kWh est forte. L'écart entre les deux mesure la subvention croisée.
+
+: Répartition de la subvention de l'État à EDM-SA entre catégories d'abonnés, 2024 {#tbl-electricite-repartition}
+
+| Catégorie | Clients<br>(nombre) | Part des clients<br>(%) | Énergie facturée<br>(GWh) | Part de la consommation<br>(%) | Répartition uniforme<br>(milliards de F CFA) | Répartition différenciée<br>(milliards de F CFA) | Part de la subvention<br>(%) |
+|---|---|---|---|---|---|---|---|
+| Basse tension, tarif social | 531 250 | 58,04 | 408,90 | 27,75 | 16,65 | 23,75 | 39,58 |
+| Basse tension, tarif normal | 380 765 | 41,60 | 505,65 | 34,32 | 20,59 | 15,90 | 26,50 |
+| Moyenne tension | 3 267 | 0,36 | 558,95 | 37,93 | 22,76 | 20,35 | 33,92 |
+| Total | 915 282 | 100 | 1 473,50 | 100 | 60,00 | 60,00 | 100 |
+
+Source : projet de loi de finances pour 2026, annexe « État Q », tableaux 1 et 2 et conclusion
+[@mali2025plf2026, pp. 797-798].
+
+*Note de lecture.* Part de la consommation : part de chaque catégorie dans l'énergie facturée
+(tableau 1), qui fonde la répartition uniforme. Part de la subvention : part de chaque catégorie
+dans la répartition différenciée (tableau 2), égale à la quantité facturée multipliée par l'écart
+entre 136,35 F CFA et le prix de chaque tranche. Les deux colonnes de pourcentage ne se confondent
+pas. Tarif social : quatre tranches de 59 à 130 F ; tarif normal : deux tranches de 109 et 130 F ;
+moyenne tension : industriels et assimilés. Montants en F CFA courants.
+
+**Le tarif social reçoit plus que sa part de la consommation.** Il facture 27,75 % de l'énergie
+mais reçoit 39,58 % de la subvention, soit 23,75 milliards de F CFA au lieu des 16,65 milliards
+d'une répartition uniforme (@tbl-electricite-repartition). L'écart de 7,10 milliards est ce que
+l'annexe nomme « subvention croisée » reçue par le tarif social ; il est financé par le tarif normal,
+qui reçoit 4,69 milliards de moins qu'en répartition uniforme, et par la moyenne tension, qui en
+reçoit 2,41 milliards de moins [@mali2025plf2026, p. 798]. La moyenne tension, qui compte 0,36 % des
+clients, reçoit malgré tout 33,92 % de la subvention.
+
+Le texte de l'annexe et son tableau ne concordent pas tout à fait pour la basse tension : le texte
+additionne 22,7 milliards pour le tarif social, 10,17 milliards pour le tarif normal sur les
+200 premiers kWh et 6,28 milliards au-delà, soit 39,15 milliards, alors que le tableau 2 donne
+39,65 milliards [@mali2025plf2026, pp. 797-798]. Le @tbl-electricite-repartition reprend le
+tableau.
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Tarif social : le plafond de 100 kWh et son abandon, textes date par date, 2014",
+    regime=SOCIAL))
+```
+
+## L'exonération des achats d'hydrocarbures d'EDM-SA {#sec-electricite-exoneration}
+
+Les hydrocarbures pèsent sur les coûts d'EDM-SA : en 2009, la CREE rappelle que les tarifs sont
+restés gelés de 2005 à 2008 pendant que leurs prix montaient [@cree2009dir001, pp. 921-922]. Depuis
+2009, l'État allège ce coût par un canal fiscal plutôt que budgétaire : les achats
+d'hydrocarbures d'EDM-SA sont exonérés. La directive n°09-001/C-CREE en fait état à son article 2
+[@cree2009dir001, p. 922] ([2009](#r-exoneration-hydrocarbures-2009)). Une directive du régulateur ne
+pouvant créer une exonération fiscale, le texte qui la porte n'est pas identifié ici ; l'étendue de
+l'exonération (impôts visés, produits, durée) n'est donc pas établie.
+<!-- RECHERCHE electricite-exoneration-2009 : texte fiscal portant l'exonération des achats
+d'hydrocarbures d'EDM-SA (loi de finances, convention, décret) (voir
+docs/notes/depouillement-compensation.md, § 1.2) -->
+
+L'annexe « État Q » chiffre ces exonérations de produits pétroliers de 2016 à 2020 : 19,9, 24,1,
+28,7, 27,5 et 42,2 milliards de F CFA [@mali2025plf2026, p. 799]. L'attribution de ces montants aux
+années repose sur une lecture des colonnes du tableau qui reste à contrôler ; ils ne sont pas
+tracés en figure. Sur la fiscalité des carburants en général, voir le chapitre
+[« Les carburants »](_carburants.qmd).
+<!-- TODO (documentaliste) : contrôler les colonnes des lignes 37-38 de l'annexe « État Q » (p. 799)
+avant toute figure ; prolonger la série avant 2016 et après 2020. -->
+
+## La TVA sur les premiers kWh {#sec-electricite-tva}
+
+Les grilles des directives s'entendent hors [TVA](#g-tva). Depuis 2009, la TVA de 18 % est
+« facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères » ; en 2004, elle
+était nulle sur les deux premières tranches du tarif social [@cree2009dir001, p. 923 ;
+@cree2004dir0003, p. 49] ([registre](#r-tva-premiers-kwh)). Ce régime est présenté dans le
+[chapitre « Les impôts indirects » du volume « Fiscalité »](../fiscalite/_impots_indirects.html#sec-indirects).
+
+## Longue période {#sec-electricite-longue}
+
+Une seule famille de chiffres décrit la subvention sur plusieurs années : la famille budgétaire, à
+travers deux tableaux de la même annexe « État Q » du projet de loi de finances pour 2026. Le
+tableau des données historiques couvre 2015 à 2024 ; la ligne 36 du tableau des autres indicateurs
+couvre 2010 à 2025. Les deux ne se raccordent pas : ils divergent pour 2017 et pour 2022, et la
+série 2010-2014 n'existe que dans le second.
+
+### La subvention et les résultats d'EDM-SA selon l'annexe « État Q », 2015-2024 {#sec-electricite-longue-etatq}
+
+```{python}
+#| label: fig-electricite-subvention
+#| echo: false
+#| output: asis
+# Données : PLF 2026, état Q, p. 796 ; dénominateurs (TOFE, PIB base 2015) lus dans le cache du dépôt,
+# parts précalculées dans le figdata (la cellule ne calcule rien).
+df = pd.read_csv("figdata/electricite-etat-q-2015-2024.csv", comment="#")
+annees = df["annee"].tolist()
+v_montant = quarto.figure_series(
+    annees, {"Subvention de l'État": df["subvention_mfcfa"].tolist(),
+             "Résultat d'EDM-SA avant subvention": df["resultat_avant_subvention_mfcfa"].tolist(),
+             "Résultat d'EDM-SA après subvention": df["resultat_apres_subvention_mfcfa"].tolist()},
+    xlabel="Année", ylabel="Millions de F CFA courants")
+v_part = quarto.figure_series(
+    annees, {"Part de la dépense de l'État (TOFE)": df["part_depenses_etat_pct"].tolist(),
+             "Part du PIB (base 2015)": df["part_pib_pct"].tolist()},
+    xlabel="Année", ylabel="%")
+for v in (v_montant, v_part):
+    v.axes[0].axvline(2019, color="grey", linestyle="--", linewidth=0.8)
+tab = df[["annee", "subvention_mfcfa", "resultat_avant_subvention_mfcfa",
+          "resultat_apres_subvention_mfcfa", "part_depenses_etat_pct", "part_pib_pct"]].rename(columns={
+    "annee": "Année",
+    "subvention_mfcfa": "Subvention<br>(millions de F CFA)",
+    "resultat_avant_subvention_mfcfa": "Résultat avant subvention<br>(millions de F CFA)",
+    "resultat_apres_subvention_mfcfa": "Résultat après subvention<br>(millions de F CFA)",
+    "part_depenses_etat_pct": "Part de la dépense de l'État<br>(%)",
+    "part_pib_pct": "Part du PIB<br>(%)"})
+Markdown(quarto.figure_tabs(
+    [("Subvention et résultats d'EDM-SA", v_montant),
+     ("Part de la dépense de l'État et du PIB", v_part)],
+    tab, slug="electricite-subvention",
+    series_ids=("electricite-etat-q", "ml.tofe_depenses", "ml.pib_nominal"),
+    generated="{{< meta date >}}",
+    caption=("Subvention de l'État à EDM-SA et résultat d'EDM-SA avant et après subvention, "
+             "2015-2024 (millions de F CFA courants ; part de la dépense de l'État et du PIB, %)"),
+    sources_md=("- Subvention et résultats : projet de loi de finances pour 2026, annexe « État Q », "
+                "données historiques [@mali2025plf2026, p. 796].\n"
+                "- Dépenses totales et prêts nets de l'État : BCEAO, base EDEN, TOFE "
+                "[@bceaoeden].\n"
+                "- PIB nominal : INSTAT, comptes nationaux SCN 2008, base 2015 "
+                "[@instat2026cnscn2008 ; @instat2026pibtrim]."),
+    note_lecture=(
+        "Subvention : montant de l'annexe « État Q », égal à l'écart entre le résultat d'EDM-SA "
+        "avant et après subvention ; le stade (prévision ou exécution) n'est pas précisé par "
+        "l'annexe. Pour 2022, l'annexe donne 45 000 millions dans ce tableau et 25 000 millions à "
+        "la ligne 36 de ses indicateurs ; le ministre des Finances annonçait 30 milliards en "
+        "août 2022. La valeur tracée est celle du tableau, sans arbitrage. Part de la dépense de "
+        "l'État : subvention divisée par les dépenses totales et prêts nets de l'État (TOFE, "
+        "BCEAO, réalisations, 2023-2024 provisoires), première échelle retenue parce qu'elle ne "
+        "dépend d'aucune base des comptes nationaux ; le dénominateur comprend la dépense miroir "
+        "des ressources propres des établissements publics, ce qui minore les parts. Part du "
+        "PIB : PIB nominal en base 2015, un seul segment de base ; 2024 d'après la somme des "
+        "trimestres provisoires ; voir l'annexe "
+        "[« Les comptes nationaux »](../fiscalite/_annexe_comptes_nation.html#sec-comptes-nation). "
+        "Parts calculées, non observées. Agrégat donné en F CFA courants, sans conversion en "
+        "monnaie constante. Trait vertical : directive n°19-001 (1er août 2019)."),
+))
+```
+
+**La subvention fluctue sans tendance, le déficit d'EDM-SA se creuse.** Entre 2015 et 2024, la
+subvention oscille entre 30 milliards de F CFA (2020) et 75 milliards (2019), avec 63,3 milliards
+en 2021 et 60 milliards en 2024. Le résultat d'EDM-SA avant subvention passe d'une perte de
+55,1 milliards en 2015 à 108 milliards en 2018, puis à 254,6 milliards en 2022, avant de revenir à
+122,2 milliards en 2024 ; après subvention, la perte atteint 209,6 milliards en 2022
+(@fig-electricite-subvention). **Rapportée à la dépense de l'État**, la subvention culmine à 3,20 %
+en 2019 et tombe à 1,10 % en 2023 ; **rapportée au PIB**, elle varie entre 0,23 % (2023) et 0,63 %
+(2019) (@fig-electricite-subvention).
+
+::: {.callout-warning title="La subvention de 2022 : trois montants"}
+Trois montants circulent pour la subvention de 2022 :
+
+- 45 000 millions de F CFA au tableau des données historiques de l'annexe « État Q », montant égal
+  à l'écart entre les résultats d'EDM-SA avant et après subvention [@mali2025plf2026, p. 796] ;
+- 25 000 millions à la ligne 36 des indicateurs de la même annexe [@mali2025plf2026, p. 799] ;
+- « 30 milliards en 2022 », selon le ministre des Finances lors d'une conférence de presse du
+  11 août 2022, qui donnait aussi 63 milliards pour 2021 [@amap2022viechere].
+
+Aucune loi de finances rectificative ni aucun compte d'EDM-SA ne permet ici de les départager.
+:::
+<!-- TODO (documentaliste) : arbitrer la subvention de 2022 (25 / 30 / 45 Md) par la loi de finances
+rectificative 2022 ou les comptes d'EDM-SA (dépouillement, Reports 5). -->
+
+La production d'EDM-SA retracée par l'annexe passe de 2 837,9 GWh en 2023 à 1 845,7 GWh en 2024,
+et l'énergie facturée de 2 241,4 à 1 473 GWh [@mali2025plf2026, pp. 796 et 799]. L'annexe n'explique
+pas cette rupture (changement de périmètre, partage entre production propre et achats) ; aucune
+série de production n'est donc tracée ici. Pour un choc pétrolier de 30 dollars par baril, le
+document de programmation budgétaire 2022-2024 estime l'intervention nécessaire en faveur d'EDM-SA
+à environ 40 milliards de F CFA, soit 0,4 % du PIB [@mali2021dpbep2022, p. 31].
+<!-- TODO (documentaliste) : expliquer la rupture de production et d'énergie facturée de 2024
+(annexe État Q, p. 799) avant toute série de production. -->
+
+### La subvention selon la ligne 36 des indicateurs de l'annexe « État Q », 2010-2014 {#sec-electricite-longue-ligne36}
+
+Pour les années antérieures à 2015, seule la ligne 36 du tableau des autres indicateurs d'EDM-SA
+donne la subvention. Le @tbl-electricite-ligne36 en reprend le segment 2010-2014, qui ne se raccorde
+pas à la série du tableau des données historiques.
+
+```{python}
+#| echo: false
+#| output: asis
+d36 = pd.read_csv("figdata/electricite-ligne36-2010-2014.csv", comment="#")
+lignes = "\n".join(f"| {a} | {v:,.1f} |".replace(",", " ").replace(".", ",")
+                   for a, v in zip(d36["annee"], d36["subvention_mfcfa"]))
+Markdown(
+    ": Subvention de l'État à EDM-SA selon la ligne 36 des indicateurs de l'annexe « État Q », "
+    "2010-2014 (millions de F CFA courants) {#tbl-electricite-ligne36}\n\n"
+    "| Année | Subvention<br>(millions de F CFA) |\n|---|---|\n" + lignes + "\n\n"
+    "Source : projet de loi de finances pour 2026, annexe « État Q », autres indicateurs "
+    "d'EDM-SA, ligne 36 [@mali2025plf2026, p. 799].\n\n"
+    "*Note de lecture.* Segment distinct de la série 2015-2024 (tableau des données "
+    "historiques, p. 796), non raccordé. La même ligne donne 340 000 millions pour 2017 "
+    "(34 000 au tableau des données historiques, coquille probable, non corrigée ici), "
+    "25 000 pour 2022 (45 000 au tableau) et 30 000 pour 2025 « au 30 juin ». La directive "
+    "n°13-001/C-CREE donne 20 milliards pour 2012 et 2,3 milliards « à titre provisoire » "
+    "pour 2013 [@cree2013dir001, p. 3]. Agrégat en F CFA courants.")
+```
+
+**La subvention est multipliée par douze en quatre ans.** Selon la ligne 36, elle passe de
+4 804 millions de F CFA en 2010 à 10 906 millions en 2011, 30 000 millions en 2012, puis
+59 248,6 millions en 2013 et 57 107,6 millions en 2014 (@tbl-electricite-ligne36). Ces montants ne
+concordent pas avec ceux de la directive de 2013 pour 2012 et 2013, et la série n'est pas raccordée
+à celle de 2015-2024 : les deux segments ne se lisent pas comme une seule série.
+<!-- TODO (documentaliste) : rapporter le segment 2010-2014 à la dépense de l'État et au PIB une fois
+le raccord éclairci ; état Q complet de chaque loi de finances 2021-2024 (dépouillement, Reports 5). -->
+
+## Base législative {.unnumbered}
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
