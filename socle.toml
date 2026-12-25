@@ -25,6 +25,11 @@ working_notes_blocking = true
 index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
 pays = ["mali", "uemoa", "bceao"]
 
+[rendu]
+langue = "fr"
+
 [publication]
+# Version de Quarto du CI = celle du poste (golden capturé en local).
+quarto_version = "1.6.39"
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut

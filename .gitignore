@@ -42,3 +42,25 @@ site/fr/*_files/
 
 # cache d'exécution Quarto : non versionné, la CI rend à froid (règle du socle, 23/12/2026)
 **/_freeze/
+
+# Canonical lines added by ppg-doctor --fix (source: ppg-init)
+data/raw/
+donnees/
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.zip
+*.7z
+*.doc
+*.docx
+*.tif
+*.tiff
+.claude/settings.local.json
+local_site/
+**/_site/
+site/*/index.html
+site/*/index_files/
+# **/_fig/ (ligne canonique) écartée : les figures des volumes sont suivies (site/fr/*/_fig).
+.cache/
+data/diagnostics/

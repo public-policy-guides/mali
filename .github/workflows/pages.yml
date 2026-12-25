@@ -36,6 +36,8 @@ jobs:
 
       - name: Installer Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.6.39"
 
       - name: Installer uv
         uses: astral-sh/setup-uv@v10.4.2  # plus d'étiquette majeure depuis v8 : version exacte
