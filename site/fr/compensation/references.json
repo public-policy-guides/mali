@@ -1430,6 +1430,24 @@
       "page": "1654-1655",
       "URL": "https://sgg-mali.ml/JO/2014/mali-jo-2014-42.pdf",
       "title-short": "Arrêté n° 2013-2796/MEAH-SG du 10 juillet 2013"
+    },
+    {
+      "id": "mali2002dec107",
+      "type": "legislation",
+      "title": "Décret n°02-107/P-RM du 5 mars 2002 instituant le visa de conformité des installations électriques intérieures aux normes et règlements de sécurité en vigueur",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            3,
+            5
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°8 de 2002",
+      "page": "307-308",
+      "URL": "https://sgg-mali.ml/JO/2002/mali-jo-2002-08.pdf"
     }
   ]
 }
