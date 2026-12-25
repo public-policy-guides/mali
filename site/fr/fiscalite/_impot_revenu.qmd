@@ -626,7 +626,7 @@ Source : [@mali2008loi002, p. 324]. Loi adoptée par l'Assemblée nationale le 2
 
 L'impôt sur les traitements et salaires est une recette du budget de l'État, sauf la part retenue
 sur les agents des collectivités territoriales, qui leur revient en totalité depuis 1996. Son
-produit n'est pas isolé dans les séries budgétaires disponibles.
+produit n'est isolé, dans les documents publiés, que depuis l'exercice 2020.
 
 ### À qui va le produit {#sec-ir-affectation}
 
@@ -648,18 +648,46 @@ et le District de Bamako. Le reste de l'impôt va au budget de l'État (art. 1^e
 
 ### Le rendement {#sec-ir-rendement-montants}
 
-Le produit de l'impôt sur les traitements et salaires n'apparaît, dans les séries disponibles, que
-fondu dans des agrégats. Dans le [Tableau des opérations financières de l'État](#g-tofe) diffusé par
-la BCEAO, la sous-ligne « Impôts directs » du Mali est vide ; seules les recettes fiscales totales
-sont publiées [@bceaoeden]. Les lois de règlement publiées au *Journal officiel* ne donnent que les
-totaux des recettes et des dépenses. Les recettes fiscales et leur rapport au PIB — la
-[pression fiscale](#g-pression-fiscale), PIB en base 2015 — sont présentés dans
-l'[annexe des comptes nationaux](_annexe_comptes_nation.html).
+Le produit de l'impôt n'apparaît, dans les séries macroéconomiques, que fondu dans des agrégats.
+Dans le [Tableau des opérations financières de l'État](#g-tofe) diffusé par la BCEAO, la sous-ligne
+« Impôts directs » du Mali est vide ; seules les recettes fiscales totales sont publiées
+[@bceaoeden]. Les lois de règlement publiées au *Journal officiel* ne donnent que les totaux des
+recettes et des dépenses. Le détail se trouve dans les rapports de la Section des comptes de la Cour
+suprême sur l'exécution des lois de finances, qui comparent, impôt par impôt, les prévisions, les
+émissions et les recouvrements ; ceux des exercices 2020 à 2023 sont en ligne.
 
-<!-- TODO (documentaliste) : série budgétaire du produit de l'ITS (lois de règlement détaillées,
-rapports annuels de la direction générale des impôts, TOFE détaillé du ministère de l'Économie et
-des Finances), puis sa part dans les recettes fiscales et dans le PIB (base 2015, sans chaînage
-avec la base antérieure) ; part revenant aux collectivités (plan, Q6). -->
+: Impôt sur les traitements et salaires recouvré, 2020-2023 (milliards de FCFA courants) {#tbl-ir-rendement}
+
+| Exercice | Retenue sur le secteur privé | Retenue sur le secteur public | Total |
+|---|---:|---:|---:|
+| 2020 [@mali2020courexecution, tableau 13, p. 36] | 109,3 | 19,6 | 128,9 |
+| 2021 [@mali2021courexecution, tableau 16, p. 40] | 119,8 | 11,5 | 131,3 |
+| 2022 [@mali2022courexecution, tableau 16, p. 49] | 110,0 | 31,1 | 141,1 |
+| 2023 [@mali2023courexecution, tableau 15, p. 42] | 136,0 | 38,5 | 174,5 |
+
+Les montants sont ceux de la colonne « recouvrements » ; le total est la somme des deux lignes
+« ITS retenue ». Le produit passe de 129 à 174 milliards de FCFA en quatre ans. Pour 2019, la
+direction générale des impôts estime que l'impôt fournit « en moyenne 13 % » de ses recettes
+[@mali2019dgirapport, p. 5].
+
+Deux précautions de lecture. D'abord, la retenue sur les agents publics n'est pas un encaissement :
+le Trésor la prélève sur les traitements qu'il paie, et elle est comptée comme recouvrée « par
+compensation », ce que la direction générale des impôts juge fait « à tort » [@mali2019dgirapport,
+pp. 8-9]. Son taux de recouvrement est par construction de 100 % ; ses à-coups d'une année à
+l'autre (11,5 milliards en 2021, 38,5 en 2023) peuvent tenir à ces écritures autant qu'à la masse
+salariale publique, ce que les rapports ne permettent pas de démêler. Ensuite, les mêmes tableaux portent, sous la rubrique « Impôts sur les salaires versés et
+autres rémunérations », une ligne intitulée elle aussi « Impôt sur les traitements et salaires » :
+son montant est celui de la seule ligne qui la suit, la contribution forfaitaire à la charge des
+employeurs (5,7 milliards recouvrés en 2020, 20,3 en 2023). Ce prélèvement patronal n'est pas
+l'impôt retenu sur le salarié décrit dans ce chapitre ; il n'est pas compté ici.
+
+Les recettes fiscales et leur rapport au PIB — la [pression fiscale](#g-pression-fiscale), PIB en
+base 2015 — sont présentés dans l'[annexe des comptes nationaux](_annexe_comptes_nation.html).
+
+<!-- TODO (documentaliste) : série du produit avant 2020 et pour 2024 (rapports de la Cour suprême
+2018-2019 introuvables aux URL de même forme ; lois de règlement, rapports annuels DGI 2020-2025) ;
+part dans les recettes fiscales et dans le PIB ; montant revenant aux collectivités (aucune
+ventilation publiée trouvée ; backlog Q6). -->
 
 ## Base législative {.unnumbered}
 
