@@ -369,8 +369,30 @@ ce changement (@sec-carburants-butane).
 
 **Entre 2013 et 2020**, aucun autre barème n'est identifié ; celui du 10 juin 2020, présenté
 ci-après, reprend les neuf axes de 2013 et en ajoute deux.
-<!-- TODO (rédacteur) : tracer en escalier le taux de TIPP du super et du gas-oil (axe de Dakar,
-sortie de dépôt) d'après @tbl-carburants-taux-serie, en F CFA courants et constants. -->
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/tipp-taux-dakar.csv, taux lus sur les arrêtés (tbl-carburants-taux-serie).
+fr.figure_escalier_csv(
+    "figdata/tipp-taux-dakar.csv",
+    {"super": "Super", "gasoil": "Gas-oil"},
+    slug="carburants-tipp-escalier", fin=2014,
+    caption=("Taux de la taxe intérieure sur les produits pétroliers sur le super et le gas-oil "
+             "sortis de dépôt, axe de Dakar, barèmes publiés identifiés, 2001-2013 (F CFA par kilo net)"),
+    colonnes_lien=("jo",),
+    titre="Taux de la TIPP, super et gas-oil, axe de Dakar",
+    source_ligne="arrêtés fixant les taux de la taxe (texte et publication de chacun dans l'onglet Données)",
+    unite="F CFA par kilo net", ylabel="F CFA courants par kilo net",
+    format_valeur=lambda v: f"{v:,.2f}".replace(",", "\u202f").replace(".", ","),
+    etiquettes_valeurs="extremes",
+    denominateur_nature="montant_individuel",
+    note_lecture=("Taux en vigueur entre deux arrêtés, chacun prenant effet à sa signature. Aucun "
+                  "barème n'est identifié au Journal officiel entre octobre 2003 et juillet 2013, ni "
+                  "après juillet 2013 jusqu'en 2020 : par convention, le trait s'arrête à la fin de "
+                  "l'année du dernier barème connu, sans préjuger des taux appliqués ensuite."
+                  " Montants en francs CFA courants."),
+    generated="{{< meta date >}}")
+```
 
 ### Le barème à onze sources : l'arrêté du 10 juin 2020 {#sec-carburants-2020}
 
