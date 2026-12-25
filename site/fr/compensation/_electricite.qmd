@@ -171,9 +171,16 @@ reconnaissent « les difficultés, voire l'impossibilité d'application de cette
 désaccord a contribué à la non-réalisation des investissements promis par EDM-SA ; la clause
 « cause aux consommateurs un préjudice significatif » [@cree2003dir0006, considérants]. Une
 directive jumelle suspend la clause d'indexation de l'eau potable, et une directive du
-2 décembre corrige des erreurs d'écriture dans les deux textes [@cree2003dir0007 ; @cree2003dir0008]. La suite de la
-suspension n'est pas établie ici ; la grille suivante est celle de la directive de 2004
-(@sec-electricite-etapes).
+2 décembre corrige des erreurs d'écriture dans les deux textes [@cree2003dir0007 ; @cree2003dir0008]. Le 26 février
+2004, à la demande du maître d'ouvrage et du concessionnaire, qui négocient « les conditions
+d'indexation des tarifs de l'électricité et de l'eau pour 2004 », la décision n°04-0001/C-CREE
+proroge de deux mois, à compter du 1^er^ mars 2004, la suspension des clauses d'indexation « et de
+compensation y afférente », et leur donne un mois pour soumettre le résultat de leur négociation
+[@cree2004dec0001, art. 1 et 3]. La directive de 2004 vise cette décision, qu'elle date du
+28 février, et une seconde prorogation, la décision n°04-0002/C-CREE du 6 mai 2004
+[@cree2004dir0003, visas], non lue ici. Elle fixe, le 18 mai 2004, les tarifs applicables depuis le
+1^er^ janvier 2004 (@sec-electricite-etapes) ; le contenu de l'accord négocié entre l'État et
+EDM-SA n'est pas établi ici.
 
 ## Comment se forme la subvention {#sec-electricite-calcul}
 
