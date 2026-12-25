@@ -1,0 +1,8 @@
+series: [denrees-prix-plafonds]
+sources: [mali2021arr4712, mali2022arr0865]
+fiches: [docs/notes/depouillement-compensation.md]
+caveats:
+  - "Unités différentes d'un arrêté à l'autre (riz : sac de 50 kg puis tonne ; pain : miche de 300 g puis de 250 g) : valeurs non harmonisées."
+  - "En 2022, l'arrêté donne pour le pain 270 F la miche de 250 g et 135 F la miche de 125 g, sans distinguer gros et détail (valeurs portées dans la colonne « gros »)."
+  - "En 2021, seul le sucre et l'huile importés sont visés ; le riz est visé comme importé en 2021, sans mention d'origine en 2022."
+generated: 2026-12-25

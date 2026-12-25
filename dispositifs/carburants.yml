@@ -1,0 +1,219 @@
+# Dispositif « carburants » du Mali : fiscalité modulable des produits pétroliers (TIPP) et
+# modération des prix à la pompe — étapes datées. Validé par socle.dispositif.
+# statut : verifie | annonce | a_reconstituer.
+# Matériau : docs/notes/depouillement-compensation.md (§ 2) ; plan : docs/notes/plan-compensation.md (§ 2).
+# Dates : date d'effet quand le texte en porte une (arrêté 2020-2177, art. 5 : signature ;
+# communiqué ONAP : « à compter du 8 juin 2022 ») ; sinon date de signature du texte, la clause
+# d'effet n'étant pas relevée (loi 01-064, arrêté 03-0232, loi 2022-053) — à vérifier.
+# Les clés `fascicule`, `page` et `note` sont des compléments de traçabilité, ignorés par
+# socle.dispositif. La compensation des carburants est une perte de recettes (TIPP modulée par
+# arrêté), non une dépense : aucune subvention budgétaire explicite n'est fixée par un texte
+# identifié (note, § 2.2).
+# Régimes (filtre des registres du chapitre) : « taxe intérieure sur les produits pétroliers »
+# (cœur), « opérateur public et structure des prix », « gaz butane » (secondaires).
+
+id: carburants
+titre: Fiscalité modulable des produits pétroliers (TIPP) et modération des prix des carburants
+etapes:
+  - id: onap-1992
+    periode: 27 août 1992
+    regime: opérateur public et structure des prix
+    nature: >
+      L'État crée l'Office national des produits pétroliers (ONAP), opérateur public du secteur.
+      Ses missions et ses ressources ne sont pas établies par un texte identifié ici ; la loi de
+      1992 est abrogée en 2022.
+    date_effet: "1992-08-27"
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n°92-009 du 27 août 1992 portant création de l'Office national des produits pétroliers (citée par la loi n°2022-053, art. 6)
+        article: art. 6 de la loi n°2022-053 (abrogation)
+        cle: mali2022loi053
+        jo: J.O. de la République du Mali n°39 du 23 décembre 2022, p. 1551
+        fascicule: mali-2022-39
+        note: Intitulé exact de la loi de 1992 à vérifier ; texte de 1992 hors matériau.
+
+  - id: mercuriales-2000
+    periode: 9 octobre 2000
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Le ministre chargé des Finances fixe des « valeurs mercuriales » à l'importation des
+      hydrocarbures (axe Dakar, sortie de dépôt : super 230 F, ordinaire 141,51 F, gas-oil 9,33 F
+      par kilo). Une note de l'ONAP chiffre le « manque à gagner » de recettes qui en résulte
+      (septembre-octobre 2000).
+    date_effet: "2000-10-09"
+    statut: verifie
+    apres: fiscalité des hydrocarbures assise sur des valeurs de référence fixées par arrêté ; manque à gagner chiffré par l'ONAP (−2 140 millions F par rapport à l'objectif mensuel de 4 015 millions)
+    textes:
+      - titre: Arrêté n°00-2780/MEF-SG du 9 octobre 2000 fixant les valeurs mercuriales à l'importation des hydrocarbures, et note de l'ONAP « Incidence des prix fournisseurs »
+        cle: mali2000arr2780
+        jo: J.O. de la République du Mali n°6 du 28 février 2003, p. 2039-2040
+        fascicule: mali-2003-06
+        note: Lecture partielle (extrait) ; intitulé de l'arrêté reconstitué d'après son objet.
+
+  - id: structures-2001
+    periode: 6 avril 2001 - novembre 2003
+    regime: opérateur public et structure des prix
+    nature: >
+      Des arrêtés publient la structure indicative des prix des carburants : prix fournisseurs,
+      frais d'approche, droits de porte, taxe intérieure, TVA, marges « consensuelles » et prix
+      indicatifs à la vente.
+    date_effet: "2001-04-06"
+    statut: a_reconstituer
+    textes:
+      - titre: Arrêté n°01-0659 du 6 avril 2001 (structure indicative des prix des carburants) et arrêtés suivants
+        jo: J.O. de la République du Mali n°1 de 2002 (p. 22) ; n°7, 13, 15 et 22 de 2002 ; n°2, 27 et 32 de 2003 ; n°7 de 2005 ; n°6 et 10 de 2006
+        fascicule: mali-2002-01
+        note: >-
+          Fascicules mali-2002-01, 2002-07, 2002-13, 2002-15, 2002-22, 2003-02, 2003-27, 2003-32,
+          2005-07, 2006-06 (structure d'octobre 2003), 2006-10 (novembre 2003). Seul un extrait
+          lu ; montants à saisir.
+
+  - id: tipp-2001
+    periode: 9 juillet 2001
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      L'État insère au Code général des impôts une « taxe frappant les produits pétroliers »
+      (art. 593-1 à 593-6) : essences, carburéacteur, pétrole lampant, gas-oil, fuel-oils et
+      butane ; fait générateur à la mise à la consommation ou à la livraison ; base en volume à
+      15 °C ou en poids ; recouvrement comme en matière de douane ; taux fixés par arrêté du
+      ministre chargé des Finances (art. 593-6).
+    date_effet: "2001-07-09"   # date de la loi ; clause d'effet à relever
+    rupture: true
+    statut: verifie
+    ce_que_cherche:
+      citation: taxe frappant les produits pétroliers
+      texte: art. 593-1 du CGI, loi n°01-064
+    avant: fiscalité des hydrocarbures ajustée par des valeurs de référence à l'importation
+    apres: taxe intérieure spécifique au Code général des impôts, à taux fixés par arrêté
+    textes:
+      - titre: Loi n°01-064 du 9 juillet 2001 modifiant le Code général des impôts
+        article: art. 4 (art. 593-1 à 593-6 du CGI)
+        cle: mali2001loi064
+        jo: J.O. de la République du Mali, numéro spécial n°4 de mars 2004, p. 6
+        fascicule: mali-2004-104
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-04-sp.pdf
+
+  - id: taux-2003
+    periode: 14 février 2003
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Le ministre chargé des Finances fixe les taux de la taxe en francs CFA par kilo net, par
+      produit et par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou), pour les produits
+      sortis de dépôt et pour ceux livrés en droiture ; butane et fuel lourd II à taux nul.
+    date_effet: "2003-02-14"
+    portee: etape
+    rupture_de: tipp-2001
+    statut: verifie
+    avant: taux renvoyés à un arrêté du ministre chargé des Finances (art. 593-6 du CGI)
+    apres: "sortie de dépôt, super : 222,81 (Dakar), 200,93 (Abidjan), 165,78 (Lomé), 108,75 (Cotonou) F/kg net ; gas-oil : 66,36, 62,93, 26,32, 20,59 ; butane et fuel lourd II : 0"
+    textes:
+      - titre: Arrêté n°03-0232/MEF-SG du 14 février 2003 fixant les taux de la taxe intérieure sur les produits pétroliers
+        article: annexe, tableaux 1 et 2
+        cle: mali2003arr0232
+        jo: J.O. de la République du Mali n°9 du 31 mars 2004, p. 328
+        fascicule: mali-2004-09
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-09.pdf
+        note: Intitulé exact à vérifier.
+
+  - id: taux-2003-2014
+    periode: 2003-2014
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Une série d'arrêtés du ministre chargé des Finances révise les taux de la taxe ; deux
+      d'entre eux ouvrent de nouveaux axes : les importations en provenance de Mauritanie (2009)
+      et l'axe de Bobo-Dioulasso (2014).
+    date_effet: "2003-01-01"
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Arrêtés relatifs à la taxe intérieure sur les produits pétroliers
+        jo: J.O. de la République du Mali n°1 de 2003 ; n°10, 27 et 31 de 2004 ; n°4, 11, 28 et 35 de 2005 ; n°1 et 6 de 2006 ; n°43 de 2009 (Mauritanie) ; n°42 de 2014 (Bobo-Dioulasso)
+        note: >-
+          Fascicules mali-2003-01, 2004-10, 2004-27, 2004-31, 2005-04, 2005-11, 2005-28,
+          2005-35, 2006-01, 2006-06, 2009-43, 2014-42 (requête FTS ; textes à lire, numéros et
+          dates des arrêtés à relever). Date d'effet conventionnelle (premier fascicule).
+
+  - id: taux-2020
+    periode: 10 juin 2020
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Le ministre chargé des Finances fixe les taux de la taxe selon onze sources
+      d'approvisionnement : Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema,
+      Nouakchott, Zinder, Bolgatanga et Yamoussoukro. L'arrêté abroge celui du 11 mai 2020 et
+      prend effet à sa signature (art. 5). Les taux figurent en annexe de l'arrêté.
+    date_effet: "2020-06-10"
+    portee: ajustement
+    statut: verifie
+    avant: arrêté n°2020-1733 du 11 mai 2020
+    apres: barème à onze sources d'approvisionnement
+    textes:
+      - titre: Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la taxe intérieure sur les produits pétroliers
+        article: art. 5 et annexe
+        cle: mali2020arr2177
+        jo: J.O. de la République du Mali n°19 du 28 juillet 2020, p. 776-777
+        fascicule: mali-2020-19
+        url: https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf
+        note: Annexe des taux absente de la couche texte ; OCR à faire. Intitulé exact à vérifier.
+
+  - id: butane-2022
+    periode: fin mai 2022
+    regime: gaz butane
+    nature: >
+      Le butane, à taux de taxe nul depuis 2003, est subventionné ; lors de leur conférence de
+      presse du 11 août 2022, les ministres du Commerce et des Finances indiquent que cette
+      subvention a été maintenue « jusqu'en mai 2022 ». Aucun texte publié au Journal officiel
+      n'est identifié.
+    date_effet: "2022-05-31"
+    fin: "2022-05-31"
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Conférence de presse des ministres du Commerce et des Finances, 11 août 2022
+        cle: amap2022viechere
+        url: https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/
+        note: Date conventionnelle (fin mai 2022) ; texte de fixation du prix du butane à rechercher.
+
+  - id: moderation-2022
+    periode: 8 juin 2022
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Selon le communiqué de l'ONAP du 7 juin 2022, le prix du litre passe de 762 à 811 F pour
+      le super et de 760 à 809 F pour le gas-oil à compter du 8 juin 2022, contre des prix de
+      revient non subventionnés de 1 024 et 1 039 F ; « le Gouvernement continue de
+      subventionner ». Aucun texte publié au Journal officiel n'est identifié pour cette mesure.
+    date_effet: "2022-06-08"
+    portee: etape
+    rupture_de: tipp-2001
+    statut: annonce
+    avant: super 762 F/l ; gas-oil 760 F/l
+    apres: super 811 F/l ; gas-oil 809 F/l (prix de revient 1 024 et 1 039 F/l)
+    textes:
+      - titre: Communiqué du directeur général de l'ONAP relatif au réajustement tarifaire des prix à la pompe, Bamako, 7 juin 2022
+        cle: amap2022prixpompe
+        url: https://amap.ml/2022/06/08/communique-relatif-au-reajustement-tarifaire-des-prix-a-la-pompe/
+      - titre: Conférence de presse des ministres du Commerce et des Finances, 11 août 2022
+        cle: amap2022viechere
+        url: https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/
+
+  - id: omap-2022
+    periode: 22 décembre 2022
+    regime: opérateur public et structure des prix
+    nature: >
+      L'Office malien des produits pétroliers (OMAP), établissement public à caractère
+      industriel et commercial, succède à l'ONAP, dont il reprend le patrimoine. Il est chargé de
+      la commercialisation, du stock national de sécurité et de la « participation à
+      l'élaboration de la structure de prix » ; ses ressources comprennent une « subvention du
+      budget d'État ». La loi abroge la loi de 1992 (art. 6).
+    date_effet: "2022-12-22"
+    portee: etape
+    statut: verifie
+    avant: Office national des produits pétroliers (loi de 1992)
+    apres: Office malien des produits pétroliers, EPIC dont les ressources comprennent une « subvention du budget d'État »
+    textes:
+      - titre: Loi n°2022-053 du 22 décembre 2022 portant création de l'Office malien des produits pétroliers
+        article: art. 1 à 4 et 6
+        cle: mali2022loi053
+        jo: J.O. de la République du Mali n°39 du 23 décembre 2022, p. 1551
+        fascicule: mali-2022-39
+        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf
+        note: Intitulé exact à vérifier.

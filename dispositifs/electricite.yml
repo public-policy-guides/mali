@@ -1,0 +1,357 @@
+# Dispositif « électricité » du Mali : tarifs réglementés de l'électricité et compensation de
+# l'État à Énergie du Mali (EDM-SA) — étapes datées.
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Source unique des faits : docs/notes/depouillement-compensation.md (§ 1, statuts V/W/A) ; plan :
+# docs/notes/plan-compensation.md (§ 1.2 et 1.4). Dates : date d'effet écrite dans chaque directive
+# CREE ; à défaut de clause d'effet relevée (ord. 00-019, avenant de 2013), date de signature du
+# texte, signalée « à vérifier ». J.O. interrogé jusqu'à fin 2022 ; dernier texte tarifaire lu :
+# directive 19-002 (1er septembre 2019).
+# Les clés `fascicule`, `page` et `note` des textes sont des compléments de traçabilité, ignorés par
+# le modèle socle.dispositif. Les clés `cle` renvoient à docs/notes/refs-electricite.json (à fusionner
+# dans site/fr/compensation/references.json).
+
+id: electricite
+titre: Tarifs réglementés de l'électricité et compensation de l'État à EDM-SA
+etapes:
+  - id: bt-1998
+    periode: avant 2000 — tarification nationale basse tension
+    nature: >
+      Des tableaux de « tarification nationale basse tension » (tableau EI, hors TVA) paraissent au
+      Journal officiel en 1998 et en 1999. Leur contenu (tranches, prix, existence d'une tranche
+      sociale) n'est pas établi ici.
+    # TODO (documentaliste) : lire mali-1998-12 et mali-1999-28 (tableaux EI).
+    statut: a_reconstituer
+    textes:
+      - titre: Tarification nationale basse tension (tableau EI), J.O. de 1998 et de 1999
+        fascicule: mali-1998-12 ; mali-1999-28
+        note: Repérés par recherche plein texte, non lus.
+
+  - id: cadre-2000
+    periode: 15 mars 2000 — cadre du service public de l'électricité
+    nature: >
+      L'ordonnance n°00-019/P-RM fait de l'État le maître d'ouvrage du service public de
+      l'électricité (art. 7), définit les tarifs réglementés comme des prix plafonds fondés sur les
+      coûts budgétisés (art. 42), admet la péréquation tarifaire dans le périmètre concédé et crée un
+      fonds d'électrification rurale (art. 50). L'ordonnance n°00-021/P-RM institue la Commission de
+      régulation de l'électricité et de l'eau (CREE), qui approuve les grilles, veille à l'équilibre
+      du secteur et défend les usagers (art. 4). Le contrat de concession du 21 novembre 2000, approuvé
+      par le décret n°00-580/P-RM du 22 novembre 2000, permet à la CREE de s'opposer à une hausse
+      brusque et de fixer avec le maître d'ouvrage « toute forme de compensation appropriée » au
+      profit de l'opérateur (art. 54, connu par sa citation dans les directives de 2009 et 2014).
+    date_effet: "2000-03-15"   # date de l'ordonnance, faute de clause d'effet relevée (à vérifier)
+    rupture: true
+    statut: verifie
+    avant: tarification nationale fixée hors d'un cadre de régulation identifié
+    apres: >
+      État maître d'ouvrage ; tarifs plafonds fondés sur les coûts budgétisés, approuvés par la
+      CREE ; compensation de l'opérateur prévue par le contrat de concession (art. 54)
+    textes:
+      - titre: Ordonnance n°00-019/P-RM du 15 mars 2000
+        article: art. 7, 42 et 50
+        jo: J.O. de la République du Mali, numéro spécial n°4 du 7 juin 2011 (recueil), p. 4, 12-13
+        fascicule: mali-2011-104
+        url: https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf
+        cle: mali2000ord019
+      - titre: Ordonnance n°00-021/P-RM du 15 mars 2000 instituant la Commission de régulation de l'électricité et de l'eau, ratifiée par la loi n°00-080 du 22 décembre 2000
+        article: art. 4
+        jo: J.O. de la République du Mali, numéro spécial n°4 du 7 juin 2011 (recueil)
+        fascicule: mali-2011-104
+        url: https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf
+        cle: mali2000ord021
+      - titre: Directive n°09-001/C-CREE du 26 mai 2009 (citation de l'art. 54 du contrat de concession du 21 novembre 2000, approuvé par le décret n°00-580/P-RM du 22 novembre 2000)
+        article: considérants
+        jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 921
+        fascicule: mali-2009-23
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
+        cle: cree2009dir001
+        note: Le contrat de concession lui-même n'est pas lu ; l'intitulé exact des ordonnances est à vérifier sur le recueil.
+
+  - id: compensation-2001
+    periode: 2001 — premier accord de compensation
+    nature: >
+      En 2001, l'indexation aurait dû faire monter les tarifs de 26,5 % ; la hausse appliquée est de
+      5 %, « le solde ayant fait l'objet d'un accord pour la compensation de EDM-S.A par l'État ».
+      L'accord n'est connu que par ce considérant de la directive de 2004.
+    date_effet: "2001-01-01"
+    fin: "2001-12-31"
+    portee: etape
+    rupture_de: cadre-2000
+    statut: a_reconstituer
+    avant: hausse tarifaire due au titre de l'indexation, 26,5 %
+    apres: hausse appliquée de 5 %, le solde compensé par l'État
+    textes:
+      - titre: Directive n°04-0003/C-CREE du 18 mai 2004
+        article: considérants
+        jo: J.O. de la République du Mali, numéro spécial n°7 d'octobre 2004, p. 48
+        fascicule: mali-2004-107
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf
+        cle: cree2004dir0003
+
+  - id: tarifs-2004
+    periode: 1er janvier 2004 — grille de la directive de 2004
+    nature: >
+      Premier barème basse tension lu : tarif social (compteurs 2 fils 5 A) à quatre tranches,
+      59, 91, 91 et 105 F CFA/kWh hors TVA (0-50, 51-100, 101-200, plus de 200 kWh) ; tarif normal à
+      deux tranches, 101 et 118 F CFA/kWh (0-200, plus de 200 kWh).
+    date_effet: "2004-01-01"
+    fin: "2009-06-30"
+    portee: etape
+    rupture_de: cadre-2000
+    statut: verifie
+    apres: social 59 / 91 / 91 / 105 ; normal 101 / 118 (F CFA/kWh hors TVA)
+    textes:
+      - titre: Directive n°04-0003/C-CREE du 18 mai 2004
+        article: art. 4 et tableau E1
+        jo: J.O. de la République du Mali, numéro spécial n°7 d'octobre 2004, p. 47-49
+        fascicule: mali-2004-107
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf
+        cle: cree2004dir0003
+
+  - id: tva-premiers-kwh
+    periode: 1er janvier 2004 — TVA sur les premiers kWh
+    nature: >
+      En 2004, la TVA est à 0 % sur les deux premières tranches du tarif social (tableau E1). À partir
+      de la grille de 2009, les tableaux portent : TVA de 18 % « facturée en sus sauf sur les 100
+      premiers kWh des compteurs 2 fils 5 ampères ». Domicile : volume « Fiscalité », impôts
+      indirects.
+    date_effet: "2004-01-01"
+    portee: ajustement
+    statut: verifie
+    apres: TVA de 18 % en sus, sauf sur les 100 premiers kWh des compteurs 2 fils 5 A
+    textes:
+      - titre: Directive n°04-0003/C-CREE du 18 mai 2004
+        article: tableau E1
+        jo: J.O. de la République du Mali, numéro spécial n°7 d'octobre 2004, p. 49
+        fascicule: mali-2004-107
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf
+        cle: cree2004dir0003
+      - titre: Directive n°09-001/C-CREE du 26 mai 2009
+        article: tableau E1, note
+        jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 923
+        fascicule: mali-2009-23
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
+        cle: cree2009dir001
+
+  - id: tarifs-2009
+    periode: 1er juillet 2009 — grille de la directive de 2009
+    nature: >
+      Après des tarifs gelés de 2005 à 2008 pendant la hausse des hydrocarbures, la directive relève
+      les tranches supérieures : tarif social 59, 91, 94 et 108 F CFA/kWh hors TVA ; tarif normal 106
+      et 124 F CFA/kWh.
+    date_effet: "2009-07-01"
+    fin: "2013-01-31"
+    portee: ajustement
+    statut: verifie
+    avant: social 59 / 91 / 91 / 105 ; normal 101 / 118
+    apres: social 59 / 91 / 94 / 108 ; normal 106 / 124 (F CFA/kWh hors TVA)
+    contexte: tarifs gelés de 2005 à 2008 pendant que les prix des hydrocarbures montaient (considérants)
+    textes:
+      - titre: Directive n°09-001/C-CREE du 26 mai 2009
+        article: art. 3 et tableau E1
+        jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 921-923
+        fascicule: mali-2009-23
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
+        cle: cree2009dir001
+
+  - id: exoneration-hydrocarbures-2009
+    periode: 2009 — exonération des achats d'hydrocarbures d'EDM-SA
+    nature: >
+      La directive de 2009 fait état de l'exonération des achats d'hydrocarbures d'EDM-SA (art. 2).
+      Une directive du régulateur ne pouvant créer une exonération fiscale, le texte qui la porte
+      juridiquement n'est pas identifié ici. L'annexe « État Q » du projet de loi de finances 2026
+      chiffre les exonérations fiscales sur produits pétroliers d'EDM-SA de 2016 à 2020 (colonnes à
+      contrôler).
+    # TODO (documentaliste) : texte fiscal portant l'exonération (loi de finances, convention, décret).
+    date_effet: "2009-07-01"
+    portee: ajustement
+    statut: a_reconstituer
+    apres: achats d'hydrocarbures d'EDM-SA exonérés (base juridique non identifiée)
+    textes:
+      - titre: Directive n°09-001/C-CREE du 26 mai 2009
+        article: art. 2
+        jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 922
+        fascicule: mali-2009-23
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
+        cle: cree2009dir001
+
+  - id: tarifs-2013
+    periode: 1er février 2013 — grille de la directive de 2013
+    nature: >
+      La directive fixe la grille basse tension encore appliquée en 2024 : tarif social 59, 94, 109 et
+      130 F CFA/kWh hors TVA ; tarif normal 109 et 130 F CFA/kWh. Ses considérants mentionnent une
+      subvention d'exploitation de 20 milliards de F CFA pour 2012 ; son article 2 en inscrit une de
+      2,3 milliards pour 2013 « à titre provisoire ».
+    date_effet: "2013-02-01"
+    portee: etape
+    rupture_de: cadre-2000
+    statut: verifie
+    avant: social 59 / 91 / 94 / 108 ; normal 106 / 124
+    apres: social 59 / 94 / 109 / 130 ; normal 109 / 130 (F CFA/kWh hors TVA)
+    population: >
+      abonnés basse tension : tarif social pour les compteurs 2 fils 5 A, sans condition de revenu ;
+      tarif normal pour les autres
+    textes:
+      - titre: Directive n°13-001/C-CREE du 6 février 2013
+        article: art. 2-3 et tableau E1
+        jo: J.O. de la République du Mali, numéro spécial n°2 de février 2013, p. 2-5
+        fascicule: mali-2013-102
+        url: https://sgg-mali.ml/JO/2013/mali-jo-2013-02-sp.pdf
+        cle: cree2013dir001
+
+  - id: indexation-2013
+    periode: 2 septembre 2013 — avenant n°1 au contrat de concession
+    nature: >
+      Le décret n°2013-703/P-RM approuve l'avenant n°1 au contrat de concession, qui introduit une
+      formule d'indexation annuelle des tarifs. La formule n'est pas relevée ici.
+    date_effet: "2013-09-02"   # date du décret, faute de clause d'effet relevée
+    portee: etape
+    rupture_de: cadre-2000
+    statut: annonce
+    apres: formule d'indexation annuelle prévue par l'avenant n°1
+    textes:
+      - titre: Directive n°14-001/C-CREE du 20 juin 2014 (visa du décret n°2013-703/P-RM du 2 septembre 2013 approuvant l'avenant n°1)
+        article: visas
+        jo: J.O. de la République du Mali n°27 du 4 juillet 2014, p. 1060
+        fascicule: mali-2014-27
+        url: https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf
+        cle: cree2014dir001
+
+  - id: plafond-social-2014
+    periode: 1er juillet 2014 — tarif social plafonné à 100 kWh
+    nature: >
+      La tranche sociale est réservée aux 100 premiers kWh ; au-delà, la consommation des compteurs
+      2 fils 5 A est facturée au tarif normal (art. 2). La mesure prend fin le 30 novembre 2014.
+    date_effet: "2014-07-01"
+    fin: "2014-11-30"
+    regime: tarif social (compteurs 2 fils 5 A)
+    rupture: true
+    statut: verifie
+    ce_que_cherche:
+      citation: éviter toute capture injustifiée de subventions croisées
+      texte: "directive n°14-001/C-CREE, considérants, p. 1061"
+    avant: tarif social sur toute la consommation (59 / 94 / 109 / 130)
+    apres: tarif social sur les 100 premiers kWh (59 / 94), tarif normal au-delà
+    textes:
+      - titre: Directive n°14-001/C-CREE du 20 juin 2014
+        article: art. 2
+        jo: J.O. de la République du Mali n°27 du 4 juillet 2014, p. 1060-1063
+        fascicule: mali-2014-27
+        url: https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf
+        cle: cree2014dir001
+
+  - id: abandon-plafond-2014
+    periode: 1er décembre 2014 — abandon du plafond
+    nature: >
+      La directive rapporte l'article 2 de la directive de juin 2014 pour la basse tension et modifie
+      le tableau E2 ; le maître d'ouvrage compense le « manque à gagner » de l'opérateur (art. 3).
+    date_effet: "2014-12-01"
+    regime: tarif social (compteurs 2 fils 5 A)
+    portee: etape
+    rupture_de: plafond-social-2014
+    statut: verifie
+    avant: tarif social limité aux 100 premiers kWh
+    apres: tarif social sur toute la consommation (59 / 94 / 109 / 130) ; « manque à gagner » compensé par l'État
+    population: compteurs 2 fils 5 A, sans condition de revenu
+    textes:
+      - titre: Directive n°14-002/C-CREE du 25 novembre 2014
+        article: art. 3 et tableau E2
+        jo: J.O. de la République du Mali n°49 du 5 décembre 2014, p. 1957-1958
+        fascicule: mali-2014-49
+        url: https://sgg-mali.ml/JO/2014/mali-jo-2014-49.pdf
+        cle: cree2014dir002
+
+  - id: tarifs-2019
+    periode: 1er août 2019 — basse tension maintenue, moyenne tension indexée
+    nature: >
+      Les tarifs basse tension sont « maintenus à leur niveau de 2014 » (art. 2) ; la moyenne tension
+      et la première tranche de l'éclairage public augmentent de 3,16 % (indexation sur l'indice
+      harmonisé des prix à la consommation) ; les heures creuses sont supprimées. Les considérants
+      indiquent que le Gouvernement « envisage à l'avenir d'éliminer l'attribution de subventions
+      d'exploitation » et mentionnent une étude de restructuration de la dette d'EDM-SA par la Banque
+      mondiale.
+    date_effet: "2019-08-01"
+    portee: ajustement
+    statut: verifie
+    avant: moyenne tension au tarif antérieur, avec heures creuses
+    apres: basse tension inchangée ; moyenne tension +3,16 % ; heures creuses supprimées
+    textes:
+      - titre: Directive n°19-001/C-CREE du 23 juillet 2019
+        article: art. 2 et considérants
+        jo: J.O. de la République du Mali n°22 du 19 juillet 2019, p. 842-844
+        fascicule: mali-2019-22
+        url: https://sgg-mali.ml/JO/2019/mali-jo-2019-22.pdf
+        cle: cree2019dir001
+        note: Le fascicule est daté du 19 juillet, la directive du 23 juillet (dates telles qu'elles figurent dans le relevé).
+
+  - id: eclairage-2019
+    periode: 1er septembre 2019 — éclairage public
+    nature: >
+      Nouveau tableau E2 pour l'éclairage public ; la grille basse tension des abonnés est reproduite
+      sans changement.
+    date_effet: "2019-09-01"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Directive n°19-002/C-CREE du 8 août 2019
+        article: tableau E2
+        jo: J.O. de la République du Mali n°37 du 5 novembre 2019, p. 1454-1455
+        fascicule: mali-2019-37
+        url: https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf
+        cle: cree2019dir002
+
+  - id: etat-q-2023
+    periode: 1er janvier 2023 — état des subventions à EDM-SA annexé à la loi de finances
+    nature: >
+      La loi de finances pour 2023 prévoit qu'un état des subventions à EDM-SA (« État Q ») est annexé
+      au budget (art. 43). L'annexe du projet de loi de finances 2026 donne la série 2015-2024 de la
+      subvention et l'analyse de sa répartition en 2024.
+    date_effet: "2023-01-01"
+    portee: etape
+    rupture_de: cadre-2000
+    statut: verifie
+    apres: subvention à EDM-SA retracée chaque année dans une annexe budgétaire
+    textes:
+      - titre: Loi n°2022-051 du 13 décembre 2022 (loi de finances pour 2023)
+        article: art. 43
+        jo: J.O. de la République du Mali n°39 du 23 décembre 2022, p. 1550
+        fascicule: mali-2022-39
+        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf
+        cle: mali2022loi051
+        note: Date du fascicule n°39 reprise du relevé de la loi n°2022-053 (même numéro) ; à vérifier.
+
+# Paramètres chiffrés : grilles basse tension, F CFA par kWh hors TVA, saisies d'après les
+# tableaux E1 des directives (elles font foi). Le plafond de 2014 est saisi comme la disparition
+# des tranches sociales au-delà de 100 kWh (consommation facturée au tarif normal).
+parametres:
+  - id: tarif_social
+    type: ensemble
+    libelle: Tarif social basse tension (compteurs 2 fils 5 A), prix du kWh par tranche de consommation mensuelle, hors TVA
+    champ: compteurs 2 fils 5 A, sans condition de revenu
+    unite: F CFA/kWh
+    libelles: {t1: 0 à 50 kWh, t2: 51 à 100 kWh, t3: 101 à 200 kWh, t4: plus de 200 kWh}
+    valeurs:
+      "2004-01-01": {t1: 59, t2: 91, t3: 91, t4: 105}
+      "2009-07-01": {t1: 59, t2: 91, t3: 94, t4: 108}
+      "2013-02-01": {t1: 59, t2: 94, t3: 109, t4: 130}
+      "2014-07-01": {t1: 59, t2: 94}
+      "2014-12-01": {t1: 59, t2: 94, t3: 109, t4: 130}
+    etapes:
+      "2004-01-01": tarifs-2004
+      "2009-07-01": tarifs-2009
+      "2013-02-01": tarifs-2013
+      "2014-07-01": plafond-social-2014
+      "2014-12-01": abandon-plafond-2014
+  - id: tarif_normal
+    type: ensemble
+    libelle: Tarif normal basse tension, prix du kWh par tranche de consommation mensuelle, hors TVA
+    champ: abonnés basse tension hors compteurs 2 fils 5 A
+    unite: F CFA/kWh
+    libelles: {t1: 0 à 200 kWh, t2: plus de 200 kWh}
+    valeurs:
+      "2004-01-01": {t1: 101, t2: 118}
+      "2009-07-01": {t1: 106, t2: 124}
+      "2013-02-01": {t1: 109, t2: 130}
+    etapes:
+      "2004-01-01": tarifs-2004
+      "2009-07-01": tarifs-2009
+      "2013-02-01": tarifs-2013

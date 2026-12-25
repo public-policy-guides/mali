@@ -1,0 +1,5 @@
+series: [carburants-tipp-recettes, ml.recettes_fiscales, ml.pib_nominal]
+sources: [mali2025plf2026, mali2026plf2027]
+fiches: []
+caveats: ["Lois de finances (famille « budgétaire ») ; 2025 provisoire ; 2026-2027 prévisions."]
+generated: 2026-12-25

@@ -1,0 +1,167 @@
+# Dispositif « denrées de base et intrants agricoles » du Mali — étapes datées.
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Matériau : docs/notes/depouillement-compensation.md § 3 (statuts V / W / A) ; plan :
+# docs/notes/plan-compensation.md § 3 (option (a) : un chapitre, deux politiques, étapes préfixées).
+# Trois régimes (filtres du registre et de l'état du droit) :
+#   - « prix plafonds des denrées » : cœur de la partie denrées (administration des prix) ;
+#   - « allègements fiscaux sur les denrées » : secondaire (suspensions et réductions de droits) ;
+#   - « engrais » : partie intrants agricoles.
+# Dates : convention de date des repères. Les textes lus ne portent pas de clause d'effet relevée
+# dans la note : date de publication au J.O. retenue (silence = publication fait foi, voir
+# docs/notes/delai-entree-en-vigueur-mali.md), la date de signature restant dans le titre.
+# Non saisi (presse, statut A, non publié) : relèvement des plafonds du sucre et de l'huile pour le
+# ramadan 2023 (allAfrica, 22 mars 2023 ; Mali24), arrêté non identifié au J.O.
+# TODO (documentaliste) : arrêté de 2023 sur les prix plafonds ; base légale de l'administration
+# des prix ; textes de la réduction de 50 % de la base taxable (2021-2022) et de l'exonération de
+# 25 % sur le sucre ; texte instituant la subvention des engrais (2008).
+# Les clés `fascicule`, `page` et `note` des textes sont des compléments de traçabilité, ignorés par
+# le modèle socle.dispositif.
+
+id: denrees-intrants
+titre: Administration des prix des denrées de base, allègements fiscaux à l'importation et subvention des engrais
+etapes:
+  # --- Allègements fiscaux sur les denrées (secondaire) ----------------------------------------
+  - id: denrees-tva-2002
+    periode: du 10 octobre au 31 décembre 2002 — suspension de la TVA sur le riz et le sel
+    regime: allègements fiscaux sur les denrées
+    nature: >
+      Le décret n°02-483 du 7 octobre 2002 suspend la perception de la TVA sur le riz, pour
+      l'importation d'un contingent de 40 000 tonnes au titre d'une « opération spéciale », et
+      sur le sel, jusqu'au 31 décembre 2002.
+    avant: TVA perçue sur le riz et le sel
+    apres: perception de la TVA suspendue sur un contingent de 40 000 t de riz et sur le sel, jusqu'au 31 décembre 2002
+    date_effet: "2002-10-10"   # publication au J.O. (décret du 7 octobre 2002)
+    fin: "2002-12-31"
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: Décret n°02-483/P-RM du 7 octobre 2002 portant suspension de la perception de la TVA sur certains produits
+        article: art. 1 (riz, contingent de 40 000 t) et art. 2 (sel, jusqu'au 31 décembre 2002)
+        jo: J.O. de la République du Mali n°28 du 10 octobre 2002, p. 1094
+        cle: mali2002dec483
+        fascicule: mali-2002-28
+        page: 1094
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf
+
+  - id: denrees-base-taxable-2021
+    periode: 2021-2022 — réduction de 50 % de la base taxable à l'importation (riz, sucre, huile)
+    free_period: true
+    regime: allègements fiscaux sur les denrées
+    nature: >
+      Selon le ministre des Finances (conférence de presse du 11 août 2022), l'État
+      réduit de 50 % la base taxable à l'importation de 300 000 t de riz, 60 000 t de sucre et
+      30 000 t d'huile alimentaire, et suspend la TVA sur les graines de coton. Le manque à gagner
+      au cordon douanier sur les produits alimentaires est chiffré à 11,882 milliards de FCFA du
+      1er janvier au 31 juillet 2022. Aucun décret ni arrêté portant ces mesures n'est identifié :
+      date d'effet, durée et base juridique non établies.
+    statut: annonce
+    textes:
+      - titre: "« Mali : le Gouvernement étale ses efforts contre la vie chère », Agence malienne de presse et de publicité (AMAP), 12 août 2022 (déclarations officielles, hors Journal officiel)"
+        cle: amap2022viechere
+        url: https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/
+
+  - id: denrees-sucre-25
+    periode: date non établie — exonération de 25 % des droits de douane sur le sucre
+    free_period: true
+    regime: allègements fiscaux sur les denrées
+    nature: >
+      Le projet de loi de finances pour 2026 mentionne « l'exonération de 25 % des droits de douane
+      accordée par le gouvernement en contrepartie de la fixation de prix plafonds pour le sucre »,
+      sans en donner la référence juridique ni la date.
+    statut: annonce
+    textes:
+      - titre: Projet de loi de finances 2026, texte de l'ONEF précédant l'annexe « État Q »
+        article: p. 794
+        cle: mali2025plf2026
+
+  # --- Prix plafonds des denrées (cœur) -------------------------------------------------------
+  - id: denrees-plafonds-2021
+    periode: à compter du 19 novembre 2021 — prix indicatifs plafonds du riz, de l'huile, du sucre et du pain
+    regime: prix plafonds des denrées
+    nature: >
+      L'arrêté n°2021-4712/MIC-SG du ministre de l'Industrie et du Commerce fixe des prix
+      indicatifs plafonds, à tous les stades, pour quatre produits : riz brisure non parfumé
+      importé (15 000 F le sac de 50 kg en gros, 350 F le kg au détail), huile alimentaire importée
+      (17 000 F le bidon de 20 l, 1 000 F le litre), sucre importé (22 500 F le sac de 50 kg,
+      500 F le kg) et pain (200 F la miche de 300 g en gros, 250 F au détail ; 100 et 125 F la miche
+      de 125 g). La base légale de cette administration des prix et les textes antérieurs ne
+      sont pas établis ici. Pas de clause d'effet relevée : date de publication retenue.
+    ce_que_cherche:
+      citation: portant administration des prix du riz brisure non parfumé, de l'huile alimentaire, du sucre et du pain
+      texte: intitulé de l'arrêté
+    avant: régime antérieur non établi
+    apres: prix indicatifs plafonds, à tous les stades, sur le riz, l'huile, le sucre importés et le pain
+    date_effet: "2021-11-19"   # publication au J.O. (arrêté du 15 novembre 2021)
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: Arrêté n°2021-4712/MIC-SG du 15 novembre 2021 portant administration des prix du riz brisure non parfumé, de l'huile alimentaire, du sucre et du pain
+        jo: J.O. de la République du Mali n°35 du 19 novembre 2021, p. 1411
+        cle: mali2021arr4712
+        fascicule: mali-2021-35
+        page: 1411
+        url: https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf
+
+  - id: denrees-plafonds-2022
+    periode: à compter du 29 avril 2022 — extension de la liste et relèvement des plafonds
+    regime: prix plafonds des denrées
+    nature: >
+      L'arrêté n°2022-0865/MIC-SG « portant administration des prix de certaines marchandises »
+      relève les plafonds et étend la liste : riz brisure non parfumé 350 000 F la tonne en gros et
+      375 F le kg au détail ; sucre local 23 000 F le sac de 50 kg et 500 F le kg, sucre importé
+      27 500 F et 600 F ; huile locale 18 000 F le bidon de 20 l et 1 000 F le litre, huile importée
+      22 000 F et 1 200 F ; farine de blé 25 000 F le sac de 50 kg ; pain 270 F la miche de 250 g
+      et 135 F la miche de 125 g ; aliment bétail 9 000 F le sac ; ciment local 105 000 F et ciment
+      importé 115 000 F la tonne. Les infractions sont sanctionnées « conformément à la
+      réglementation en vigueur » (art. 2).
+    ce_que_cherche:
+      citation: portant administration des prix de certaines marchandises
+      texte: intitulé de l'arrêté
+    avant: quatre produits (riz, huile et sucre importés, pain) ; sucre importé à 500 F le kg au détail
+    apres: produits locaux et importés distingués ; farine de blé, aliment bétail et ciment ajoutés ; sucre importé à 600 F le kg au détail
+    date_effet: "2022-04-29"   # publication au J.O. (arrêté du 6 avril 2022)
+    portee: etape
+    rupture_de: denrees-plafonds-2021
+    statut: verifie
+    textes:
+      - titre: Arrêté n°2022-0865/MIC-SG du 6 avril 2022 portant administration des prix de certaines marchandises
+        article: art. 1 et 2
+        jo: J.O. de la République du Mali n°11 du 29 avril 2022, p. 447
+        cle: mali2022arr0865
+        fascicule: mali-2022-11
+        page: 447
+        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-11.pdf
+
+  # --- Engrais ---------------------------------------------------------------------------------
+  - id: engrais-2008
+    periode: campagne 2008-2009 — subvention des engrais (Initiative riz)
+    free_period: true
+    regime: engrais
+    nature: >
+      Après la crise alimentaire de 2007-2008, l'État lance en 2008 l'« Initiative riz » et
+      subventionne les engrais dès la campagne 2008-2009 : 51 779 t et 11,64 milliards de FCFA cette
+      campagne-là, 495 748 t et 36,70 milliards en 2017-2018 (étude de Koné, Thériault, Kergna et
+      Smale, 2019, sur données du ministère de l'Agriculture). Aucun texte instituant la subvention
+      n'est identifié : son fondement juridique, ses bénéficiaires et ses modalités ne sont pas
+      établis par un texte.
+    portee: etape
+    statut: a_reconstituer
+    textes:
+      - titre: Étude (non un texte juridique) — Koné, Thériault, Kergna et Smale, La subvention des engrais au Mali, 2019
+        article: p. 9-10 et tableau 2
+        cle: kone2019engrais
+
+  - id: engrais-prix-2023
+    periode: campagne 2023-2024 — prix de cession de l'engrais minéral
+    free_period: true
+    regime: engrais
+    nature: >
+      Le Conseil supérieur de l'agriculture du 5 juin 2023 annonce un prix de cession de l'engrais
+      minéral de 15 000 F le sac de 50 kg pour le coton et de 14 000 F pour les autres cultures, et
+      de 2 500 à 3 000 F pour l'engrais organique. Annonce rapportée par la presse ; aucun texte
+      fixant ces prix n'est identifié.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Compte rendu du Conseil supérieur de l'agriculture du 5 juin 2023, Info-Matin (presse, hors Journal officiel)
+        cle: infomatin2023csa

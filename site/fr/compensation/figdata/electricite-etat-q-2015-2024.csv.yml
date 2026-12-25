@@ -1,0 +1,17 @@
+series: [electricite-etat-q, ml-tofe-depenses, ml-pib-nominal, ml-ipc, ml-ipc-base2023]
+sources:
+  - "Projet de loi de finances 2026, annexe « État Q » (subventions à EDM-SA), tableau des données historiques, p. 796 : subvention, résultats d'EDM-SA avant et après subvention, coût moyen de production, prix moyen de vente (millions de F CFA ; F CFA par kWh)"
+  - "BCEAO, base EDEN, TOFE, dépenses totales de l'État (ml-tofe-depenses, milliards de F CFA, 2023-2024 provisoires)"
+  - "INSTAT, PIB nominal base 2015 : comptes annuels 2015-2023, somme des trimestres provisoires 2024 (ml-pib-nominal, milliards de F CFA)"
+  - "BCEAO, IHPC annuel base 2014 (ml-ipc), prolongé en 2025 par la variation de l'IHPC base 2023 (ml-ipc-base2023 : 105,6 / 103,2)"
+citations: [mali2025plf2026]
+fiches: [docs/notes/depouillement-compensation.md]
+caveats:
+  - "Le prix moyen de vente s'entend « sans les primes fixes, pénalités, majoration, minoration de la moyenne tension » (note (*) de l'annexe, p. 796)."
+  - "Le coût moyen est rapporté au kWh produit, le prix moyen au kWh vendu ; les pertes de distribution (17,9 % en 2024, p. 799) séparent les deux quantités."
+  - "Subvention 2022 : 45 000 M F CFA au tableau p. 796 (égal à l'écart des deux résultats), 25 000 à la ligne 36 des indicateurs (p. 799) ; une déclaration ministérielle de 2022 annonce 30 milliards. Valeur du tableau p. 796 retenue ici, sans arbitrage."
+  - "Production 2024 (1 845,7 GWh) très inférieure à 2023 (2 837,9 GWh), énergie facturée 1 473,5 GWh contre 2 241,4 : rupture non expliquée par l'annexe ; aucune série de production n'est tracée."
+  - "Le stade (prévision, exécution) des montants de l'annexe n'est pas précisé ; le dénominateur TOFE est une réalisation (2023-2024 provisoires) et comprend la dépense miroir des ressources propres des EPN, ce qui minore les parts."
+  - "Monnaie constante : F CFA de 2025 = valeur courante × IHPC 2025 / IHPC de l'année, IHPC 2025 = 121,47 × 105,6 / 103,2 = 124,29 (base 2014) ; valeurs calculées, non observées. Appliquée aux seuls montants par kWh, jamais à la subvention (agrégat)."
+  - "PIB : un seul segment de base (2015) ; 2024 provient de la somme des trimestres provisoires, hors comptes annuels."
+generated: 2026-12-25

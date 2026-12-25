@@ -12,6 +12,22 @@ Année de référence des comptes nationaux : les prix de cette année servent �
 
 *Voir aussi :* [Changement de base](#g-rebasing), [Système de comptabilité nationale](#g-scn).
 
+## Axe d'approvisionnement {#g-axe-approvisionnement}
+
+Dépôt ou port d'où un produit pétrolier est acheminé vers le Mali (Dakar, Abidjan, Lomé, Cotonou en 2003), selon lequel varie le taux de la taxe intérieure.
+
+*Synonymes :* axe.
+
+*Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp), [Livraison en droiture](#g-droiture).
+
+## Basse tension et moyenne tension {#g-basse-moyenne-tension}
+
+Deux niveaux de raccordement au réseau, à grilles tarifaires distinctes : la basse tension, pour les ménages et petits abonnés (tarifs social et normal), la moyenne tension, pour les industriels et assimilés.
+
+*Synonymes :* basse tension, moyenne tension, BT, MT.
+
+*Voir aussi :* [Tarif social de l'électricité](#g-tarif-social).
+
 ## Changement de base {#g-rebasing}
 
 Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système comptable). Au Mali, le passage à la base 2015 (SCN 2008) a relevé le PIB de +18,9 %. Un changement de base crée une rupture dans les séries.
@@ -19,6 +35,36 @@ Rénovation des comptes nationaux qui actualise l'année de base (et parfois le 
 *Synonymes :* rebasing.
 
 *Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
+
+## Commission de régulation de l'électricité et de l'eau (CREE) {#g-cree}
+
+Autorité de régulation instituée par l'ordonnance n°00-021/P-RM du 15 mars 2000 : elle approuve les grilles tarifaires, veille à l'équilibre du secteur et défend les usagers.
+
+*Synonymes :* CREE.
+
+*Voir aussi :* [Concession (contrat de concession d'EDM-SA)](#g-concession), [Tarif social de l'électricité](#g-tarif-social).
+
+## Compteur prépayé {#g-compteur-prepaye}
+
+Compteur dont l'abonné paie l'énergie d'avance ; en 2024, 77,9 % des clients d'EDM-SA en sont équipés.
+
+*Synonymes :* prépayé.
+
+*Voir aussi :* [Tarif social de l'électricité](#g-tarif-social).
+
+## Concession (contrat de concession d'EDM-SA) {#g-concession}
+
+Contrat du 21 novembre 2000, approuvé par le décret n°00-580/P-RM, par lequel l'État, maître d'ouvrage du service public de l'électricité, en confie l'exploitation à EDM-SA ; son article 54 prévoit la compensation d'une hausse de tarifs refusée.
+
+*Synonymes :* contrat de concession.
+
+*Voir aussi :* [Commission de régulation de l'électricité et de l'eau](#g-cree), [Subvention d'exploitation](#g-subvention-exploitation).
+
+## Fait générateur {#g-fait-generateur}
+
+Événement qui rend un impôt exigible ; pour la taxe intérieure sur les produits pétroliers, la mise à la consommation ou la livraison des produits.
+
+*Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp).
 
 ## Impôt cédulaire {#g-impot-cedulaire}
 
@@ -42,6 +88,28 @@ Impôt malien sur les revenus du travail salarié (traitements, indemnités, pri
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Réduction pour charge de famille](#g-quotient-familial).
 
+## Livraison en droiture {#g-droiture}
+
+Produit pétrolier livré directement de son origine, sans passer par un dépôt, par opposition au produit enlevé en sortie de dépôt ; l'arrêté de 2003 lui applique des taux distincts.
+
+*Synonymes :* droiture.
+
+*Voir aussi :* [Axe d'approvisionnement](#g-axe-approvisionnement), [Taxe intérieure sur les produits pétroliers](#g-tipp).
+
+## Office national puis Office malien des produits pétroliers (ONAP / OMAP) {#g-onap-omap}
+
+Opérateur public des produits pétroliers : l'ONAP, créé par la loi n°92-009 du 27 août 1992, est abrogé par la loi n°2022-053 du 22 décembre 2022, qui crée l'OMAP, établissement public chargé de la commercialisation, du stock national de sécurité et de la structure de prix.
+
+*Synonymes :* ONAP, OMAP.
+
+*Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp), [Valeurs mercuriales](#g-valeurs-mercuriales).
+
+## Péréquation tarifaire {#g-perequation-tarifaire}
+
+Application d'un même tarif sur tout le périmètre concédé, quel que soit le coût local de desserte.
+
+*Voir aussi :* [Concession (contrat de concession d'EDM-SA)](#g-concession), [Prix plafond](#g-prix-plafond).
+
 ## Prélèvements communautaires {#g-prelevements-communautaires}
 
 Prélèvements additionnels aux droits de douane finançant les institutions régionales : redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement communautaire (CEDEAO), et depuis 2025 prélèvement confédéral de solidarité de l'AES.
@@ -62,6 +130,22 @@ Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le p
 
 *Voir aussi :* [Prélèvements obligatoires](#g-prelevements-obligatoires), [Tableau des opérations financières de l'État](#g-tofe).
 
+## Prix de cession des engrais {#g-prix-de-cession}
+
+Prix auquel les producteurs achètent l'engrais subventionné, annoncé pour chaque campagne agricole et inférieur au prix du marché.
+
+*Synonymes :* prix de cession.
+
+*Voir aussi :* [Prix plafond](#g-prix-plafond).
+
+## Prix plafond {#g-prix-plafond}
+
+Prix maximal auquel un bien ou un service peut être vendu. Pour l'électricité, les tarifs réglementés sont des prix plafonds calculés sur les coûts prévisionnels du service ; pour les denrées de base, des arrêtés fixent des prix indicatifs plafonds de gros et de détail.
+
+*Synonymes :* prix indicatif plafond, prix plafonds.
+
+*Voir aussi :* [Subvention d'exploitation](#g-subvention-exploitation).
+
 ## Réduction pour charge de famille {#g-quotient-familial}
 
 Mécanisme qui module l'impôt sur les traitements et salaires selon la composition du foyer : au Mali, une réduction de 10 % pour le contribuable marié et de 2,5 % par enfant à charge (jusqu'au dixième), appliquée à l'impôt brut issu du barème.
@@ -75,6 +159,22 @@ Mécanisme qui module l'impôt sur les traitements et salaires selon la composit
 Nom colonial du territoire devenu la République du Mali en 1960. Sa fiscalité directe relevait du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
 
 *Voir aussi :* [Afrique occidentale française](#g-aof).
+
+## Subvention croisée {#g-subvention-croisee}
+
+Transfert entre catégories d'abonnés d'un même service : une catégorie paie un prix supérieur à la part du coût qui lui revient et finance ainsi le prix réduit d'une autre. À EDM-SA, l'annexe de la loi de finances nomme ainsi la part que le tarif social reçoit du tarif normal et de la moyenne tension.
+
+*Synonymes :* subvention croisée tarifaire.
+
+*Voir aussi :* [Tarif social de l'électricité](#g-tarif-social), [Subvention d'exploitation](#g-subvention-exploitation).
+
+## Subvention d'exploitation {#g-subvention-exploitation}
+
+Somme versée par l'État à l'opérateur pour combler l'écart entre le coût du service et les tarifs réglementés ; à EDM-SA, elle est fixée dans les directives de la CREE et inscrite à l'état Q de la loi de finances.
+
+*Synonymes :* subvention à EDM.
+
+*Voir aussi :* [Subvention croisée](#g-subvention-croisee), [Concession (contrat de concession d'EDM-SA)](#g-concession).
 
 ## Système de comptabilité nationale (SCN) {#g-scn}
 
@@ -96,14 +196,38 @@ Droit de douane uniforme appliqué par les États d'une union douanière aux imp
 
 *Voir aussi :* [Prélèvements communautaires](#g-prelevements-communautaires).
 
+## Tarif social de l'électricité {#g-tarif-social}
+
+Grille de prix du kilowattheure à tranches de consommation, appliquée en basse tension à tout abonné équipé d'un compteur 2 fils de 5 ampères, sans condition de revenu ; ses premières tranches sont les moins chères du barème.
+
+*Synonymes :* tarif social.
+
+*Voir aussi :* [Basse tension et moyenne tension](#g-basse-moyenne-tension), [Subvention croisée](#g-subvention-croisee).
+
 ## Taux réduit (TVA) {#g-taux-reduit}
 
 Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % depuis la loi de finances pour 2012, sur une liste limitative (étendue en 2022) : matériel informatique, équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
 
 *Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
 
+## Taxe intérieure sur les produits pétroliers (TIPP) {#g-tipp}
+
+Taxe spécifique sur les produits pétroliers mis à la consommation, instituée par la loi n°01-064 du 9 juillet 2001 ; ses taux, en F CFA par kilo net, sont fixés par arrêté du ministre chargé des Finances.
+
+*Synonymes :* TIPP.
+
+*Voir aussi :* [Fait générateur](#g-fait-generateur), [Axe d'approvisionnement](#g-axe-approvisionnement), [Prélèvements communautaires](#g-prelevements-communautaires).
+
 ## Taxe sur la valeur ajoutée (TVA) {#g-tva}
 
 Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Mali : taux normal de 18 % depuis 1999, taux réduit de 5 % depuis 2012 sur une liste limitative de biens et services (article 229 du Code général des impôts).
 
 *Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).
+
+## Valeurs mercuriales {#g-valeurs-mercuriales}
+
+Valeurs de référence fixées par arrêté ministériel, sur lesquelles sont assis les droits à l'importation ; celles de 2000 portent sur les hydrocarbures, par produit et par axe.
+
+*Synonymes :* valeurs mercuriales à l'importation.
+
+*Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp), [Office national puis Office malien des produits pétroliers](#g-onap-omap).

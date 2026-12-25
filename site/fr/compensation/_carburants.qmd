@@ -1,0 +1,524 @@
+# Les carburants {#sec-carburants}
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+import pandas as pd
+from IPython.display import Markdown
+from ppg_core import dispositif, quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
+
+fr.set_cache_dir(".figcache")
+fr.charger_catalogue(racine() / "catalog.yml")
+disp = dispositif.charger(racine() / "dispositifs" / "carburants.yml")
+TIPP = "taxe intérieure sur les produits pétroliers"
+OPERATEUR = "opérateur public et structure des prix"
+BUTANE = "gaz butane"
+```
+
+Ce chapitre décrit la manière dont l'État malien modère le prix des carburants vendus à la
+pompe : l'essence (super et ordinaire), le gas-oil, le pétrole lampant et, plus largement,
+l'ensemble des produits pétroliers mis à la consommation. À la différence de
+l'électricité, où l'État verse chaque année une subvention à l'opérateur, la compensation des
+carburants ne passe par aucune dépense inscrite au budget dans les textes identifiés. Elle passe
+par l'impôt : l'État renonce à une partie de la **[taxe intérieure sur les produits pétroliers](#g-tipp)**
+(TIPP) qu'il perçoit sur les produits pétroliers mis à la consommation, et dont le ministre chargé des Finances
+fixe les taux par arrêté. Ce que l'État consent aux consommateurs se mesure donc en **recettes non
+perçues**, non en crédits ouverts.
+
+Le texte fondateur est la loi n°01-064 du 9 juillet 2001 modifiant le Code général des impôts, qui
+insère au code une « taxe frappant les produits pétroliers » (art. 593-1 à 593-6) et renvoie la
+fixation de ses taux à un arrêté du ministre chargé des Finances (art. 593-6)
+[@mali2001loi064, art. 4]. C'est par cette délégation que la taxe devient un instrument de
+modulation : son niveau peut changer par simple arrêté, sans loi nouvelle. Le chapitre est le
+domicile de cette taxe dans le guide : sa création, ses taux et ses recettes y sont présentés ; le
+[chapitre « Les droits d'accises »](../fiscalite/_droits_accises.qmd) du volume « Fiscalité » y renvoie.
+
+::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
+Les textes cités sont datés du jour de leur signature, faute de clause d'effet distincte relevée,
+sauf deux : l'arrêté n°2020-2177/MEF-SG prend effet à sa signature, le
+[10 juin 2020]{.insecable} (art. 5), et la hausse des prix à la pompe annoncée par l'Office
+national des produits pétroliers vaut « à compter du [8 juin 2022]{.insecable} ». Plusieurs textes
+ont été publiés au Journal officiel bien après leur signature : la loi du 9 juillet 2001 l'est dans
+un numéro spécial de mars 2004, l'arrêté du 14 février 2003 dans le numéro du
+[31 mars 2004]{.insecable}. Les textes ont été recherchés au Journal officiel jusqu'à la fin de
+2022 ; le dernier barème de la taxe identifié est celui du [10 juin 2020]{.insecable}. Les
+mesures de 2022 sur les prix à la pompe ne sont connues que par des communiqués et des
+déclarations officielles faites hors du Journal officiel, signalés comme tels.
+:::
+<!-- TODO (documentaliste) : clause d'effet de la loi n°01-064 (date d'entrée en vigueur de la
+TIPP) ; date retenue au registre : date de la loi. -->
+
+## Vue d'ensemble {#sec-carburants-vue}
+
+Le dispositif repose sur un seul texte fondateur lu, la loi de 2001, que des arrêtés de taux mettent
+en œuvre. Aucun des textes postérieurs ne change l'objet, le public ou le financeur de la taxe : le
+@tbl-carburants-etapes présente donc la loi fondatrice et ses principales étapes, non une suite de
+ruptures.
+
+: La taxe intérieure sur les produits pétroliers et la modération des prix : la loi fondatrice et les principales étapes, 2001-2022 {#tbl-carburants-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [9 juillet 2001]{.insecable}, loi n°01-064, art. 4 ([registre](#r-tipp-2001)) [@mali2001loi064] | une « taxe frappant les produits pétroliers » (art. 593-1 du CGI) ; objet non relevé au-delà | fiscalité des hydrocarbures ajustée par des valeurs de référence à l'importation → taxe spécifique inscrite au Code général des impôts, à taux fixés par arrêté | la taxe intérieure sur les produits pétroliers et la délégation des taux au ministre chargé des Finances |
+| [14 février 2003]{.insecable}, arrêté n°03-0232/MEF-SG ([registre](#r-taux-2003)) [@mali2003arr0232] | objet non relevé (fixation des taux) | taux renvoyés à un arrêté → taux en F CFA par kilo net, par produit et par axe d'approvisionnement | le barème par axe (Dakar, Abidjan, Lomé, Cotonou) ; butane et fuel lourd II à taux nul |
+| [10 juin 2020]{.insecable}, arrêté n°2020-2177/MEF-SG ([registre](#r-taux-2020)) [@mali2020arr2177] | objet non relevé (fixation des taux) | arrêté du 11 mai 2020 → barème à onze sources d'approvisionnement | les axes de Banjul, Tema, Nouakchott, Zinder, Bolgatanga et Yamoussoukro au barème |
+| [8 juin 2022]{.insecable}, communiqué de l'ONAP, sans texte publié au J.O. ([registre](#r-moderation-2022)) [@amap2022prixpompe] | « le Gouvernement continue de subventionner » (communiqué) | super 762 F et gas-oil 760 F le litre → 811 F et 809 F, sous un prix de revient de 1 024 F et 1 039 F | une hausse partielle des prix à la pompe, le reste étant compensé par des recettes non perçues |
+| [22 décembre 2022]{.insecable}, loi n°2022-053, art. 1-4 et 6 ([registre](#r-omap-2022)) [@mali2022loi053] | « participation à l'élaboration de la structure de prix » (art. 1-4) | Office national des produits pétroliers (1992) → Office malien des produits pétroliers | un opérateur public dont les ressources comprennent une « subvention du budget d'État » |
+
+Trois traits ressortent de ce tableau et des chiffres qui l'accompagnent.
+
+- **La compensation est une perte de recettes, non une dépense.** Aucun texte identifié n'ouvre de
+  crédit pour subventionner les carburants ; l'État modère les prix en abaissant la taxe qu'il
+  perçoit. Le document de programmation budgétaire 2022-2024 le dit en ces termes : la hausse du
+  prix du carburant « aurait également un impact sur les recettes fiscales du fait du mécanisme de
+  lissage des prix à la pompe » [@mali2021dpbep2022, p. 25].
+- **En 2022, la taxe rapporte cinq fois moins qu'en 2024.** Les recettes réalisées de TIPP sont de
+  35,8 milliards de FCFA en 2022, contre 172,4 milliards en 2024 et 192,2 milliards en 2025
+  [@mali2025plf2026, p. 299 ; @mali2026plf2027, p. 287].
+- **Les prix à la pompe de 2022 restent sous leur prix de revient.** Après la hausse du
+  8 juin 2022, le litre de super est vendu 811 F pour un prix de revient non subventionné de
+  1 024 F, selon le communiqué de l'Office national des produits pétroliers [@amap2022prixpompe].
+
+**Ce que pèse la taxe.** Rapportées aux recettes fiscales de l'État retracées au
+[tableau des opérations financières de l'État](#g-tofe), les recettes réalisées de TIPP passent
+de 2,25 % en 2022 à 6,96 % en 2023, 7,89 % en 2024 et 7,79 % en 2025 ; rapportées au PIB, de
+0,25 % en 2022 à 1,09 % en 2024 (@fig-carburants-tipp-recettes). L'écart entre 2022 et les années suivantes
+donne un ordre de grandeur de ce que la modération des prix a coûté en recettes ; les pertes de
+recettes chiffrées par le gouvernement pour 2022, qui ne portent ni sur la même période ni sur le
+même périmètre, sont présentées en @sec-carburants-2022.
+
+Le chapitre présente d'abord ce qui précède la taxe, l'Office national des produits pétroliers et
+les [valeurs mercuriales](#g-valeurs-mercuriales) de 2000 (@sec-carburants-avant), puis la loi de 2001
+(@sec-carburants-2001). Il décrit ensuite la manière dont la taxe modère le prix
+(@sec-carburants-calcul), les principaux barèmes de 2003 et de 2020 et l'épisode de 2022
+(@sec-carburants-etapes), et l'état du droit au 10 juin 2020 (@sec-carburants-etat). Deux
+dispositifs secondaires suivent : l'opérateur public et la structure des prix, de l'[ONAP](#g-onap-omap) à l'OMAP
+(@sec-carburants-operateur), et le gaz butane (@sec-carburants-butane). La série des recettes de
+la taxe vient en fin de chapitre (@sec-carburants-longue).
+
+L'exonération des achats d'hydrocarbures d'Énergie du Mali, qui allège le coût de production de
+l'électricité, est présentée au [chapitre « L'électricité »](_electricite.qmd). Les droits de
+douane et la [taxe sur la valeur ajoutée](#g-tva) qui frappent aussi les produits pétroliers
+relèvent du volume « Fiscalité ».
+
+## La mise en place {#sec-carburants-mise-en-place}
+
+### Avant la taxe : l'ONAP et les valeurs mercuriales, 1992-2000 {#sec-carburants-avant}
+
+Le marché des produits pétroliers a, depuis 1992, un opérateur public : l'**Office national des
+produits pétroliers** (ONAP), créé par la loi n°92-009 du 27 août 1992, que la loi n°2022-053
+abroge trente ans plus tard [@mali2022loi053, art. 6] ([27 août 1992](#r-onap-1992)). Les missions
+et les ressources que la loi de 1992 confiait à l'office ne sont pas établies par un texte
+identifié ici.
+<!-- RECHERCHE carburants-onap-1992 : missions et ressources de l'ONAP dans la loi n°92-009 (voir
+docs/notes/depouillement-compensation.md, plan-compensation.md § 5, question 3) -->
+<!-- TODO (documentaliste) : antécédents de la fiscalité et de l'administration des prix des
+produits pétroliers avant 1992, période coloniale comprise ; le dépouillement n'en donne aucun. -->
+
+À la fin des années 1990, la fiscalité des carburants est déjà ajustée au prix d'achat des
+produits. Par l'arrêté n°00-2780/MEF-SG du 9 octobre 2000, le ministre chargé des Finances fixe des
+« valeurs mercuriales » à l'importation des hydrocarbures, c'est-à-dire des valeurs de référence
+sur lesquelles sont assis les droits : pour l'axe de Dakar, en sortie de dépôt, 230 F le kilo pour
+le super, 141,51 F pour l'ordinaire et 9,33 F pour le gas-oil [@mali2000arr2780]
+([9 octobre 2000](#r-mercuriales-2000)). Une note de l'ONAP intitulée « Incidence des prix
+fournisseurs », pour septembre et octobre 2000, en chiffre la conséquence pour l'État : un
+« manque à gagner » de 828 millions de F par rapport au mois précédent et de 2 140 millions par
+rapport à « l'objectif de recettes » de 4 015 millions de F par mois [@mali2000arr2780]. La notion
+de recettes abandonnées pour contenir les prix à la pompe, et leur chiffrage, sont donc antérieurs
+à la taxe de 2001.
+
+### La loi du 9 juillet 2001 {#sec-carburants-2001}
+
+**En 2001**, l'État dote les produits pétroliers d'une taxe propre. La loi n°01-064 du
+9 juillet 2001 modifiant le Code général des impôts insère au code, par son article 4, un nouveau
+chapitre composé des articles 593-1 à 593-6 [@mali2001loi064, art. 4]
+([9 juillet 2001](#r-tipp-2001)). La taxe frappe les essences, le carburéacteur, le pétrole
+lampant, le gas-oil, les fuel-oils et le butane. Son **[fait générateur](#g-fait-generateur)**, c'est-à-dire l'événement
+qui rend la taxe due, est la mise à la consommation ou la livraison des produits. Sa base est le
+volume, mesuré à 15 °C, ou le poids. Elle est recouvrée comme les droits de douane. Enfin, l'article
+593-6 dispose que « les taux … sont fixés par arrêté du Ministre chargé des Finances »
+[@mali2001loi064, art. 4].
+
+La loi ne dit pas, dans les dispositions relevées, pourquoi elle délègue les taux ; elle n'emploie
+ni le mot de compensation ni celui de lissage. L'idée de « lissage des prix à la pompe » apparaît
+dans un document budgétaire de 2021, qui décrit le fonctionnement observé de la taxe, non l'objet
+de la loi [@mali2021dpbep2022, p. 25]. Par rapport aux valeurs mercuriales de 2000, la loi de 2001
+reprend l'idée d'une fiscalité des hydrocarbures réglée par arrêté du ministre chargé des Finances,
+mais elle l'inscrit dans le Code général des impôts, sous la forme d'une taxe spécifique au produit.
+
+<!-- TODO (documentaliste) : relire les textes UEMOA et du CGI qui situent la TIPP hors des
+prélèvements communautaires, « dont le taux est fixé par voie réglementaire » (mali-2019-36,
+mali-2020-33, mali-2015-34 ; statut A au dépouillement) ; une fois vérifié, l'ajouter ici avec
+l'ancre #g-prelevements-communautaires. -->
+
+## Comment la taxe modère le prix {#sec-carburants-calcul}
+
+Le prix d'un litre de carburant à la pompe se forme par empilement. Les structures indicatives des
+prix publiées au Journal officiel entre 2001 et 2003 le décomposent en un prix fournisseur, des
+frais d'approche, des droits de porte, la taxe intérieure sur les produits pétroliers, la TVA et
+des marges dites « consensuelles », pour aboutir à un prix indicatif de vente (@sec-carburants-operateur).
+Dans cet empilement, la TIPP est la composante que l'État règle directement, par arrêté, et sans délai de loi.
+
+La taxe est **spécifique** : elle est due par unité de produit, non en proportion de sa valeur.
+Ses taux s'expriment en francs CFA par kilo net et varient selon deux critères : le produit (super,
+ordinaire, gas-oil, pétrole lampant, butane, fuel lourd) et l'**[axe d'approvisionnement](#g-axe-approvisionnement)**, c'est-à-
+dire le dépôt ou le port d'où le produit est acheminé (Dakar, Abidjan, Lomé, Cotonou en 2003 ;
+onze sources en 2020). Pour un même produit, l'arrêté de 2003 distingue en outre le produit sorti
+d'un dépôt et le produit livré en [droiture](#g-droiture), directement de l'origine [@mali2003arr0232, annexe].
+
+::: {.callout-note title="Encadré — Le montant de la taxe sur une livraison"}
+Pour une livraison d'un produit $p$ acheminé par l'axe $a$ :
+
+$$T = t_{p,a} \times Q$$
+
+- $T$ : montant de la taxe intérieure sur les produits pétroliers (F CFA) ;
+- $t_{p,a}$ : taux fixé par arrêté du ministre chargé des Finances pour le produit $p$ et l'axe
+  $a$ (F CFA par kilo net) ;
+- $Q$ : quantité mise à la consommation, en kilos nets (la loi admet aussi une base en volume à
+  15 °C).
+
+Au 14 février 2003, pour le super sorti de dépôt, $t$ vaut 222,81 F sur l'axe de Dakar et
+108,75 F sur celui de Cotonou ; pour le gas-oil, 66,36 F et 20,59 F ; pour le butane, 0
+[@mali2003arr0232, annexe, tableau 1]. Ces valeurs ont changé depuis ; le dernier barème identifié
+est celui du 10 juin 2020, dont les taux ne sont pas établis ici (@sec-carburants-etat).
+:::
+
+La modération du prix tient à cette construction : un taux $t_{p,a}$ abaissé quand le prix
+fournisseur monte réduit d'autant la hausse du prix de vente, et les recettes de la taxe. Les
+valeurs mercuriales de 2000 et la note de l'ONAP qui en chiffre le « manque à gagner » décrivent
+déjà ce jeu (@sec-carburants-avant). C'est ce que le document de programmation
+budgétaire 2022-2024 appelle le « mécanisme de lissage des prix à la pompe »
+[@mali2021dpbep2022, p. 25]. Ce mécanisme n'est décrit par aucune règle écrite identifiée : ni la
+loi de 2001 ni les arrêtés lus ne fixent de prix cible, de formule de calcul du taux ou de seuil de
+déclenchement.
+<!-- RECHERCHE carburants-regle-lissage : règle de fixation des taux de TIPP en fonction des prix
+fournisseurs (formule, prix cible, périodicité) (voir docs/notes/depouillement-compensation.md,
+Reports 1) -->
+
+## Les principales étapes {#sec-carburants-etapes}
+
+### Le premier barème lu : l'arrêté du 14 février 2003 {#sec-carburants-2003}
+
+Le premier barème de la taxe identifié est celui de l'arrêté n°03-0232/MEF-SG du 14 février 2003,
+publié au Journal officiel du 31 mars 2004 [@mali2003arr0232] ([14 février 2003](#r-taux-2003)).
+Il fixe des taux par produit et par axe pour les quatre axes d'approvisionnement de l'époque :
+Dakar, Abidjan, Lomé et Cotonou (@tbl-carburants-taux-2003).
+
+: Taux de la taxe intérieure sur les produits pétroliers au 14 février 2003, par produit et par axe d'approvisionnement (F CFA par kilo net) {#tbl-carburants-taux-2003}
+
+| Produit | Mode | Dakar | Abidjan | Lomé | Cotonou |
+|---|---|---|---|---|---|
+| Super | sortie de dépôt | 222,81 | 200,93 | 165,78 | 108,75 |
+| Super | droiture | 230,77 | 209,55 | 173,08 | 117,90 |
+| Ordinaire | sortie de dépôt | 209,87 | 194,74 | 154,61 | 143,42 |
+| Gas-oil | sortie de dépôt | 66,36 | 62,93 | 26,32 | 20,59 |
+| Gas-oil | droiture | 73,23 | 69,79 | 32,04 | 28,60 |
+| Pétrole lampant | sortie de dépôt | 41,46 | 42,68 | 8,54 | 0,85 |
+| Butane | sortie de dépôt | 0 | 0 | 0 | 0 |
+| Fuel lourd II | sortie de dépôt | 0 | 0 | 0 | 0 |
+
+Source : arrêté n°03-0232/MEF-SG du 14 février 2003, annexe, tableaux 1 et 2 [@mali2003arr0232]
+(J.O. n°9 du 31 mars 2004, p. 328).
+
+*Note de lecture.* « Sortie de dépôt » : produit enlevé dans un dépôt ; « droiture » : produit livré
+directement de l'origine. Le tableau 2 de l'arrêté (droiture) est reproduit pour les deux produits
+dont les taux sont relevés. Taux en francs CFA courants de 2003.
+
+Le barème est fortement différencié. Pour un même produit, le taux décroît de l'axe de Dakar à
+celui de Cotonou : 222,81 F contre 108,75 F pour le super sorti de dépôt, 66,36 F contre 20,59 F
+pour le gas-oil. Le gas-oil est taxé plus de trois fois moins que le super sur l'axe de Dakar ; le
+pétrole lampant l'est moins encore ; le butane et le fuel lourd II sont à taux nul
+[@mali2003arr0232, annexe]. L'arrêté ne motive pas ces écarts dans les dispositions relevées.
+
+**Entre 2003 et 2020**, les taux de la taxe sont révisés par des arrêtés publiés au Journal
+officiel de 2003 à 2006, puis en 2009, pour les importations en provenance de Mauritanie, et en
+2014, pour l'axe de Bobo-Dioulasso ([2003-2014](#r-taux-2003-2014)). Ces
+arrêtés sont signalés au registre ; leurs taux ne sont pas établis ici, et aucune série des taux de
+la taxe n'est donc présentée.
+<!-- RECHERCHE carburants-arretes-tipp : taux des arrêtés TIPP de 2003 à 2014 et après 2020 (voir
+docs/notes/depouillement-compensation.md, Reports 1) -->
+<!-- TODO (rédacteur) : une fois les annexes lues, tracer en escalier le taux de TIPP du super et
+du gas-oil (axe de Dakar), en F CFA courants et constants. -->
+
+### Le barème à onze sources : l'arrêté du 10 juin 2020 {#sec-carburants-2020}
+
+Le 10 juin 2020, le ministre chargé des Finances fixe un nouveau barème par l'arrêté
+n°2020-2177/MEF-SG, qui abroge l'arrêté n°2020-1733 du 11 mai 2020 et prend effet à sa signature
+(art. 5) [@mali2020arr2177] ([10 juin 2020](#r-taux-2020)). Le barème distingue onze sources
+d'approvisionnement : Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema, Nouakchott,
+Zinder, Bolgatanga et Yamoussoukro. Aux quatre axes de 2003 se sont ajoutés des ports et des dépôts
+de pays voisins, dont deux, Nouakchott et Bobo-Dioulasso, étaient apparus dans les arrêtés de 2009
+et de 2014. Le barème du 11 mai 2020 n'est resté en vigueur qu'un mois. Les taux eux-mêmes figurent en annexe de l'arrêté et ne
+sont pas reproduits ici (@sec-carburants-etat).
+
+### 2022 : la modération des prix à la pompe {#sec-carburants-2022}
+
+L'épisode de 2022 est le plus important de la période par son coût, mais il n'est connu que par
+des communiqués et des déclarations officielles faites hors du Journal officiel : aucun arrêté de
+prix ou de taux de 2022 n'est identifié.
+<!-- RECHERCHE carburants-2022 : arrêtés de taux de TIPP ou de prix à la pompe de 2022 (voir
+docs/notes/depouillement-compensation.md, plan-compensation.md § 5, question 3) -->
+
+Le 7 juin 2022, le directeur général de l'ONAP annonce un « réajustement tarifaire » : à compter du
+8 juin 2022, le litre de super passe de 762 à 811 F et celui de gas-oil de 760 à 809 F
+[@amap2022prixpompe] ([8 juin 2022](#r-moderation-2022)). Le communiqué précise que « le
+Gouvernement continue de subventionner » : les prix de revient non subventionnés sont alors de
+1 024 F pour le super et de 1 039 F pour le gas-oil. La hausse de 49 F par litre laisse donc un
+écart de 213 F pour le super et de 230 F pour le gas-oil entre le prix de revient et le prix de
+vente (calcul d'après le communiqué). Le 11 août 2022, lors d'une conférence de presse commune
+consacrée à leurs « efforts contre la vie chère », les ministres du Commerce et des Finances
+donnent des prix non subventionnés plus élevés : 1 139 F pour le super et 1 136 F pour le gas-oil
+[@amap2022viechere] (@tbl-carburants-prix-2022).
+
+: Prix à la pompe et prix de revient non subventionné du super et du gas-oil, juin-août 2022 (F CFA courants par litre) {#tbl-carburants-prix-2022}
+
+| Produit | Prix à la pompe<br>(jusqu'au 7 juin) | Prix à la pompe<br>(à compter du 8 juin) | Prix de revient non subventionné<br>(communiqué du 7 juin) | Prix de revient non subventionné<br>(conférence du 11 août) |
+|---|---|---|---|---|
+| Super | 762 | 811 | 1 024 | 1 139 |
+| Gas-oil | 760 | 809 | 1 039 | 1 136 |
+
+Source : communiqué du directeur général de l'ONAP, Bamako, 7 juin 2022 [@amap2022prixpompe] ;
+conférence de presse des ministres du Commerce et des Finances du 11 août 2022 [@amap2022viechere].
+Déclarations officielles publiées par l'Agence malienne de presse et de publicité, non publiées au
+Journal officiel.
+
+*Note de lecture.* Les deux prix de revient sont donnés à deux dates différentes par deux sources
+différentes ; ils ne se contredisent pas, le prix de revient suivant les cours. Le communiqué de
+juin ne décompose pas l'écart entre prix de revient et prix de vente entre taxe non perçue et autres
+éléments. Montants d'une même année, donnés en francs CFA courants.
+
+Ce que coûte la modération, le gouvernement le chiffre à trois reprises, sur des périodes et des
+périmètres différents. Le communiqué du 7 juin estime à 87 milliards de FCFA les pertes de recettes
+sur les hydrocarbures pour 2022 et les projette à 215 milliards au 31 décembre 2022
+[@amap2022prixpompe]. Le 11 août, le ministre des Finances chiffre les manques à gagner au cordon
+douanier du 1^er^ janvier au 31 juillet 2022 à 115,684 milliards de FCFA, dont 100,956 milliards sur
+les produits pétroliers, et à 154,786 milliards du 1^er^ janvier 2021 au 31 juillet 2022, tous
+produits confondus [@amap2022viechere].
+
+::: {.callout-important title="Les pertes de recettes de 2022 : trois montants qui ne portent pas sur la même chose"}
+
+| Montant<br>(milliards de FCFA) | Ce qu'il mesure | Période | Source |
+|---|---|---|---|
+| 87 | pertes de recettes sur les hydrocarbures, « estimées » | 2022, à la date du 7 juin 2022 | communiqué de l'ONAP [@amap2022prixpompe] |
+| 100,956 | manques à gagner au cordon douanier sur les produits pétroliers | 1^er^ janvier-31 juillet 2022 | ministre des Finances [@amap2022viechere] |
+| 215 | pertes de recettes sur les hydrocarbures, projetées | année 2022 (projection au 31 décembre) | communiqué de l'ONAP [@amap2022prixpompe] |
+
+Ces trois montants ne se contredisent pas nécessairement : le premier est une estimation faite en
+cours d'année, le deuxième un constat sur sept mois limité au cordon douanier, le troisième une
+projection pour l'année entière. Aucune source primaire (loi de finances rectificative, rapport
+d'exécution) ne permet de les départager ou de les rapprocher ; aucun n'est retenu ici comme le
+coût de la modération en 2022.
+:::
+<!-- TODO (documentaliste) : pertes de recettes de 2022 sur les produits pétroliers en source
+primaire (LFR 2022, exécution DGD/DGB) ; une fois établies, les rapporter aux recettes fiscales de
+2022 et au PIB, au même stade (réalisation). -->
+
+Les recettes de la taxe portent la trace de l'épisode. Prévues à 5,9 milliards de FCFA pour 2022, elles atteignent 35,8 milliards en réalisation ; prévues à 17,7 milliards
+pour 2023, elles en atteignent 132,4 [@mali2025plf2026, p. 299]. Les documents relevés ne
+commentent pas ces écarts (@sec-carburants-longue).
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Taxe intérieure sur les produits pétroliers : textes et annonces, date par date, 2000-2022",
+    regime=TIPP, ancres=True))
+```
+
+## L'état du droit au 10 juin 2020 {#sec-carburants-etat}
+
+Au [10 juin 2020]{.insecable}, la taxe intérieure sur les produits pétroliers frappe, à leur mise à
+la consommation ou à leur livraison, les essences, le carburéacteur, le pétrole lampant, le
+gas-oil, les fuel-oils et le butane ; elle est assise sur le volume à 15 °C ou sur le poids et
+recouvrée comme les droits de douane (art. 593-1 à 593-6 du Code général des impôts)
+[@mali2001loi064, art. 4]. Ses taux sont ceux de l'arrêté n°2020-2177/MEF-SG du 10 juin 2020, qui
+les fixe pour onze sources d'approvisionnement [@mali2020arr2177]. Ils concernent tous les
+importateurs et distributeurs de produits pétroliers et, par le prix à la pompe, l'ensemble des
+consommateurs de carburant, sans condition. L'annexe des taux de cet arrêté n'est pas établie ici ;
+les montants de la taxe applicables au 10 juin 2020 ne sont donc pas connus par un texte lu.
+Aucun arrêté de taux postérieur n'est identifié au Journal officiel jusqu'à la fin de 2022.
+<!-- RECHERCHE carburants-annexe-2020 : annexe des taux de l'arrêté n°2020-2177 (OCR de mali-2020-19,
+p. 776-777) et arrêtés postérieurs à juin 2020 (voir docs/notes/depouillement-compensation.md,
+Reports 1) -->
+
+: La taxe intérieure sur les produits pétroliers au 10 juin 2020 {#tbl-carburants-etat}
+
+| Élément | Règle au 10 juin 2020 | Texte |
+|---|---|---|
+| Produits taxés | essences, carburéacteur, pétrole lampant, gas-oil, fuel-oils, butane | art. 593-1 à 593-6 du CGI [@mali2001loi064, art. 4] |
+| Fait générateur | mise à la consommation ou livraison | idem |
+| Base | volume à 15 °C ou poids | idem |
+| Recouvrement | comme en matière de droits de douane | idem |
+| Taux | fixés par arrêté du ministre chargé des Finances, par produit et par source d'approvisionnement (onze sources) ; montants en annexe, non établis ici | art. 593-6 du CGI ; arrêté n°2020-2177/MEF-SG, art. 5 et annexe [@mali2020arr2177] |
+
+## L'opérateur public et la structure des prix {#sec-carburants-operateur}
+
+À côté de la taxe, l'État intervient sur le prix des carburants par un opérateur public et par la
+publication d'une structure des prix. Ce dispositif secondaire ne coûte pas de recettes par
+lui-même ; il organise la formation du prix sur laquelle la taxe agit.
+
+**Les structures indicatives des prix, 2001-2003.** De 2001 à la fin de 2003, des arrêtés publiés
+au Journal officiel donnent la « structure indicative des prix des carburants », à commencer par
+l'arrêté n°01-0659 du 6 avril 2001 ([6 avril 2001](#r-structures-2001)). Ces structures
+détaillent les prix fournisseurs, les frais d'approche, les droits de porte, la taxe intérieure,
+la TVA, les marges « consensuelles » et les prix indicatifs de vente. Les dernières publiées au
+Journal officiel portent sur octobre et novembre 2003 ; aucune structure de prix des carburants
+n'y paraît pour les années suivantes. Le prix de vente reste qualifié d'« indicatif » et les marges
+de « consensuelles » : ces structures ne sont pas, dans ce qu'en dit leur intitulé, des prix fixés.
+<!-- TODO (documentaliste) : lire les structures indicatives de 2001-2003 (mali-2002-01 à
+mali-2006-10) pour en saisir les montants (prix fournisseur, TIPP, marges, prix de vente) et
+établir si elles fixent ou non un prix ; repli prévu : « Structures indicatives des prix des
+carburants, 2001-2003 ». -->
+
+**De l'ONAP à l'OMAP, 2022.** Le 22 décembre 2022, la loi n°2022-053 crée l'**Office malien des
+produits pétroliers** (OMAP), établissement public à caractère industriel et commercial qui succède
+à l'ONAP et en reprend le patrimoine [@mali2022loi053, art. 1-4 et 6]
+([22 décembre 2022](#r-omap-2022)). L'office est chargé de la commercialisation des produits
+pétroliers, du stock national de sécurité et de la « participation à l'élaboration de la structure
+de prix ». Ses ressources comprennent notamment une « subvention du budget d'État » et les recettes
+de ses ventes [@mali2022loi053, art. 1-4]. La loi abroge la loi n°92-009 du 27 août 1992 qui avait
+créé l'ONAP (art. 6).
+
+La portée de ce changement dépend de ce que prévoyait la loi de 1992. Si l'ONAP ne recevait pas de
+subvention budgétaire, la loi de 2022 introduit un nouveau financeur et marque une rupture ; si
+elle en prévoyait déjà une, il s'agit d'une transformation de l'opérateur. Les ressources de l'ONAP
+n'étant pas établies ici (@sec-carburants-avant), la loi de 2022 est classée comme une étape. Le
+montant de la subvention versée à l'OMAP n'est donné par aucun document budgétaire relevé.
+<!-- TODO (documentaliste) : subvention budgétaire à l'OMAP (lois de finances 2023-2027, État des
+transferts) ; décret d'organisation de l'OMAP. -->
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Opérateur public et structure des prix des carburants : textes, date par date, 1992-2022",
+    regime=OPERATEUR, ancres=True))
+```
+
+## Le gaz butane {#sec-carburants-butane}
+
+Le gaz butane suit un régime à part. Il est expressément visé par la loi
+de 2001 parmi les produits soumis à la taxe [@mali2001loi064, art. 4], mais l'arrêté du
+14 février 2003 lui applique un taux nul sur tous les axes, comme au fuel lourd II
+[@mali2003arr0232, annexe, tableau 1] (@tbl-carburants-taux-2003). Le butane bénéficie en outre
+d'une subvention : lors de leur conférence de presse du 11 août 2022, les ministres du Commerce et
+des Finances indiquent que celle-ci a été maintenue « jusqu'en mai 2022 » [@amap2022viechere]
+([fin mai 2022](#r-butane-2022)). Ni le texte qui instituait cette subvention, ni celui qui y met
+fin ou fixe le nouveau prix du butane ne sont identifiés ; son montant, son mode de versement et
+son bénéficiaire (importateur, distributeur ou consommateur) ne sont donc pas établis.
+<!-- RECHERCHE carburants-butane : textes instituant et supprimant la subvention du gaz butane et
+fixant son prix (fin mai 2022) (voir docs/notes/depouillement-compensation.md, Reports 3) -->
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Gaz butane : annonce de la fin de la subvention, mai 2022",
+    regime=BUTANE, ancres=True))
+```
+
+## Longue période {#sec-carburants-longue}
+
+Une seule famille de chiffres décrit la compensation des carburants sur plusieurs années : celle des
+documents budgétaires, qui donnent les recettes de la taxe. Aucune série budgétaire de subvention aux
+carburants n'existe, puisque la compensation ne passe pas par une dépense ; les pertes de recettes
+ne sont chiffrées que pour 2022, par des déclarations (@sec-carburants-2022). Deux segments se
+présentent, qui ne se raccordent pas.
+
+### Recettes de TIPP selon les lois de finances (TOFE), 2022-2027 {#sec-carburants-longue-tipp}
+
+Les projets de loi de finances pour 2026 et pour 2027 donnent, dans le tableau des recettes selon la
+présentation du TOFE, les recettes de TIPP prévues et réalisées pour 2022 à 2025, et la nomenclature
+budgétaire (ligne 71.5.2.60) les prévisions pour 2026 et 2027 [@mali2025plf2026, pp. 35, 299 ;
+@mali2026plf2027, pp. 32, 287].
+
+```{python}
+#| label: fig-carburants-tipp
+#| echo: false
+#| output: asis
+# Recettes de TIPP lues dans les PLF 2026 et 2027 ; parts précalculées dans le figdata à partir des
+# séries du dépôt (recettes fiscales du TOFE, PIB nominal) : la cellule ne calcule rien.
+df = pd.read_csv("figdata/carburants-tipp-recettes.csv", comment="#")
+fr.register_provenance(
+    "carburants-tipp-recettes",
+    titre="Taxe intérieure sur les produits pétroliers : prévision et réalisation, 2022-2027",
+    sources=["mali2025plf2026", "mali2026plf2027"], unite="milliards FCFA courants",
+    perimetre="Mali",
+    caveats="Lois de finances (famille « budgétaire ») ; 2025 provisoire ; 2026-2027 prévisions.")
+annees = df["Année"].tolist()
+v_montant = quarto.figure_series(
+    annees, {"Prévision (loi de finances)": df["Prévision (Md FCFA courants)"].tolist(),
+             "Réalisation": df["Réalisation (Md FCFA courants)"].tolist()},
+    xlabel="Année", ylabel="Milliards de FCFA courants")
+v_part_etat = quarto.figure_serie(
+    annees, df["Part des recettes fiscales réalisées (%)"].tolist(),
+    xlabel="Année", ylabel="Part des recettes fiscales de l'État (TOFE, %)")
+v_part_pib = quarto.figure_serie(
+    annees, df["Part du PIB (%)"].tolist(), xlabel="Année", ylabel="Part du PIB (%)")
+Markdown(quarto.figure_tabs(
+    [("Montant", v_montant), ("Part des recettes fiscales", v_part_etat),
+     ("Part du PIB", v_part_pib)],
+    df, slug="carburants-tipp-recettes",
+    series_ids=("carburants-tipp-recettes", "ml.recettes_fiscales", "ml.pib_nominal"),
+    generated="{{< meta date >}}",
+    caption=("Recettes de la taxe intérieure sur les produits pétroliers au Mali, 2022-2027 : "
+             "prévision et réalisation (milliards de FCFA courants), part des recettes fiscales "
+             "de l'État et du PIB (%)"),
+    sources_md=("- Recettes de TIPP : PLF 2026, tableau 6, p. 299, et ligne 71.5.2.60, p. 35 "
+                "[@mali2025plf2026] ; PLF 2027, tableau 6, p. 287, et ligne 71.5.2.60, p. 32 "
+                "[@mali2026plf2027].\n"
+                "- Recettes fiscales de l'État : BCEAO, base EDEN, TOFE (2022) ; TOFE du PLF 2027 "
+                "(2023-2025) [@bceaoeden ; @mali2026plf2027].\n"
+                "- PIB nominal : INSTAT, comptes nationaux SCN 2008, base 2015 (2022-2023) ; somme "
+                "des PIB trimestriels provisoires (2024-2025) [@instat2026cnscn2008 ; "
+                "@instat2026pibtrim]."),
+    note_lecture=(
+        "Prévision : montant inscrit dans la loi de finances de l'année ; réalisation : recette "
+        "constatée (2025 provisoire). 2026 et 2027 : prévisions seulement. Part des recettes "
+        "fiscales : recettes réalisées de TIPP divisées par les recettes fiscales réalisées de "
+        "l'État (TOFE), première échelle retenue parce qu'elle ne dépend d'aucune base des comptes "
+        "nationaux ; les recettes fiscales de 2024 et de 2025 comprennent des paiements miniers "
+        "exceptionnels, qui abaissent la part de ces deux années. Part du PIB : PIB nominal en base "
+        "2015 ; 2022-2023 tirés des comptes annuels, 2024-2025 de la somme des trimestres "
+        "provisoires de l'INSTAT (deux segments) ; voir l'annexe "
+        "[« Les comptes nationaux »](../fiscalite/_annexe_comptes_nation.html#sec-comptes-nation). "
+        "Parts calculées, non observées, sur les seules réalisations. Agrégat donné en FCFA "
+        "courants, sans conversion en monnaie constante. La série commence en 2022, année de la "
+        "hausse partielle des prix à la pompe du 8 juin 2022 ; aucun arrêté de taux n'est "
+        "identifié pour les années de la série."),
+))
+```
+
+**De 2022 à 2024, les recettes de la taxe sont multipliées par près de cinq.** Les recettes
+réalisées de TIPP passent de 35,8 milliards de FCFA en 2022 à 132,4 milliards en 2023, 172,4
+milliards en 2024 et 192,2 milliards en 2025 ; les lois de finances en prévoient 198,07 milliards
+pour 2026 et 263,97 milliards pour 2027 (@fig-carburants-tipp-recettes). **Rapportées aux recettes fiscales
+de l'État**, elles passent de 2,25 % en 2022 à 7,89 % en 2024, puis 7,79 % en 2025 ; **rapportées
+au PIB**, de 0,25 % à 1,09 % puis 1,06 % (@fig-carburants-tipp-recettes). Les réalisations dépassent les
+prévisions chaque année, très largement en 2022 (35,8 contre 5,9 milliards) et en 2023 (132,4
+contre 17,7 milliards), de 11 % en 2024 et de 2 % en 2025 [@mali2025plf2026, p. 299 ;
+@mali2026plf2027, p. 287]. Les documents ne disent pas ce qui, des taux, des volumes importés ou
+des prix, explique la remontée ; aucun arrêté de taux de la période n'est identifié.
+
+### Taxes sur les produits pétroliers selon le DPBEP 2022-2024, 2018-2020 {#sec-carburants-longue-dpbep}
+
+Pour les années antérieures, le document de programmation budgétaire et économique pluriannuelle
+2022-2024 donne, dans son tableau 8 des ressources budgétaires selon la présentation du TOFE, une
+rubrique « taxes sur produits pétroliers » : 87,8 milliards de FCFA réalisés en 2018, 52,6
+milliards en 2019 et 55,4 milliards en 2020 [@mali2021dpbep2022, p. 13]. Cette rubrique n'est pas
+nécessairement la même que la ligne « taxe intérieure sur produits pétroliers » des projets de loi
+de finances pour 2026 et 2027 : son périmètre n'est pas défini dans le document. Les deux segments
+ne se raccordent donc pas, et 2021 manque entre eux ; ils ne sont pas tracés sur une même figure.
+<!-- TODO (documentaliste) : périmètre de la rubrique « taxes sur produits pétroliers » du DPBEP
+2022-2024 (TIPP seule ou avec droits de porte) ; recettes de TIPP 2001-2021 (TOFE, lois de
+règlement) pour une série longue. -->
+
+## Base législative {.unnumbered}
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

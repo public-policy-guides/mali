@@ -1,0 +1,204 @@
+{
+  "items": [
+    {
+      "id": "mali2001loi064",
+      "type": "legislation",
+      "title": "Loi n°01-064 du 9 juillet 2001 modifiant le Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2001,
+            7,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 de mars 2004",
+      "page": "6",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-04-sp.pdf",
+      "note": "Intitulé exact et pagination complète à vérifier sur le fascicule (mali-2004-104)."
+    },
+    {
+      "id": "mali2000arr2780",
+      "type": "legislation",
+      "title": "Arrêté n°00-2780/MEF-SG du 9 octobre 2000 fixant les valeurs mercuriales à l'importation des hydrocarbures, et note de l'Office national des produits pétroliers « Incidence des prix fournisseurs » (septembre-octobre 2000)",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            10,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°6 du 28 février 2003",
+      "page": "2039-2040",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-06.pdf",
+      "note": "Intitulé de l'arrêté reconstitué d'après son objet ; à vérifier."
+    },
+    {
+      "id": "mali2003arr0232",
+      "type": "legislation",
+      "title": "Arrêté n°03-0232/MEF-SG du 14 février 2003 fixant les taux de la taxe intérieure sur les produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            2,
+            14
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°9 du 31 mars 2004",
+      "page": "328",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-09.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "mali2020arr2177",
+      "type": "legislation",
+      "title": "Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la taxe intérieure sur les produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            6,
+            10
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°19 du 28 juillet 2020",
+      "page": "776-777",
+      "URL": "https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "mali2022loi053",
+      "type": "legislation",
+      "title": "Loi n°2022-053 du 22 décembre 2022 portant création de l'Office malien des produits pétroliers",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            22
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°39 du 23 décembre 2022",
+      "page": "1551",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf",
+      "note": "Intitulé exact à vérifier."
+    },
+    {
+      "id": "mali2025plf2026",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali"
+        }
+      ],
+      "title": "Projet de loi de finances 2026 — Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2026-2028",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            26
+          ]
+        ]
+      },
+      "URL": "https://finances.ml/sites/default/files/2025-10/PLF%202026_CNT_v_26-09-2025.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mali2021dpbep2022",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali, Direction générale du budget"
+        }
+      ],
+      "title": "Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2022-2024",
+      "publisher": "Direction générale du budget",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            4
+          ]
+        ]
+      },
+      "note": "URL de publication à retrouver (copie du corpus : dpbep-2022-2024-mali.pdf)."
+    },
+    {
+      "id": "amap2022prixpompe",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Office national des produits pétroliers"
+        }
+      ],
+      "title": "Communiqué relatif au réajustement tarifaire des prix à la pompe",
+      "container-title": "Agence malienne de presse et de publicité (AMAP)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            8
+          ]
+        ]
+      },
+      "URL": "https://amap.ml/2022/06/08/communique-relatif-au-reajustement-tarifaire-des-prix-a-la-pompe/",
+      "note": "Communiqué du directeur général de l'ONAP, Bamako, 7 juin 2022."
+    },
+    {
+      "id": "amap2022viechere",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Agence malienne de presse et de publicité"
+        }
+      ],
+      "title": "Mali : le gouvernement étale ses efforts contre la vie chère",
+      "container-title": "Agence malienne de presse et de publicité (AMAP)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            12
+          ]
+        ]
+      },
+      "URL": "https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/",
+      "note": "Compte rendu de la conférence de presse des ministres du Commerce et des Finances du 11 août 2022."
+    },
+    {
+      "id": "mali2023courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport sur l'exécution des lois de finances — exercice 2023",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2023.pdf"
+    }
+  ]
+}

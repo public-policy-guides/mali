@@ -1,0 +1,9 @@
+series: [denrees-engrais, ml-tofe-depenses, ml-pib-nominal]
+sources: [kone2019engrais, bceaoeden, instat2026cnscn2008]
+fiches: [docs/notes/depouillement-compensation.md]
+caveats:
+  - "Montants et quantités : étude (Koné et al. 2019, tableau 2 p. 10), famille « études » ; données du ministère de l'Agriculture, par campagne agricole."
+  - "Campagne N/N+1 rapportée à l'année civile N pour le rapport au TOFE et au PIB (années civiles) : convention de lecture, non tirée de l'étude."
+  - "La part du budget publiée par l'étude (1,1 % en 2008, 1,57 % en 2017, moyenne 1,96 %) repose sur sa propre base, non décrite ici ; elle diffère de la part de la dépense du TOFE calculée ici."
+  - "PIB en base 2015 sur toute la période (série INSTAT rétropolée) : un seul segment."
+generated: 2026-12-25
