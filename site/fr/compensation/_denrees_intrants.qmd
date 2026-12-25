@@ -33,7 +33,7 @@ n°2021-4712/MIC-SG du 15 novembre 2021 « portant administration des prix du ri
 parfumé, de l'huile alimentaire, du sucre et du pain » [@mali2021arr4712]. Pour les engrais, aucun
 texte instituant la subvention n'est identifié : la politique est connue par une étude publiée en
 2019 [@kone2019engrais, pp. 9-10] et par les déclarations du gouvernement.
-<!-- RECHERCHE : texte instituant la subvention des engrais (Conseil des ministres de 2008,
+<!-- RECHERCHE denrees-engrais-2008 : texte instituant la subvention des engrais (Conseil des ministres de 2008,
 circulaires du ministère de l'Agriculture) (voir docs/notes/depouillement-compensation.md, Reports 4) -->
 
 ::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
@@ -137,7 +137,7 @@ n'apparaît dans les textes relevés qu'à partir de 2021.
 
 **Entre 2002 et 2021**, aucun texte d'administration des prix des denrées ni d'allègement fiscal
 temporaire sur ces produits n'est identifié au Journal officiel.
-<!-- RECHERCHE : textes d'administration des prix ou d'allègement fiscal sur les denrées entre 2003
+<!-- RECHERCHE denrees-prix-2003-2020 : textes d'administration des prix ou d'allègement fiscal sur les denrées entre 2003
 et 2020 (voir docs/notes/depouillement-compensation.md, Recherches et couverture) -->
 
 ### Comment jouent les prix plafonds {#sec-denrees-plafonds}
@@ -227,7 +227,7 @@ colonne du @tbl-denrees-plafonds [@mali2022arr0865]. Ils concernent tous les com
 ces produits, en gros ou au détail, et, par leurs achats, l'ensemble des consommateurs, sans
 condition de revenu ni de lieu. Aucun texte postérieur modifiant ces plafonds n'est identifié au
 Journal officiel ; les montants applicables après avril 2022 ne sont donc pas établis ici.
-<!-- RECHERCHE : arrêté de 2023 relevant les plafonds du sucre et de l'huile (ramadan 2023) et
+<!-- RECHERCHE denrees-plafonds-2023 : arrêté de 2023 relevant les plafonds du sucre et de l'huile (ramadan 2023) et
 textes postérieurs à avril 2022 (voir docs/notes/depouillement-compensation.md, Reports 3) -->
 <!-- TODO (documentaliste) : la presse (allAfrica, 22 mars 2023 ; Mali24) rapporte des plafonds
 relevés pour le ramadan 2023 (sucre importé 30 000 F le sac, huile 21 000 F le bidon) : arrêté à
@@ -269,7 +269,7 @@ donc pas établies. Le même ministre en chiffre le coût : sur un manque à gag
 115,684 milliards de FCFA au cordon douanier du 1^er^ janvier au 31 juillet 2022, 11,882 milliards
 portent sur les produits alimentaires et 2,846 milliards sur les graines de coton, le reste
 (100,956 milliards) sur les produits pétroliers [@amap2022viechere].
-<!-- RECHERCHE : textes de la réduction de 50 % de la base taxable (riz, sucre, huile) et de la
+<!-- RECHERCHE denrees-base-taxable-2021 : textes de la réduction de 50 % de la base taxable (riz, sucre, huile) et de la
 suspension de la TVA sur les graines de coton, 2021-2022 (voir docs/notes/depouillement-compensation.md,
 Reports 3) -->
 

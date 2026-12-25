@@ -118,3 +118,87 @@ Méthode : PDF du corpus local, `pdftoppm -r 150` puis lecture de l'image ; FTS 
 - Impôt synthétique : texte de création (avant 1999) ; barème 2006-2007 ; textes LF 2014/2015 (seuil 50 M, 3 %) ; texte du CGI 2006 (loi 06-067) en fascicule ; arrêté 99-0893 au J.O.
 - Licence : montants de 1999 (tableau E : hors loi 99-011) ; texte de création.
 - Rendement et poids de ces impôts dans les ressources des collectivités : aucune source chiffrée.
+
+## Fiches RECHERCHE
+
+Traces rejouables des ancres `<!-- RECHERCHE <id> -->` du chapitre `site/fr/fiscalite/_patente_synthetique.qmd` (convention : `core/docs/conventions/rediger-un-chapitre.md`, règle 4). Passe du 25/12/2026. **Couverture commune** : index FTS5 `official-gazettes/mali/corpus_cache.db` (table `textes_fts`, lecture seule), 3 000 fascicules (1997-2026, `fascicules`), 1 526 textes indexés de `mali-1997-01` à `mali-2026-26`. Rien avant 1997. Requêtes lancées avec `sqlite3 file:<db>?mode=ro "select fascicule, snippet(textes_fts,1,'[',']','…',12) from textes_fts where textes_fts match '<q>' order by fascicule limit 20"`. Aucune trouvaille nouvelle sur le texte cherché ; une piste nouvelle pour `patente-cgi-2006` (voir ci-dessous).
+
+### patente-rendement
+- **Question** : recettes annuelles de la patente et de l'impôt synthétique (série, part des recettes).
+- **Déjà cherché** : § 5 (aucune ligne TOFE ; rapports du Vérificateur général : irrégularités ponctuelles seulement).
+- **Requêtes** : non rejouées en FTS (le J.O. ne publie pas de TOFE) ; pas de source chiffrée hors J.O. consultée à cette passe.
+- **Couverture** : J.O. 1997-2026 ; corpus `west-africa/corpus/mali` (rapports d'exécution budgétaire 2020-2024 de la Cour suprême et de la DGB) **non dépouillé** pour ces lignes.
+- **Résultat** : non trouvé au corpus local.
+- **Prochaine piste** : lire les rapports d'exécution (`cour-supreme-rapport-execution-lf-20xx.pdf`, `dgb-execution-budget-*`) pour une ligne « patentes » ou « impôt synthétique » ; TOFE (DBnomics/BCEAO) ; annexe « dépenses fiscales » de la LF 2019 ; budgets communaux.
+
+### patente-origine
+- **Question** : texte colonial instituant la patente au Soudan français (ou arrêté général AOF applicable).
+- **Déjà cherché** : P0 et § 7 (contexte seulement : comptes du Sénégal, JOCI 1901).
+- **Requêtes** (25/12/2026) : `"Soudan français" AND patente*` → 0 fascicule (le J.O. du Mali commence en 1997). Corpus coloniaux locaux : `~/data/policy-guides-sources/official-gazettes/` ne contient que `cote-divoire`, `mali`, `morocco`, `paraguay`, `senegal` ; aucun dossier Soudan français / AOF ; `west-africa/corpus/index.db` (table `textes`, 23 241 lignes) : aucun texte contenant à la fois « patente » et « Soudan » (requête `like`).
+- **Couverture** : J.O. Mali 1997-2026 ; `senegal` et `cote-divoire` non interrogés en plein texte à cette passe.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus).
+- **Prochaine piste** : J.O. de l'AOF et du Soudan français (Gallica, ANOM, archives de Koulouba) ; J.O. colonial de Guinée en secours ; recherche dans `official-gazettes/senegal` (J.O. AOF publié à Dakar) si le corpus remonte à l'avant-guerre.
+
+### patente-tarif-1970
+- **Question** : tarif des patentes du CGI de 1970 (ordonnance n°70-16/CMLN) avant la réécriture de 1999.
+- **Déjà cherché** : P1 ; plan, Q3.
+- **Requêtes** : `"code général des impôts" AND "1970"` → visas seulement (mali-1997-13, 1997-19, 1998-05, 1998-11, 1998-12, 1998-24) ; `"ordonnance n°70" AND impôts` → mali-2001-29 (visa de l'ordonnance 70-16/CMLN), aucun texte de tarif.
+- **Couverture** : J.O. 1997-2026 ; le CGI de 1970 est antérieur au corpus.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus) ; l'art. 276 de 1999 (mali-1999-10) est le plus ancien tarif lu.
+- **Prochaine piste** : J.O. de la République du Mali 1970 (ordonnance 70-16/CMLN) en bibliothèque / microformes ; éditions papier du CGI (DNI) ; comparer avec l'art. 276 de 1999 pour dater les changements.
+
+### synthetique-origine
+- **Question** : texte de création de l'impôt synthétique (avant 1999).
+- **Déjà cherché** : S0 ; § 6.
+- **Requêtes** : `"impot synthetique"` (17 fascicules, tous ≥ mali-1999-10) ; `"impôt synthétique" AND "3 %"` → mali-1999-10, 1999-11, 2001-28, 2004-104, 2005-30 (mentions ou faux positifs sur « article 3 »).
+- **Couverture** : J.O. 1997-2026 (aucune mention dans les fascicules 1997-1998 indexés).
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus) ; l'art. 174 de 1999 est « nouveau », donc un régime a pu exister avant.
+- **Prochaine piste** : lois de finances et CGI de 1990-1998 (DNI, éditions papier) ; J.O. 1990-1996 hors corpus.
+
+### patente-cgi-2006
+- **Question** : texte de la loi n°06-067 du 29 déc. 2006 (CGI) en fascicule.
+- **Déjà cherché** : P5.
+- **Requêtes** : `"loi n°06-067" AND "code général des impôts" AND "article 74"` → visas seulement (mali-2007-05, 2008-34, 2010-17, 2010-28, 2010-102, 2018-30, 2019-05, 2023-20) ; `patente* AND (2006 OR 2007) AND "droit fixe"` (45 fascicules, 2006-2016, vérifiés pour 2006-28, 2007-01, 2007-02, 2007-33 : agréments, permis, pas de tarif).
+- **Couverture** : 100 fascicules indexés par an en 2006, 2007, 2008.
+- **Résultat** : non trouvé au corpus local. **Piste nouvelle** : le **sommaire** de mali-2007-05 (J.O. n°5 du 20 fév. 2007) porte « Loi n°06-067 portant Code général des impôts … p179 » et « Loi n°06-068 portant Livre de procédures fiscales … p180 » : la pagination (p. 164-180) suggère que le texte figure dans un autre fascicule ou une édition spéciale, **sans « patente » dans mali-2007-05** (0 occurrence).
+- **Prochaine piste** : chercher l'édition spéciale ou le fascicule qui porte les p. 179-180 (numéros 2007 voisins ; `fascicules` ne distingue pas les éditions spéciales) ; vérifier sur le site du Secrétariat général du gouvernement.
+
+### patente-neuf-classes
+- **Question** : texte et date de l'extension du tarif du tableau A à neuf classes.
+- **Déjà cherché** : § 2, « Écart avec 1999 » ; § 6.
+- **Requêtes** : `"neuf classes" AND patente*` → 0 ; `"loi de finances 2015" AND patente*` → 0 ; `patente* AND "tarif des patentes"` (§ 6).
+- **Couverture** : J.O. 1997-2026 ; ni la loi de finances 2014, ni la loi de finances 2015, ni leurs ratifications avec texte.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus).
+- **Prochaine piste** : CGI consolidé DGI (annotations « L.F.2014/2015/L.F.R.2017 » à relire pour attribuer l'art. 144-A) ; lois de finances 2014-2017 sur le site de la DGI ou du SGG ; lois modificatives de 2008-2013 (le tarif de l'art. 144-A de 2006 n'est pas lu).
+
+### synthetique-lf-2014-2015
+- **Question** : articles des LF 2014 et 2015 (seuil 50 M F, taux de 3 %, art. 70-74).
+- **Déjà cherché** : S7 et § 8 (visas « 2013-021 » ; titre de la loi de ratification 2014-020 au sommaire de mali-2014-32).
+- **Requêtes** : `"impôt synthétique" AND "3 %"` (cf. ci-dessus) ; `"loi de finances" AND synthétique` ; `"2013-021"` (§ 8). Rejouées le 25/12/2026 : même résultat, aucun texte de LF.
+- **Couverture** : J.O. 2013-2016 indexés (mali-2013-35 … 2015-55) sans texte de loi de finances.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus).
+- **Prochaine piste** : ordonnance 2013-021/P-RM du 3 déc. 2013 et LF 2015 sur le site de la DGI / finances.ml ; brochure DGI sur l'impôt synthétique (PDF scanné `ESE-NOUVELLES-IMPOT-SYNTHETIQUE-OK.pdf`, à océriser).
+
+### synthetique-arrete-1999
+- **Question** : arrêté n°99-0893/MF-SG du 18 mai 1999 au J.O.
+- **Déjà cherché** : S2 et § 8 (regex sur 105 fascicules 1999-01 à 2001-99, FTS `"répartition du produit" AND synthétique`).
+- **Requêtes** : non rejouées (identiques à § 8, déjà exhaustives sur la période) ; seule la copie DGI (note de l'art. 73) le reproduit.
+- **Couverture** : 105 fascicules indexés 1999-2001 ; fascicules scannés sans couche texte (J.O. 1998-2001) non lus à l'image.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus) ; indécidable : une publication hors J.O. n'est pas exclue.
+- **Prochaine piste** : lecture à l'image des fascicules de juin-décembre 1999 sans couche texte ; recueil des textes de la DNI.
+
+### synthetique-bareme-2006
+- **Question** : barème de l'art. 74 du CGI de 2006 (en vigueur 2007, avant la loi 08-009).
+- **Déjà cherché** : S4, S5.
+- **Requêtes** : `"loi n°06-067" AND "code général des impôts" AND "article 74"` (cf. patente-cgi-2006) ; même couverture.
+- **Couverture** : voir patente-cgi-2006 ; le tarif de 2008 (mali-2008-13) est lu et remplace l'art. 74.
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus).
+- **Prochaine piste** : lire le texte de la loi 08-009 (art. 74 « remplacé ») pour d'éventuels éléments de l'ancien barème ; texte du CGI 2006 (voir patente-cgi-2006) ; le barème de 1999 (art. 177, mali-1999-10) vaut pour 1999-2005 sous réserve de la loi 05-048.
+
+### patente-licence-1999
+- **Question** : montants du « tableau E » de la licence en 1999 (art. 274).
+- **Déjà cherché** : P3, § 2.
+- **Requêtes** : `"tableau E" AND licence*` → mali-1999-10 (art. 274 : la licence est indépendante de la patente) ; `"droit fixe" AND "tableau E"` → mali-1999-10 seulement (en-tête « Droit fixe / Zone » du tableau A).
+- **Couverture** : mali-1999-10 (loi 99-011) ; le tableau E n'est pas trouvé en plein texte dans ce fascicule (inférence d'après P3, non relue à l'image : à vérifier).
+- **Résultat** : non trouvé au corpus local (couverture ci-dessus).
+- **Prochaine piste** : CGI avant 1999 (tableau E, art. 274 ancien) ; comparer au tableau D actuel (art. 149 et suivants de la copie DGI).
