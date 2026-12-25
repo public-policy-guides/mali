@@ -25,7 +25,7 @@ L'index plein-texte couvre : 1997 (20 fasc.), 2002-2021 (quasi complet), 2022 (1
 |---|---|---|
 | mali-1997-02 | p. 43-47 | Loi n°96-051 du 16-10-1996, art. 5 : « impôt sur les traitements et salaires » transféré aux communes (p. 45) — l'ITS existe nommément sous le CGI 1970 |
 | mali-1997-09 | p. 279-280 | Loi 97-014 : modifie art. 162 sqq. (réévaluation) — pas l'ITS |
-| mali-1997-11 | sommaire + p. 434 | Loi 97-024 (modif. CGI) : texte en colonnes entremêlées, articles modifiés non identifiables → impasse (voir reports) |
+| mali-1997-11 | sommaire + p. 434 | Loi 97-024 (modif. CGI) : relue sur image le 25/12/2026 — art. 304 (CF 7 %) et 349-Q à T (TFP 0,5 %), pas l'ITS |
 | mali-1997-15 | p. 630-634 | Arrêtés de régime fiscal (PSARK, PAIB) : exonérations « sauf l'IGR dû au titre des traitements et salaires (IGR/salaires) » (p. 634) — l'IGR/salaires existe en 1997 |
 | mali-2002-03 | p. 87-88 | Loi 02-005 : art. 155, 201, 224, 240A sqq. — pas l'ITS |
 | mali-2007-05 | p. 179-180 (pdf 19-20) | Loi n°06-067 du 29-12-2006 (CGI) : art. 1 institue l'ITS, art. 446 abroge l'ordonnance n°6/CMLN du 27-2-1970. **Publication par extrait** : art. 3-13 (dont barème art. 10) absents du fascicule |
@@ -61,8 +61,9 @@ L'index plein-texte couvre : 1997 (20 fasc.), 2002-2021 (quasi complet), 2022 (1
 - **Barème initial de l'art. 10 du CGI 2006** (7 tranches 0-40 % annoncés par le repère) : non
   publié dans mali-2007-05 (extrait) ; chercher un numéro spécial 2006/2007 ou une édition DGI.
 - **Loi 97-024 portant modification du CGI** (JO 1997-11 p. 434, erratum 1997-19 p. 780) :
-  colonnes illisibles par pdftotext ; relire en mode image pour vérifier qu'elle ne touche pas
-  l'ITS/IGR.
+  **relue sur image le 25/12/2026** (pdf p. 6) : loi du 14 avril 1997, art. 1er → art. 304 (contribution
+  forfaitaire à 7 % des rémunérations brutes), art. 2 → art. 349-Q à 349-T (taxe de formation professionnelle,
+  0,5 %, affectée au Fonds d'appui à la formation professionnelle). **Ne touche ni l'ITS ni l'IGR.**
 - **2022-2026** : corpus quasi vide (1 fascicule 2022, rien après) ; dépouiller les lois de
   finances/annexes fiscales 2022-2026 dès téléchargement (accord humain requis).
 - 1997 : seuls 20 fascicules sur ~60 annoncés dans la base `fascicules` sont indexés ; le reste
