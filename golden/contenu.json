@@ -157,12 +157,12 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "e6c4bddefa18cc3a16b6d5a014305d1b97574f28",
-   "empreinte_cellules": "eec1224ba3d5cc50f9f4090e9304a057b024d0a8",
+   "empreinte": "405641192112c6fe33be043cba90cfaf3354e0d2",
+   "empreinte_cellules": "45dd853789587e3b7fdc81a83be1da1521706f72",
    "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
    "figures": 0,
-   "mots_prose": 459,
-   "n_cellules": 109,
+   "mots_prose": 497,
+   "n_cellules": 113,
    "titres": [
     "Table des matières",
     "4 Les droits d'enregistrement",

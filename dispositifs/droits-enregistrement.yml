@@ -111,6 +111,27 @@ etapes:
         fascicule: mali-2002-03
         url: https://sgg-mali.ml/JO/2002/mali-jo-2002-03.pdf
 
+  - periode: à compter de juillet 2003 (assiette du droit sur les marchés)
+    nature: >
+      La loi n°03-024 réécrit l'article 811 : le droit sur les marchés (3 % depuis 1999, art. 810)
+      est liquidé sur le prix exprimé ou sur l'évaluation, **hors taxe déductible**, de l'ensemble
+      des travaux, prestations et/ou fournitures imposés à l'entrepreneur, au prestataire de
+      services ou au fournisseur de biens. Le taux ne change pas ; l'assiette exclut désormais la
+      taxe déductible. Effet à la date de promulgation (art. 2), soit le 21 juillet 2003, date de
+      la signature présidentielle (le titre imprimé porte « du 14 juillet 2003 »).
+    date_effet: "2003-07-21"   # clause d'effet : promulgation (signature du 21 juillet 2003)
+    statut: verifie
+    textes:
+      - titre: Loi n°03-024 du 14 juillet 2003 portant modification du Code général des impôts
+        article: art. 811 nouveau du CGI ; art. 2 de la loi (effet)
+        jo: J.O. de la République du Mali n°21 du 31 juillet 2003, p. 2615
+        fascicule: mali-2003-21
+        url: https://sgg-mali.ml/JO/2003/mali-jo-2003-21.pdf
+        note: >
+          Texte, clause d'effet et date de signature (21 juillet 2003) vérifiés visuellement sur
+          l'image de la page 2615 (PDF p. 15). Republié au J.O. spécial n°04 de mars 2004, p. 19-20
+          (fascicule mali-2004-104, https://sgg-mali.ml/JO/2004/mali-jo-2004-04-sp.pdf).
+
   - periode: CGI 2006 (exercice 2007 et suivants) — recodification
     nature: >
       Le CGI de 2006 (loi n°06-067) recodifie l'enregistrement et le timbre (mutations : art. 270 et
@@ -184,7 +205,7 @@ etapes:
 # CGI 2006 n'étant pas publié, les valeurs antérieures à 2007 sont celles du dernier texte publié
 # qui les fixe ; leur reprise dans le code reste à établir (la page le dit).
 # Non saisis : 5 % des acquisitions bancaires après adjudication infructueuse, cessions de créances
-# (2 %), marchés (3 %), droit fixe des jugements et du crédit-bail, inscription des sûretés
+# (2 %), marchés (3 % ; assiette hors taxe déductible depuis 2003), droit fixe des jugements et du crédit-bail, inscription des sûretés
 # (0,2 % + 0,1 %), papier timbré (2002), timbre à l'exportation de 1999 (tarif par tranche).
 # Chemins : paramètres du modèle (openfisca-mali, prelevements_obligatoires.droits_enregistrement).
 parametres:
