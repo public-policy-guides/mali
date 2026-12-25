@@ -2,123 +2,390 @@ _metadonnees:
   droits-accises.armes_munitions:
     reference:
       '1999-04-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 587 du CGI (munitions seules), J.O. n°11 du 20 mai 1999,
+          p. 417-423
       '2002-07-31':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2002/mali-jo-2002-21.pdf
+        title: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe, J.O. n°21 du 31 juillet
+          2002, p. 818-819
       '2005-05-20':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2005/mali-jo-2005-14.pdf
+        title: Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°14 du
+          20 mai 2005, p. 528-530
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.boissons_alcoolisees:
     reference:
       '1999-04-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 587 du CGI, J.O. n°11 du 20 mai 1999, p. 417-423
       '2002-07-31':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2002/mali-jo-2002-21.pdf
+        title: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe, J.O. n°21 du 31 juillet
+          2002, p. 818-819
       '2015-04-10':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf
+        title: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°18 du
+          10 avril 2015, p. 702-704
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.boissons_non_alcoolisees:
     reference:
       '2015-09-04':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf
+        title: Ordonnance n°2015-024/P-RM du 6 août 2015, art. 1er (art. 240 A du
+          CGI), J.O. n°35 du 7 août 2015, p. 1376 ; décret n°2015-0548/P-RM du 6 août
+          2015 fixant les taux en matière d'impôt spécial sur certains produits, art.
+          1er et annexe, J.O. n°39 du 4 septembre 2015, p. 1530-1533
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.bouillons:
+    reference:
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.cafe:
+    reference:
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.cigarettes_gamme_3:
     reference:
       '2005-05-20':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2005/mali-jo-2005-14.pdf
+        title: Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°14 du
+          20 mai 2005, p. 528-530
       '2015-04-10':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf
+        title: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°18 du
+          10 avril 2015, p. 702-704
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.cola:
+    reference:
+      '1999-04-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 587 du CGI, J.O. n°11 du 20 mai 1999, p. 417-423
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.eaux_sucrees:
+    reference:
+      '2001-07-20':
+      - href: https://sgg-mali.ml/JO/2001/mali-jo-2001-20.pdf
+        title: Loi n°01-064 du 9 juillet 2001 portant modification du Code général
+          des impôts, art. 3 (art. 587 nouveau du CGI), J.O. n°20 du 20 juillet 2001,
+          p. 773-774
+      '2018-04-13':
+      - href: https://sgg-mali.ml/JO/2018/mali-jo-2018-15.pdf
+        title: Décret n°2018-0323/P-RM du 30 mars 2018 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°15 du
+          13 avril 2018, p. 594-598
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.jus_sirops:
+    reference:
+      '2015-09-04':
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf
+        title: Ordonnance n°2015-024/P-RM du 6 août 2015, art. 1er (art. 240 A du
+          CGI), J.O. n°35 du 7 août 2015, p. 1376 ; décret n°2015-0548/P-RM du 6 août
+          2015 fixant les taux en matière d'impôt spécial sur certains produits, art.
+          1er et annexe, J.O. n°39 du 4 septembre 2015, p. 1530-1533
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.marbres_or:
     reference:
       '2012-06-15':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf
+        title: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe, J.O. n°24 du 15 juin
+          2012, p. 927-929
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
+  droits-accises.produits_beaute:
+    reference:
+      '2022-09-30':
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.sachets_plastiques:
     reference:
       '2012-06-15':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf
+        title: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe, J.O. n°24 du 15 juin
+          2012, p. 927-929
       '2015-04-10':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf
+        title: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°18 du
+          10 avril 2015, p. 702-704
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.tabacs:
     reference:
       '1999-04-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 587 du CGI, J.O. n°11 du 20 mai 1999, p. 417-423
       '2002-07-31':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2002/mali-jo-2002-21.pdf
+        title: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe, J.O. n°21 du 31 juillet
+          2002, p. 818-819
       '2015-04-10':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf
+        title: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°18 du
+          10 avril 2015, p. 702-704
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe, J.O. n°31 du
+          30 septembre 2022, p. 1242-1245
   droits-accises.vehicules_tourisme:
     reference:
       '1999-04-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 587 du CGI (véhicules de transport de personnes), J.O.
+          n°11 du 20 mai 1999, p. 417-423
       '2000-09-10':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2000/mali-jo-2000-25.pdf
+        title: Décret n°00-330/P-RM du 14 juillet 2000 portant modification des taux
+          de l'ISCP applicables sur certains véhicules, art. 1er (voitures de tourisme,
+          position 87.03), J.O. n°25 du 10 septembre 2000, p. 971-972
       '2012-06-15':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf
+        title: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux en matière d'impôt
+          spécial sur certains produits, art. 1er et annexe (véhicules de tourisme
+          d'au moins 13 chevaux), J.O. n°24 du 15 juin 2012, p. 927-929
       '2018-10-29':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2018/mali-jo-2018-40.pdf
+        title: Décret n°2018-0738/P-RM du 21 septembre 2018 portant modification du
+          décret n°2018-0323/P-RM du 30 mars 2018, art. 1er, J.O. n°40 du 29 octobre
+          2018, p. 1583-1584
       '2022-09-30':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
+        title: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière
+          d'impôt spécial sur certains produits, art. 1er-2 et annexe (véhicules de
+          tourisme, position 87.03), J.O. n°31 du 30 septembre 2022, p. 1242-1245
+  droits-douane.bandes:
+    reference:
+    - https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+  droits-douane.prelevement_communautaire_cedeao:
+    reference:
+      '2015-01-01':
+      - href: https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+        title: 'OMC, Examen des politiques commerciales, WT/TPR/S/362, annexe 5 –
+          Mali (2017), § 3.16 et 3.17, p. 347 : « le prélèvement communautaire de
+          la CEDEAO (PC) de 0,5% pour le compte de ladite communauté », aux côtés
+          du TEC de la CEDEAO appliqué depuis le 1er janvier 2015'
+  droits-enregistrement.actes_societes:
+    reference:
+      '1999-04-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 761 nouveau du CGI et art. 2 de la loi (effet à la promulgation),
+          J.O. n°10 du 10 mai 1999, p. 391-392
+  droits-enregistrement.baux:
+    reference:
+      '2001-10-10':
+      - href: https://sgg-mali.ml/JO/2001/mali-jo-2001-28.pdf
+        title: Loi n°01-084 du 17 septembre 2001 portant modification de certaines
+          dispositions du Code général des impôts, art. 782 nouveau du CGI, J.O. n°28
+          du 10 octobre 2001, p. 1089
+  droits-enregistrement.mutation_immeubles:
+    reference:
+      '1999-04-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 659 nouveau du CGI et art. 2 de la loi (effet à la promulgation),
+          J.O. n°10 du 10 mai 1999, p. 391-392
+      '2010-07-09':
+      - href: https://sgg-mali.ml/JO/2010/mali-jo-2010-28.pdf
+        title: Loi n°10-014 du 31 mai 2010 portant modification de la loi n°06-067
+          du 29 décembre 2006 portant Code général des impôts, art. 270 nouveau du
+          CGI, J.O. n°28 du 9 juillet 2010, p. 1093-1094
+  droits-enregistrement.mutation_immeubles_reduit:
+    reference:
+      '1999-04-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 659 nouveau du CGI et art. 2 de la loi (effet à la promulgation),
+          J.O. n°10 du 10 mai 1999, p. 391-392
+      '2010-07-09':
+      - href: https://sgg-mali.ml/JO/2010/mali-jo-2010-28.pdf
+        title: Loi n°10-014 du 31 mai 2010 portant modification de la loi n°06-067
+          du 29 décembre 2006 portant Code général des impôts, art. 270 nouveau du
+          CGI, J.O. n°28 du 9 juillet 2010, p. 1093-1094
+  droits-enregistrement.mutation_logements:
+    reference:
+      '2001-12-10':
+      - href: https://sgg-mali.ml/JO/2001/mali-jo-2001-34.pdf
+        title: Loi n°01-105 du 10 décembre 2001 relative au financement de l'habitat,
+          art. 14, J.O. n°34 du 10 décembre 2001, p. 1327-1328
+  droits-enregistrement.timbre_effets:
+    reference:
+      '2015-08-07':
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf
+        title: Ordonnance n°2015-019/P-RM du 30 juillet 2015 portant modification
+          de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts,
+          art. 380 et 384 nouveaux du CGI, J.O. n°35 du 7 août 2015, p. 1373
+  droits-enregistrement.timbre_exportation:
+    reference:
+      '2025-03-21':
+      - href: https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf
+        title: Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de
+          la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art.
+          425 nouveau du CGI, J.O. n°09 du 21 mars 2025, p. 339-340
+  droits-enregistrement.timbre_transferts_etranger:
+    reference:
+      '2015-08-07':
+      - href: https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf
+        title: Ordonnance n°2015-019/P-RM du 30 juillet 2015 portant modification
+          de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts,
+          art. 380 et 384 nouveaux du CGI, J.O. n°35 du 7 août 2015, p. 1373
   impot-revenu.bareme_its:
     reference:
       '1999-01-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 10 nouveau du CGI (barème à sept tranches, 0 % à 40 %)
+          et art. 2 de la loi (effet au 1er janvier 1999 pour les traitements et salaires),
+          J.O. n°10 du 10 mai 1999, p. 364 et 392
       '2015-07-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf
+        title: Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067
+          du 29 décembre 2006 portant Code général des impôts, art. 10 nouveau («
+          A compter du 1er juillet 2015 »), J.O. n°19 du 6 mai 2016, p. 723-724
   impot-revenu.reduction_points_employe:
     reference:
       '2008-01-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf
+        title: Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+          du 29 décembre 2006 portant Code général des impôts, art. 12 A et 12 B nouveaux
+          du CGI (« à compter du 1er janvier 2008 »), J.O. n°09 du 29 février 2008,
+          p. 324
+  impot-societes.minimum_forfaitaire:
+    reference:
+      '1998-01-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 204 nouveau du CGI et art. 2 de la loi, J.O. n°10 du 10
+          mai 1999, p. 381 et 392
+  impot-societes.taux_is:
+    reference:
+      '1998-01-01':
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        title: Loi n°99-011 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 199 et 201 nouveaux du CGI et art. 2 de la loi (effet sur
+          les bénéfices des exercices clos en 1998), J.O. n°10 du 10 mai 1999, p.
+          381 et 392
+      '2002-01-01':
+      - href: https://sgg-mali.ml/JO/2002/mali-jo-2002-03.pdf
+        title: Loi n°02-005 du 18 janvier 2002 portant modification du Code général
+          des impôts, art. 201 nouveau (taux de 35 %), J.O. n°03 du 31 janvier 2002,
+          p. 88
+  taxe-fonciere.part_cercle:
+    reference:
+      '2011-09-02':
+      - href: https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf
+        title: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales
+          des communes, des cercles et des régions, art. 3 et 11, J.O. n°35 du 2 septembre
+          2011, p. 1365-1368
+      '2026-09-11':
+      - href: https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf
+        title: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources
+          fiscales des collectivités territoriales, art. 3, 11, 12 et 23 (plus de
+          part du cercle), J.O. n°21 du 11 septembre 2026, p. 863-867
+  taxe-fonciere.part_commune:
+    reference:
+      '2011-09-02':
+      - href: https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf
+        title: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales
+          des communes, des cercles et des régions, art. 3 et 11, J.O. n°35 du 2 septembre
+          2011, p. 1365-1368
+      '2026-09-11':
+      - href: https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf
+        title: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources
+          fiscales des collectivités territoriales, art. 3, 11, 12 et 23, J.O. n°21
+          du 11 septembre 2026, p. 863-867
+  taxe-fonciere.part_region:
+    reference:
+      '2011-09-02':
+      - href: https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf
+        title: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales
+          des communes, des cercles et des régions, art. 3 et 11, J.O. n°35 du 2 septembre
+          2011, p. 1365-1368
+      '2026-09-11':
+      - href: https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf
+        title: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources
+          fiscales des collectivités territoriales, art. 3, 11, 12 et 23, J.O. n°21
+          du 11 septembre 2026, p. 863-867
+  taxe-fonciere.taux:
+    reference:
+      '2011-01-01':
+      - href: https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf
+        title: Loi n°2011-034 du 15 juillet 2011 portant modification de la loi n°06-67
+          du 29 décembre 2006 portant Code général des impôts, art. 185-E à 185-M
+          du CGI (taux à l'art. 185-L), J.O. n°35 du 2 septembre 2011, p. 1363-1364
   tva.taux_normal:
     reference:
       '1999-04-01':
-      - title
-      - href
+      - href: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
+        title: Loi n°99-012 du 1er avril 1999 portant modification du Code général
+          des impôts, art. 517 du CGI (« Le taux de la taxe est de 18% ») et art.
+          3 (effet à la date de promulgation), J.O. n°11 du 20 mai 1999, p. 413 et
+          423
   tva.taux_reduit:
     reference:
       '2012-01-01':
-      - title
-      - href
+      - href: https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+        title: 'OMC, Examen des politiques commerciales, WT/TPR/S/362, annexe 5 –
+          Mali (2017), § 3.22, p. 347 : « La Loi n° 2011-078 du 23 décembre 2011 a
+          institué un taux réduit de 5% » (loi de finances pour l''exercice 2012)'
 droits-accises.armes_munitions:
   '1999-04-01': 0.2
   '2002-07-31': 0.45
@@ -132,13 +399,29 @@ droits-accises.boissons_alcoolisees:
 droits-accises.boissons_non_alcoolisees:
   '2015-09-04': 0.12
   '2022-09-30': 0.15
+droits-accises.bouillons:
+  '2022-09-30': 0.1
+droits-accises.cafe:
+  '2022-09-30': 0.1
 droits-accises.cigarettes_gamme_3:
   '2005-05-20': 0.15
   '2015-04-10': 0.22
   '2022-09-30': 0.27
+droits-accises.cola:
+  '1999-04-01': 0.2
+  '2022-09-30': 0.2
+droits-accises.eaux_sucrees:
+  '2001-07-20': 0.1
+  '2018-04-13': 0.12
+  '2022-09-30': 0.1
+droits-accises.jus_sirops:
+  '2015-09-04': 0.12
+  '2022-09-30': 0.12
 droits-accises.marbres_or:
   '2012-06-15': 0.05
   '2022-09-30': 0.05
+droits-accises.produits_beaute:
+  '2022-09-30': 0.1
 droits-accises.sachets_plastiques:
   '2012-06-15': 0.05
   '2015-04-10': 0.1
@@ -171,10 +454,42 @@ droits-douane.bandes:
     '2007-01-01': 0.01
   redevance_statistique:
     '2007-01-01': 0.01
+droits-douane.prelevement_communautaire_cedeao:
+  '2015-01-01': 0.005
 droits-douane.prelevement_communautaire_solidarite:
   '2007-01-01': 0.01
 droits-douane.redevance_statistique:
   '2007-01-01': 0.01
+droits-enregistrement.actes_societes:
+  '1999-04-01': 6000
+droits-enregistrement.baux:
+  '2001-10-10': 0.03
+droits-enregistrement.mutation_immeubles:
+  '1999-04-01': 0.15
+  '2010-07-09': 0.15
+droits-enregistrement.mutation_immeubles_reduit:
+  '1999-04-01': 0.07
+  '2010-07-09': 0.07
+droits-enregistrement.mutation_logements:
+  '2001-12-10':
+  - - 0
+    - 0.02
+  - - 8000000
+    - 0.05
+  - - 15000000
+    - 0.1
+  - - 30000000
+    - 0.15
+droits-enregistrement.timbre_effets:
+  '2015-08-07': 0.006
+droits-enregistrement.timbre_exportation:
+  '2025-03-21':
+  - - 0
+    - 0.012
+  - - 500000
+    - 0.006
+droits-enregistrement.timbre_transferts_etranger:
+  '2015-08-07': 0.0033
 impot-revenu.bareme_its:
   '1999-01-01':
   - - 0
@@ -208,6 +523,22 @@ impot-revenu.bareme_its:
     - 0.37
 impot-revenu.reduction_points_employe:
   '2008-01-01': 0.02
+impot-societes.minimum_forfaitaire:
+  '1998-01-01': 0.0075
+impot-societes.taux_is:
+  '1998-01-01': 0.35
+  '2002-01-01': 0.35
+taxe-fonciere.part_cercle:
+  '2011-09-02': 0.25
+  '2026-09-11': null
+taxe-fonciere.part_commune:
+  '2011-09-02': 0.6
+  '2026-09-11': 0.75
+taxe-fonciere.part_region:
+  '2011-09-02': 0.15
+  '2026-09-11': 0.25
+taxe-fonciere.taux:
+  '2011-01-01': 0.03
 tva.taux_normal:
   '1999-04-01': 0.18
 tva.taux_reduit:

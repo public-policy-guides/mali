@@ -143,11 +143,11 @@ etapes:
 # texte du corpus ne modifie (continuité non prouvée au-delà de 2018). Répartition du produit hors
 # District de Bamako : loi n°2011-036, art. 11, puis ordonnance n°2026-022, art. 12 (le cercle
 # disparaît de la clé). Non saisi : impôt sur les revenus fonciers (impôt voisin, 1998).
-# Paramètres proposés au modèle (openfisca-mali, PR n°83, non fusionnée, taxe_fonciere.taux et
-# .repartition) : chemins à ajouter après fusion et recapture. Le modèle date le taux de la
+# Chemins : paramètres du modèle (openfisca-mali, taxe_fonciere.taux et .repartition). Le modèle date le taux de la
 # publication (2011-09-02) : écart de convention signalé (docs/notes/backlog-2025-11-30.md).
 parametres:
   - id: taux
+    chemin: prelevements_obligatoires.impots_directs.taxe_fonciere.taux
     libelle: Taux de la taxe foncière
     champ: valeur locative annuelle des immeubles bâtis et des terrains nus imposables
     unite: "%"
@@ -155,18 +155,21 @@ parametres:
     valeurs: {"2011-01-01": 0.03}
     etapes: {"2011-01-01": creation-2011#1}
   - id: part_commune
+    chemin: prelevements_obligatoires.impots_directs.taxe_fonciere.repartition.commune
     libelle: Part du produit revenant à la commune
     champ: hors District de Bamako
     unite: "%"
     valeurs: {"2011-09-02": 0.60, "2026-09-11": 0.75}
     etapes: {"2011-09-02": creation-2011#3}
   - id: part_cercle
+    chemin: prelevements_obligatoires.impots_directs.taxe_fonciere.repartition.cercle
     libelle: Part du produit revenant au cercle
     champ: hors District de Bamako
     unite: "%"
     valeurs: {"2011-09-02": 0.25, "2026-09-11": null}
     etapes: {"2011-09-02": creation-2011#3}
   - id: part_region
+    chemin: prelevements_obligatoires.impots_directs.taxe_fonciere.repartition.region
     libelle: Part du produit revenant à la région
     champ: hors District de Bamako
     unite: "%"

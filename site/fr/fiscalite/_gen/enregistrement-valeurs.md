@@ -10,8 +10,13 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 | Actes de sociétés (droit fixe) | **6 000 FCFA** | formation ou prorogation sans transmission de biens, augmentation de capital, fusion, cession d'actions ou de parts | à compter du 1er avril 1999 | [Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 659, 659 bis, 671, 761, 790, 796, 810, 993 nouveaux du CGI ; art. 2 de la loi (effet)](https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf) (J.O. de la République du Mali n°10 du 10 mai 1999, p. 391-392) |
 | Timbre proportionnel | **0,6 %** | effets de commerce, billets et transferts de fonds | à compter d'août 2015 (timbre proportionnel) | [Ordonnance n°2015-019/P-RM du 30 juillet 2015 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, art. 373, 380, 384 et 425 nouveaux du CGI](https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf) (J.O. de la République du Mali n°35 du 7 août 2015, p. 1373) |
 | Timbre proportionnel, transferts de fonds à l'étranger | **0,33 %** | — | à compter d'août 2015 (timbre proportionnel) | [Ordonnance n°2015-019/P-RM du 30 juillet 2015 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, art. 373, 380, 384 et 425 nouveaux du CGI](https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf) (J.O. de la République du Mali n°35 du 7 août 2015, p. 1373) |
-| Timbre sur les intentions d'exportation, jusqu'à 500 000 FCFA | **1,2 %** | produits miniers et coton | à compter de mars 2025 (timbre à l'exportation) | [Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, art. 425 nouveau du CGI](https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf) (J.O. de la République du Mali n°09 du 21 mars 2025, p. 339-340) |
-| Timbre sur les intentions d'exportation, au-delà de 500 000 FCFA | **0,6 %** | produits miniers et coton | à compter de mars 2025 (timbre à l'exportation) | [Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, art. 425 nouveau du CGI](https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf) (J.O. de la République du Mali n°09 du 21 mars 2025, p. 339-340) |
+
+**Timbre sur les intentions d'exportation (barème marginal par tranche de valeur)** (à compter de mars 2025 (timbre à l'exportation))
+
+| Tranche | Taux |
+|---|---|
+| de 0 à 500 000 FCFA | 1,2 % |
+| au-delà de 500 000 FCFA | 0,6 % |
 
 **Droit de mutation sur les logements (taux unique selon la tranche)** (à compter de décembre 2001 (logements))
 
