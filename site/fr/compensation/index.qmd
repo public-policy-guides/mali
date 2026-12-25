@@ -1,0 +1,11 @@
+# Présentation {.unnumbered}
+
+Ce volume présente les **subventions aux prix** au Mali : celles qui abaissent le prix de l'électricité vendue par Énergie du Mali, celles qui modèrent le prix des carburants, et celles qui portent sur les denrées de base et les intrants agricoles. Pour chacune, il rattache le dispositif aux textes qui le fondent et, quand une série officielle existe, en donne le montant.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : plan du volume, une fois les chapitres rédigés (électricité, carburants, denrées et intrants). -->
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

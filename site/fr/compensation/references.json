@@ -1,0 +1,445 @@
+{
+  "items": [
+    {
+      "id": "mali2006cgi",
+      "type": "legislation",
+      "title": "Loi n°06-067 du 29 décembre 2006 portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            12,
+            29
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "URL": "https://www.dgi.gouv.ml/CGI/"
+    },
+    {
+      "id": "mali2016loi010",
+      "type": "legislation",
+      "title": "Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            4,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°19",
+      "page": "723",
+      "URL": "https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf"
+    },
+    {
+      "id": "maliDgiIts",
+      "type": "webpage",
+      "author": [
+        {
+          "literal": "Direction générale des impôts du Mali"
+        }
+      ],
+      "title": "Impôts sur le traitement de salaires (ITS)",
+      "URL": "https://www.dgi.gouv.ml/impots-sur-le-traitement-de-salaires-its/"
+    },
+    {
+      "id": "mali1990tva",
+      "type": "legislation",
+      "title": "Loi n°90-115/AN-RM du 12 décembre 1990 instituant la taxe sur la valeur ajoutée",
+      "issued": {
+        "date-parts": [
+          [
+            1990,
+            12,
+            12
+          ]
+        ]
+      },
+      "jurisdiction": "Mali"
+    },
+    {
+      "id": "mali2022douanes",
+      "type": "legislation",
+      "title": "Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République du Mali",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            23
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, spécial n°09",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf"
+    },
+    {
+      "id": "mali2025css",
+      "type": "legislation",
+      "title": "Ordonnance n°2025-007/PT-RM du 7 février 2025 instituant la contribution spéciale de solidarité",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            7
+          ]
+        ]
+      },
+      "jurisdiction": "Mali"
+    },
+    {
+      "id": "tecCedeao",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "CEDEAO"
+        }
+      ],
+      "title": "Tarif extérieur commun de la CEDEAO (cinq bandes 0/5/10/20/35 %)",
+      "issued": {
+        "date-parts": [
+          [
+            2015
+          ]
+        ]
+      },
+      "URL": "https://www.uemoa.int/"
+    },
+    {
+      "id": "instat2015compnat",
+      "type": "report",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "Comptes nationaux définitifs du Mali 1999-2013 (base 1997, SCN 1993)",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            8
+          ]
+        ]
+      },
+      "publisher": "Institut national de la statistique du Mali",
+      "URL": "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/compnat99-13_pub.pdf"
+    },
+    {
+      "id": "instat2021rebasing",
+      "type": "report",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "Révision des comptes nationaux du Mali suivant le SCN 2008 — année de base 2015 et première année courante 2016",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            1
+          ]
+        ]
+      },
+      "publisher": "Institut national de la statistique du Mali",
+      "URL": "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf"
+    },
+    {
+      "id": "imf2016mali",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Fonds monétaire international"
+        }
+      ],
+      "title": "Mali — Rapport des services du FMI, n°16/149 (nouvelle série de comptes nationaux 1999-2013)",
+      "issued": {
+        "date-parts": [
+          [
+            2016
+          ]
+        ]
+      },
+      "publisher": "FMI",
+      "number": "16/149",
+      "URL": "https://www.imf.org/external/french/pubs/ft/scr/2016/cr16149f.pdf"
+    },
+    {
+      "id": "bceaoeden",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "BCEAO"
+        }
+      ],
+      "title": "Base de données économiques et financières (EDEN) — Comptes nationaux",
+      "URL": "https://edenpub.bceao.int/"
+    },
+    {
+      "id": "mali1996loi051",
+      "type": "legislation",
+      "title": "Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes",
+      "issued": {
+        "date-parts": [
+          [
+            1996,
+            10,
+            16
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°2 du 31 janvier 1997",
+      "page": "44-45",
+      "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-02.pdf"
+    },
+    {
+      "id": "mali1997arr0937",
+      "type": "legislation",
+      "title": "Arrêté n°97-0937/MFC-SG du 6 juin 1997 fixant le régime fiscal et douanier applicable aux marchés relatifs au Programme de Sécurité Alimentaire et de Revenus dans la Région de Kidal (PSARK)",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            6,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°15 du 15 août 1997",
+      "page": "630-631",
+      "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf"
+    },
+    {
+      "id": "mali1997arr0939",
+      "type": "legislation",
+      "title": "Arrêté n°97-0939/MFC-SG du 9 juin 1997 fixant le régime fiscal et douanier applicable à la Cellule de Préparation et au Bureau de Gestion du Projet d'Appui aux Initiatives de Base dans la lutte contre la Faim et la Pauvreté (PAIB)",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            6,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°15 du 15 août 1997",
+      "page": "633-634",
+      "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf"
+    },
+    {
+      "id": "mali1999loi011",
+      "type": "legislation",
+      "title": "Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            4,
+            1
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°10 du 10 mai 1999",
+      "page": "362-392",
+      "URL": "https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf"
+    },
+    {
+      "id": "mali2000loi044",
+      "type": "legislation",
+      "title": "Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            7,
+            7
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°20 du 20 juillet 2000",
+      "page": "785-786",
+      "URL": "https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf"
+    },
+    {
+      "id": "mali2004smig",
+      "type": "legislation",
+      "title": "Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            7,
+            5
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°20 du 20 juillet 2004",
+      "page": "792-793",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-20.pdf"
+    },
+    {
+      "id": "mali2008loi002",
+      "type": "legislation",
+      "title": "Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts",
+      "issued": {
+        "date-parts": [
+          [
+            2008,
+            2,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°09 du 29 février 2008",
+      "page": "324",
+      "URL": "https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf"
+    },
+    {
+      "id": "mali2011loi036",
+      "type": "legislation",
+      "title": "Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions",
+      "issued": {
+        "date-parts": [
+          [
+            2011,
+            7,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°35 du 2 septembre 2011",
+      "page": "1365-1368",
+      "URL": "https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf"
+    },
+    {
+      "id": "mali2015smig",
+      "type": "legislation",
+      "title": "Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            5,
+            19
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°25 du 29 mai 2015",
+      "page": "972-973",
+      "URL": "https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf"
+    },
+    {
+      "id": "mali2026ord022",
+      "type": "legislation",
+      "title": "Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            4
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°21 du 11 septembre 2026",
+      "page": "863-869",
+      "URL": "https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf"
+    },
+    {
+      "id": "instat2026cnscn2008",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "Comptes nationaux 2023 selon le SCN 2008 (base 2015), série 1980-2023",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            21
+          ]
+        ]
+      },
+      "publisher": "Institut national de la statistique du Mali",
+      "URL": "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instat2026pibtrim",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "PIB trimestriel 2004 T1 – 2025 T4 (courant et chaîné, référence 2015), tab-pib2004_4t2025",
+      "publisher": "Institut national de la statistique du Mali",
+      "URL": "https://www.instat-mali.org/fr/publications/comptes-nationaux",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mali2026plf2027",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali"
+        }
+      ],
+      "title": "Projet de loi de finances 2027 — Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2027-2029",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ]
+      },
+      "URL": "https://finances.ml/sites/default/files/2026-10/PLF%202027_CNT_v_18-09-2026.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

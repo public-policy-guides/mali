@@ -1,0 +1,109 @@
+# Glossaire {.unnumbered}
+
+## Afrique occidentale française (AOF) {#g-aof}
+
+Fédération de colonies françaises (1895-1958) dont le Soudan français — futur Mali — faisait partie. Le cadre fiscal du Mali avant 1960 s'y rattache.
+
+*Voir aussi :* [Soudan français](#g-soudan-francais), [Impôt de capitation](#g-impot-capitation).
+
+## Année de base {#g-annee-de-base}
+
+Année de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB en volume et la structure de l'économie y est figée. Au Mali, elle est passée de 1987 à 1997, puis à 2015. Elle est périodiquement actualisée.
+
+*Voir aussi :* [Changement de base](#g-rebasing), [Système de comptabilité nationale](#g-scn).
+
+## Changement de base {#g-rebasing}
+
+Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système comptable). Au Mali, le passage à la base 2015 (SCN 2008) a relevé le PIB de +18,9 %. Un changement de base crée une rupture dans les séries.
+
+*Synonymes :* rebasing.
+
+*Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
+
+## Impôt cédulaire {#g-impot-cedulaire}
+
+Impôt frappant séparément chaque catégorie (cédule) de revenu — traitements et salaires, revenus fonciers, revenus de valeurs mobilières, bénéfices. L'imposition malienne des revenus garde cette structure par cédules, dont l'impôt sur les traitements et salaires.
+
+*Voir aussi :* [Impôt sur les traitements et salaires](#g-impot-traitements-salaires).
+
+## Impôt de capitation {#g-impot-capitation}
+
+Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale française en Afrique occidentale. Longtemps régressif, il a précédé la généralisation des impôts assis sur le revenu et n'a reculé qu'avec eux.
+
+*Synonymes :* impôt personnel.
+
+*Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Afrique occidentale française](#g-aof).
+
+## Impôt sur les traitements et salaires (ITS) {#g-impot-traitements-salaires}
+
+Impôt malien sur les revenus du travail salarié (traitements, indemnités, primes, pensions), retenu à la source par l'employeur et liquidé selon un barème progressif par tranches de revenu annuel imposable, après déductions et réduction pour charge de famille.
+
+*Synonymes :* ITS.
+
+*Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Réduction pour charge de famille](#g-quotient-familial).
+
+## Prélèvements communautaires {#g-prelevements-communautaires}
+
+Prélèvements additionnels aux droits de douane finançant les institutions régionales : redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement communautaire (CEDEAO), et depuis 2025 prélèvement confédéral de solidarité de l'AES.
+
+*Voir aussi :* [Tarif extérieur commun](#g-tarif-exterieur-commun).
+
+## Prélèvements obligatoires {#g-prelevements-obligatoires}
+
+Ensemble des impôts, taxes et cotisations sociales effectivement versés aux administrations publiques, sans contrepartie directe. Dans le plan comptes nationaux, ils réunissent les catégories « recette fiscale » et « cotisation ».
+
+*Voir aussi :* [Pression fiscale](#g-pression-fiscale), [Tableau des opérations financières de l'État](#g-tofe).
+
+## Pression fiscale {#g-pression-fiscale}
+
+Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l'économie ; un ratio incluant les dons en constitue un majorant.
+
+*Synonymes :* taux de pression fiscale.
+
+*Voir aussi :* [Prélèvements obligatoires](#g-prelevements-obligatoires), [Tableau des opérations financières de l'État](#g-tofe).
+
+## Réduction pour charge de famille {#g-quotient-familial}
+
+Mécanisme qui module l'impôt sur les traitements et salaires selon la composition du foyer : au Mali, une réduction de 10 % pour le contribuable marié et de 2,5 % par enfant à charge (jusqu'au dixième), appliquée à l'impôt brut issu du barème.
+
+*Synonymes :* parts.
+
+*Voir aussi :* [Impôt sur les traitements et salaires](#g-impot-traitements-salaires).
+
+## Soudan français {#g-soudan-francais}
+
+Nom colonial du territoire devenu la République du Mali en 1960. Sa fiscalité directe relevait du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
+
+*Voir aussi :* [Afrique occidentale française](#g-aof).
+
+## Système de comptabilité nationale (SCN) {#g-scn}
+
+Cadre international normalisant la mesure du PIB et des agrégats. Le Mali est passé du SCN 1968 (base 1987) au SCN 1993 (base 1997), puis au SCN 2008 (base 2015).
+
+*Voir aussi :* [Année de base](#g-annee-de-base).
+
+## Tableau des opérations financières de l'État (TOFE) {#g-tofe}
+
+Présentation synthétique des recettes, des dépenses et du financement de l'État selon les normes des finances publiques. Au Mali, il est diffusé par la BCEAO (base EDEN) et sert de cadre comptable pour situer chaque impôt dans les recettes publiques.
+
+*Voir aussi :* [Prélèvements obligatoires](#g-prelevements-obligatoires), [Pression fiscale](#g-pression-fiscale).
+
+## Tarif extérieur commun (TEC) {#g-tarif-exterieur-commun}
+
+Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors zone. Le TEC de la CEDEAO, en vigueur au Mali depuis 2015, comporte cinq bandes : 0 %, 5 %, 10 %, 20 %, 35 %.
+
+*Synonymes :* TEC CEDEAO.
+
+*Voir aussi :* [Prélèvements communautaires](#g-prelevements-communautaires).
+
+## Taux réduit (TVA) {#g-taux-reduit}
+
+Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % depuis la loi de finances pour 2012, sur une liste limitative (étendue en 2022) : matériel informatique, équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
+
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
+
+## Taxe sur la valeur ajoutée (TVA) {#g-tva}
+
+Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Mali : taux normal de 18 % depuis 1999, taux réduit de 5 % depuis 2012 sur une liste limitative de biens et services (article 229 du Code général des impôts).
+
+*Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).

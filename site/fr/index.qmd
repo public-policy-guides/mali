@@ -24,6 +24,10 @@ Les salaires et les rémunérations publiques, le revenu des entreprises individ
 
   Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
 
+- [La compensation](./compensation/)
+
+  Les subventions aux prix de l'électricité, des carburants, des denrées de base et des intrants agricoles : leurs textes, leurs montants et qui en profite.
+
 ### IV. Impôts, cotisations et prestations {#partie-2}
 
 [Distribution secondaire du revenu]{.etiquette-compte}
