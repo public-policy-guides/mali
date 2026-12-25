@@ -986,6 +986,59 @@
       "container-title": "Journal officiel de la République du Mali, n°26 de 2003",
       "page": "2838-2839",
       "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-26.pdf"
+    },
+    {
+      "id": "cree2003dir0006",
+      "type": "legislation",
+      "title": "Directive n°03-0006/C-CREE du 1er décembre 2003 relative à la suspension temporaire de la clause d'indexation prévue à l'article 54 du contrat de concession du service public de l'électricité",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            12,
+            1
+          ]
+        ]
+      },
+      "page": "3156-3158",
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°34 de 2003",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf"
+    },
+    {
+      "id": "cree2003dir0007",
+      "type": "legislation",
+      "title": "Directive n°03-0007/C-CREE du 1er décembre 2003 relative à la suspension temporaire de la clause d'indexation prévue à l'article 28 du cahier des charges du contrat de concession du service public d'eau potable",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            12,
+            1
+          ]
+        ]
+      },
+      "page": "3158-3160",
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°34 de 2003",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf"
+    },
+    {
+      "id": "cree2003dir0008",
+      "type": "legislation",
+      "title": "Directive n°03-0008/C-CREE du 2 décembre 2003 portant rectification des directives n°03-0006/C-CREE et n°03-0007/C-CREE",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            12,
+            2
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°34 de 2003",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf"
     }
   ]
 }
