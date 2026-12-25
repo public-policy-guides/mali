@@ -1,0 +1,17 @@
+# Figure-data — généré le 2026-12-25
+# séries : electricite-etat-q, ml.ipc, ml.ipc_base2023
+# sources (citation) : @mali2025plf2026
+# fiches : 
+# méthode/hypothèses : Annexe « État Q » du PLF 2026, tableau des données historiques, p. 796.
+# note : EDM-SA : coût moyen de production et prix moyen de vente de l'électricité, 2015-2024 (F CFA courants et F CFA de 2025 par kWh)
+Année,Coût moyen de production<br>(F CFA courants/kWh),Prix moyen de vente<br>(F CFA courants/kWh),Coût moyen de production<br>(F CFA de 2025/kWh),Prix moyen de vente<br>(F CFA de 2025/kWh)
+2015,104,96.45,127.5,118.2
+2016,102,96.3,127.3,120.2
+2017,102,95.14,124.3,116.0
+2018,104,96.08,124.4,114.9
+2019,127,96.86,156.6,119.5
+2020,103,94.1,126.4,115.5
+2021,120,98.0,141.8,115.8
+2022,168,103.26,180.9,111.2
+2023,160,104.4,168.9,110.2
+2024,155,95.63,158.6,97.9

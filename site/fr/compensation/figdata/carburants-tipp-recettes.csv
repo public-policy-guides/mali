@@ -1,9 +1,9 @@
 # Figure-data — généré le 2026-12-25
-# séries : carburants-tipp-recettes, ml-recettes-fiscales, ml-pib-nominal
-# sources (citation) : mali2025plf2026 (tableau 6, p. 299 ; ligne 71.5.2.60, p. 35) ; mali2026plf2027 (tableau 6, p. 287 ; ligne 71.5.2.60, p. 32)
-# fiches : docs/notes/depouillement-compensation.md § 2.1
-# méthode/hypothèses : parts calculées sur les réalisations seulement (recettes fiscales du TOFE, PIB nominal base 2015 ; 2024-2025 = somme des trimestres provisoires) ; 2026-2027 : prévisions des lois de finances, sans part
-# note : Taxe intérieure sur les produits pétroliers, prévision et réalisation, Mali, 2022-2027 (milliards de FCFA courants)
+# séries : carburants-tipp-recettes, ml.recettes_fiscales, ml.pib_nominal
+# sources (citation) : @mali2025plf2026; @mali2026plf2027
+# fiches : 
+# méthode/hypothèses : Lois de finances (famille « budgétaire ») ; 2025 provisoire ; 2026-2027 prévisions.
+# note : Recettes de la taxe intérieure sur les produits pétroliers au Mali, 2022-2027 : prévision et réalisation (milliards de FCFA courants), part des recettes fiscales de l'État et du PIB (%)
 Année,Prévision (Md FCFA courants),Réalisation (Md FCFA courants),Part des recettes fiscales réalisées (%),Part du PIB (%),Source
 2022,5.9,35.8,2.25,0.25,PLF 2026 tableau 6 p. 299
 2023,17.7,132.4,6.96,0.88,PLF 2026 tableau 6 p. 299 ; PLF 2027 tableau 6 p. 287

@@ -389,7 +389,7 @@ subventionnées et le montant de la subvention pour chaque campagne de 2008-2009
 les données du ministère de l'Agriculture [@kone2019engrais, p. 10]. Elle rapporte aussi la
 subvention au budget de l'État : 1,1 % en 2008, 1,57 % en 2017, 1,96 % en moyenne sur la période
 (« 2 % ») [@kone2019engrais, p. 10], sur une base budgétaire qu'elle définit elle-même. La
-@fig-denrees-engrais rapporte en outre les mêmes montants aux dépenses totales et prêts nets de
+@fig-denrees-engrais-serie rapporte en outre les mêmes montants aux dépenses totales et prêts nets de
 l'État et au PIB.
 
 ```{python}
@@ -409,15 +409,18 @@ annees = df["Année"].tolist()
 v_montant = quarto.figure_serie(
     annees, df["Subvention (Md FCFA courants)"].tolist(), xlabel="Campagne (année de début)",
     ylabel="Milliards de FCFA courants")
-v_part = quarto.figure_series(
-    annees, {"Part de la dépense de l'État (TOFE)": df["Part de la dépense de l'État (%)"].tolist(),
-             "Part du PIB (base 2015)": df["Part du PIB (%)"].tolist()},
-    xlabel="Campagne (année de début)", ylabel="%")
+v_part_etat = quarto.figure_serie(
+    annees, df["Part de la dépense de l'État (%)"].tolist(),
+    xlabel="Campagne (année de début)", ylabel="Part de la dépense de l'État (TOFE, %)")
+v_part_pib = quarto.figure_serie(
+    annees, df["Part du PIB (%)"].tolist(),
+    xlabel="Campagne (année de début)", ylabel="Part du PIB (base 2015, %)")
 v_tonnes = quarto.figure_serie(
     annees, df["Quantités subventionnées (t)"].tolist(), xlabel="Campagne (année de début)",
     ylabel="Tonnes d'engrais subventionnées")
 Markdown(quarto.figure_tabs(
-    [("Montant", v_montant), ("Part de la dépense de l'État et du PIB", v_part),
+    [("Montant", v_montant), ("Part de la dépense de l'État", v_part_etat),
+     ("Part du PIB", v_part_pib),
      ("Quantités", v_tonnes)],
     df, slug="denrees-engrais-serie",
     series_ids=("denrees-engrais", "ml.tofe_depenses", "ml.pib_nominal"),
@@ -451,11 +454,11 @@ Markdown(quarto.figure_tabs(
 FCFA pour la campagne 2008-2009 à 31,00 milliards en 2011-2012, puis reste comprise entre 34,08 et
 38,00 milliards jusqu'en 2017-2018 (36,70 milliards) ; les quantités subventionnées, elles,
 continuent de croître, de 51 779 tonnes en 2008-2009 à 254 807 tonnes en 2012-2013 et à
-495 748 tonnes en 2017-2018 (@fig-denrees-engrais). **Rapportée à la dépense de l'État**, la
+495 748 tonnes en 2017-2018 (@fig-denrees-engrais-serie). **Rapportée à la dépense de l'État**, la
 subvention passe de 1,41 % en 2008 à un maximum de 3,62 % en 2012, année où les dépenses totales et
 prêts nets de l'État retombent à 995,5 milliards de FCFA, puis redescend à 1,79 % en 2017.
 **Rapportée au PIB**, elle passe de 0,23 % en 2008 à 0,48 % en 2012, puis à 0,35 % en 2017
-(@fig-denrees-engrais). Les parts calculées sur le TOFE sont supérieures à celles que publie
+(@fig-denrees-engrais-serie). Les parts calculées sur le TOFE sont supérieures à celles que publie
 l'étude (1,41 % contre 1,1 % en 2008, 1,79 % contre 1,57 % en 2017) : les deux mesures reposent sur
 des dénominateurs différents et ne se raccordent pas.
 

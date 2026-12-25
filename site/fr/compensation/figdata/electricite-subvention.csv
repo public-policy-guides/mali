@@ -1,0 +1,17 @@
+# Figure-data — généré le 2026-12-25
+# séries : electricite-etat-q, ml.tofe_depenses, ml.pib_nominal
+# sources (citation) : @mali2025plf2026
+# fiches : 
+# méthode/hypothèses : Annexe « État Q » du PLF 2026, tableau des données historiques, p. 796.
+# note : Subvention de l'État à EDM-SA et résultat d'EDM-SA avant et après subvention, 2015-2024 (millions de F CFA courants ; part de la dépense de l'État et du PIB, %)
+Année,Subvention<br>(millions de F CFA),Résultat avant subvention<br>(millions de F CFA),Résultat après subvention<br>(millions de F CFA),Part de la dépense de l'État<br>(%),Part du PIB<br>(%)
+2015,42000,-55071,-13071,2.59,0.46
+2016,33656,-60020,-26364,1.82,0.34
+2017,34000,-56100,-22100,1.66,0.32
+2018,42000,-108044,-66044,2.18,0.37
+2019,75000,-119856,-44856,3.2,0.63
+2020,30000,-105056,-75056,1.14,0.25
+2021,63318,-118333,-55015,2.21,0.5
+2022,45000,-254587,-209587,1.54,0.32
+2023,35000,-215117,-180117,1.1,0.23
+2024,60000,-122189,-62189,1.75,0.38

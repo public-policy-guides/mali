@@ -1,0 +1,5 @@
+series: [denrees-engrais, ml.tofe_depenses, ml.pib_nominal]
+sources: [kone2019engrais]
+fiches: []
+caveats: ["Étude (famille « études ») sur données du ministère de l'Agriculture ; campagne N/N+1 rapportée à l'année civile N."]
+generated: 2026-12-25

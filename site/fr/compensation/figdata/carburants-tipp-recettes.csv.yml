@@ -1,11 +1,5 @@
-# Figure-data — généré le 2026-12-25
-# séries : carburants-tipp-recettes, ml-recettes-fiscales, ml-pib-nominal
-series: [carburants-tipp-recettes, ml-recettes-fiscales, ml-pib-nominal]
+series: [carburants-tipp-recettes, ml.recettes_fiscales, ml.pib_nominal]
 sources: [mali2025plf2026, mali2026plf2027]
-fiches: [docs/notes/depouillement-compensation.md]
-caveats:
-  - "Agrégat : pas de monnaie constante (r. 11)."
-  - "Recettes fiscales 2024-2025 y compris paiements miniers exceptionnels (catalog.yml, ml.recettes_fiscales)."
-  - "PIB 2024-2025 : somme des trimestres provisoires de l'INSTAT, hors comptes annuels (segment distinct)."
-  - "Série 2018-2020 « taxes sur produits pétroliers » (DPBEP 2022-2024, tableau 8, p. 13) non raccordée : concept non vérifié."
+fiches: []
+caveats: ["Lois de finances (famille « budgétaire ») ; 2025 provisoire ; 2026-2027 prévisions."]
 generated: 2026-12-25

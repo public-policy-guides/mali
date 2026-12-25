@@ -1,0 +1,5 @@
+series: [electricite-etat-q, ml.tofe_depenses, ml.pib_nominal]
+sources: [mali2025plf2026]
+fiches: []
+caveats: ["Annexe « État Q » du PLF 2026, tableau des données historiques, p. 796."]
+generated: 2026-12-25

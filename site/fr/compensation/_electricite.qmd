@@ -172,7 +172,8 @@ v_courant = quarto.figure_series(
 v_constant = quarto.figure_series(
     annees, {"Coût moyen de production (par kWh produit)": df["cout_moyen_fcfa2025_kwh"].tolist(),
              "Prix moyen de vente (par kWh vendu)": df["prix_moyen_fcfa2025_kwh"].tolist()},
-    xlabel="Année", ylabel="F CFA de 2025 par kWh")
+    xlabel="Année", ylabel="F CFA constants de 2025 par kWh")
+v_courant.denominateur_nature = "montant_individuel"   # coût et prix par kWh
 for v in (v_courant, v_constant):
     v.axes[0].axvline(2019, color="grey", linestyle="--", linewidth=0.8)
 tab = df[["annee", "cout_moyen_production_fcfa_kwh", "prix_moyen_vente_fcfa_kwh",
@@ -183,7 +184,7 @@ tab = df[["annee", "cout_moyen_production_fcfa_kwh", "prix_moyen_vente_fcfa_kwh"
     "cout_moyen_fcfa2025_kwh": "Coût moyen de production<br>(F CFA de 2025/kWh)",
     "prix_moyen_fcfa2025_kwh": "Prix moyen de vente<br>(F CFA de 2025/kWh)"})
 Markdown(quarto.figure_tabs(
-    [("F CFA courants", v_courant), ("F CFA de 2025", v_constant)],
+    [("F CFA courants", v_courant), ("F CFA constants de 2025", v_constant)],
     tab, slug="electricite-cout-prix",
     series_ids=("electricite-etat-q", "ml.ipc", "ml.ipc_base2023"),
     generated="{{< meta date >}}",
@@ -515,11 +516,12 @@ v_montant = quarto.figure_series(
              "Résultat d'EDM-SA avant subvention": df["resultat_avant_subvention_mfcfa"].tolist(),
              "Résultat d'EDM-SA après subvention": df["resultat_apres_subvention_mfcfa"].tolist()},
     xlabel="Année", ylabel="Millions de F CFA courants")
-v_part = quarto.figure_series(
-    annees, {"Part de la dépense de l'État (TOFE)": df["part_depenses_etat_pct"].tolist(),
-             "Part du PIB (base 2015)": df["part_pib_pct"].tolist()},
-    xlabel="Année", ylabel="%")
-for v in (v_montant, v_part):
+v_part_etat = quarto.figure_serie(
+    annees, df["part_depenses_etat_pct"].tolist(),
+    xlabel="Année", ylabel="Part de la dépense de l'État (TOFE, %)")
+v_part_pib = quarto.figure_serie(
+    annees, df["part_pib_pct"].tolist(), xlabel="Année", ylabel="Part du PIB (base 2015, %)")
+for v in (v_montant, v_part_etat, v_part_pib):
     v.axes[0].axvline(2019, color="grey", linestyle="--", linewidth=0.8)
 tab = df[["annee", "subvention_mfcfa", "resultat_avant_subvention_mfcfa",
           "resultat_apres_subvention_mfcfa", "part_depenses_etat_pct", "part_pib_pct"]].rename(columns={
@@ -531,7 +533,7 @@ tab = df[["annee", "subvention_mfcfa", "resultat_avant_subvention_mfcfa",
     "part_pib_pct": "Part du PIB<br>(%)"})
 Markdown(quarto.figure_tabs(
     [("Subvention et résultats d'EDM-SA", v_montant),
-     ("Part de la dépense de l'État et du PIB", v_part)],
+     ("Part de la dépense de l'État", v_part_etat), ("Part du PIB", v_part_pib)],
     tab, slug="electricite-subvention",
     series_ids=("electricite-etat-q", "ml.tofe_depenses", "ml.pib_nominal"),
     generated="{{< meta date >}}",

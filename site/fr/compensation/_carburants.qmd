@@ -84,7 +84,7 @@ Trois traits ressortent de ce tableau et des chiffres qui l'accompagnent.
 **Ce que pèse la taxe.** Rapportées aux recettes fiscales de l'État retracées au
 [tableau des opérations financières de l'État](#g-tofe), les recettes réalisées de TIPP passent
 de 2,25 % en 2022 à 6,96 % en 2023, 7,89 % en 2024 et 7,79 % en 2025 ; rapportées au PIB, de
-0,25 % en 2022 à 1,09 % en 2024 (@fig-carburants-tipp). L'écart entre 2022 et les années suivantes
+0,25 % en 2022 à 1,09 % en 2024 (@fig-carburants-tipp-recettes). L'écart entre 2022 et les années suivantes
 donne un ordre de grandeur de ce que la modération des prix a coûté en recettes ; les pertes de
 recettes chiffrées par le gouvernement pour 2022, qui ne portent ni sur la même période ni sur le
 même périmètre, sont présentées en @sec-carburants-2022.
@@ -452,13 +452,14 @@ v_montant = quarto.figure_series(
     annees, {"Prévision (loi de finances)": df["Prévision (Md FCFA courants)"].tolist(),
              "Réalisation": df["Réalisation (Md FCFA courants)"].tolist()},
     xlabel="Année", ylabel="Milliards de FCFA courants")
-v_part = quarto.figure_series(
-    annees, {"Part des recettes fiscales (TOFE)":
-                 df["Part des recettes fiscales réalisées (%)"].tolist(),
-             "Part du PIB": df["Part du PIB (%)"].tolist()},
-    xlabel="Année", ylabel="%")
+v_part_etat = quarto.figure_serie(
+    annees, df["Part des recettes fiscales réalisées (%)"].tolist(),
+    xlabel="Année", ylabel="Part des recettes fiscales de l'État (TOFE, %)")
+v_part_pib = quarto.figure_serie(
+    annees, df["Part du PIB (%)"].tolist(), xlabel="Année", ylabel="Part du PIB (%)")
 Markdown(quarto.figure_tabs(
-    [("Montant", v_montant), ("Part des recettes fiscales et du PIB", v_part)],
+    [("Montant", v_montant), ("Part des recettes fiscales", v_part_etat),
+     ("Part du PIB", v_part_pib)],
     df, slug="carburants-tipp-recettes",
     series_ids=("carburants-tipp-recettes", "ml.recettes_fiscales", "ml.pib_nominal"),
     generated="{{< meta date >}}",
@@ -493,9 +494,9 @@ Markdown(quarto.figure_tabs(
 **De 2022 à 2024, les recettes de la taxe sont multipliées par près de cinq.** Les recettes
 réalisées de TIPP passent de 35,8 milliards de FCFA en 2022 à 132,4 milliards en 2023, 172,4
 milliards en 2024 et 192,2 milliards en 2025 ; les lois de finances en prévoient 198,07 milliards
-pour 2026 et 263,97 milliards pour 2027 (@fig-carburants-tipp). **Rapportées aux recettes fiscales
+pour 2026 et 263,97 milliards pour 2027 (@fig-carburants-tipp-recettes). **Rapportées aux recettes fiscales
 de l'État**, elles passent de 2,25 % en 2022 à 7,89 % en 2024, puis 7,79 % en 2025 ; **rapportées
-au PIB**, de 0,25 % à 1,09 % puis 1,06 % (@fig-carburants-tipp). Les réalisations dépassent les
+au PIB**, de 0,25 % à 1,09 % puis 1,06 % (@fig-carburants-tipp-recettes). Les réalisations dépassent les
 prévisions chaque année, très largement en 2022 (35,8 contre 5,9 milliards) et en 2023 (132,4
 contre 17,7 milliards), de 11 % en 2024 et de 2 % en 2025 [@mali2025plf2026, p. 299 ;
 @mali2026plf2027, p. 287]. Les documents ne disent pas ce qui, des taux, des volumes importés ou
