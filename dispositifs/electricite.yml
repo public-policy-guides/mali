@@ -14,17 +14,43 @@ id: electricite
 titre: Tarifs réglementés de l'électricité et compensation de l'État à EDM-SA
 etapes:
   - id: bt-1998
-    periode: avant 2000 — tarification nationale basse tension
+    periode: 10 avril 1998 — tarification nationale basse tension
     nature: >
-      Des tableaux de « tarification nationale basse tension » (tableau EI, hors TVA) paraissent au
-      Journal officiel en 1998 et en 1999. Leur contenu (tranches, prix, existence d'une tranche
-      sociale) n'est pas établi ici.
-    # TODO (documentaliste) : lire mali-1998-12 et mali-1999-28 (tableaux EI).
-    statut: a_reconstituer
+      Tarifs « hors TVA » applicables à toutes les localités (art. 3), sous le régime de la convention
+      de 1961 avec Énergie du Mali. Tableau E1 : tarif social (compteurs 2 fils 5 A) à trois tranches,
+      58, 90 et 105 F CFA/kWh (0-50, 51-200, plus de 200 kWh) ; tarif normal à deux tranches, 90 et
+      105 F CFA/kWh (0-200, plus de 200 kWh) ; TVA de 10 % en sus. Abroge les arrêtés de 1994.
+    date_effet: "1998-04-10"   # prend effet à la date de signature (art. 5)
+    fin: "1999-03-23"
+    portee: etape
+    statut: verifie
+    apres: social 58 / 90 / 105 ; normal 90 / 105 (F CFA/kWh hors TVA)
     textes:
-      - titre: Tarification nationale basse tension (tableau EI), J.O. de 1998 et de 1999
-        fascicule: mali-1998-12 ; mali-1999-28
-        note: Repérés par recherche plein texte, non lus.
+      - titre: Arrêté interministériel n°98-0501/MME-MICA-MF du 10 avril 1998
+        article: art. 2, 3, 5 et tableau E1
+        jo: J.O. de la République du Mali, n°12 du 30 juin 1998, p. 259-261 (tableau E1 p. 260)
+        fascicule: mali-1998-12
+        url: https://sgg-mali.ml/JO/1998/mali-jo-1998-12.pdf
+        cle: mali1998arr0501
+
+  - id: bt-1999
+    periode: 24 mars 1999 — relèvement de la tarification nationale
+    nature: >
+      Hausse d'environ 10 % de la grille de 1998, même structure : tarif social 64, 99 et 115 F CFA/kWh
+      (0-50, 51-200, plus de 200 kWh) ; tarif normal (compteurs 2 fils plus de 5 A et 4 fils) 99 et
+      115 F CFA/kWh ; TVA de 10 % en sus.
+    date_effet: "1999-03-24"   # prend effet à la date de signature (art. 5)
+    portee: ajustement
+    statut: verifie
+    avant: social 58 / 90 / 105 ; normal 90 / 105
+    apres: social 64 / 99 / 115 ; normal 99 / 115 (F CFA/kWh hors TVA)
+    textes:
+      - titre: Arrêté interministériel n°99-0503/MME-MICA-MDRE-MF du 24 mars 1999
+        article: art. 1, 2, 5 et tableau E1
+        jo: J.O. de la République du Mali, n°28 du 10 novembre 1999, p. 1105-1108 (tableau E1 p. 1106)
+        fascicule: mali-1999-28
+        url: https://sgg-mali.ml/JO/1999/mali-jo-1999-28.pdf
+        cle: mali1999arr0503
 
   - id: cadre-2000
     periode: 15 mars 2000 — cadre du service public de l'électricité
@@ -90,7 +116,7 @@ etapes:
   - id: tarifs-2004
     periode: 1er janvier 2004 — grille de la directive de 2004
     nature: >
-      Premier barème basse tension lu : tarif social (compteurs 2 fils 5 A) à quatre tranches,
+      Première grille de la CREE lue : tarif social (compteurs 2 fils 5 A) à quatre tranches,
       59, 91, 91 et 105 F CFA/kWh hors TVA (0-50, 51-100, 101-200, plus de 200 kWh) ; tarif normal à
       deux tranches, 101 et 118 F CFA/kWh (0-200, plus de 200 kWh).
     date_effet: "2004-01-01"

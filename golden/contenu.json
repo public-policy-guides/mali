@@ -71,12 +71,12 @@
    ]
   },
   "fr/compensation/_electricite.html": {
-   "empreinte": "9cad75cb5a52a1107c08ea96c0d99ce102287168",
-   "empreinte_cellules": "1cc0af3caf115296e3fde3e835fe5d92f6404a79",
-   "empreinte_titres": "b9d8278dfdacdf6c843b976de64231621c8e6feb",
+   "empreinte": "c901c4d4cc317003fdc46ab00da0764d69a6ad3b",
+   "empreinte_cellules": "7dc3897822619d4d0ebeddd7712197915539522d",
+   "empreinte_titres": "04d78e4e280ac067aefabe3338686b87b68d1610",
    "figures": 5,
-   "mots_prose": 7521,
-   "n_cellules": 361,
+   "mots_prose": 8053,
+   "n_cellules": 379,
    "titres": [
     "Table des matières",
     "1 L'électricité",
@@ -86,7 +86,7 @@
     "1.2.2 La première compensation, 2001",
     "1.2.3 La compensation de la baisse de 2003",
     "1.3 Comment se forme la subvention",
-    "1.4 Les grilles tarifaires, de 2004 à 2019",
+    "1.4 Les grilles tarifaires, de 1998 à 2019",
     "1.4.1 La grille de 2004 et la première compensation écrite",
     "1.4.2 Le relèvement de 2009",
     "1.4.3 La grille de 2013, toujours appliquée",
@@ -181,7 +181,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "754f41c6779108b4aabbbf3bb02b184b66f826ec",
    "figures": 0,
-   "mots_prose": 2626,
+   "mots_prose": 2587,
    "n_cellules": 0,
    "titres": [
     "Contribuer",

@@ -57,6 +57,7 @@ parties:
     annexes:
     - _glossaire.qmd
     policies: [electricite, carburants, denrees-intrants]
+    founding: {electricite: cadre-2000}
     adjacent_topics:
     - {topic: "La TVA et les droits sur les produits de base et l'énergie", volume: fiscalite, chapter: _impots_indirects.qmd}
     - {topic: Les droits d'accises sur les produits pétroliers, volume: fiscalite, chapter: _droits_accises.qmd}
