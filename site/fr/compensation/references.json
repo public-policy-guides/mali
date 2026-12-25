@@ -926,6 +926,48 @@
       },
       "language": "fr",
       "note": "TODO (bibliographe) : titre exact de l'article, date de parution et URL (titre ici descriptif)."
+    },
+    {
+      "id": "bvg2024ra2023",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Bureau du Vérificateur général du Mali"
+        }
+      ],
+      "title": "Rapport annuel 2023 du Vérificateur général",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            30
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, spécial n°23 de 2024",
+      "URL": "https://sgg-mali.ml/JO/2024/mali-jo-2024-23-sp.pdf"
+    },
+    {
+      "id": "bvg2026ra2025",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Bureau du Vérificateur général du Mali"
+        }
+      ],
+      "title": "Rapport annuel 2025 du Vérificateur général",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, spécial n°13 de 2026",
+      "URL": "https://sgg-mali.ml/JO/2026/mali-jo-2026-13-sp.pdf"
     }
   ]
 }

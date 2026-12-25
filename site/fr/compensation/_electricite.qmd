@@ -372,9 +372,16 @@ moyenne tension paient un tarif relevé de 3,16 % au 1^er^ août 2019, sans heur
 pointe et 77 F en heures pleines [@mali2025plf2026, p. 797]. L'État compense l'opérateur au titre de
 l'article 54 du contrat de concession. Aucun texte tarifaire postérieur n'est identifié au Journal
 officiel jusqu'à la fin de 2022 ; l'annexe « État Q » reproduit la même grille basse tension pour
-2024 [@mali2025plf2026, p. 797].
-<!-- RECHERCHE electricite-apres-2019 : directives CREE postérieures à septembre 2019 (J.O. 2023 et
-après non interrogés) (voir docs/notes/depouillement-compensation.md, Recherches et couverture) -->
+2024 [@mali2025plf2026, p. 797]. Le Vérificateur général, dans sa vérification de la gestion de la
+CREE de 2019 à 2022, constate que la Commission « n'a pas révisé les tarifs fixés pour la période
+tarifaire 2019-2024 bien qu'ils ne permettent pas d'assurer l'équilibre du secteur de
+l'électricité » [@bvg2024ra2023, p. 54]. Son suivi de 2025, qui couvre 2024 et les sept premiers
+mois de 2025, classe parmi les recommandations « entièrement mises en œuvre » « la révision des
+tarifs pour un meilleur équilibre du secteur de l'électricité » [@bvg2026ra2025, p. 80]. Le texte
+de cette révision, sa date et ses nouveaux tarifs ne sont pas identifiés : l'état du droit donné
+ici peut donc ne plus valoir en 2025.
+<!-- RECHERCHE electricite-apres-2019 : directive CREE de révision des tarifs (2024-2025, signalée
+par le Vérificateur général) (voir docs/notes/depouillement-compensation.md, Fiches RECHERCHE) -->
 
 **La population couverte.** Fin 2024, EDM-SA compte 915 282 clients : 531 250 au tarif social
 (58,04 %), 380 765 au tarif normal (41,60 %) et 3 267 en moyenne tension (0,36 %)
