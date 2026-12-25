@@ -1,10 +1,10 @@
 # Inventaire thématique du corpus JO Mali (FTS)
 
-Corpus indexé : **885 fascicules** (texte natif). Engendré par
+Corpus indexé : **1526 fascicules** (texte natif). Engendré par
 `scripts/inventaire_fts.py` — matière pour le dépouillement ciblé ;
 rien ici n'est une affirmation publiable sans lecture du fascicule.
 
-## ITS / impôt sur les traitements et salaires — 77 fascicules
+## ITS / impôt sur les traitements et salaires — 101 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -14,6 +14,15 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-12 | …dû au titre des «traitements et salaires» - la taxe logement. ARTICLE 7… |
 | mali-1997-13 | …dû au titre des «traitements et salaires», Contribution Forfaitaire à la charge… |
 | mali-1997-15 | …l’impôt général sur le revenu dû au titre des «traitements et»… |
+| mali-1999-10 | …L'IMPOT SUR LES «TRAITEMENTS ET SALAIRES» PARAGRAPHE I : REVENUS SOUMIS A… |
+| mali-1999-23 | …l'impôt sur les «traitements et salaires» dû par les em- €) de… |
+| mali-2000-02 | …REGLES D'IMPOSITION ARTICLE 1° :L'Impôt sur les «Traitements et salaires»… |
+| mali-2000-05 | …L'impôt sur les «traitements et salaires» (ITS) dû par le per… |
+| mali-2000-20 | …du montant de l'«impôt sur les traitements» et salai- res des… |
+| mali-2000-25 | …l'impôt sur les «traitements et salaires» (ITS) dû par le pi… |
+| mali-2000-29 | …TL) - Impôt sur les «traitements et salaires» et autres rés tions versés… |
+| mali-2001-12 | …l'impôt sur les «traitements et salaires» dus par ployés ; e)les… |
+| mali-2001-33 | …evou contrats ; Sur les «Traitements et Salaires» (ITS) du personnel ës impôts… |
 | mali-2002-05 | …193 - Impôt sur les «traitements et salaires» (ITS) dû sur les rémunérations… |
 | mali-2002-11 | …L’impôt sur les «Traitements et Salaires» (ITS) dû par le personnel… |
 | mali-2002-16 | …de : - Impôt sur les «traitements et salaires» (ITS) dû sur les rémunérations… |
@@ -31,6 +40,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2005-04 | …et de fonctionnement; - les «traitements et salaires» du personnel journalier ; - les secours… |
 | mali-2005-17 | …l’impôt sur les «traitements et salaires» (ITS) des salariés (y compris… |
 | mali-2005-32 | …l’Impôts sur les «Traitements et Salaires», la Contribution Forfaitaire à la… |
+| mali-2006-09 | …l’impôt sur les «traitements et salaires» dû par les employés, e… |
 | mali-2006-15 | …l’impôt sur les «traitements et salaires» (ITS) des salariés (y compris… |
 | mali-2006-20 | …l’impôt sur les «traitements et salaires» (ITS) des salariés (y compris… |
 | mali-2006-27 | …l’exception de : - L’«impôt sur les traitements» des salaires (ITS) dû… |
@@ -51,6 +61,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2008-50 | …véhicules automobiles (vignettes) ; • l’«impôt sur les traitements» salaires (ITS ) des talaires… |
 | mali-2009-34 | …Ce montant est essentiellement composé de 129 millions pour les «traitements et»… |
 | mali-2010-08 | …l’impôt sur les «traitements et salaires» (ITS) des salariés (y compris… |
+| mali-2010-16 | …l'impôt sur les «traitements et salaires» (ITS) des salariés (y compris… |
+| mali-2010-22 | …l'impôt sur les «traitements et salaires» (ITS) et connexes (y compris… |
 | mali-2011-06 | …374 millions pour les «traitements et salaires» (dont 3 147 millions pour… |
 | mali-2011-09 | …L’impôt sur les «traitements et salaires» (ITS) et connexes (TL ; CF… |
 | mali-2011-25 | …l’impôt sur les «traitements et salaires» (ITS) et connexes (TL ; CF… |
@@ -64,6 +76,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2013-13 | …l’Impôt sur les «Traitements et Salaires» (ITS), sous réserve de l… |
 | mali-2013-24 | …l’Impôt sur les «Traitements et Salaires» (ITS) y compris ceux du… |
 | mali-2013-29 | …l’Impôt sur les «Traitements et Salaires» (ITS) y compris ceux du… |
+| mali-2014-105 | …«Traitements et salaires» en espèces Primes et indemnités Cotisations sociales «Traitements et»… |
 | mali-2014-30 | …l’impôt sur les «traitements et salaires» (ITS) y compris ceux du… |
 | mali-2014-45 | …«Traitements et salaires» en espèces Primes et indemnités Cotisations sociales «Traitements et»… |
 | mali-2014-46 | …l’impôt sur les «traitements et salaires» (ITS) y compris ceux du… |
@@ -73,6 +86,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2015-30 | …l’impôt sur les «traitements et salaires» (ITS) y compris ceux du… |
 | mali-2016-07 | …contrats ; - Impôt sur les «traitements et salaires» (ITS) dû sur les rémunérations… |
 | mali-2016-11 | …l’Impôt sur les «Traitements et Salaires» (ITS) qui leur sont versés… |
+| mali-2016-116 | …l’impôt sur les «traitements et salaires» dû par les employés ; g… |
 | mali-2016-19 | …L’impôt sur les «traitements et salaires» est calculé par : a) l… |
 | mali-2017-04 | …l’Impôt sur les «Traitements et Salaires» (ITS) dû sur les salaires… |
 | mali-2017-22 | …«Traitements et salaires» en espèces Primes et indemnités Cotisations sociales «Traitements et»… |
@@ -85,8 +99,18 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2020-28 | …DE PERSONNEL «Traitements et salaires» en espèces «Traitements et salaires» en espèces… |
 | mali-2020-33 | …l’impôt sur les «traitements et salaires» dû par les employés ; f… |
 | mali-2021-22 | …chargé des Finances ; - les «traitements et salaires» du personnel journalier ; - les secours… |
+| mali-2022-07 | …cause de réduction des «traitements et salaires» mensuels ou hebdomadaires. - Dans les… |
+| mali-2022-120 | …l’Impôt sur les «Traitements et Salaires» (ITS) qu’ils ont retenu… |
+| mali-2022-27 | …l’impôt sur les «traitements et salaires» (ITS) y compris ceux du… |
+| mali-2022-39 | …392) FCFA pour les «traitements et salaires» et Quarante Neuf Millions Cent… |
+| mali-2023-116 | …Publiques Impôt sur les «Traitements et Salaires» Laboratoire Sols-Eau-Plantes Laboratoire… |
+| mali-2023-22 | …l’Impôt sur les «Traitements et Salaires» dû par les employés; f… |
+| mali-2024-123 | …Il n’a pas fait reverser l’impôt sur les «traitements et»… |
+| mali-2024-16 | …l’Impôt sur les «Traitements et Salaires» dû par les employés ; f… |
+| mali-2026-112 | …ITS Impôt sur les «Traitements et Salaires» LNS Laboratoire National de la… |
+| mali-2026-21 | …DES AUTRES TAXES - 100% du montant de l’impôt sur les «traitements»… |
 
-## IGR / impôt général sur le revenu — 19 fascicules
+## IGR / impôt général sur le revenu — 27 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -98,6 +122,14 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-14 | …exception de l’«impôt général sur le revenu» dû au titre des… |
 | mali-1997-15 | …l’«impôt général sur le revenu» dû au titre des traitements et… |
 | mali-1997-19 | …L’«impôt général sur le revenu» du personnel expatrié sera calculé au… |
+| mali-1997-22 | …contrats d'assurances ; - «Impôt Général sur le Revenu» (1.G.R) dû… |
+| mali-1998-02 | …et taxes suivants : - «Impôt Général sur le Revenu» (IGR) sur le traitement… |
+| mali-1998-04 | …contrats d'assurances : - «Impôt Général sur le Revenu» (IGR) dû au titre… |
+| mali-1998-08 | …et taxes suivants : - «Impôt Général sur le Revenu» (IGR) sur le traitement… |
+| mali-1998-13 | …sont exonérés des impôts, droits, et taxes suivants : - «Impôt Général sur le»… |
+| mali-1998-16 | …L'«impôt général sur le revenu» du personnel expatrié sera calculé au… |
+| mali-1999-03 | …L'«impôt général sur le revenu» du personnel expatrié sera calculé au… |
+| mali-1999-15 | …droits et taxes intérieurs à l'exception de : - L'«impôt général sur»… |
 | mali-2002-35 | …L’«impôt général sur le revenu» du personnel expatrié sera calculé au… |
 | mali-2004-15 | …L’«impôt général sur le revenu» du personnel expatrié sera calculé au… |
 | mali-2004-32 | …L’«impôt général sur le revenu» du personnel expatrié sera calculé au… |
@@ -110,7 +142,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2008-27 | …L’«impôt général sur le revenu» du personnel expatrié sera calculé au… |
 | mali-2020-28 | …à la source «Impôt général sur le revenu» Impôts sur salaires Contribution… |
 
-## TVA — 157 fascicules
+## TVA — 237 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -126,10 +158,55 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-17 | …Le présent arrêté abroge toutes dispositions antérieures contraires. - «taxe sur la valeur»… |
 | mali-1997-18 | …l’importation (DFI) - «Taxe sur la Valeur Ajoutée» (TVA) - Contribution pour les… |
 | mali-1997-19 | …805 - «Taxe sur la Valeur Ajoutée» (TVA) ; - Taxe sur les Prestations de… |
+| mali-1997-22 | …É - «Taxe sur la Valeur Ajoutée» (T.V.A) - Taxe sur les… |
+| mali-1997-24 | …l'importation (DFI) - «Taxe sur la valeur ajoutée» (TVA) - Contribution pour prestation… |
+| mali-1998-02 | …D) - Droit Fiscal d’Importation(D.FT); - «Taxe sur la Valeur Ajoutée»… |
+| mali-1998-04 | …D.F.D) - «Taxe sur la Valeur Ajoutée» (T.V.A) - Contribution… |
+| mali-1998-05 | …d’Importation (DFI) - «Taxe Sur la Valeur Ajoutée» (TVA) - Contribution pour Prestation… |
+| mali-1998-07 | …et taxes suivants : - «Taxe sur la Valeur Ajoutée» (T VA ) ; - Contribution pour… |
+| mali-1998-08 | …D.F.1) - «Taxe sur la valeur ajoutée» (T. V.A) - Contribution… |
+| mali-1998-11 | …droits et taxes ci-après : * «Taxe sur La Valeur Ajoutée» (T.V… |
+| mali-1998-12 | …droits ct Lacs intéricurs SUIVANIS = «Taxe sur la valeur ajoutée» (TVA) - Droits… |
+| mali-1998-13 | …d’Importation (DFI) ; - «Taxe sur la Valeur Ajoutée»(T VA); - Contribution pour… |
+| mali-1998-17 | …d’Importation DEF) - «Taxe sur la Valeur Ajoutée» (T. VA.) - Contribution pour… |
+| mali-1998-24 | …Importation (D FI) , - «Taxe sur la Valeur Ajoutée» (T.V.A) ; - Contribution… |
+| mali-1999-01 | …l’Importation (DFI) - «Taxe sur la Valeur Ajoutée» (TVA) - Contribution pour Prestation… |
+| mali-1999-03 | …droits et taxes ci-après - «Taxe sur la Valeur Ajoutée» (T VA… |
+| mali-1999-08 | …d’Importation (DFT) ; . «Taxe sur la Valeur Ajoutée» (TVA) ; . Contribution pour Prestation… |
+| mali-1999-11 | …LA «TAXE SUR LA VALEUR AJOUTEE» SECTION I : CHAMP D'APPLICATION A… |
+| mali-1999-12 | …institution de la «taxe sur la valeur ajoutée» dans les Etats membres… |
+| mali-1999-15 | …d’Importation (DFI); - «Taxe sur la Valeur Ajoutée» (TVA) : - Contribution pour de… |
+| mali-1999-21 | …de l’Or- «Taxe sur la Valeur Ajoutée» dans les Etats donnance… |
+| mali-1999-23 | …y compris la «Taxe sur la Valeur Ajoutée» (T.V.A)), droits… |
+| mali-1999-25 | …Droit de Douane (DD) ; Droit fiscal d'importation (DFI) ; «Taxe sur la»… |
+| mali-1999-28 | …duit de la «Taxe sur la Valeur Ajoutée» figurant au tableau Il… |
+| mali-2000-01 | …l'importation (DFI) - «Taxe sur la valeur ajoutée» (TVA) - Contribution pour prestations… |
+| mali-2000-02 | …et taxes suivants ; - «Taxe sur la valeur Ajoutée» (T.V.A) - Taxe… |
+| mali-2000-04 | …l'Importation (DFI) ; - «Taxe sur la valeur ajoutée» (TVA) : - Contributions pour prestations… |
+| mali-2000-05 | …de Douane (DD) - «Taxe sur la Valeur Ajoutée» (TVA) - Prélèvement communautaire de… |
+| mali-2000-09 | …comprennent ni la «taxe sur la valeur ajoutée», ni aucune taxe locale… |
+| mali-2000-15 | …l’Importation (DFI) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
+| mali-2000-22 | …exonération des impôts el Laxes suivants «taxe sur là valeur ajoutée» (TVA… |
+| mali-2000-23 | …exonérés de : - la «taxe sur la valeur ajoutée» (TVA) : - la taxe sur… |
+| mali-2000-25 | …afférente aux marchés - «Taxe sur la Valeur Ajoutée» (TVA). Les autres impôts… |
+| mali-2000-26 | …l’Importation (DFI) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2000-29 | …d'Importation (DFI) ; - «Taxe sur la valeur ajoutée» (TVA) ; - Contribution pour Prestations… |
+| mali-2000-32 | …de Douanes (DD) ; «Taxe sur la Valeur Ajoutée» (TVA) ; Impôt Spécial sur… |
+| mali-2001-03 | …h - Droits de douanes (DD) - Droit fiscal d'importation (DFI) - «Taxe sur»… |
+| mali-2001-05 | …droits et taxes suivants : - «Taxe sur la Valeur Ajoutée» (TVA) - Taxe sur… |
+| mali-2001-08 | …taxes ci-après - «Taxe sur la Valeur Ajoutée» (T.V,A) - Taxe… |
+| mali-2001-12 | …BTE Re LS estexonérée de tous impôts (y compris la «Taxe sur»… |
+| mali-2001-20 | …Sont exonérés de la «Taxe sur la Valeur Ajoutée» VENTES ET OPERATIONS… |
+| mali-2001-22 | …importées ou produites localement, sont exoné- es de la «Taxe sur la»… |
+| mali-2001-24 | …Droits de Douane (DD); | «Taxe sur la Valeur Ajoutée» (TVA) : _ Prélèvement Communautaire… |
+| mali-2001-33 | …exonérés de - la «taxe sur la valeur ajoutée» (TVA) : - la taxe sur… |
+| mali-2001-34 | …jettie à la «Taxe sur la Valeur Ajoutée» en vertu des articles… |
+| mali-2001-36 | …exonérées des impôts et taxes ci-après énumérés ! - «Taxe sur la Valeur»… |
 | mali-2002-01 | …CHAPITRE II - DROITS ET TAXES AU CORDON DOUANIER : - «Taxe sur la Valeur»… |
 | mali-2002-02 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
 | mali-2002-04 | …La perception de la «Taxe sur la Valeur Ajoutée» (TVA), des droits… |
 | mali-2002-05 | …taxes ci-après : . «Taxe sur la Valeur Ajoutée» (TVA) ; . Taxe sur les… |
+| mali-2002-107 | …comprennent ni la «taxe sur la valeur ajoutée», ni aucune taxe locale… |
 | mali-2002-11 | …de Douane (DD) - «Taxe sur la Valeur Ajoutée» (TVA) - Prélèvement Communautaire de… |
 | mali-2002-13 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
 | mali-2002-15 | …Pour les personnes morales : - Droit de Douane (DD) ; - «Taxe sur la Valeur»… |
@@ -148,6 +225,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2004-05 | …En cas d’assujettissement à la «taxe sur la Valeur Ajoutée» en… |
 | mali-2004-09 | …sur les contrats ; - «Taxe sur la Valeur Ajoutée» (T.V.A.) ; - Taxes… |
 | mali-2004-10 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
+| mali-2004-104 | …Sont exonérés de la «Taxe sur la Valeur Ajoutée» : I.VENTES ET… |
+| mali-2004-107 | …comprennent ni la «taxe sur la valeur ajoutée», ni aucune taxe locale… |
 | mali-2004-22 | …certains produits (ISCP) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
 | mali-2004-26 | …y compris la «Taxe sur la Valeur Ajoutée» (T.V.A.), qu… |
 | mali-2004-28 | …et taxes suivants : «Taxe sur la valeur Ajoutée» (TVA) ; Prélèvement Communautaire de… |
@@ -159,6 +238,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2005-32 | …L’ADIT est liquidé sur le montant hors «Taxe sur la Valeur»… |
 | mali-2005-35 | …Redevance Statistique (RS) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Taxe Intérieure sur… |
 | mali-2006-01 | …Redevance Statistique (RS) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2006-09 | …La société SOMECAR SARL est exonérée de la «taxe sur la Valeur»… |
 | mali-2006-25 | …titre de la «Taxe sur la Valeur Ajoutée» (TVA) due sur les… |
 | mali-2006-27 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - L’Impôt Spécial… |
 | mali-2006-28 | …Certains Produits (ISCP) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Prélèvement Communautaire de… |
@@ -176,7 +256,12 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2009-36 | …et taxes suivant : - «Taxe sur la Valeur Ajoutée» (TVA) ; - Taxe sur les… |
 | mali-2009-43 | …La perception de la «taxe sur la Valeur Ajoutée» due sur les… |
 | mali-2009-44 | …perception de la «Taxe sur la Valeur Ajoutée», des droits et taxes… |
+| mali-2009-52 | …et taxes suivants - «Taxe sur la Valeur Ajoutée» (VA) : - Taxe sur les… |
+| mali-2010-102 | …Les assujettis redevables de la «Taxe sur la Valeur Ajoutée» autres que… |
 | mali-2010-13 | …perception de la «Taxe sur la valeur ajoutée» due sur certaines livraisons… |
+| mali-2010-28 | …Les assujettis redevables de la «Taxe sur la Valeur Ajoutée» autres que… |
+| mali-2011-102 | …distribués, de la «taxe sur la valeur ajoutée» et de toutes autres… |
+| mali-2011-104 | …comprennent ni la «taxe sur la valeur ajoutée», ni aucune taxe locale… |
 | mali-2011-20 | …titre de la «Taxe sur la Valeur Ajoutée» (TVA) due sur les… |
 | mali-2011-22 | …titre de la «Taxe sur la Valeur Ajoutée» (TVA) due sur les… |
 | mali-2011-41 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
@@ -223,6 +308,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2014-47 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2014-48 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2014-51 | …La perception de la «Taxe sur la Valeur Ajoutée» (TVA), des droits… |
+| mali-2015-108 | …L’assiette de la taxe est constituée par le montant hors «taxe»… |
 | mali-2015-14 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2015-15 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2015-23 | …de Solidarité (PCS) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
@@ -241,7 +327,14 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2016-04 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2016-06 | …ans), de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2016-07 | …Prélèvement Communautaire (PC) ; «Taxe sur la Valeur Ajoutée» (TVA) ; Impôt Spécial sur… |
+| mali-2016-107 | …de Douane (DD) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2016-108 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
+| mali-2016-109 | …ans), de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
 | mali-2016-11 | …LE MINISTRE DE L’ECONOMIE ET DES FINANCES, - «Taxe sur la Valeur»… |
+| mali-2016-114 | …Prélèvement Communautaire (PC) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2016-115 | …Prélèvement Communautaire (PC) ; - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2016-116 | …La Société « WASSOUL’OR-SA » est exemptée du paiement de la «Taxe»… |
+| mali-2016-117 | …pour les entreprises assujetties à la «taxe sur la valeur ajoutée», son… |
 | mali-2016-15 | …et taxes suivantes : - «Taxe sur la Valeur Ajoutée» (TVA) ; - Taxe sur les… |
 | mali-2016-22 | …pour les entreprises assujetties à la «taxe sur la valeur ajoutée», son… |
 | mali-2016-34 | …Redevance statistique (RS) - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
@@ -262,6 +355,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2019-02 | …La perception de la «taxe sur la valeur ajoutée» (TVA), due sur… |
 | mali-2019-05 | …Au titre de la fiscalité intérieure : - exonération de la «Taxe sur la»… |
 | mali-2019-06 | …ans, de la «taxe sur la valeur ajoutée» facturée par les fournisseurs… |
+| mali-2019-105 | …Toutes Taxes Comprises «Taxe sur la Valeur Ajoutée» Union Economique et Monétaire… |
 | mali-2019-29 | …Toute demande de suspension de la «taxe sur la valeur ajoutée» (TVA… |
 | mali-2019-36 | …a) l’exonération de la «Taxe sur la Valeur ajoutée» (TVA), pendant… |
 | mali-2019-43 | …s’il s’agit d’entreprises assujetties à la «taxe sur la»… |
@@ -271,18 +365,77 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2021-03 | …non à la «Taxe sur la Valeur ajoutée» (TVA). Article 4 : Sont… |
 | mali-2021-08 | …L’exonération de la «taxe sur la valeur ajoutée» (TVA) applicable aux… |
 | mali-2021-23 | …de Douane (DD) ; «Taxe sur la Valeur Ajoutée» (TVA) ; Impôt Spécial sur… |
+| mali-2022-120 | …Toutes Taxes Comprises «Taxe sur la Valeur Ajoutée» Unité de Coordination du… |
+| mali-2022-27 | …exception de : · la «taxe sur la Valeur Ajoutée» (TVA) sur les ventes… |
+| mali-2022-38 | …le taux et le montant de la «Taxe sur la Valeur ajoutée»… |
+| mali-2023-22 | …y compris la «Taxe sur la Valeur ajoutée», droits, contributions ou toutes… |
+| mali-2024-121 | …assujetties à la «taxe sur la valeur ajoutée», son Numéro d’Identification… |
+| mali-2024-123 | …logement et la «taxe sur la valeur ajoutée» pour un montant total… |
+| mali-2024-16 | …y compris la «Taxe sur la Valeur ajoutée», droits, contributions ou toutes… |
+| mali-2024-23 | …Prélèvement Communautaire (PC) ; «Taxe sur la Valeur Ajoutée» (TVA) ; Impôt Spécial sur… |
+| mali-2024-24 | …971 applicables aux - Droit de Douane (DD) «Taxe sur la Valeur Ajoutée»… |
+| mali-2025-01 | …de Douane (DD) - «Taxe sur la Valeur Ajoutée» (TVA) ; - Impôt Spécial sur… |
+| mali-2025-03 | …en matière de «Taxe sur la Valeur ajoutée». Article 6 : Le montant… |
+| mali-2025-09 | …sanction que la «Taxe sur la Valeur ajoutée». Article 12 : Le Comité… |
+| mali-2025-14 | …Redevance Statistique (RS) ; «Taxe sur la Valeur Ajoutée» (TVA) ; Impôt Spécial sur… |
+| mali-2026-07 | …exonérés de la «taxe sur la valeur ajoutée». Vu la Loi n… |
+| mali-2026-11 | …Bamako, le 03 février 2026 Le ministre, Alousséni SANOU - «Taxe sur la»… |
+| mali-2026-112 | …Titre Foncier TVA «Taxe sur la Valeur Ajoutée» ULSHB Université des Lettres… |
+| mali-2026-113 | …Taxes Comprises TVA «Taxe sur la Valeur Ajoutée» UEMOA Union Économique Monétaire… |
+| mali-2026-15 | …taxes suivants : - la «Taxe sur la valeur ajoutée» ; - la taxe sur les… |
 
-## Lois de finances — 184 fascicules
+## Lois de finances — 297 fascicules
 
 | Fascicule | Extrait |
 |---|---|
 | mali-1997-01 | …dispositions ci-après, constituant «Loi de Finances» pour l’exécution de ce… |
 | mali-1997-06 | …1996 relative à la «loi de finances» ; Vu la Loi n°96… |
+| mali-1998-02 | …1996 relative à La «loi de Finances» , Vu la loi N°96… |
+| mali-1998-06 | …Projet de loi portant «loi de finances» pour l'exercice 1998 ; 3… |
+| mali-1998-07 | …1996 relative à la «loi de finances» ; Vu le Décret N°97… |
+| mali-1998-09 | …1996 relative à la «loi de finances» ; Vu la Loi N°98… |
+| mali-1998-13 | …rela- tive à la «Loi de Finances». Vu la Loi N°96… |
+| mali-1998-17 | …1996 relative à la «Loi de Finances» , Vu la Loi N)96… |
+| mali-1998-18 | …1996 relative à la «Loi de Finances» ; Vu le Décret n°97… |
+| mali-1998-21 | …1996 relative à la «loi de Finances», Vu la Loi n°96… |
+| mali-1999-05 | …état D, de la «loi de finances» pour l'exercice 1998. ARTICLE… |
+| mali-1999-12 | …1996 relative à la «loi de Finances» : Vu la Loi N°96… |
+| mali-1999-13 | …1996 relative à la «Loi de Finances» , Vu la Loi N°97… |
+| mali-1999-15 | …1996 relative à la «loi de Finances» ; Vu la Loi n96-061… |
+| mali-1999-19 | …1996 relative à la «Loi de Finances» ; Vu la Loi N°96… |
+| mali-1999-21 | …1996 relative à la «loi. de Finances» ; L Vu la Loi N… |
+| mali-1999-25 | …1996 relative à la «loi de finances» ; Mulla Loi 96-061 du… |
+| mali-1999-30 | …1996 relative à la «Loi de Finances» ; Vu la loi N°96… |
+| mali-2000-01 | …1996 relative à la «Loi de Finances» ; Vu la Loi n°96… |
+| mali-2000-02 | …1996 relative à la «loi de finances» , Vu la loi 96-061… |
+| mali-2000-05 | …24 décembre 1998 portant «loi de finances» pour l'exercice 1999 ; Vu… |
+| mali-2000-06 | …23 décembre 1999 portant «loi de finances» de l'exercice 2000 ; Vu… |
+| mali-2000-08 | …24 décembre 1998 portant «Loi de Finances» de l'exercice 1999 ; Vu… |
+| mali-2000-14 | …1996 relative à la «loi de Finances» ; 548 JOURNAL OFFICIEL DE LA… |
+| mali-2000-20 | …ARTICLE V Le résultat d'exécution de la «Loi de Finances» se… |
+| mali-2000-24 | …sont inscrits dans la «loi de finances». Les bourses sont attribuées dans… |
+| mali-2000-25 | …1996 relative à la «loi de Finances» ; Vu la Loi n°96… |
+| mali-2000-26 | …1996 relative à la «loi de Finances» ; Vu la Loi n°96… |
+| mali-2000-36 | …1996 relative à la «loi de Finances» , Vu la Loi N°96… |
+| mali-2001-03 | …Vu la Loi n°99-045 du 23 décembre 1999 portant «loi»… |
+| mali-2001-05 | …1996 relative à la «loi de Finances» ; Vu la Loi N°99… |
+| mali-2001-06 | …Vu la loi n°99-045 du 23 décembre 1999 portant «loi»… |
+| mali-2001-08 | …Vu la Loi N°99-045 du 23 Décembre 1999 portant «loi»… |
+| mali-2001-09 | …2000 loi n°00- 072/ portant «loi de finances» de l'exercice… |
+| mali-2001-10 | …23 décembre 1999 portant «loi de finances» pour l'exercice 2000 : Vu… |
+| mali-2001-13 | …1996 relative à la «Loi de Finances» : Vu la Loi N°96… |
+| mali-2001-15 | …Vu la Loi N°99-045 du 23 décembre 1999 portant «Loi»… |
+| mali-2001-19 | …21 décembre 2000 portant «loi de finances» pour fexercice 2001 B/ MESURES… |
+| mali-2001-20 | …Vu la Loi n°99-045 du 23 décembre 1999 portant «loi»… |
+| mali-2001-24 | …Vu la Loi n°99-045 du 23 décembre 1999 portant «loi»… |
+| mali-2001-36 | …1996 relative à la «loi de Finances» ; Vu la Loi n°00… |
 | mali-2002-01 | …recettes inscrites dans la «loi de finances» pour l’exercice 2001. ARTICLE… |
 | mali-2002-02 | …21 décembre 2001 portant «loi de finances» pour l’exercice 2002 ; Vu… |
 | mali-2002-05 | …1996 relative à la «Loi de Finances» ; Vu la Loi n°96… |
 | mali-2002-06 | …1996 relative à la «loi de finances» ; Il ne peut être fait… |
 | mali-2002-07 | …1996 relative à la «loi de finances» ; Vu la Loi n°96… |
+| mali-2002-101 | …Toutefois et sauf disposition expresse de la «loi de finances», aucune poursuite… |
+| mali-2002-102 | …des Marchés Publics ; la «Loi de Finances» et de la Comptabilité sont… |
 | mali-2002-13 | …1996 relative à la «loi de finances» ; Vu la Loi n°96… |
 | mali-2002-16 | …1996 relative à la «loi de finances» ; Vu la Loi N°96… |
 | mali-2002-20 | …1996 relative à la «loi de Finances» ; Vu la Loi N°96… |
@@ -301,6 +454,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2004-06 | …Vu la Loi n°01-112 du 21 décembre 2001 portant «loi»… |
 | mali-2004-09 | …1996 relative à la «loi de finances» ; I - Charges du Personnel..............................374… |
 | mali-2004-10 | …1996 relative à la «Loi de Finances» ; Vu la Loi n°96… |
+| mali-2004-108 | …faut retenir que la «Loi de finances» 2004 n’avait prévu aucune… |
 | mali-2004-11 | …1996 relative à la «loi de Finances» ; Vu la Loi n°96… |
 | mali-2004-17 | …1996 relative à la «loi de Finances» ; Vu le Décret n°91… |
 | mali-2004-22 | …60 relative à la «Loi de Finances» ; Vu la Loi n°96… |
@@ -319,6 +473,10 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2006-02 | …RESULTATS D’EXECUTION DE LA «LOI DE FINANCES» 99 : REFLEXION DES OPERATIONS… |
 | mali-2006-06 | …Vu la Loi n°01-112 du 21 décembre 2001 portant «loi»… |
 | mali-2006-07 | …1996 relative à la «loi de Finances» ; Vu la Loi n°061… |
+| mali-2006-08 | …1996 relative à la «loi de finances» ; Vu le Décret N°04… |
+| mali-2006-09 | …4 novembre 1996 portant «loi de Finances» ; Vu la Loi n°061… |
+| mali-2006-106 | …Dans le cadre de la «loi de Finances» et des lois de… |
+| mali-2006-21 | …1996 relative à la «loi de finances» ; Vu la Loi n°96… |
 | mali-2006-23 | …1996 relative à la «Loi de Finances» ; ARTICLE 1ER : Il est institué… |
 | mali-2006-27 | …1996 relative à la «loi de Finances» ; Vu la Loi n°96… |
 | mali-2006-28 | …1996 relative à la «loi de Finances» ; Vu la loi n° 96… |
@@ -353,6 +511,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2009-18 | …1996 relative à la «loi de Finances» ; Vu la Loi n°96… |
 | mali-2009-34 | …Le résultat définitif d’exécution de la «Loi de Finances» pour 2005… |
 | mali-2009-36 | …1996 relative à la «loi de Finances» ; Vu la Loi N°96… |
+| mali-2009-52 | …1996 relative à la «Loi de Finances» ; Vu la Loi N°96… |
 | mali-2010-02 | …1996 relative à la «loi de finances» ; Vu le Décret N°09… |
 | mali-2010-03 | …29 décembre 2008 portant «Loi de Finances» pour l’exercice 2009…........................................……p86… |
 | mali-2010-14 | …29 décembre 2008 portant «loi de finances» de l’exercice 2009 ; Vu… |
@@ -361,6 +520,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2011-03 | …1996 relative à la «Loi de Finances» ; Vu la Loi N°96… |
 | mali-2011-04 | …1996 relative à la «Loi de Finances» ; Vu le Décret n°°9… |
 | mali-2011-06 | …Le résultat définitif d’exécution de la «Loi de Finances» pour 2007… |
+| mali-2011-105 | …Les projets de «loi de finances» sont soumis en premier lieu à… |
 | mali-2011-13 | …1996 relative à la «Loi de finances» ; Vu la Loi N°96… |
 | mali-2011-33 | …Le Parlement vote les projets de «loi de finances» dont le contenu… |
 | mali-2011-35 | …1996 relative à la «loi de finances» ; 2 Septembre 2011 JOURNAL OFFICIEL… |
@@ -377,6 +537,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2013-50 | …recettes inscrites à la «loi de Finances» pour l’exercice 2013. Le… |
 | mali-2014-01 | …1996 relative à la «loi de Finances» ; Vu la Loi N°96… |
 | mali-2014-10 | …03 décembre 2013 portant «Loi de Finances» pour l’exercice 2014 ; DECRETE… |
+| mali-2014-105 | …DE LA «LOI DE FINANCES» DE L’ANNEE ARTICLE 43 : La «loi»… |
 | mali-2014-21 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013, modifiée… |
 | mali-2014-22 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARTICLE… |
 | mali-2014-23 | …En cours d’année, des opérations modificatives de la «loi de finances»… |
@@ -407,7 +568,13 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2015-56 | …22 décembre 2015 portant «loi de Finances» pour l’exercice 2016 ; Vu… |
 | mali-2016-05 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARRETE… |
 | mali-2016-07 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARTICLE… |
+| mali-2016-106 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARTICLE… |
+| mali-2016-107 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. Article… |
+| mali-2016-108 | …recettes inscrites à la «loi de Finances» pour l’exercice 2015. ARTICLE… |
 | mali-2016-11 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013. Article… |
+| mali-2016-114 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013. ARTICLE… |
+| mali-2016-115 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. acier… |
+| mali-2016-116 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARTICLE… |
 | mali-2016-15 | …décembre 201 2 portant «Loi de Finances» pour l’exercice 2013. Article12… |
 | mali-2016-19 | …sur les projets de «loi de finances»… » ; Qu’en ce qui concerne… |
 | mali-2016-34 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013. Le… |
@@ -420,6 +587,9 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2017-06 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013. Article… |
 | mali-2017-07 | …26 décembre 2012 portant «loi de Finances» pour l’exercice 2013. ARTICLE… |
 | mali-2017-10 | …fiscales autorisées par une «loi de finances». ARTICLE 12: L’encaissement de… |
+| mali-2017-111 | …Article 73 Le parlement vote : - la «loi de finances» ; - les lois relatives… |
+| mali-2017-113 | …21 décembre 2016 portant «Loi de Finances» pour l’exercice 2017 ; - le… |
+| mali-2017-117 | …celles définies par la «loi de finances» et le décret portant règlement… |
 | mali-2017-19 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. ARTICLE… |
 | mali-2017-35 | …21 décembre 2016 portant «Loi de Finances» pour l’exercice 2017 ; - le… |
 | mali-2017-40 | …celles définies par la «loi de finances» et le décret portant règlement… |
@@ -455,13 +625,68 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2021-01 | …recettes inscrites à la «loi de Finances» pour l’exercice 2021. ARTICLE… |
 | mali-2021-08 | …24 décembre 2019 portant «Loi de Finances» pour l’exercice 2020.....…p… |
 | mali-2021-10 | …21 décembre 2020 portant «Loi de Finances» pour l’exercice 2021...............................…p… |
+| mali-2021-106 | …21 décembre 2020 portant «Loi de Finances» pour l’exercice 2021 ; - le… |
 | mali-2021-20 | …21 décembre 2020 portant «loi de Finances» pour l’exercice 2021, Vu… |
 | mali-2021-23 | …26 décembre 2012 portant «loi de finances» pour l’exercice 2013. CHAPITRE… |
 | mali-2021-24 | …21 décembre 2020 portant «Loi de Finances» pour l’exercice 2021 ; - le… |
 | mali-2021-25 | …21 décembre 2020 portant «Loi de Finances» pour l’exercice 2021 ; Le… |
 | mali-2021-26 | …21 décembre 2020 portant «Loi de Finances» pour l’exercice 2021 ; - le… |
+| mali-2021-34 | …Est inscrit dans la «Loi de finances» de chaque exercice budgétaire un… |
+| mali-2021-36 | …21 décembre 2020 portant «loi de Finances» pour l’exercice 2021 ; Vu… |
+| mali-2021-40 | …n°2021-071 portant «loi de finances» pour l’exercice 2022....…p… |
+| mali-2021-41 | …Vu la Loi n°2021-071 du 23 décembre 2021 portant «loi»… |
+| mali-2022-03 | …décembre 2020, modifiée, portant «loi de Finances» pour l’exercice 2021 ; Vu… |
+| mali-2022-13 | …23 décembre 2021 portant «loi de Finances» pour l’exercice 2022 ; Vu… |
+| mali-2022-14 | …23 décembre 2021 portant «loi de finances» pour l’exercice 2022 ; Vu… |
+| mali-2022-15 | …En cas d’adoption d’une «loi de finances» rectificative en cours… |
+| mali-2022-22 | …Le résultat définitif de l’exécution de la «loi de Finances» pour… |
+| mali-2022-26 | …23 décembre 2021 portant «loi de finances» pour l’exercice 2022 ; Vu… |
+| mali-2022-36 | …23 décembre 2021 portant «Loi de finances» pour l’exercice 2022...........................................…p… |
+| mali-2022-39 | …LOIS LOI N°2022-051 DU 13 DECEMBRE 2022 PORTANT «LOI DE»… |
+| mali-2022-40 | …décembre 2021, modifiée, portant «Loi de Finances» pour l’exercice 2022 ; Vu… |
+| mali-2023-02 | …décembre 2018, modifiée, portant «loi de Finances» pour l’exercice 2019 ; Vu… |
+| mali-2023-06 | …sont définies par la «loi de finances». L’Etat rétrocède aux Collectivités… |
+| mali-2023-09 | …celles définies par la «loi de finances» et le décret portant règlement… |
+| mali-2023-105 | …La «loi de finances» détermine les ressources et les charges de l… |
+| mali-2023-113 | …La «loi de finances» détermine les ressources et les charges de l… |
+| mali-2023-114 | …22 DECEMBRE 2023 PORTANT «LOI DE FINANCES» POUR L'EXERCICE 2024 SECRETARIAT… |
+| mali-2023-115 | …22 DECEMBRE 2023 PORTANT «LOI DE FINANCES» POUR L'EXERCICE 2024 SECRETARIAT… |
+| mali-2023-20 | …La «loi de finances» détermine les ressources et les charges de l… |
+| mali-2023-21 | …13 décembre 2022 portant «loi de finances» pour l’exercice 2023 ; Vu… |
+| mali-2023-23 | …13 décembre 2022 portant «Loi de finances» pour l’exercice 2023.............................................…p… |
+| mali-2023-33 | …décembre 2022, modifiée, portant «loi de Finances» pour l’exercice 2023 ; Contrôleur… |
+| mali-2023-34 | …Le résultat définitif de l’exécution de la «Loi de Finances» pour… |
+| mali-2023-37 | …n°2023-060 portant «Loi de finances» pour l’exercice 2024....…p… |
+| mali-2023-38 | …22 décembre 2023 portant «loi de Finances» pour l’exercice 2024, Vu… |
+| mali-2024-01 | …décembre 2019, modifiée, portant «loi de finances» pour l’exercice 2020 ; Vu… |
+| mali-2024-04 | …endettement fixée par la «Loi de Finances» 2024, à émettre sur le… |
+| mali-2024-112 | …Il est partie intégrante de la «loi de finances». » ; Considérant que la… |
+| mali-2024-121 | …Toutefois et sauf disposition expresse de la «loi de finances», aucune poursuite… |
+| mali-2024-13 | …22 décembre 2023 portant «loi de finances» pour l’exercice 2024 ; Vu… |
+| mali-2024-15 | …22 décembre 2023 portant «Loi de finances» pour l’exercice 2024.......…p… |
+| mali-2024-23 | …décembre 2023, modifiée, portant «loi de Finances» pour l’exercice 2024; Vu… |
+| mali-2024-24 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. Article… |
+| mali-2024-28 | …décembre 2023, modifiée, portant «loi de finances» pour l’exercice 2024 ; Vu… |
+| mali-2024-30 | …n°2024-037 portant «Loi de finances» pour l’exercice 2025....…p… |
+| mali-2025-01 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. Article… |
+| mali-2025-107 | …Il est partie intégrante de la «loi de finances». » ; Considérant en effet… |
+| mali-2025-109 | …la Constitution énonce : « La «loi de finances» détermine les ressources et les… |
+| mali-2025-14 | …26 décembre 2012 portant «Loi de Finances» pour l’exercice 2013. Article… |
+| mali-2025-15 | …décembre 2023, modifiée, portant «loi de Finances» pour l’exercice 2024 ; Vu… |
+| mali-2025-19 | …27 décembre 2024 portant «loi de Finances» pour l’exercice 2025 ; Vu… |
+| mali-2025-24 | …Ont le caractère de lois de finances : - la «loi de finances» de… |
+| mali-2025-28 | …27 décembre 2024 portant «loi de Finances» pour l’exercice 2025 ; DECRETE… |
+| mali-2025-30 | …27 décembre 2024 portant «loi de Finances» pour l’exercice 2025 ; Vu… |
+| mali-2025-33 | …n°2025-056 portant «loi de finances» pour l’exercice 2026....…p… |
+| mali-2025-35 | …18 décembre 2025 portant «loi de Finances» pour l’exercice 2026 ; Vu… |
+| mali-2026-05 | …18 décembre 2025 portant «loi de Finances» pour l’exercice 2026 ; Vu… |
+| mali-2026-09 | …Vu la Loi n°2024-037 du 27 décembre 2024 portant «loi»… |
+| mali-2026-11 | …18 décembre 2025 portant «loi de Finances» pour l’exercice 2026 ; Vu… |
+| mali-2026-113 | …Introduite officiellement par la «loi de finances» 2018, la réforme du budget… |
+| mali-2026-14 | …Le résultat définitif de l’exécution de la «loi de Finances» pour… |
+| mali-2026-22 | …18 décembre 2025 portant «loi de Finances» pour l’exercice 2026 ; Vu… |
 
-## Code général des impôts — 355 fascicules
+## Code général des impôts — 494 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -482,6 +707,87 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-17 | …des douanes et le «code général des impôts». ARTICLE 12 : La durée… |
 | mali-1997-18 | …le Code des investissements, le Code de commerce, le «Code général des»… |
 | mali-1997-19 | …le Code des Investissements, le Code de Commerce, le «Code général des»… |
+| mali-1997-21 | …le Code des Investissements, le Code de Commerce, le «Code général des»… |
+| mali-1997-22 | …la Constitution ; Vu le «Code Général des Impôts» Vu le Code des… |
+| mali-1997-23 | …le Code des Investissements, le Code de Commerce, le «Code général des»… |
+| mali-1997-24 | …Vu le «Code Général des Impôts» : Vu le Code des Douanes : Vu… |
+| mali-1998-01 | …Vu le «Code Général des Impôts» : Loi n° 92-008 du 27… |
+| mali-1998-02 | …le Code des Investissements, le Code de Commerce, le «Code Général des»… |
+| mali-1998-04 | …des Douanes ; Vu le «Code Général des Impôts» ; Vu le Décret N… |
+| mali-1998-05 | …por- tant adoption du «Code Général des Impôts» Vu l'Echange de… |
+| mali-1998-07 | …Vu le Code des Douanes ; Vu le «Code Général des Impôts» ; Vu… |
+| mali-1998-08 | …des Douanes ; Vu le «Code Général des Impôts» ; 318 JOURNAL OFFICIEL DE… |
+| mali-1998-11 | …Va le «Code Général des Impôts» : Vu le Code des Douanes : Va… |
+| mali-1998-12 | …20 Mars 1970 portant «code général des Impôts» et ses textes modificatifs… |
+| mali-1998-13 | …Vu le «Code général des Impôts»; Vu la Loi N°90-110… |
+| mali-1998-17 | …le Code des Douanes, le «Code Général des Impôts» et le Code… |
+| mali-1998-24 | …Code des Douanes, le «Code Général des Impôts» et le Code de… |
+| mali-1999-01 | …Le Ministre des Finances, Vu la Constitution; Vu le «Code Général des»… |
+| mali-1999-02 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-1999-03 | …Vu la Constitution ; Vu le Code des Douanes ; Vu le «Code Général»… |
+| mali-1999-04 | …por- tant adoption du «Code Général des Impôts» et ses textes modificatifs… |
+| mali-1999-05 | …1 - Projet de loi portant modification du «Code Général des Impôts»(Impôts… |
+| mali-1999-08 | …de Com- merce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-1999-10 | …ARTICLE 1ËR ; Le «code Général des Impôts» est modifié et complété comme… |
+| mali-1999-11 | …Les dispositions du Titre II du «Code Général des Impôts» sont modifiées… |
+| mali-1999-12 | …1970 portant adoption du «Code Général des Impôts» et ses textes modificatifs… |
+| mali-1999-14 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code Général des»… |
+| mali-1999-15 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code Général des»… |
+| mali-1999-16 | …le Code de Commerce, le «Code Général des Impôts». le Code des… |
+| mali-1999-18 | …Code de Commerce, le «Code Général des Impôts», le Co des Douanes… |
+| mali-1999-19 | …des Douanes; Mu le «Code Général des Impôts» ; Vu le règlement 02… |
+| mali-1999-21 | …27 février 1970 portant «code général des impôts» et ses textes modificatifs… |
+| mali-1999-23 | …le «Code Général des Impôts», le Code des Doua- nes, le Code… |
+| mali-1999-25 | …la Constitution ; Vu le «Code Général des Impôts» ; Vu le Code des… |
+| mali-1999-27 | …Code de Commerce, le «Code Général des Impôts», le Code des Doua… |
+| mali-1999-28 | …p1105 du titre II du «Code Général des Impôts» est remplacée par… |
+| mali-1999-29 | …Investissements , le Code de , le «Code Général des Impôts» , le Code des… |
+| mali-1999-33 | …1970 portant adoption du «Code Général des Impôts» et ses textes modificatifs… |
+| mali-2000-01 | …Va la Constitution ; Vu le «Code Général des Impôts» : Vu le Code… |
+| mali-2000-02 | …Vu la Constitution ; Vu le «Code Général des Impôts» ; Vu le Code… |
+| mali-2000-03 | …le «Code Général des Impôts» et le Code de Prévoyance So- ciale… |
+| mali-2000-04 | …27 février 1970 pon «Code Général des Impôts» et ses textes modificatifs… |
+| mali-2000-05 | …le «Code Général des Impôts», le Code des Doua- nes. le Code… |
+| mali-2000-07 | …Mali, notamment le Code des Investissements, le Cod Commerce, le «Code Général»… |
+| mali-2000-08 | …des Douanes ; Vu le «Code Général des Impôts» ; Vu le Règlement 02… |
+| mali-2000-10 | …le «Code Général des Impôts» , le Code des Doua- xs, le Code… |
+| mali-2000-14 | …le «Code Général des Impôts», le Code des Doua- nes, le Code… |
+| mali-2000-15 | …le «Code Général des Impôts» et le Code de Prévoyance Sœ ciale… |
+| mali-2000-16 | …le Code Commerce , le «Code Général des impôts» , le Code des nes… |
+| mali-2000-17 | …le «Code Général des Impôts» . le Code des Douanes , le Code du… |
+| mali-2000-19 | …Ordonnance N°6/CMLN du 27 février 1970 portant ion du «Code»… |
+| mali-2000-20 | …DES IMPOTS ET TAXES PREVUS PAR LE «CODE GENERAL DES IMPOTS» ARTICLE… |
+| mali-2000-22 | …27 février 1970 portant «Code Général des Impôts» et ses textes modificatifs… |
+| mali-2000-23 | …le «Code Général des Impôts» et le Code de Prévoyance So- ciale… |
+| mali-2000-25 | …1970 portant adoption du «Code Général des Impôts» et ses textes modifié… |
+| mali-2000-26 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code général des»… |
+| mali-2000-29 | …le Code de Commerce, le «Code Général des Impôts», le Code des… |
+| mali-2000-32 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code Général des»… |
+| mali-2000-33 | …février 1970 adoption du «Code Général des Impôts» et ses modificatifs subséquents… |
+| mali-2000-36 | …Le Ministre des Finances, Vu la Constitution ; , Vu le «Code Général des»… |
+| mali-2001-02 | …le «Code Général des Impôts», le Code des Douanes. le Code du… |
+| mali-2001-03 | …Vu le «Code Général des Impôts» Vu le Contrat de Financ clu… |
+| mali-2001-04 | …le «Code Général des Impôts». le Code des Douanes. le Code du… |
+| mali-2001-05 | …Vu le «Code Général des Impôts» Vu le Règlement 02/97/CM… |
+| mali-2001-08 | …27 Février 1970 portant «Code Général des Impôts» et ses textes modificatifs… |
+| mali-2001-12 | …aux disposi- tions du «Code Général des Impôts» et sur la base… |
+| mali-2001-13 | …le Code de Commerce, le «Code Général des Impôts». le Code des… |
+| mali-2001-15 | …Code de Commerce, le «Code Général des Impôts» , le Code des Doua… |
+| mali-2001-16 | …le «Code Général des Impôts» , le Code le Code du Travail et… |
+| mali-2001-18 | …le Code de Commerce, le «Code Général des Impôts», le Code des… |
+| mali-2001-19 | …por- tant adoption du «Code Général des Impôts» et ses textes modificatifs… |
+| mali-2001-20 | …Après l’article 500 du «Code Général des Impôts», il est ajouté… |
+| mali-2001-22 | …février 1970} adoption du «Code Général des Impôts» et ses" modificatifs subséquents… |
+| mali-2001-23 | …Vu le «Code général des Impôts» ; Vu le Code des Douanes : Vu… |
+| mali-2001-24 | …le «Code Général des Impôts», le Code des Doua- nes, le Code… |
+| mali-2001-28 | …2001 loi n°01-084 Portant modification de certaines dispositions du «Code»… |
+| mali-2001-29 | …le Code de Commerce, le «Code Général des Impôts». le Code des… |
+| mali-2001-30 | …le «Code Général des Impôts». le Code des Doua- Code du Travail… |
+| mali-2001-32 | …le C ode de Commerce, le «Code Général des Impôts», le Code… |
+| mali-2001-33 | …le «Code Général des Impôts». le Code des Doua- nes. le Code… |
+| mali-2001-34 | …477 et 481 du «Code Général des impôts». ARTICLE 16. Il y… |
+| mali-2001-35 | …du Commerce ; Vu le «Code Général des Impôts» : Vu le Règlement 02… |
+| mali-2001-36 | …Vu le «Code Général des Impôts» ; Vu le Règlement 02/97/CM… |
 | mali-2002-01 | …Vu le Code des Douanes ; Vu le «Code Général des Impôts» ; Vu… |
 | mali-2002-03 | …2002 loi n°02/005 Portant modification du «Code Général des Impôts»… |
 | mali-2002-04 | …février 1970 adoptant le «code général des impôts» et ses textes modificatifs… |
@@ -524,6 +830,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2004-08 | …1970 portant adoption du «Code Général des Impôts» et ses textes modificatifs… |
 | mali-2004-09 | …Vu la Constitution ; Vu le Code des Douanes ; Vu le «Code Général»… |
 | mali-2004-10 | …Vu la Constitution ; Vu le «Code Général des Impôts» ; Vu le Code… |
+| mali-2004-104 | …L’article 485 du «Code Général des Impôts» est modifié ainsi qu… |
 | mali-2004-15 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2004-19 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2004-22 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
@@ -557,9 +864,12 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2006-02 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2006-06 | …223 Vu le «Code Général des Impôts» ; Vu le Code des Douanes… |
 | mali-2006-07 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2006-08 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2006-09 | …des exonérations prévues ou «Code Général des Impôts», j)les droits de… |
 | mali-2006-10 | …du Commerce ; Vu le «Code Général des Impôts» ; Vu le Règlement 02… |
 | mali-2006-15 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2006-20 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2006-21 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2006-24 | …Vu la Constitution ; Vu le «Code Général des Impôts» ; Vu la Loi… |
 | mali-2006-27 | …Vu le «Code Général des Impôts» ; Vu la Loi n° 03-011… |
 | mali-2006-28 | …27 février 1970 portant «Code Général des Impôts» ; Vu la Loi n… |
@@ -649,13 +959,23 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2009-47 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2009-48 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2009-51 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2009-52 | …Vu la Loi n°06-067 du 29 décembre 2006 portant «Code»… |
 | mali-2010-02 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2010-04 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2010-07 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2010-08 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2010-102 | …29 DECEMBRE 2006 PORTANT «CODE GENERAL DES IMPOTS»......................................................................................pag |
 | mali-2010-11 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2010-12 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2010-13 | …29 décembre 2006 portant «Code Général des Impôts» ; Vu la Loi N… |
+| mali-2010-16 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2010-17 | …29 décembre 2006 portant «Code Général des Impôts» ; Vu la Loi N… |
+| mali-2010-18 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2010-19 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2010-20 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
+| mali-2010-21 | …29 décembre 2006 portant «Code Général des Impôts» , Vu la Loi N… |
+| mali-2010-22 | …29 décembre 2006 portant «Code Général des Impôts». 2°) Projet de loi… |
+| mali-2010-28 | …RM du 19 février «Code Général des Impôts»... p1082 2010 portant modification… |
 | mali-2010-34 | …Vu la Loi N°06-067 du 29 décembre 2006 portant «Code»… |
 | mali-2010-35 | …29 décembre 2006 portant «Code Général des Impôts» ; Vu la Loi N… |
 | mali-2010-40 | …Vu la Loi N°06-067 du 29 décembre 2006 portant «Code»… |
@@ -668,6 +988,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2011-08 | …Code de Commerce, le «Code Général des impôts», le Code des Douanes… |
 | mali-2011-09 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2011-10 | …Code de Commerce, le «Code Général des impôts», le Code des Douanes… |
+| mali-2011-103 | …1970 portant adoption du «Code Général des Impôts» et ses textes modificatifs… |
 | mali-2011-11 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2011-14 | …Code de Commerce, le «Code Général des Impôts», le Code des Douanes… |
 | mali-2011-15 | …Code de Commerce, le «Code Général des impôts», le Code des Douanes… |
@@ -746,12 +1067,16 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2013-48 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2013-51 | …décembre 2006 modifiée, portant «Code Général des Impôts» et du Livre de… |
 | mali-2014-08 | …Domaines prévu par le «Code général des Impôts», les Notaires sont soumis… |
+| mali-2014-105 | …conditions fixées par le «Code général des impôts», le Code des douanes… |
 | mali-2014-13 | …Code de Commerce, le «Code général des Impôts», les Code du des… |
 | mali-2014-22 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2014-23 | …conditions fixées par le «Code général des impôts», le Code des douanes… |
 | mali-2014-24 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2014-37 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2014-51 | …décembre 2006, modifiée, portant «Code Général des Impôts» ; Vu la Loi n… |
+| mali-2015-108 | …Les dispositions des articles 253 AC et 253 AE du «Code général»… |
+| mali-2015-119 | …Les dispositions des articles 373, 380, 384 et 425 du «Code général»… |
+| mali-2015-122 | …Les dispositions de l’article 240 (nouveau) du «Code général des Impôts»… |
 | mali-2015-18 | …décembre 2006, modifiée, portant «Code général des Impôts» ; Vu la Loi n… |
 | mali-2015-23 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2015-25 | …Les dispositions des articles 245 et 249 du «Code général des Impôts»… |
@@ -766,7 +1091,13 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2015-51 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
 | mali-2016-07 | …l’article 33 du «Code Général des Impôts». Membres : ARTICLE 8 : Les… |
 | mali-2016-09 | …Le régime fiscal applicable aux artistes est celui fixé par le «Code»… |
+| mali-2016-106 | …l’article 33 du «Code Général des Impôts». ARTICLE 2 : Le régisseur… |
+| mali-2016-107 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2016-109 | …l’article 33 du «Code Général des Impôts». JOURNAL OFFICIEL DE LA… |
 | mali-2016-11 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2016-114 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2016-115 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2016-116 | …conformément aux dispositions du «Code Général des Impôts». ARTICLE 4 : La Société… |
 | mali-2016-13 | …décembre 2006, modifiée, portant «code général des impôts». DECRET N°2016-0101… |
 | mali-2016-15 | …spécifiques prévues par le «code Général des Impôts» et le Code des… |
 | mali-2016-19 | …décembre 2006, modifiée, portant «Code général des Impôts»..........…p.723 2 mars… |
@@ -782,6 +1113,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2017-06 | …l’article 33 du «Code Général des Impôts». ARTICLE 10 : Les obligations… |
 | mali-2017-07 | …spécifiques prévues par le «Code Général des impôts» et le Code des… |
 | mali-2017-10 | …redevances prévues par le «Code général des Impôts», le Code des Douanes… |
+| mali-2017-113 | …décembre 2006, modifiée, portant «Code général des Impôts» ; - le projet de loi… |
+| mali-2017-117 | …sont régis par le «Code général des Impôts» et du Livre des… |
 | mali-2017-14 | …l’article 33 du «Code Général des Impôts». ARTICLE 9 : Les obligations… |
 | mali-2017-15 | …de certaines dispositions du «Code général des Impôts»..............…p.564 Décret n… |
 | mali-2017-17 | …l’article 33 du «Code Général des Impôts». ARTICLE 9 : Les obligations… |
@@ -820,8 +1153,39 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2021-22 | …et redevances prévus au «Code Général des Impôts» et transférés aux Collectivités… |
 | mali-2021-23 | …spécifiques prévues par le «Code général des Impôts» et le Code des… |
 | mali-2021-25 | …l’article 33 du «Code Général des Impôts». ARTICLE 1er : Le Sergent… |
+| mali-2021-30 | …Droit des Affaires, le «Code général des Impôts» et le Livre de… |
+| mali-2021-36 | …l’article 33 du «Code Général des Impôts». ARTICLE 11 : Les bons… |
+| mali-2021-39 | …Les modalités d’imposition sont définies dans le «Code général des Impôts»… |
+| mali-2021-41 | …l’article 33 du «Code Général des Impôts». ARTICLE 11 : Les bons… |
+| mali-2022-16 | …décembre 2006, modifiée, portant «Code général des impôts» ; Vu la Loi n… |
+| mali-2022-22 | …décembre 2006, modifiée, portant «code général des Impôts» ; STATUANT EN CONSEIL DES… |
+| mali-2022-27 | …l’article 33 du «Code Général des Impôts». ARTICLE 11 : Les bons… |
+| mali-2022-31 | …décembre 2006, modifiée, portant «Code général des Impôts» ; Vu la Loi n… |
+| mali-2022-36 | …l’article 33 du «Code Général des Impôts». 1464 JOURNAL OFFICIEL DE… |
+| mali-2022-38 | …décembre 2006, modifiée, portant «Code général des Impôts» ; Vu la Loi n… |
+| mali-2023-09 | …sont régis par le «Code Général des Impôts» et le Livre des… |
+| mali-2023-18 | …décembre 2006, modifiée, portant «Code général des Impôts» ; Vu la Loi n… |
+| mali-2023-20 | …29 décembre 2006 portant «Code général des Impôts» ; - portant modification de la… |
+| mali-2023-22 | …Le taux de l’ISCP est fixé par le «Code général des»… |
+| mali-2023-24 | …29 décembre 2006 portant «Code général des Impôts».…p.942 Loi n… |
+| mali-2024-04 | …l’article 33 du «Code Général des Impôts». Article 12 : Les bons… |
+| mali-2024-122 | …Droit des Affaires ; le «Code général des impôts» et le Livre des… |
+| mali-2024-15 | …Il s’applique conformément aux dispositions du «Code général des Impôts». Article… |
+| mali-2024-16 | …de cession, conformément au «Code général des Impôts». Lorsque les informations disponibles… |
+| mali-2024-23 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2024-24 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2025-01 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2025-03 | …Les dispositions de l’article 253 AE du «Code général des Impôts»… |
+| mali-2025-09 | …décembre 2006, modifiée, portant «Code général des impôts».......................…p.339 Ordonnance n… |
+| mali-2025-14 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2025-18 | …décembre 2006, modifiée, portant «Code général des Impôts».....…p.720 Loi n… |
+| mali-2025-31 | …article 240 A du «Code général des Impôts» sont fixés tels qu… |
+| mali-2026-07 | …décembre 2006, modifiée, portant «Code général des Impôts» ; Vu le Décret n… |
+| mali-2026-11 | …spécifiques prévues par le «Code Général des Impôts» et le Code des… |
+| mali-2026-15 | …décembre 2006, modifiée, portant «Code général des impôts» ; Vu la Loi n… |
+| mali-2026-21 | …Le produit des impôts et taxes régis par le «Code général des»… |
 
-## Douanes / tarif extérieur — 332 fascicules
+## Douanes / tarif extérieur — 455 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -839,6 +1203,76 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-17 | …spécifiques prévues par le «code des douanes» et le code général des… |
 | mali-1997-18 | …Les infractions à la règlementation douanière sont réprimées conformément au «Code des»… |
 | mali-1997-19 | …le «Code des Douanes», le Code du Travail et de Prévoyance Sociale… |
+| mali-1997-21 | …général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-1997-22 | …des Impôts Vu le «Code des Douanes» ; Vu les dispositions de la… |
+| mali-1997-23 | …des Impôts Vu Le «code des Douanes»: Vu Le Decret N°96… |
+| mali-1997-24 | …Vu le «Code des Douanes» : Vu l'Accord de Subvention USAID-GRM… |
+| mali-1998-01 | …Il ne sera pas fait application de l'Article 18 du «Code»… |
+| mali-1998-02 | …Code du travail, le «Code des Douanes», le Code Général des Impôts… |
+| mali-1998-03 | …le «Code des Douanes», le Code du Travail et le Code de… |
+| mali-1998-04 | …la Constitution, Vu le «Code des Douanes» ; Vu le Code Général des… |
+| mali-1998-05 | …des Im- pôts, le «code des Douanes», le Code du Travail et… |
+| mali-1998-07 | …Vu le «Code des Douanes» ; Vu le Code Général des Impôts ; Vu… |
+| mali-1998-08 | …le «Code des Douanes». le Code du Travail et le Code de… |
+| mali-1998-11 | …le «Code des Douanes». le Code du Travail a le Code de… |
+| mali-1998-12 | …31 Mai 1963 portant «code des douanes» Vu l’Ordonnance N°6… |
+| mali-1998-13 | …des Impôts ; Vu le «Code des Douanes» ; Vu l’Accord de prêt… |
+| mali-1998-16 | …des Im- pôts, le «Code des Douanes», le Code du Travail et… |
+| mali-1998-17 | …le «Code des Douanes», le Code Général des Impôts et le Code… |
+| mali-1998-22 | …Mai 1963 instituant le «code des Douanes» de la République du Mali… |
+| mali-1998-24 | …Code du Travail, le «Code des Douanes», le Code Général des Impôts… |
+| mali-1999-01 | …le «Code des Douanes». le Code du Travail et le Code de… |
+| mali-1999-02 | …des Im- pôts, le «Code des Douanes», le Code du Travail et… |
+| mali-1999-03 | …le «Code des Douanes», le Code du Travail et le Code de… |
+| mali-1999-04 | …mai 1963 instituant le «code des douanes» en République du Mali ; Vu… |
+| mali-1999-05 | …31 mars 1963 portant «Code des Douanes» Vu le Code Général des… |
+| mali-1999-07 | …sanctions prévues par le «code des douanes». qui- coiique 1°) aura sciemment… |
+| mali-1999-08 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code des Douanes»… |
+| mali-1999-12 | …Il ne sera pas fait application de l'article 18 du «Code»… |
+| mali-1999-14 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-1999-15 | …Vu le «Code des Douanes» ; Vu l'Accord de Prêt signé le… |
+| mali-1999-16 | …le «Code des Douanes», le Code du Travail et le Code de… |
+| mali-1999-17 | …Code des Investissements, le «Code des Douanes», le Code du Travail et… |
+| mali-1999-18 | …le Code Général des Impôts, le «Code des Douanes». le Code du… |
+| mali-1999-19 | …Il ne sera pas fait application de l’article 18 du «Code»… |
+| mali-1999-21 | …31 Mai 1963 portant «code des douanes» et ses textes modificatifs subséquents… |
+| mali-1999-23 | …Vule «Code des Douanes» ; Mule Code Général des Impôt ; Yile Décret n… |
+| mali-1999-25 | …des Impôts ; Vu le «Code des Douanes» ; Vu les Dispositions de l… |
+| mali-1999-27 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code des Douanes»… |
+| mali-1999-29 | …Général des Impôts , le «Code des Douanes» , le Code du Travail et… |
+| mali-1999-33 | …1°) Projet de loi portant «Code des Douanes». II - MINISTERE DE L… |
+| mali-2000-01 | …Vu le «Code des Douanes» ; Vu le Décret N°184/PGRM du… |
+| mali-2000-02 | …Vu la Constitution ; Vu le Code Général des Impôts ; Vu le «Code»… |
+| mali-2000-03 | …le Code du Travail, le «Code des Douanes», Conde Cieneral des Impôts… |
+| mali-2000-04 | …Le Ministre des Finances, R Vu la Constitution ; Vu le «Code des»… |
+| mali-2000-05 | …la Constitution Vu le «Code des Douanes» Vu le Code Général des… |
+| mali-2000-08 | …Il ne sera pas fait application de l’article 18 du «Code»… |
+| mali-2000-10 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2000-14 | …Vu la Constitution Vu le Code Général des Impôts ; Vu le «Code»… |
+| mali-2000-15 | …le Code du Travail , le «Code des Douanes» . le Code Général des… |
+| mali-2000-17 | …le «Code des Douanes» , le Code du Travail et le Code Prévoyance… |
+| mali-2000-22 | …31 mai 1963 portant «Code des Douanes» ; Vu lOrdonnance N°6/CMLN… |
+| mali-2000-23 | …Code du Travail, le «Code des Douanes» M Code Général des Impôts… |
+| mali-2000-25 | …Le Ministre des Finances, Vu la Constitution ; Vu le «Code des Douanes»… |
+| mali-2000-26 | …lu le Code général des Impôts ; lu le «Code des Douanes» ; fu… |
+| mali-2000-29 | …ua Constitution ; ule «Code des douanes» ; u la loi N°89-63… |
+| mali-2000-32 | …effectués en applicall du «Code des Douanes» et les Officiers du Ministère… |
+| mali-2000-33 | …au «code des douanes» ou au code de la route peut entraîner… |
+| mali-2000-36 | …Vu le «Code des Douanes» ; Vu le Décret N°97-282/P… |
+| mali-2001-01 | …mai 1963 instituant le «code des douanes» de la République du Mali… |
+| mali-2001-02 | …le Code Général des Impôts, le «Code des Douanes». le Code du… |
+| mali-2001-03 | …Vu le «Code des Douanes» : Vu le Code Général des Impôts ; Vu… |
+| mali-2001-04 | …le «Code des Douanes». le Code du Travaul et le Code de… |
+| mali-2001-05 | …Il ne sera pas fait application de l'article 18 du «Code»… |
+| mali-2001-08 | …31 Mai 1963 portant «Code des Douanes» et ses textes Modificatifs subséquent… |
+| mali-2001-13 | …le «Code des Douanes», le Code du Travail el le Code de… |
+| mali-2001-19 | …mai 1963 instituant le «code des douanes» en République du Mali.et… |
+| mali-2001-20 | …Il ne sera pas fait application de ] ‘article 1 du «Code des»… |
+| mali-2001-23 | …Vu le Code général des Impôts ; Vu le «Code des Douanes» : Vu… |
+| mali-2001-24 | …la Constitution ; Vu le «Code des Douanes» : Vu le Code Général des… |
+| mali-2001-33 | …pré- vues par le «code des douanes» et le code général des… |
+| mali-2001-35 | …du «Code des Douanes» relatif à la clause transito ARTICLE 4 : Sont… |
+| mali-2001-36 | …Il ne sera pas fait application de l’article 18 du «Code»… |
 | mali-2002-01 | …Il ne sera pas fait application de l’article 18 du «Code»… |
 | mali-2002-02 | …l’OMVS ; Vu le «Code des Douanes» ; Vu le Code des Impôts… |
 | mali-2002-04 | …Vu la Loi N°01-075 du 18 juillet 2001 portant «code»… |
@@ -846,6 +1280,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2002-06 | …Il ne sera pas fait application de l’article 18 du «Code»… |
 | mali-2002-07 | …Il ne sera pas fait application de l’article 18 du «Code»… |
 | mali-2002-09 | …Code du Travail, le «Code des Douanes», le Code Général des Impôts… |
+| mali-2002-102 | …Code des Impôts ; le «Code des Douanes» ; le Code des Marchés Publics… |
 | mali-2002-11 | …Produits alimentaires ; Vu le «Code des Douanes» ; - Pièces détachées et outils d… |
 | mali-2002-12 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2002-13 | …Il ne sera pas fait application de l’article 18 du «Code»… |
@@ -912,9 +1347,12 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2006-02 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2006-06 | …223 Vu le Code Général des Impôts ; Vu le «Code des Douanes»… |
 | mali-2006-07 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2006-08 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2006-09 | …la Constitution ; Vu le «Code des douanes» et ses textes subséquents ; Vu… |
 | mali-2006-10 | …Il ne sera pas fait application de l’article 18 du «Code»… |
 | mali-2006-15 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2006-20 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2006-21 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2006-27 | …Vu la loi n°01-075 du 18 juillet 2001 portant «code»… |
 | mali-2006-28 | …spécifiques prévues par le «Code des Douanes» et le Code Général des… |
 | mali-2006-34 | …du Titre VI du «Code des Douanes» relatif aux Zones Franches. ARTICLE… |
@@ -997,6 +1435,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2009-47 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2009-48 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2009-51 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2009-52 | …Vu la Loi N°01-075 du 18 juillet 2001 portant «Code»… |
 | mali-2010-02 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2010-04 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2010-07 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
@@ -1004,6 +1443,14 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2010-11 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2010-12 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2010-13 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi n°06… |
+| mali-2010-16 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2010-17 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi N°06… |
+| mali-2010-18 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2010-19 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2010-20 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2010-21 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi N°06… |
+| mali-2010-22 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2010-30 | …Conformément à l’article 105-1 du «Code des Douanes» et dans… |
 | mali-2010-32 | …de Commerce et du «Code des Douanes», sont punis d’un emprisonnement… |
 | mali-2010-34 | …Vu la Loi N°01-075 du 18 juillet 2001 portant «Code»… |
 | mali-2010-37 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi N°02… |
@@ -1044,6 +1491,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2011-48 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2011-49 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2012-03 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
+| mali-2012-06 | …du Code de Procédure Pénale., du Code de Commerce et du «Code»… |
 | mali-2012-07 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2012-09 | …réserve du respect du «Code des Douanes» ; c) la libre circulation à… |
 | mali-2012-17 | …des Impôts et le «Code des Douanes». SECTION II : DISPOSITIONS APPLICABLES AUX… |
@@ -1099,6 +1547,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2013-38 | …Général des Impôts, le «Code des Douanes», le Code du Travail et… |
 | mali-2013-48 | …des Impôts et le «Code des Douanes». ARTICLE 12 : En vue d… |
 | mali-2013-51 | …juillet 2001 instituant le «Code des Douanes» ; 2006 JOURNAL OFFICIEL DE LA… |
+| mali-2014-105 | …général des impôts, le «Code des douanes», le Code Domanial et Foncier… |
 | mali-2014-22 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
 | mali-2014-23 | …général des impôts, le «Code des douanes», le Code Domanial et Foncier… |
 | mali-2014-24 | …des Impôts et le «Code des Douanes». CHAPITRE I : DROITS ET TAXES… |
@@ -1107,6 +1556,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2014-38 | …18 juillet 2001 portant «Code des Douanes» ; Le Président de la République… |
 | mali-2014-42 | …Il ne sera pas fait application de l’article 19 du «Code»… |
 | mali-2014-51 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi n°06… |
+| mali-2015-122 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi n°06… |
 | mali-2015-18 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi n°06… |
 | mali-2015-23 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
 | mali-2015-25 | …des Impôts et le «Code des Douanes». En cas de mise à… |
@@ -1120,7 +1570,11 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2015-49 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
 | mali-2015-51 | …des Impôts et le «Code des Douanes». 2017 ARTICLE 2 : Le présent… |
 | mali-2016-07 | …des Impôts et le «Code des Douanes». ARTICLE 12 : En vue d… |
+| mali-2016-107 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
 | mali-2016-11 | …des Impôts et le «Code des Douanes». Article 10 (nouveau) : Les entreprises… |
+| mali-2016-114 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
+| mali-2016-115 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
+| mali-2016-116 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
 | mali-2016-15 | …des Impôts et le «Code des Douanes». Article13 : En vue d’exercer… |
 | mali-2016-17 | …18 juillet 2001 portant «code des douanes» ; DECRETE : Vu la Loi n… |
 | mali-2016-34 | …des Impôts et le «Code des Douanes». ARTICLE 13 : En vue d… |
@@ -1156,12 +1610,47 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2020-19 | …Il ne sera pas fait application de l’article 19 du «Code»… |
 | mali-2020-33 | …et autres dispositions du «Code des douanes» ; c) la libre circulation à… |
 | mali-2021-23 | …des Impôts et le «Code des Douanes». ARTICLE 8 : Le présent arrêté… |
+| mali-2021-30 | …de procédures fiscales, le «Code des Douanes», le Code des Marchés publics… |
 | mali-2022-109 | …a) le présent «Code des Douanes» ainsi que les actes pris pour… |
+| mali-2022-12 | …18 juillet 2001 portant «Code des Douanes» ; Vu l’Ordonnance n°90… |
+| mali-2022-16 | …18 juillet 2001 portant «Code des Douanes» ; Vu la Loi n°06… |
+| mali-2022-31 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2022-33 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2023-06 | …23 juin 2022 portant «Code des Douanes» en République du Mali ; Vu… |
+| mali-2023-12 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2023-13 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2023-18 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2023-22 | …et des dispositions du «Code des Douanes» ; c) la libre circulation à… |
+| mali-2023-24 | …prérogatives conférées par le «Code des Douanes» ; - les agents habilités de l… |
+| mali-2024-10 | …28 novembre 1997 portant «Tarif extérieur commun» ; Vu la Loi n°2016… |
+| mali-2024-121 | …commerce et par le «Code des Douanes», quiconque fait transiter, importer, exporter… |
+| mali-2024-122 | …des procédures fiscales ; le «Code des Douanes» ; le Code des marchés publics… |
+| mali-2024-16 | …et des dispositions du «Code des Douanes» ; c) la libre circulation à… |
+| mali-2024-23 | …des Impôts et le «Code des Douanes». Article 13 : En vue d… |
+| mali-2024-24 | …23 juin 2022 portant «Code des Douanes» de la République Mali . Article… |
+| mali-2025-01 | …23 juin 2022 portant «Code des Douanes» de la République Mali . Article… |
+| mali-2025-03 | …28 novembre 1997 portant «Tarif extérieur commun» (TEC) ; Vu la Loi n… |
+| mali-2025-06 | …Les dispositions des articles 129, 189 à 191 du «Code des Douanes»… |
+| mali-2025-07 | …139 et 140 du «Code des Douanes» relatifs aux déclarations en douane… |
+| mali-2025-09 | …Sous réserve des dispositions de l’article 4 du «code des Douanes»… |
+| mali-2025-10 | …l’article 166 du «Code des Douanes» relatif au remboursement des droits… |
+| mali-2025-11 | …l’article 56 du «Code des Douanes» relatif aux conditions dans lesquelles… |
+| mali-2025-12 | …l’article 177 du «Code des Douanes» relatif à la nature et… |
+| mali-2025-13 | …156 et 420 du «Code des Douanes» relatifs à l’exercice du… |
+| mali-2025-14 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2025-18 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2025-31 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2026-04 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2026-07 | …23 juin 2022 portant «Code des Douanes» de la République du Mali… |
+| mali-2026-11 | …272 et suivants du «Code des Douanes». Les droits et taxes liquidés… |
+| mali-2026-15 | …23 juin 2022 portant «Code des Douanes» ; Vu la Loi nº2023-040… |
 
-## Salaire minimum (SMIG) — 12 fascicules
+## Salaire minimum (SMIG) — 16 fascicules
 
 | Fascicule | Extrait |
 |---|---|
+| mali-2000-22 | …excéder sept (7) lois le «Salaire Minimum» Interprofessionnel Garanti (SMIG) Ces Revenus… |
+| mali-2001-09 | …rémunération au moins égal au «SMIG» ou au SMAG. ARTICLE 26 : Le… |
 | mali-2003-10 | …fixant le «salaire minimum» interprofessionnel garanti et le «salaire minimum» agricole garanti… |
 | mali-2004-01 | …salaire moyen mensuel inférieur au «Salaire Minimum» Interprofessionnel Garanti (SMIG) annuel multiplié… |
 | mali-2004-20 | …Le «Salaire Minimum» Interprofessionnel Garanti (SMIG) pour les secteurs agricole et non… |
@@ -1174,8 +1663,10 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2016-50 | …équivalente au «salaire minimum» vital ou au «salaire minimum» légal quand il… |
 | mali-2017-24 | …égale à un pourcentage du «salaire minimum» interprofessionnel. Article 26 : Les services… |
 | mali-2017-27 | …La prime d’ancienneté est calculée en pourcentage sur le «salaire minimum»… |
+| mali-2022-03 | …aucun cas au montant du «Salaire minimum» interprofessionnel garanti en vigueur. En… |
+| mali-2022-07 | …Cette allocation mensuelle est égale à un pourcentage du «salaire minimum» interprofessionnel… |
 
-## INPS / sécurité sociale — 474 fascicules
+## INPS / sécurité sociale — 685 fascicules
 
 | Fascicule | Extrait |
 |---|---|
@@ -1192,6 +1683,84 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-1997-15 | …sont exonérés. - IGR, CF, FNEM, «INPS» sur personnel expatrié. ARTICLE 5 : Les… |
 | mali-1997-18 | …travail et le Code de «Prévoyance sociale». ARTICLE 4 : Le présent arrêté… |
 | mali-1997-19 | …du Travail et de la «Sécurité Sociale» ; - exportation d’au moins 80… |
+| mali-1997-21 | …du Travail et de la «Sécurité Sociale» : - Direction Nationale de la Fonction… |
+| mali-1997-23 | …travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1997-24 | …travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1998-01 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1998-02 | …Travail et le Code de «Prévoyance Sociale» Article 4 : Le présent arrêté… |
+| mali-1998-03 | …Travail et le Code de «Prévoyance sociale» ARTICLE 4 : Le présent arrêté… |
+| mali-1998-04 | …le pré- voient ; - Cotisations de «sécurité sociale» eu personnel expatrié : Les autres… |
+| mali-1998-05 | …du Travail et de la «Sécurité Sociale». II- AU TITRE DE LA… |
+| mali-1998-06 | …Est autorisée la ratification de la Con- vention Générale de «Sécurité Sociale»… |
+| mali-1998-07 | …Est ratifiée la Convention Générale de «Sécurité Sociale» entre le Gouvernement de… |
+| mali-1998-08 | …le Code du Travail et le Code de «Prévoyance Sociale» ARTICLE 4… |
+| mali-1998-09 | …014 16ème SAVADOGO Birama 2375 «INPS» 16è. ex SY Oulématou 18ème CAMARA… |
+| mali-1998-10 | …h)une attestation de l’Institut National de «Prévoyance Sociale» ; iJun quitus… |
+| mali-1998-11 | …le Code du Travail et le Code de «Prévoyance Sociale» ARTICLE 4… |
+| mali-1998-12 | …l'admission lemporaire - Cotisations de «sécurité sociale» en ce qui CONCCrNE le… |
+| mali-1998-13 | …de l'Institut National de «Prévoyance Sociale». ARTICLE 15 : Les Agents contractuels… |
+| mali-1998-14 | …du Travail et de la «Sécurité sociale» : - Monsieur Kalifa DIAKITE N°Mle… |
+| mali-1998-15 | …h) une attestation de l’Institut National de «Prévoyance Sociale» . 1) un… |
+| mali-1998-16 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1998-17 | …le Code Général des Impôts et le Code de «Prévoyance Sociale» ARTICLE… |
+| mali-1998-19 | …56 à 58 - des institutions de «sécurité sociale» : 56 à 58 - des… |
+| mali-1998-24 | …de l'Institut National de «Prévoyance Sociale». Le Président de la République… |
+| mali-1999-01 | …le Code du Travail et le Code de «Prévoyance sociale». ARTICLE 4… |
+| mali-1999-02 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1999-03 | …du Travail et de la «Sécurité Sociale». - exportation d’au moins 80… |
+| mali-1999-04 | …7 Amidou Cissao Droits (Travail, civil, Social, Public, «Sécurité Sociale». 12H. 28… |
+| mali-1999-05 | …notamment le ré- gime de «sécurité sociale» applicable aux fonctionnaires en vue… |
+| mali-1999-08 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1999-14 | …le Code du Travail et le Code de «Prévoyance Sociale» ARTICLE 4… |
+| mali-1999-15 | …000 000 II PECULES ET «INPS» 7 875 000 III PENALITES 69… |
+| mali-1999-16 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1999-18 | …le Code du Travail et le Code de «Prévoyance Sociale» ARTICLE 4… |
+| mali-1999-23 | …Travail et le Code des «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-1999-25 | …Thérèse 1171 «INPS»| 2322 «INPS» 911.26 2378 «INPS» ION SANTE MATERNELLE… |
+| mali-1999-27 | …Travail et le Code de «Prévoyance Sociale», ARTICLE 4 : Le présent arrêté… |
+| mali-1999-29 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 2 : Le présent arrêté… |
+| mali-1999-30 | …Monsieur Samba MAIGA, Direct. Rég. «INPS» de Sik - Monsieur Ibrahima FOFANA, Directeur… |
+| mali-1999-31 | …Institut Na- [A tional de «Prévoyance Sociale». ….p1209 Loi N°99-024… |
+| mali-2000-01 | …travail et le Coce de «Prévoyance Sociale» . ARTICLE 4 : Le présent arrêté… |
+| mali-2000-02 | …500 000 11 PECULES ET «INPS».…. re 20 000 000 II PENALITES… |
+| mali-2000-04 | …MSDE PREVOYANCE SOCIALE DE L’«INPS». de. 1 HE l'Assemblée Nationale… |
+| mali-2000-05 | …le Code du Travail et le Code de «Prévoyance Sociale» ARTICLE 4… |
+| mali-2000-06 | …08H |04/01/99 au 25038; 52 |Seydou KONATE = DOUANE . | «INPS». VAC… |
+| mali-2000-07 | …Travail et le Code de «Prévoyance Sociale». 254 JOURNAL OFFICIEL DE LA… |
+| mali-2000-10 | …Institut National de Prévoyance Sociale («INPS»), il Office National de la Main… |
+| mali-2000-12 | …du Travail et de la «Sécurité Sociale», une Commission Nationale de Classement… |
+| mali-2000-13 | …Institut National de Prévoyance Sociale («INPS»). 8-MINISTERE DE L’EDUCATION : A… |
+| mali-2000-14 | …du Travail et de la «Sécurité Sociale» 2. ATTACHE DE CABINET : -Monsieur… |
+| mali-2000-16 | …Admi- nistrateur du Travail et de la «Sécurité Sociale» ; 5. ATTACHE DE… |
+| mali-2000-17 | …Coopérative de Consommation des Travailleurs Retraités relevant de l'«INPS» (District de… |
+| mali-2000-18 | …trateur du Travail et de la «Sécurité Sociale» ; -Madame Tounkara Fatoumata SISSOKO… |
+| mali-2000-19 | …fiscal, l'attestation de l’«INPS», le certificat de non (al etc… |
+| mali-2000-24 | …Institut National de Prévoyance Sociale («INPS»). Le Ministre de l'Emploi, de… |
+| mali-2000-27 | …L'Institut National de «Prévoyance Sociale» est placé sous la tutelle du… |
+| mali-2000-28 | …Les règlements d'application peuvent prévoir notamment le régime de «sécurité sociale»… |
+| mali-2000-29 | …Travail et le Code de «prévoyance Sociale» 1134 JOURNAL OFFICIEL DE LA… |
+| mali-2000-32 | …de «sécurité sociale» et de promotion des coopératives, ciations. mutuelles et autres… |
+| mali-2001-03 | …l'admission temporaire, - Cotisations de «sécurité sociale» en ce qui concerne le… |
+| mali-2001-04 | …La Division de la «Sécurité Sociale» est chargée de -procéder à toutes… |
+| mali-2001-06 | …du Travail et de la «Sécurité Sociale». Article 3 : Le ministre du… |
+| mali-2001-07 | …L -le représentant de l’Institut National de Prévoyance & ciale («INPS») : -le… |
+| mali-2001-10 | …L'INSTITUT NATIO- NAL DE «PREVOYANCE SOCIALE». LE PRESIDENT DE LA REPUBLIQUE… |
+| mali-2001-13 | …Activités génératrices de revenu, solid «sécurité sociale» : Ministère chargé de l'Industrie… |
+| mali-2001-14 | …MINISTRES, Monsieur Cumar Tiémoko SANGARE, «Sécurité Sociale», est nommé Directeur tut National… |
+| mali-2001-15 | …Travail et le Code de «Prévoyance Sociale» 590 JOURNAL OFFICIEL DE LA… |
+| mali-2001-16 | …le Code du Travail et le Code de «Prévoyance Sociale» . ARTICLE 4… |
+| mali-2001-17 | …dem et d'assistance de ses membres, ainsi que Isa «sécurité sociale»… |
+| mali-2001-18 | …le Code des Doua- be du Travail et le Code de «Prévoyance»… |
+| mali-2001-19 | …invalidité et décès de l'Ins- titut National de «Prévoyance Sociale»….p746… |
+| mali-2001-22 | …Institut National de Prévoyance Sociale («INPS») -Institut d'Etudes gt de Recherche… |
+| mali-2001-24 | …Institut National de Prévoyance Social («INPS») et de uie autre Structure centrale… |
+| mali-2001-29 | …le Code du Travail et le Code de «Prévoyance Sociale». ARTICLE 4… |
+| mali-2001-30 | …le Code du Travail et le Code de «Prévoyance Sociale». ARTICLE 4… |
+| mali-2001-31 | …du Travail et de la «Sécurité Sociale» ; 1236 JOURNAL OFFICIEL DE LA… |
+| mali-2001-32 | …le Code des Doua- e du Travail et le Code de «Prévoyance»… |
+| mali-2001-33 | …TRAORE 2506 «INPS» Passable 5 - Mamadou TRAORE 26 21 «INPS» Passable 6… |
+| mali-2001-35 | …Prénoms - Noms N°Mle Ecole Rang Mention h t Assétou TOURE «INPS»… |
+| mali-2001-36 | …National de Pré- voyance Sociale («INPS»). Pour les personnes morales : - une copie… |
 | mali-2002-01 | …F CFA II Pécules et «INPS».....................................................10 000 000 F CFA 1II… |
 | mali-2002-02 | …Amadou DIENTA Ancien DG de l’«INPS» Mr. Sinaly THERA Ancien Ambassadeur… |
 | mali-2002-04 | …du Travail et de la «Sécurité Sociale»/ Ingénieur Statisticien/ Professeur A/B2… |
@@ -1201,6 +1770,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2002-09 | …Impôts et le Code de «Prévoyance Sociale». ARRETE : ARTICLE 4 : Le présent… |
 | mali-2002-10 | …de l’Institut National de «Prévoyance Sociale».................................................. p393 29 mars 2002 décret… |
 | mali-2002-11 | …Labo Médecin «INPS» Kadiatou SANOGA 25.01 Tech.Labo Dr.Sidi Mouhamed… |
+| mali-2002-111 | …Institut National de Prévoyance Sociale («INPS») ; -Institut d’Etudes et de Recherche… |
+| mali-2002-114 | …Institut National de Prévoyance Sociale («INPS») ; 16 JOURNAL OFFICIEL DE LA REPUBLIQUE… |
 | mali-2002-12 | …Travail et le Code de «Prévoyance Sociale». - exonération pendant deux (2) exercices… |
 | mali-2002-13 | …Youssouf SOUGOULE N°Mle Ecole «INPS» ESS CL. EFTSS 926.77.Y… |
 | mali-2002-15 | …Institut National de Prévoyance Sociale («INPS»). ARTICLE 2 : Les véhicules importés, lorsqu… |
@@ -1219,6 +1790,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2003-08 | …du Travail et de la «Sécurité Sociale» est nommé Directeur National des… |
 | mali-2003-09 | …du Travail et de la «Sécurité Sociale»....................................................p2158 Annonces et communications ................ |
 | mali-2003-10 | …et/ou contrats ; - Cotisation de «sécurité sociale» en ce qui concerne le… |
+| mali-2003-101 | …fiscal, l’attestation de l’«INPS», le certificat de non faillite, etc… |
 | mali-2003-12 | …Impôts et le Code de «Prévoyance Sociale». ARRETE : ARTICLE 4 : Le présent… |
 | mali-2003-13 | …Travail et le Code de «Prévoyance Sociale». Le Ministre de l’Industrie… |
 | mali-2003-14 | …base Protection sociale Solidarité et «prévoyance sociale» Autres services de santé de… |
@@ -1239,6 +1811,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2004-08 | …travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
 | mali-2004-09 | …modalités de fonctionnement de l’«INPS»; Vu le décret n°02-496… |
 | mali-2004-10 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-2004-106 | …Institut National de Prévoyance Sociale («INPS») ; -Institut d’Etudes et de Recherche… |
 | mali-2004-14 | …Institut National de Prévoyance Sociale («INPS») ; -Institut d’Etudes et de Recherche… |
 | mali-2004-15 | …du Travail et de la «Sécurité Sociale» et la Direction Générale des… |
 | mali-2004-19 | …du Travail et de la «Sécurité Sociale».……….....................…............p729 Décret n°04-210… |
@@ -1256,6 +1829,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2005-04 | …de l’Institut National de «Prévoyance Sociale»…......................................……..p127 SECRETARIAT GENERAL DU GOUVERNEMENT… |
 | mali-2005-05 | …du travail et de la «sécurité sociale» Chef de Section Chargé des… |
 | mali-2005-06 | …du Travail et de la «Sécurité Sociale», en qualité de Conseiller Technique… |
+| mali-2005-09 | …p324 prévoyance sociale de l'«INPS». Ares rP320 SECRETARIAT GENERAL DU GOUVERNEMENT… |
 | mali-2005-10 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
 | mali-2005-11 | …Le régime de «sécurité sociale» applicable au greffier en chef, au greffier… |
 | mali-2005-12 | …009/CA-«INPS» du Conseil d’Administration de l’«INPS» du 30… |
@@ -1273,11 +1847,15 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2006-05 | …PUBLIQUE 1981 : - Monsieur Soulouba SISSOKO, «INPS» ; - Monsieur Yacouba DIAMOYE, ONMOE Gao. ANCIEN… |
 | mali-2006-06 | …Institut National de Prévoyance Sociale («INPS»). ARTICLE 2 : Le comité interministériel est… |
 | mali-2006-07 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-2006-08 | …du Travail et de la «Sécurité Sociale», est nommé Directeur Général de… |
 | mali-2006-10 | …du Travail et de la «Sécurité Sociale» / Adm. des Arts et de… |
+| mali-2006-107 | …fiscal, l’attestation de l’«INPS», le certificat de non faillite, etc… |
+| mali-2006-11 | …de l’Institut National de «Prévoyance Sociale» ; - un représentant de la Société… |
 | mali-2006-14 | …des marchés, d’encourager la «sécurité sociale». Siège Social : Sikasso, Chef lieu… |
 | mali-2006-15 | …du Travail et de la «Sécurité Sociale» et la Direction Générale des… |
 | mali-2006-18 | …BDM-SA - BNDA - BCS - BOA - «INPS» - CNAR - Lafia - Colina-Mali-SA - Sabu… |
 | mali-2006-20 | …du Travail et de la «Sécurité Sociale» et la Direction Générale des… |
+| mali-2006-21 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
 | mali-2006-25 | …Mutualité ; - un représentant de l’«INPS» ; . Au titre des personnalités désignées au… |
 | mali-2006-28 | …Institut National de Prévoyance Sociale («INPS»)….............................…….….p1090 Arrêté n°04-1051/MEF… |
 | mali-2006-31 | …1999 instituant un Code de «Prévoyance Sociale» en République du Mali ; Vu… |
@@ -1290,6 +1868,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2007-03 | …DIAKITE, Directeur Général de l’«INPS» ; - Monsieur Abdoulaye Sambou DOLO, Directeur Régional… |
 | mali-2007-04 | …Immatriculation à l’«INPS» …………………………………………… Périodicité Respect périodicité ………………………………………………… Quotidien …………………………………………………………… Bi-hebdo |
 | mali-2007-09 | …Institut National de Prévoyance Sociale («INPS»).............…p327 15 janvier 2007-Décret n… |
+| mali-2007-113 | …Institut National de Prévoyance Sociale («INPS») ; - Institut d’Etudes et de Recherche… |
 | mali-2007-13 | …Est autorisée la ratification de la Convention multilatérale de «sécurité sociale», signée… |
 | mali-2007-14 | …Est ratifiée la Convention multilatérale de «sécurité sociale», signée à Dakar le… |
 | mali-2007-15 | …Travail et le Code de «Prévoyance Sociale». 575 ARTICLE 2 : La Société… |
@@ -1375,15 +1954,27 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2009-49 | …et des Services Economiques Section suivi des institutions de «sécurité sociale» et… |
 | mali-2009-50 | …la «Sécurité Sociale» Administrateur du Travail et de la «Sécurité Sociale» / Ingénieur… |
 | mali-2009-51 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-2009-52 | …le Code du Travail et lé Code de «Prévoyance Sociale» ARTICLE 4… |
 | mali-2010-01 | …la tutelle des institutions de «prévoyance sociale» ; Vu la Constitution ; Vu la… |
 | mali-2010-02 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
 | mali-2010-04 | …Travail et le Code de «Prévoyance Sociale». JOURNAL OFFICIEL DE LA REPUBLIQUE… |
+| mali-2010-06 | …du Travail et de la «Sécurité Sociale». ARTICLE 2 : Le présent décret… |
 | mali-2010-07 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
 | mali-2010-08 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Le présent arrêté… |
 | mali-2010-09 | …construction d’un complexe immobilier «INPS» (Ex-Somiex), R+5 avec sous… |
+| mali-2010-10 | …Institut National de Prévoyance Sociale («INPS») ; - Monsieur Issa SARRE, Association des Retraités… |
 | mali-2010-11 | …du Travail et de la «Sécurité Sociale» ; - Planificateurs. Le Ministre de la… |
 | mali-2010-12 | …Administrateur du Travail et de la «Sécurité sociale»/ Administrateur Civil A Secrétaire… |
 | mali-2010-13 | …l’ex Base aérienne contigu à l’«INPS» Bamako. LISTE DES MEMBRES… |
+| mali-2010-15 | …Mali ; le Médecin de l’«INPS» ; le Médecin de la Garnison Militaire… |
+| mali-2010-16 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
+| mali-2010-18 | …Administrateur Civil/ Administrateur Travail Chargé de la «Sécurité Sociale» et «Sécurité Sociale»… |
+| mali-2010-19 | …DIRECTION Administrateur Civil/Administrateur du Travail et de la «Sécurité sociale». Ingénieur… |
+| mali-2010-20 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Le présent arrêté… |
+| mali-2010-21 | …A/B2 Chargé de la «Sécurité Sociale» et des Œuvres Sociales Conseiller… |
+| mali-2010-22 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
+| mali-2010-26 | …Institut National de Prévoyance Sociale («INPS») ; + Ministère de la Justice : - un représentant… |
+| mali-2010-29 | …de l’Institut national de «prévoyance sociale» ; - un représentant de la Direction… |
 | mali-2010-32 | …La Caisse Malienne de «Sécurité Sociale» a pour mission la gestion des… |
 | mali-2010-35 | …La Caisse Malienne de «Sécurité Sociale» est placée sous la tutelle du… |
 | mali-2010-36 | …Travailleurs Retraités de la Convention-«INPS» ; d. Représentant des Députés : - Madame TOURE… |
@@ -1398,6 +1989,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2011-08 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Avant le début… |
 | mali-2011-09 | …Travail et le Code de «Prévoyance Sociale». 4 Mars 2011 JOURNAL OFFICIEL… |
 | mali-2011-10 | …1999 instituant un Code de «Prévoyance Sociale» en République du Mali et… |
+| mali-2011-102 | …d’assurance, des institutions de «prévoyance sociale» et des marchés financiers. Article… |
 | mali-2011-11 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
 | mali-2011-14 | …social ; - Droit du travail et «sécurité sociale». Le Premier ministre, Modibo SIDIBE… |
 | mali-2011-15 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Avant le début… |
@@ -1424,7 +2016,10 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2011-49 | …Monsieur Sidna Moulaye HAIDARA, Contrôleur de la «Sécurité Sociale» est nommé Attaché… |
 | mali-2012-03 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Le présent arrêté… |
 | mali-2012-04 | …Il est institué un cadre unique du travail et de la «sécurité»… |
+| mali-2012-05 | …du Travail et de la «Sécurité Sociale»/ Ingénieur de la Statistique/Professeur… |
+| mali-2012-06 | …les cotisations aux organismes de «sécurité sociale» et de retraite du personnel… |
 | mali-2012-07 | …Mamadou DIALLO, Institut National de «Prévoyance Sociale», remplace Monsieur M’Pè SOGOBA… |
+| mali-2012-106 | …Institut National de Prévoyance Sociale («INPS») ; - Institut d’Etudes et de Recherche… |
 | mali-2012-11 | …travail et d e la «sécurité sociale» Conseiller des Affaires Etrangères/Traducteur… |
 | mali-2012-12 | …Monsieur Ibrahim Ag Nock, Inspecteur de la «Sécurité Sociale», est nommé Directeur… |
 | mali-2012-13 | …Administrateur Civil/ Administrateur du Travail et de la «Sécurité Sociale»/Technicien des… |
@@ -1468,6 +2063,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2013-07 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
 | mali-2013-08 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Avant le début… |
 | mali-2013-10 | …du Travail et de la «Sécurité Sociale», est nommé Directeur Général des… |
+| mali-2013-110 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Etudes et de Recherche… |
 | mali-2013-12 | …Travail et le Code de «Prévoyance Sociale». * frais d’établissement ……………………414 000… |
 | mali-2013-14 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 4 : Avant le début… |
 | mali-2013-15 | …du Travail et de la «Sécurité sociale» CAB INET Emploi discrétionnaire Ad… |
@@ -1490,6 +2086,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2014-04 | …du Travail et de la «Sécurité Sociale» de 3ème classe, 6ème échelon… |
 | mali-2014-06 | …du Travail et de la «Sécurité sociale», est nommé Chargé de mission… |
 | mali-2014-07 | …de la Caisse Malienne de «Sécurité Sociale»…................................……..…….p260 Arrêté-Interministériel N°2013… |
+| mali-2014-103 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Études et de Recherche… |
+| mali-2014-105 | …Les Collectivités Territoriales et leurs établissements, ainsi que les organismes de «sécurité»… |
 | mali-2014-13 | …Travail et le Code de «Prévoyance Sociale». ARTICLE 5 : Avant le début… |
 | mali-2014-14 | …du Travail et de la «Sécurité sociale», est nommé Directeur général adjoint… |
 | mali-2014-15 | …de l’Institut national de «prévoyance sociale» ; - un représentant de la Direction… |
@@ -1509,6 +2107,7 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2015-04 | …Institut National de Prévoyance Sociale («INPS»)…................p131 ARTICLE 1er : Le Général de… |
 | mali-2015-09 | …Action Sociale Inspecteur Principal de «Sécurité Sociale» Directeur Général de l’Agence… |
 | mali-2015-10 | …Inspecteur de s Finances DCF/«INPS» Contrôleur des Finances Contrôleur du Trésor… |
+| mali-2015-103 | …Institut national de Prévoyance sociale («INPS») ; Institut d’Études et de Recherche… |
 | mali-2015-12 | …du Travail et de la «Sécurité Sociale», 3ème classe, 4ème échelon ; 2… |
 | mali-2015-14 | …Institut National de Prévoyance Sociale («INPS»)…………..................................p540 31 mars 2014-Arrêté n… |
 | mali-2015-15 | …Koro TRAORE, Inspecteur principal de «Sécurité sociale», en qualité de Conseiller technique… |
@@ -1532,6 +2131,12 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2016-08 | …régimes de prévoyance sociale, de «sécurité sociale», d’assurance maladie et des… |
 | mali-2016-09 | …L’artiste a le droit au travail, à la «sécurité sociale» et… |
 | mali-2016-10 | …La Division «Sécurité sociale» est chargée : - de contribuer à l’élaboration de… |
+| mali-2016-104 | …Part revenant à la Caisse Nationale de «Sécurité Sociale».5% Article 2… |
+| mali-2016-106 | …du Travail et de la «Sécurité sociale», de 3ème classe, 3ème échelon… |
+| mali-2016-107 | …CAISSE MALIENNE DE «SECURITE SOCIALE» - Monsieur Ousmane SANOGO, n° mle 014-467… |
+| mali-2016-110 | …DE LA «SECURITE SOCIALE» Article 150 : La législation en vigueur en matière… |
+| mali-2016-115 | …Institut National de Prévoyance Sociale («INPS») à Hamdallaye ACI 2000, Lots n… |
+| mali-2016-120 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Études et de Recherche… |
 | mali-2016-15 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Études et de Recherche… |
 | mali-2016-17 | …de la Caisse malienne de «Sécurité sociale». 651 Article 2 : Le présent… |
 | mali-2016-18 | …«Sécurité Sociale»/ Technicien d u Travail et de la «Sécurité Sociale»/ Technicien… |
@@ -1559,6 +2164,9 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2017-08 | …fiscal ; * l’attestation de l’«INPS» ; * le certificat de non faillite ; * tout… |
 | mali-2017-09 | …Institut national de Prévoyance sociale («INPS»)…..........p.327 SECRETARIAT GENERAL DU GOUVERNE… |
 | mali-2017-10 | …Part revenant à la Caisse Nationale de «Sécurité Sociale»..……...................................................……….5% . Directeur Général… |
+| mali-2017-110 | …Institut National de Prévoyance Sociale («INPS») ; - Institut d’Etudes et de Recherche… |
+| mali-2017-111 | …droit du travail, de la «Sécurité Sociale», du droit syndical ; - de l… |
+| mali-2017-117 | …les ‘cotisations aux organismes de «sécurité sociale» et de retraite du personnel… |
 | mali-2017-12 | …du Travail et de la «Sécurité sociale», est nommé Conseiller technique au… |
 | mali-2017-13 | …du Travail et de la «Sécurité sociale»/ Technicien des Arts et de… |
 | mali-2017-15 | …du Travail et de la «Sécurité sociale». Article 2 : Le présent décret… |
@@ -1594,7 +2202,9 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2018-07 | …du Travail et de la «Sécurité sociale»/ Professeur UNITE DEVELOPPEMENT HUMAIN DURABLE… |
 | mali-2018-08 | …niveau d’un établissement de «sécurité sociale», la nature, le nombre et… |
 | mali-2018-10 | …Administrateur du Travail et de la «Sécurité sociale»/ Administrateur de l’Action… |
+| mali-2018-101 | …Institut National de Prévoyance Sociale («INPS») ; Institut d’Etudes et de Recherche… |
 | mali-2018-11 | …DE LA «SECURITE SOCIALE» Article 135 : Les fonctionnaires de la Police nationale… |
+| mali-2018-117 | …Institut national de Prévoyance sociale («INPS») ; Institut d’Etudes et de Recherche… |
 | mali-2018-13 | …de la Caisse malienne de «Sécurité sociale» ; - le Chef de la Division… |
 | mali-2018-14 | …Clinique Farako CHU-CNOS CDI-«INPS» CHU-CNOS CSREF CV 66 71… |
 | mali-2018-16 | …représentant l’Institut nationale de «Prévoyance sociale» ; - Monsieur Mahamadou BOIRE, représentant l… |
@@ -1621,6 +2231,11 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2019-11 | …La commission sociale et des conflits s’occupe des questions de «sécurité»… |
 | mali-2019-12 | …de la Caisse Malienne de «Sécurité Sociale» (CMSS)…................p.438 Décret n… |
 | mali-2019-13 | …par l’institut national de «prévoyance sociale»...p.460 17 avril 2019… |
+| mali-2019-15 | …Institut national de Prévoyance sociale («INPS») ; Caisse nationale d’Assurance Maladie (CANAM… |
+| mali-2019-16 | …La Commission nationale de «Sécurité Sociale» a pour tâche d’examiner les… |
+| mali-2019-19 | …du Travail et de la «Sécurité sociale». Article 2 : Le présent décret… |
+| mali-2019-20 | …du Travail et de la «Sécurité sociale», est nommé Secrétaire général du… |
+| mali-2019-21 | …1999, modifiée, portant Code de «Prévoyance sociale» en République du Mali ; Vu… |
 | mali-2019-23 | …Action Humanitaire ; «Sécurité Sociale». Licence professionnelle : Domaine : Sciences Economiques et de Gestion… |
 | mali-2019-26 | …institut national de prévoyance sociale («INPS»)...........................................…p.1002 Décret n°2019-0524… |
 | mali-2019-27 | …du Travail et de la «Sécurité sociale» ; Chargé de mission : - Monsieur Modibo… |
@@ -1635,6 +2250,8 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2020-05 | …conducteur du véhicule à la «sécurité sociale» ; - pour les véhicules de transport… |
 | mali-2020-07 | …l’«INPS», en abrégé (A.T.R.E.S-«INPS»). 2ème Commissaire… |
 | mali-2020-09 | …du Travail et de la «Sécurité sociale» ; - Monsieur Bakary DIALLO, N°Mle… |
+| mali-2020-118 | …Institut national de Prévoyance sociale («INPS») ; - Caisse nationale d’Assurance Maladie (CANAM… |
+| mali-2020-123 | …le Bénéfice Industriel et Commercial «INPS» Institut National de Prévoyance Sociale INTOSAI… |
 | mali-2020-13 | …Institut national de Prévoyance sociale («INPS») ; - Caisse nationale d’Assurance Maladie (CANAM… |
 | mali-2020-24 | …Institut National de Prévoyance Sociale-«INPS» 6642 Cotisations à l’assurance maladie… |
 | mali-2020-25 | …Institut national de Prévoyance sociale («INPS») ; - Caisse nationale d’Assurance Maladie (CANAM… |
@@ -1653,4 +2270,89 @@ rien ici n'est une affirmation publiable sans lecture du fascicule.
 | mali-2021-19 | …du ministre chargé de la «Sécurité sociale» ; - Monsieur El-Bechir Sidi Mohamed… |
 | mali-2021-21 | …Institut national de Prévoyance sociale («INPS») ; - Centre de Recherche et de Lutte… |
 | mali-2021-23 | …du Travail et de la «Sécurité sociale» ; - Monsieur Yoro KAREMBE, Comptable ; - Monsieur… |
+| mali-2021-28 | …Monsieur Oumarou DIALLO Agent de l’«INPS» à la Retraite 208. Monsieur… |
+| mali-2021-31 | …août 1999 portant Code de «prévoyance sociale» ; Vu la Loi n°2018… |
+| mali-2021-35 | …Cessation de Paiement de l’«INPS» ; - Attestation de reprise de service huit… |
+| mali-2021-37 | …du Travail et de la «Sécurité sociale» ; Vu la Loi n°03… |
+| mali-2022-03 | …Institut national de Prévoyance sociale («INPS») ou de tout autre organisme gestionnaire… |
+| mali-2022-05 | …1999, modifiée, portant Code de «Prévoyance sociale» en République du Mali ; LE… |
+| mali-2022-07 | …obligatoires dues aux institutions de «sécurité sociale». 256 JOURNAL OFFICIEL DE LA… |
+| mali-2022-08 | …du Travail et de la «Sécurité sociale»/ Administrateur de l’Action sociale… |
+| mali-2022-09 | …du Travail et de la «Sécurité sociale» Professeur/Inspecteur de la Jeunesse… |
+| mali-2022-10 | …du Travail et de la «Sécurité sociale»/ Planificateur/Ingénieur des constructions civiles… |
+| mali-2022-12 | …La commission sociale et des conflits s’occupent des questions de «sécurité»… |
+| mali-2022-120 | …Ils ont présenté un faux reçu de l’«INPS» d’un montant… |
+| mali-2022-14 | …d’établir les indicateurs de «sécurité sociale», de filets sociaux, d’assurance… |
+| mali-2022-17 | …du Travail et de la «Sécurité sociale», est nommé Directeur des Ressources… |
+| mali-2022-21 | …Administrateur du Travail de la «Sécurité sociale»/Officier des Forces armées et… |
+| mali-2022-24 | …du Travail et de la «Sécurité sociale». Article 2 : Le présent décret… |
+| mali-2022-27 | …Professeur d’Enseignement secondaire/ Ingénieurs/Administrateur du Travail et de la «Sécurité»… |
+| mali-2022-30 | …du Travail et de la «Sécurité sociale»/ Administrateur des Arts et de… |
+| mali-2022-31 | …Institut national de Prévoyance sociale («INPS») Chef de Cabinet du ministre de… |
+| mali-2022-32 | …Jardin d’Enfants de l’«INPS» 273. 274. 275. 276. 277. 278… |
+| mali-2022-33 | …OUANE COULIBALY, Institut national de «Prévoyance sociale» ; - Madame Fatoumata COULIBALY, Direction nationale… |
+| mali-2022-38 | …du Travail et de la «Sécurité sociale»/Adjoint des Finances/Adjoint du… |
+| mali-2022-40 | …du Travail et de la «Sécurité sociale»/ Administrateur des Arts et de… |
+| mali-2022-41 | …du Travail et de la «Sécurité sociale», en qualité de Secrétaire général… |
+| mali-2023-03 | …du Travail et de la «Sécurité sociale»/Ingénieur des Eaux et Forêts… |
+| mali-2023-07 | …que des prestations de la «sécurité sociale» dans les conditions fixées par… |
+| mali-2023-08 | …de l’Institut national de «Prévoyance sociale» ; - Madame KONE Sanaba SIDIBE, représentante… |
+| mali-2023-09 | …les ‘cotisations aux organismes de «sécurité sociale» et de retraite du personnel… |
+| mali-2023-105 | …droit du travail, de la «sécurité sociale», le droit syndical; - l’enseignement… |
+| mali-2023-113 | …droit du travail, de la «sécurité sociale», le droit syndical; - l’enseignement… |
+| mali-2023-116 | …Ils ont déclaré et payé à l’«INPS» des cotisations sociales sur… |
+| mali-2023-18 | …Regrouper toutes les associations des retraités régis par l’«INPS» ; Coordonner et… |
+| mali-2023-19 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Etudes et de Recherche… |
+| mali-2023-20 | …droit du travail, de la «sécurité sociale», le droit syndical; - l’enseignement… |
+| mali-2023-21 | …Dialogue social ; un Expert en «Sécurité sociale». 838 JOURNAL OFFICIEL DE LA… |
+| mali-2023-22 | …du Travail et de la «Sécurité sociale», en qualité de Chef de… |
+| mali-2023-24 | …du Travail et de la «Sécurité sociale» Inspecteur des Services économiques/ Inspecteur… |
+| mali-2023-26 | …Bamako, Grand marché ; Immeuble «INPS» 2ème étage C 6. Trésorier général : Abdoul… |
+| mali-2023-27 | …Docteur Mamadou Bakary DIAKITE Directeur général adjoint «INPS» 341. Monsieur Dalla COULIBALY… |
+| mali-2023-30 | …1999, modifiée, portant code de «prévoyance sociale» en République du Mali ; TITRE… |
+| mali-2023-32 | …du travail et de la «sécurité sociale», les Administrateurs des arts et… |
+| mali-2023-33 | …du Travail et de la «Sécurité sociale», est nommé Conseiller technique au… |
+| mali-2023-34 | …fiscale et des organismes de «sécurité sociale». La liste des pièces du… |
+| mali-2023-36 | …du Travail et de la «Sécurité sociale» / Professeur/ Technicien des Constructions civiles… |
+| mali-2023-37 | …La commission sociale et des conflits s’occupe des questions de «sécurité»… |
+| mali-2023-38 | …Administrateur du Travail de la «Sécurité sociale»/ Professeur/ Administrateur civil/ Officier des… |
+| mali-2023-39 | …du Travail et de la «Sécurité sociale»/ Magistrat/ Inspecteur des Services économiques… |
+| mali-2024-02 | …du Travail et de la «Sécurité sociale»/ Ingénieur informaticien / Planificateur/ Ingénieur de… |
+| mali-2024-03 | …du Travail et de la «Sécurité sociale» ; - Monsieur Kalifa DEMBELE, N°Mle… |
+| mali-2024-117 | …assurance ; j) les organismes de «prévoyance sociale» ; 47. Organisme d’autorégulation : Un… |
+| mali-2024-123 | …GESTION DU REGIME D’ASSURANCE MALADIE OBLIGATOIRE • L’«INPS» a procédé aux… |
+| mali-2024-14 | …la Convention de l’«INPS» (UNTRC-«INPS») ; - Monsieur Aboubacar Sidick FOMBA, représentant… |
+| mali-2024-18 | …du Travail et de la «Sécurité sociale» ; 34. Sous-préfet d’Arrondissement… |
+| mali-2024-24 | …financières, d’assurance et de «prévoyance sociale» ; - le Comité Technique chargé des… |
+| mali-2024-29 | …du Travail et de la «Sécurité sociale», est nommé Conseiller technique au… |
+| mali-2024-30 | …numéro d’affiliation à l’«INPS» ; o la date de sortie de… |
+| mali-2025-01 | …du Travail et de la «Sécurité sociale»/ Ingénieur de la Statistique Directeur… |
+| mali-2025-02 | …de travail, du code de «prévoyance sociale» et leurs textes d’application… |
+| mali-2025-03 | …la prévoyance sociale, de la «sécurité sociale» et de l’assurance maladie… |
+| mali-2025-04 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Etudes et de Recherche… |
+| mali-2025-05 | …du Travail et de la «Sécurité sociale» Commissaires généraux/Officiers A généraux… |
+| mali-2025-06 | …du Travail et de la «Sécurité sociale» ; Chargés de mission : - Monsieur Cheick… |
+| mali-2025-07 | …du Travail et de la «Sécurité sociale»/Officiers des Forces Armées et… |
+| mali-2025-15 | …fonds libres des organismes de «sécurité sociale» ; - les dépôts volontaires des particuliers… |
+| mali-2025-17 | …ordre. - l’accès à la «sécurité sociale» et à la protection sociale… |
+| mali-2025-20 | …du Travail et de la «Sécurité sociale», Conseiller technique, est abrogé. Article… |
+| mali-2025-22 | …du Travail et de la «Sécurité sociale»/ Administrateur de l’Action sociale… |
+| mali-2025-23 | …du Travail et de la «Sécurité sociale»/ Administrateur des Ressources humaines/Inspecteur… |
+| mali-2025-24 | …aux administrations fiscales et de «sécurité sociale» conformément à la législation en… |
+| mali-2025-26 | …juridique ; la sécurité économique ; la «sécurité sociale» ; la sécurité environnementale ; la sécurité… |
+| mali-2025-28 | …du Travail et de la «Sécurité sociale»/Administrateur de l’Action sociale… |
+| mali-2025-30 | …Institut National de Prévoyance Sociale («INPS»)..........................................…p.1271 Le Président de la… |
+| mali-2025-33 | …la Convention de l’«INPS» (UNTRC-«INPS»). Vu la Loi n°90… |
+| mali-2026-01 | …du Travail et de la «Sécurité sociale»/ Ingénieur informaticien/Planificateur/ Ingénieur de… |
+| mali-2026-05 | …du Travail et de la «Sécurité sociale»/Journaliste et Réalisateur/Administrateur civil… |
+| mali-2026-08 | …du ministre chargé de la «Sécurité sociale» ; - Monsieur Wourouma BOCOUM, représentant du… |
+| mali-2026-111 | …Dialloubé Communicateur Caisse malienne de «Sécurité sociale» Communicateur Caisse nationale d’Assurance… |
+| mali-2026-112 | …emploi, de travail et de «sécurité sociale» ; - de constituer et d’organiser… |
+| mali-2026-113 | …En effet, le non-reversement des cotisations sociales peut amener l’«INPS»… |
+| mali-2026-12 | …du Travail et de la «Sécurité sociale» SECRETARIAT Secrétaire Secrétaire d’Administration… |
+| mali-2026-13 | …de la Caisse malienne de «Sécurité sociale» ; - Madame Sohoyata MAIGA, Institut national… |
+| mali-2026-14 | …de la Caisse malienne de «Sécurité sociale» ; - Monsieur M’Pè SOGOBA, Institut… |
+| mali-2026-17 | …du Travail et de la «Sécurité sociale»/Administrateur des Ressources humaines/Administrateur… |
+| mali-2026-19 | …Institut national de Prévoyance sociale («INPS») ; - Institut d’Etudes et de Recherche… |
+| mali-2026-24 | …des litiges relatifs à la «sécurité sociale», à l’aide sociale ou… |
 
