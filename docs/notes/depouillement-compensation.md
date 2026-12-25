@@ -289,3 +289,136 @@ interrogés pour ces sujets (les J.O. 2023-2026 ne sont pas tous au corpus : à 
 (CSL-JSON non versé ; entrées à créer par `ppg-bibliography` : `plf-2026-mali` annexe état Q p. 795-799 ;
 `koné-thériault-kergna-smale-subvention-engrais-mali-2019` ; `amap-communique-prix-pompe-2022` ;
 `amap-efforts-vie-chere-2022`.)
+
+## Fiches RECHERCHE
+
+Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme : `select fascicule, snippet(textes_fts,1,…) from textes_fts where textes_fts match '<requête>'`. Couverture : index FTS local du J.O. du Mali, 3 000 fascicules (années 1997-2026, de mali-1997-01 à mali-2026-26 ; 1 526 entrées FTS ; tous les fascicules ne sont pas indexés). Un résultat « non trouvé » vaut pour cette couverture et ces requêtes, pas pour l'existence du texte. Les requêtes de la section « Recherches et couverture » ci-dessus restent valables pour la période jusqu'à fin 2022.
+
+### carburants-onap-1992
+- **Question** : missions et ressources de l'ONAP dans la loi n°92-009.
+- **Déjà cherché** : « Recherches et couverture » (requête `"office national des produits petroliers"`).
+- **Requêtes (25/12/2026)** : `"office national des produits petroliers" AND (ressources OR missions)` → seuls des textes de nomination (`mali-2000-07`, `mali-2003-30`) ; pas la loi de 1992, antérieure au corpus (début 1997).
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026) ; la loi de 1992 est hors période.
+- **Prochaine piste** : J.O. 1992 en papier ou microforme ; recueils juridiques ; pour la période coloniale, collections sur place (AOF) et J.O. colonial de Guinée.
+
+### carburants-regle-lissage
+- **Question** : formule, prix cible et périodicité de fixation des taux de TIPP selon les prix fournisseurs.
+- **Déjà cherché** : Reports 1 ; § 2.1 et 2.2 (structures indicatives de prix 2001-2003, dont `mali-2003-02`).
+- **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers" AND arrete AND (2021 OR 2022 OR 2023)` → aucun arrêté de taux (bruit : `mali-2019-36`, `mali-2020-33`).
+- **Couverture** : 1997-2026 ; structures de prix indexées seulement jusqu'à 2006.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026) ; la règle n'est connue que par déduction des annexes.
+- **Prochaine piste** : lire les motifs et annexes des arrêtés TIPP (OCR de `mali-2020-19`) ; demander à la DGD/ONAP.
+
+### carburants-arretes-tipp
+- **Question** : taux des arrêtés TIPP 2003-2014 et après 2020.
+- **Déjà cherché** : Reports 1 ; § 2.1.
+- **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers"` → derniers fascicules : `mali-2020-33`, `mali-2020-19`, `mali-2019-36`, `mali-2016-52` ; aucun arrêté postérieur à juin 2020.
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local pour les arrêtés après juin 2020 (couverture 1997-2026) ; 2003-2014 : annexes à lire (non fait).
+- **Prochaine piste** : lecture des fascicules du § 2.1 (tableaux, OCR au besoin) ; rejouer avec `TIPP` seul et `"produits petroliers" AND taux`.
+
+### carburants-2022
+- **Question** : arrêtés de taux de TIPP ou de prix à la pompe de 2022.
+- **Déjà cherché** : § 2.2 ; `"fixant les prix" AND (petroliers OR hydrocarbures OR carburants)` (rien) ; communiqué ONAP non publié au J.O.
+- **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers" AND arrete AND (2021 OR 2022 OR 2023)` → aucun texte de 2022.
+- **Couverture** : 1997-2026 ; 2022 : 100 fascicules en base.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : communiqués ONAP et AMAP (déjà cités), DGD ; vérifier si les prix à la pompe sont pris par simple décision de l'ONAP, hors J.O.
+
+### carburants-annexe-2020
+- **Question** : annexe des taux de l'arrêté n°2020-2177 et arrêtés postérieurs.
+- **Déjà cherché** : Reports 1.
+- **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers"` (mêmes résultats que ci-dessus ; `mali-2020-19` contient le texte).
+- **Couverture** : 1997-2026 ; annexe en scan, p. 776-777 non lue.
+- **Résultat** : indécidable en plein texte (annexe sans couche texte exploitable) ; non trouvé au corpus local pour les arrêtés postérieurs.
+- **Prochaine piste** : OCR ciblé de `mali-2020-19` p. 776-777 ; DGD.
+
+### carburants-butane
+- **Question** : textes instituant et supprimant la subvention du gaz butane, prix fixé fin mai 2022.
+- **Déjà cherché** : Reports 3.
+- **Requêtes (25/12/2026)** : `(butane OR "gaz domestique") AND (subvention OR prix) AND arrete` → bruit seulement (tarifs d'insertion du J.O., `mali-2003-02` structure de prix des carburants).
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : site ONAP/ministère des Mines et de l'Énergie ; presse (AMAP) ; rejouer avec `GPL` et `"gaz butane"`.
+
+### electricite-bt-1998
+- **Question** : tableaux de tarification nationale BT de `mali-1998-12` et `mali-1999-28`.
+- **Déjà cherché** : Reports 2 ; § 1.2.
+- **Requêtes (25/12/2026)** : `"energie du mali" AND (exoneration OR hydrocarbures OR "gas-oil" OR "fuel")` ; `"tarif social"` (rappel : 12 fascicules).
+- **Couverture** : 1997-2026 ; `mali-1999-28` contient des tarifs hors TVA (eau, électricité), non lus pour cette série.
+- **Résultat** : texte présent au corpus, lecture non faite (report) ; pas de trouvaille nouvelle.
+- **Prochaine piste** : lire les deux fascicules et compléter la série du § 1.2.
+
+### electricite-contrat-2000
+- **Question** : texte du contrat de concession du 21 novembre 2000 et son article 54.
+- **Déjà cherché** : § 1.1.
+- **Requêtes (25/12/2026)** : `"contrat de concession" AND (electricite OR "energie du mali")` → seulement des visas (`mali-2000-36`, `mali-2002-34`, `mali-2002-107`, `mali-2003-26`) ; `"energie du mali" AND (compensation OR "article 54")` → aucune clause du contrat.
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026) ; le contrat est cité en visa, non publié.
+- **Prochaine piste** : CREE, ministère de l'Énergie, EDM-SA (contrat et cahier des charges).
+
+### electricite-accord-2001
+- **Question** : accord de compensation État – EDM-SA de 2001.
+- **Déjà cherché** : § 1.2.
+- **Requêtes (25/12/2026)** : `"energie du mali" AND (compensation OR "article 54")` → **`mali-2003-26`** : décision/arrêté fixant « le montant de la compensation de la baisse des tarifs de l'électricité et de l'eau potable intervenue suite à l'indexation tarifaire de 2003 » à 5 145 625 000 F CFA, payé au concessionnaire par le maître d'ouvrage (extrait lu, texte entier non lu).
+- **Couverture** : 1997-2026.
+- **Résultat** : accord de 2001 non trouvé au corpus local ; piste voisine (compensation 2003) à lire.
+- **Prochaine piste** : lire `mali-2003-26` (auteur, date, numéro) ; chercher les textes de 2001-2002 sur l'indexation tarifaire.
+
+### electricite-indexation-2013
+- **Question** : formule d'indexation de l'avenant n°1 (décret n°2013-703/P-RM du 2 sept. 2013).
+- **Déjà cherché** : § 1.1.
+- **Requêtes (25/12/2026)** : `"decret n 2013-703" OR ("avenant" AND "energie du mali")` → seulement des avenants à des marchés (1998-2002) ; non pertinent.
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026) ; requête sur le numéro peu fiable (OCR).
+- **Prochaine piste** : rejouer sur `2013-703` seul et sur `avenant AND concession AND electricite` ; lire les fascicules de sept.-oct. 2013 ; CREE.
+
+### electricite-apres-2019
+- **Question** : directives CREE postérieures à septembre 2019.
+- **Déjà cherché** : « Recherches et couverture » (2023 et après non interrogés).
+- **Requêtes (25/12/2026)** : `"commission de regulation de l electricite" AND (tarif OR directive)` (20 premiers, tous avant 2006) ; `"tarification nationale"` → `mali-2025-10` (référence à une tarification nationale de référence) ; `"tarif social"` → derniers : `mali-2019-37`.
+- **Couverture** : 1997-2026 (2023-2026 : 100 fascicules par an en base).
+- **Résultat** : non trouvé au corpus local pour des directives postérieures à 2019 ; `mali-2025-10` à lire.
+- **Rejoué en ordre inverse (session principale, 25/12/2026)** : `"regulation de l electricite" OR (directive AND tarifs AND electricite)` et `tarifs AND electricite AND (directive OR grille OR kwh)`, fascicules ≥ `mali-2019-38`, `order by fascicule desc` : aucune directive tarifaire ; mentions de la CREE dans des listes d'organismes (2023-2026). **Piste** : `mali-2024-123` (rapport sur la gestion de la CREE) : « Elle n'a pas révisé les tarifs fixés pour la période tarifaire 2019-2024 bien qu'ils ne permettent pas d'assurer l'équilibre du secteur de l'électricité » (extrait FTS, page non relevée) ; `mali-2026-113` cite des recommandations de « révision des tarifs » (extrait).
+- **Prochaine piste** : lire `mali-2024-123` (page, auteur du rapport) pour étayer le maintien des tarifs de 2019 jusqu'en 2024 ; lire `mali-2025-10` ; site de la CREE.
+
+### electricite-exoneration-2009
+- **Question** : texte fiscal exonérant les achats d'hydrocarbures d'EDM-SA.
+- **Déjà cherché** : § 1.2.
+- **Requêtes (25/12/2026)** : `"energie du mali" AND (exoneration OR hydrocarbures OR "gas-oil" OR "fuel")` → 1997-2000 seulement (avantages à l'importation, `mali-1999-05`, `mali-1999-28`) ; rien pour 2009.
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : lois de finances 2008-2010 (corpus `west-africa`), conventions d'établissement, annexe fiscale.
+
+### denrees-engrais-2008
+- **Question** : texte instituant la subvention des engrais (Conseil des ministres 2008).
+- **Déjà cherché** : Reports 4 ; « Recherches et couverture ».
+- **Requêtes (25/12/2026)** : `subvention AND engrais` → aucun texte (accords USAID 1997-2003 et exonérations d'intrants anciennes : `mali-2000-02`, `mali-2001-36`).
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : FAOLEX/NATLEX, ministère de l'Agriculture, Inter-réseaux, Politique africaine 2010/3.
+
+### denrees-prix-2003-2020
+- **Question** : textes de prix ou d'allègement fiscal sur les denrées, 2003-2020.
+- **Déjà cherché** : « Recherches et couverture » (`"prix indicatifs" OR "prix plafonds"`).
+- **Requêtes (25/12/2026)** : `(sucre OR huile) AND plafond* AND (ramadan OR 2023)` → seul texte pertinent : `mali-2021-35` (arrêté 2021-4712/MIC-SG, déjà exploité).
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local pour 2003-2020 (couverture 1997-2026).
+- **Prochaine piste** : lois de finances et arrêtés de suspension des droits (corpus `west-africa`), DGCC.
+
+### denrees-plafonds-2023
+- **Question** : arrêté de 2023 relevant les plafonds du sucre et de l'huile.
+- **Déjà cherché** : Reports 3.
+- **Requêtes (25/12/2026)** : `(sucre OR huile) AND plafond* AND (ramadan OR 2023)` → aucun arrêté de 2023.
+- **Couverture** : 1997-2026 (2023 : 100 fascicules en base).
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : rejouer sur `"administration des prix"` avec tri décroissant ; DGCC ; presse citée (allAfrica, 22 mars 2023).
+
+### denrees-base-taxable-2021
+- **Question** : textes de la réduction de 50 % de la base taxable et de la suspension de TVA sur les graines de coton.
+- **Déjà cherché** : Reports 3.
+- **Requêtes (25/12/2026)** : `"base taxable" AND (riz OR sucre OR huile) AND 50` ; `"graines de coton" AND tva` → seulement des textes de 1997-2006.
+- **Couverture** : 1997-2026.
+- **Résultat** : non trouvé au corpus local (couverture 1997-2026).
+- **Prochaine piste** : LFR 2021-2022, circulaires DGI/DGD ; rapports d'exécution.
