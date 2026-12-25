@@ -189,16 +189,18 @@ etapes:
 # dérogatoires (étape non datée) ; contribution spéciale de solidarité de 0,5 % (ord. 2025-006,
 # portée par une étape sans date d'effet) ; taux et minimum du CGI 2006 (à reconstituer).
 # Dates : convention des repères (10/12/2026), règle 2 — 1er janvier de l'année des bénéfices
-# (datation « revenus »). Paramètres proposés au modèle (openfisca-mali, PR n°83, non fusionnée,
-# impot_societes.taux et .minimum_forfaitaire) : chemins à ajouter après fusion et recapture.
+# (datation « revenus »). Chemins : paramètres du modèle (openfisca-mali,
+# impot_societes.taux et .minimum_forfaitaire).
 parametres:
   - id: taux_is
+    chemin: prelevements_obligatoires.impots_directs.impot_societes.taux
     libelle: Taux de l'impôt sur les sociétés
     champ: bénéfices des sociétés anonymes, SARL et sociétés en commandite par actions
     unite: "%"
     datation: revenus
     valeurs: {"1998-01-01": 0.35, "2002-01-01": 0.35}
   - id: minimum_forfaitaire
+    chemin: prelevements_obligatoires.impots_directs.impot_societes.minimum_forfaitaire
     libelle: Minimum forfaitaire
     champ: >-
       chiffre d'affaires hors taxes des contribuables au bénéfice réel, dû même en cas de déficit

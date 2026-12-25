@@ -186,15 +186,16 @@ etapes:
 # Non saisis : 5 % des acquisitions bancaires après adjudication infructueuse, cessions de créances
 # (2 %), marchés (3 %), droit fixe des jugements et du crédit-bail, inscription des sûretés
 # (0,2 % + 0,1 %), papier timbré (2002), timbre à l'exportation de 1999 (tarif par tranche).
-# Paramètres correspondants proposés au modèle (openfisca-mali, PR n°83, non fusionnée) : chemins
-# à ajouter après fusion et recapture de l'instantané (prelevements_obligatoires.droits_enregistrement).
+# Chemins : paramètres du modèle (openfisca-mali, prelevements_obligatoires.droits_enregistrement).
 parametres:
   - id: mutation_immeubles
+    chemin: prelevements_obligatoires.droits_enregistrement.mutations_immeubles.taux_normal
     libelle: Mutations d'immeubles à titre onéreux
     champ: ventes, adjudications, cessions et autres actes translatifs de biens immeubles
     unite: "%"
     valeurs: {"1999-04-01": 0.15, "2010-07-09": 0.15}
   - id: mutation_immeubles_reduit
+    chemin: prelevements_obligatoires.droits_enregistrement.mutations_immeubles.taux_reduit
     libelle: Mutations d'immeubles, taux réduit
     champ: >-
       immeubles d'habitation sans titre foncier ; depuis 2010, aussi immeubles acquis par
@@ -202,6 +203,7 @@ parametres:
     unite: "%"
     valeurs: {"1999-04-01": 0.07, "2010-07-09": 0.07}
   - id: baux
+    chemin: prelevements_obligatoires.droits_enregistrement.autres.baux
     libelle: Baux à durée limitée
     champ: >-
       baux, sous-baux et prorogations d'immeubles, de fonds de commerce et d'autres meubles ;
@@ -209,6 +211,7 @@ parametres:
     unite: "%"
     valeurs: {"2001-10-10": 0.03}
   - id: actes_societes
+    chemin: prelevements_obligatoires.droits_enregistrement.autres.actes_societes
     libelle: Actes de sociétés (droit fixe)
     champ: >-
       formation ou prorogation sans transmission de biens, augmentation de capital, fusion,
@@ -216,25 +219,25 @@ parametres:
     unite: FCFA
     valeurs: {"1999-04-01": 6000}
   - id: timbre_effets
+    chemin: prelevements_obligatoires.droits_enregistrement.timbre.effets_commerce
     libelle: Timbre proportionnel
     champ: effets de commerce, billets et transferts de fonds
     unite: "%"
     valeurs: {"2015-08-07": 0.006}
   - id: timbre_transferts_etranger
+    chemin: prelevements_obligatoires.droits_enregistrement.timbre.transferts_etranger
     libelle: Timbre proportionnel, transferts de fonds à l'étranger
     unite: "%"
     valeurs: {"2015-08-07": 0.0033}
-  - id: timbre_exportation_bas
-    libelle: Timbre sur les intentions d'exportation, jusqu'à 500 000 FCFA
+  - id: timbre_exportation
+    chemin: prelevements_obligatoires.droits_enregistrement.timbre.exportation
+    type: bareme
+    libelle: Timbre sur les intentions d'exportation (barème marginal par tranche de valeur)
     champ: produits miniers et coton
-    unite: "%"
-    valeurs: {"2025-03-21": 0.012}
-  - id: timbre_exportation_haut
-    libelle: Timbre sur les intentions d'exportation, au-delà de 500 000 FCFA
-    champ: produits miniers et coton
-    unite: "%"
-    valeurs: {"2025-03-21": 0.006}
+    unite: FCFA
+    valeurs: {"2025-03-21": [[0, 0.012], [500000, 0.006]]}
   - id: mutation_logements
+    chemin: prelevements_obligatoires.droits_enregistrement.mutations_immeubles.logements
     type: bareme
     libelle: Droit de mutation sur les logements (taux unique selon la tranche)
     champ: >-

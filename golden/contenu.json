@@ -1,395 +1,395 @@
 {
-  "format": 2,
-  "n_pages": 24,
-  "pages": {
-    "fr/comment-constitue.html": {
-      "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "4db15f884e805888b11235ab3c408e0909764413",
-      "figures": 0,
-      "mots_prose": 212,
-      "n_cellules": 0,
-      "titres": [
-        "Comment ce guide est constitué",
-        "Les sources",
-        "La datation : continuités et ruptures",
-        "Les barèmes et les séries chiffrées"
-      ]
-    },
-    "fr/contribute.html": {
-      "empreinte": "51259ada38c042775f74a9771c94937d18935521",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "e8b2192403015cb27f59fe02b838f15d8bd60570",
-      "figures": 0,
-      "mots_prose": 1545,
-      "n_cellules": 0,
-      "titres": [
-        "Contribuer",
-        "Comment contribuer",
-        "Les textes recherchés",
-        "Salaire minimum interprofessionnel garanti (SMIG)",
-        "Impôt sur les traitements et salaires (ITS)",
-        "Taxe sur la valeur ajoutée (TVA)",
-        "Droits de douane (tarif extérieur commun)",
-        "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
-        "Droits d'enregistrement (mutations, baux, actes de sociétés) et droits de timbre",
-        "Taxe foncière (foncier bâti et terrains) et impositions foncières antérieures",
-        "Droits d'accises — Impôt spécial sur certains produits (ISCP) et taxe intérieure sur les produits pétroliers (TIPP)",
-        "Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)",
-        "Prestations familiales (allocations familiales, prénatales et de maternité)",
-        "Pensions de retraite — régime général INPS et régime des fonctionnaires, militaires et parlementaires (CRM puis CMSS)"
-      ]
-    },
-    "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
-      "empreinte": "38fc51cbb3400862ab6081895712d1e7bc1044ac",
-      "empreinte_cellules": "f90065acdb9b8e9eb0ed7e637ee856ceabf63d84",
-      "empreinte_titres": "63c5b046a7e44371f5fddc45ce277d223c887bb2",
-      "figures": 0,
-      "mots_prose": 317,
-      "n_cellules": 25,
-      "titres": [
-        "Table des matières",
-        "3 Les cotisations — les agents publics",
-        "3.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
-      "empreinte": "cc0278e751cdd9755538327045e4de187ab319a4",
-      "empreinte_cellules": "8e4d47d4c310df1a4bb936f8871e8017b3ed5368",
-      "empreinte_titres": "b97a2689513b02a5bc4fd19320b11486aee4f992",
-      "figures": 0,
-      "mots_prose": 199,
-      "n_cellules": 21,
-      "titres": [
-        "Table des matières",
-        "2 Les cotisations — les non-salariés et les régimes universels",
-        "2.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
-      "empreinte": "82bd84a797e08632790116d9df75ce11ac3e0d5f",
-      "empreinte_cellules": "71f5d0a8ac3462732b372b2a25be8204efeed15e",
-      "empreinte_titres": "3f590e30f5fe110629e9ea5f08849bb5165f19ca",
-      "figures": 0,
-      "mots_prose": 384,
-      "n_cellules": 32,
-      "titres": [
-        "Table des matières",
-        "1 Les cotisations — les salariés du secteur privé",
-        "1.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/_prestations_familiales.html": {
-      "empreinte": "1cf6f50c01bdc5d39bdc2d11131506c4d9dbe1d4",
-      "empreinte_cellules": "dea3939f5c29aef5b106b7577bba8163c050ff85",
-      "empreinte_titres": "3c92109a91c23c5ba865f8dbabf5dd0e994c3815",
-      "figures": 0,
-      "mots_prose": 398,
-      "n_cellules": 48,
-      "titres": [
-        "Table des matières",
-        "4 Les prestations familiales",
-        "4.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/cotisations-sociales/index.html": {
-      "empreinte": "ee705962031dceab857d4224c7da356af6ba342e",
-      "empreinte_cellules": "64bb2641861787140333c6fe3a2e8e440e8cf16f",
-      "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
-      "figures": 0,
-      "mots_prose": 580,
-      "n_cellules": 18,
-      "titres": [
-        "Table des matières",
-        "Les cotisations sociales",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/fiscalite/_annexe_comptes_nation.html": {
-      "empreinte": "9fca811bf931f2eb11d4e2abc26cb0b4ae409f30",
-      "empreinte_cellules": "c38e4540a2a4aff33f14d3bbbc04350068036894",
-      "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
-      "figures": 4,
-      "mots_prose": 2042,
-      "n_cellules": 517,
-      "titres": [
-        "Table des matières",
-        "Annexe A — Annexe — Les comptes nationaux",
-        "A.1 Le PIB nominal",
-        "A.2 Rendement des recettes fiscales rapporté au PIB",
-        "A.3 Recettes totales de l'État rapportées au PIB",
-        "A.4 Les bases successives",
-        "A.5 Vision longue période : trois séries non raccordées",
-        "Limites des séries",
-        "Base documentaire"
-      ]
-    },
-    "fr/fiscalite/_annexe_lois_finances.html": {
-      "empreinte": "350406831722ffaebc78e2fd4593d508a5903d39",
-      "empreinte_cellules": "818d7e284bbb0bdb50a3c47c80e14e0b11a785f4",
-      "empreinte_titres": "01ce0a511e9de6bf2430e581bc1cbed3653b0b21",
-      "figures": 0,
-      "mots_prose": 262,
-      "n_cellules": 414,
-      "titres": [
-        "Annexe B — Annexe — Les lois de finances, 1997-2026"
-      ]
-    },
-    "fr/fiscalite/_droits_accises.html": {
-      "empreinte": "add66ca3c256c4d816a2e6f22cb71fd301fb48ba",
-      "empreinte_cellules": "ba080b8bee52afbaa7477a995b400a463ff85302",
-      "empreinte_titres": "7d4be885667abfc78ee53c746259a760574d3e62",
-      "figures": 0,
-      "mots_prose": 866,
-      "n_cellules": 274,
-      "titres": [
-        "Table des matières",
-        "6 Les droits d'accises",
-        "6.1 Les derniers taux publiés",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_droits_enregistrement.html": {
-      "empreinte": "bb58b65bdf7331a3a5c5faad11f448e0e5472cbc",
-      "empreinte_cellules": "1121d7187c29bf80cc8dea56ff2c0687c8199381",
-      "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
-      "figures": 0,
-      "mots_prose": 440,
-      "n_cellules": 113,
-      "titres": [
-        "Table des matières",
-        "4 Les droits d'enregistrement",
-        "4.1 Les droits en vigueur",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_glossaire.html": {
-      "empreinte": "37042a2557099cbe6f7af64ac02ce9f29e8253e1",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "a54acf364ae760e1cc5abfc19b0985df13a2938f",
-      "figures": 0,
-      "mots_prose": 766,
-      "n_cellules": 0,
-      "titres": [
-        "Table des matières",
-        "Glossaire",
-        "Afrique occidentale française (AOF)",
-        "Année de base",
-        "Changement de base",
-        "Impôt cédulaire",
-        "Impôt de capitation",
-        "Impôt sur les traitements et salaires (ITS)",
-        "Prélèvements communautaires",
-        "Prélèvements obligatoires",
-        "Pression fiscale",
-        "Réduction pour charge de famille",
-        "Soudan français",
-        "Système de comptabilité nationale (SCN)",
-        "Tableau des opérations financières de l'État (TOFE)",
-        "Tarif extérieur commun (TEC)",
-        "Taux réduit (TVA)",
-        "Taxe sur la valeur ajoutée (TVA)"
-      ]
-    },
-    "fr/fiscalite/_impot_revenu.html": {
-      "empreinte": "c4b2735c69535a7dfec0f2fe44b3b1cb532be7d0",
-      "empreinte_cellules": "8ab57abafcd9ec3e7760372c74fa512819d16089",
-      "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
-      "figures": 2,
-      "mots_prose": 4848,
-      "n_cellules": 665,
-      "titres": [
-        "Table des matières",
-        "1 L'impôt sur les traitements et salaires",
-        "1.1 La mise en place, 1999",
-        "1.1.1 Ce qui précède : le Code de 1970, deux impôts sur les salaires",
-        "1.1.2 La loi de 1999",
-        "1.2 Comment se calcule l'impôt",
-        "1.3 Les grandes réformes",
-        "1.3.1 2004 : le salaire minimum hors de l'impôt",
-        "1.3.2 2006 : le Code général des impôts recodifié",
-        "1.3.3 2008 : la réduction de deux points",
-        "1.3.4 2015 : un nouveau barème",
-        "1.3.5 Le barème année par année, en FCFA constants",
-        "1.4 L'état du droit au 1 er janvier 2026",
-        "1.5 Les dispositifs secondaires",
-        "1.5.1 L'exonération du salaire minimum",
-        "1.5.2 La réduction de deux points",
-        "1.6 Ce que l'impôt rapporte, et à qui",
-        "1.6.1 À qui va le produit",
-        "1.6.2 Le rendement",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_impot_societes.html": {
-      "empreinte": "c42c46082fa857ad46f82593e996f8ad6b2d4e24",
-      "empreinte_cellules": "a9f8817a6bf3243bf1ac1d8376e668977248e6a9",
-      "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
-      "figures": 0,
-      "mots_prose": 731,
-      "n_cellules": 60,
-      "titres": [
-        "Table des matières",
-        "3 L'impôt sur les sociétés",
-        "3.1 Les taux et le minimum en vigueur",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_impots_indirects.html": {
-      "empreinte": "85cea94ae60e9f8e644531c786b8b8e4bd1fa6a8",
-      "empreinte_cellules": "253e457175eae9525f3646db9ead34a8a3a1d369",
-      "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
-      "figures": 3,
-      "mots_prose": 2426,
-      "n_cellules": 138,
-      "titres": [
-        "Table des matières",
-        "2 Les impôts indirects",
-        "2.1 La taxe sur la valeur ajoutée",
-        "2.1.1 Les assujettis",
-        "2.1.2 Continuités et ruptures",
-        "2.2 Les droits de douane",
-        "2.2.1 Les prélèvements communautaires",
-        "2.2.2 Continuités et ruptures",
-        "2.3 Le rendement",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/_taxe_fonciere.html": {
-      "empreinte": "371fe23e6b0eb2cbe3a5282e2b297db52fb2c90b",
-      "empreinte_cellules": "74062c0983e0a30e5b125d0a050c835558096068",
-      "empreinte_titres": "37f33c2cf2af1e8aedc5f6b2d82c6e4193b5cb0b",
-      "figures": 0,
-      "mots_prose": 442,
-      "n_cellules": 75,
-      "titres": [
-        "Table des matières",
-        "5 La taxe foncière",
-        "5.1 Le taux et la répartition en vigueur",
-        "Base législative"
-      ]
-    },
-    "fr/fiscalite/index.html": {
-      "empreinte": "3761f8f07132ca366ee9e7bd37b9f2586cb7e5e2",
-      "empreinte_cellules": "0276740dc37e46c09918c14a514066d0f6079a4c",
-      "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
-      "figures": 1,
-      "mots_prose": 1362,
-      "n_cellules": 83,
-      "titres": [
-        "Table des matières",
-        "Fiscalité",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/index.html": {
-      "empreinte": "6d4dc9a4cf73bcd7d15eb248c992016673884ddb",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
-      "figures": 0,
-      "mots_prose": 265,
-      "n_cellules": 0,
-      "titres": [
-        "Guide des politiques publiques — Mali",
-        "Les parties",
-        "III. Les revenus du travail et de l'activité",
-        "IV. Impôts, cotisations et prestations",
-        "Autres pages"
-      ]
-    },
-    "fr/marche-travail/_salaire_minimum.html": {
-      "empreinte": "1ba9518f4155b8c7d62a72f771e21189ab273e0f",
-      "empreinte_cellules": "75e8c8c7e3cd4048c6042748c1a0b626c93f2b05",
-      "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
-      "figures": 1,
-      "mots_prose": 544,
-      "n_cellules": 147,
-      "titres": [
-        "Table des matières",
-        "1 Le salaire minimum",
-        "1.1 Le montant dans le temps",
-        "1.2 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/marche-travail/index.html": {
-      "empreinte": "4894e28e8d8c8cfe80c03e2ca519a43674379688",
-      "empreinte_cellules": "8ea7c48b9abdb929491611d3d33881443fdcf2f8",
-      "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
-      "figures": 0,
-      "mots_prose": 211,
-      "n_cellules": 14,
-      "titres": [
-        "Table des matières",
-        "Le marché du travail",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "fr/retraites/_retraites_agents_publics.html": {
-      "empreinte": "a8fbab93c91d31f167ecba6edf1681de22f2d8a5",
-      "empreinte_cellules": "8ea23fbff26c6e30c91d14197baf51999113ddac",
-      "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
-      "figures": 0,
-      "mots_prose": 269,
-      "n_cellules": 30,
-      "titres": [
-        "Table des matières",
-        "2 Les retraites — les agents publics",
-        "2.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-      "empreinte": "8c2f959b6757a4c4545e7f9cfd5542c92159c23a",
-      "empreinte_cellules": "b9ddf2e9f6546cb281af4fde556a2f36127e39e3",
-      "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
-      "figures": 0,
-      "mots_prose": 390,
-      "n_cellules": 46,
-      "titres": [
-        "Table des matières",
-        "1 Les retraites — les salariés du secteur privé",
-        "1.1 L'état du droit",
-        "Base législative"
-      ]
-    },
-    "fr/retraites/index.html": {
-      "empreinte": "b41e5f9d2ce97e3677bf156395a0c667748f9cd9",
-      "empreinte_cellules": "b986867e115c3708c538adcd213cccfdbdbdeb2a",
-      "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
-      "figures": 0,
-      "mots_prose": 396,
-      "n_cellules": 12,
-      "titres": [
-        "Table des matières",
-        "Les retraites",
-        "Présentation",
-        "Les dispositifs et leurs textes",
-        "Le plan du volume",
-        "Les sujets limitrophes"
-      ]
-    },
-    "index.html": {
-      "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
-      "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "figures": 0,
-      "mots_prose": 7,
-      "n_cellules": 0,
-      "titres": []
-    }
+ "format": 2,
+ "n_pages": 24,
+ "pages": {
+  "fr/comment-constitue.html": {
+   "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4db15f884e805888b11235ab3c408e0909764413",
+   "figures": 0,
+   "mots_prose": 212,
+   "n_cellules": 0,
+   "titres": [
+    "Comment ce guide est constitué",
+    "Les sources",
+    "La datation : continuités et ruptures",
+    "Les barèmes et les séries chiffrées"
+   ]
+  },
+  "fr/contribute.html": {
+   "empreinte": "51259ada38c042775f74a9771c94937d18935521",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e8b2192403015cb27f59fe02b838f15d8bd60570",
+   "figures": 0,
+   "mots_prose": 1545,
+   "n_cellules": 0,
+   "titres": [
+    "Contribuer",
+    "Comment contribuer",
+    "Les textes recherchés",
+    "Salaire minimum interprofessionnel garanti (SMIG)",
+    "Impôt sur les traitements et salaires (ITS)",
+    "Taxe sur la valeur ajoutée (TVA)",
+    "Droits de douane (tarif extérieur commun)",
+    "Impôt sur les sociétés (IS) et impôt minimum forfaitaire (IMF)",
+    "Droits d'enregistrement (mutations, baux, actes de sociétés) et droits de timbre",
+    "Taxe foncière (foncier bâti et terrains) et impositions foncières antérieures",
+    "Droits d'accises — Impôt spécial sur certains produits (ISCP) et taxe intérieure sur les produits pétroliers (TIPP)",
+    "Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)",
+    "Prestations familiales (allocations familiales, prénatales et de maternité)",
+    "Pensions de retraite — régime général INPS et régime des fonctionnaires, militaires et parlementaires (CRM puis CMSS)"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
+   "empreinte": "38fc51cbb3400862ab6081895712d1e7bc1044ac",
+   "empreinte_cellules": "f90065acdb9b8e9eb0ed7e637ee856ceabf63d84",
+   "empreinte_titres": "63c5b046a7e44371f5fddc45ce277d223c887bb2",
+   "figures": 0,
+   "mots_prose": 317,
+   "n_cellules": 25,
+   "titres": [
+    "Table des matières",
+    "3 Les cotisations — les agents publics",
+    "3.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
+   "empreinte": "cc0278e751cdd9755538327045e4de187ab319a4",
+   "empreinte_cellules": "8e4d47d4c310df1a4bb936f8871e8017b3ed5368",
+   "empreinte_titres": "b97a2689513b02a5bc4fd19320b11486aee4f992",
+   "figures": 0,
+   "mots_prose": 199,
+   "n_cellules": 21,
+   "titres": [
+    "Table des matières",
+    "2 Les cotisations — les non-salariés et les régimes universels",
+    "2.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
+   "empreinte": "82bd84a797e08632790116d9df75ce11ac3e0d5f",
+   "empreinte_cellules": "71f5d0a8ac3462732b372b2a25be8204efeed15e",
+   "empreinte_titres": "3f590e30f5fe110629e9ea5f08849bb5165f19ca",
+   "figures": 0,
+   "mots_prose": 384,
+   "n_cellules": 32,
+   "titres": [
+    "Table des matières",
+    "1 Les cotisations — les salariés du secteur privé",
+    "1.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_prestations_familiales.html": {
+   "empreinte": "1cf6f50c01bdc5d39bdc2d11131506c4d9dbe1d4",
+   "empreinte_cellules": "dea3939f5c29aef5b106b7577bba8163c050ff85",
+   "empreinte_titres": "3c92109a91c23c5ba865f8dbabf5dd0e994c3815",
+   "figures": 0,
+   "mots_prose": 398,
+   "n_cellules": 48,
+   "titres": [
+    "Table des matières",
+    "4 Les prestations familiales",
+    "4.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/index.html": {
+   "empreinte": "ee705962031dceab857d4224c7da356af6ba342e",
+   "empreinte_cellules": "64bb2641861787140333c6fe3a2e8e440e8cf16f",
+   "empreinte_titres": "06475e35e3e3e5729824552f4836243800ae01e5",
+   "figures": 0,
+   "mots_prose": 580,
+   "n_cellules": 18,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/fiscalite/_annexe_comptes_nation.html": {
+   "empreinte": "9fca811bf931f2eb11d4e2abc26cb0b4ae409f30",
+   "empreinte_cellules": "c38e4540a2a4aff33f14d3bbbc04350068036894",
+   "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
+   "figures": 4,
+   "mots_prose": 2042,
+   "n_cellules": 517,
+   "titres": [
+    "Table des matières",
+    "Annexe A — Annexe — Les comptes nationaux",
+    "A.1 Le PIB nominal",
+    "A.2 Rendement des recettes fiscales rapporté au PIB",
+    "A.3 Recettes totales de l'État rapportées au PIB",
+    "A.4 Les bases successives",
+    "A.5 Vision longue période : trois séries non raccordées",
+    "Limites des séries",
+    "Base documentaire"
+   ]
+  },
+  "fr/fiscalite/_annexe_lois_finances.html": {
+   "empreinte": "350406831722ffaebc78e2fd4593d508a5903d39",
+   "empreinte_cellules": "818d7e284bbb0bdb50a3c47c80e14e0b11a785f4",
+   "empreinte_titres": "01ce0a511e9de6bf2430e581bc1cbed3653b0b21",
+   "figures": 0,
+   "mots_prose": 262,
+   "n_cellules": 414,
+   "titres": [
+    "Annexe B — Annexe — Les lois de finances, 1997-2026"
+   ]
+  },
+  "fr/fiscalite/_droits_accises.html": {
+   "empreinte": "55faf183d06f3b47150d751fe5fc58d9fe0d7b3c",
+   "empreinte_cellules": "a9dc61c889c13dacdb2c044cce9a0bac01cdf05c",
+   "empreinte_titres": "7d4be885667abfc78ee53c746259a760574d3e62",
+   "figures": 0,
+   "mots_prose": 866,
+   "n_cellules": 274,
+   "titres": [
+    "Table des matières",
+    "6 Les droits d'accises",
+    "6.1 Les derniers taux publiés",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_droits_enregistrement.html": {
+   "empreinte": "e6c4bddefa18cc3a16b6d5a014305d1b97574f28",
+   "empreinte_cellules": "eec1224ba3d5cc50f9f4090e9304a057b024d0a8",
+   "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
+   "figures": 0,
+   "mots_prose": 459,
+   "n_cellules": 109,
+   "titres": [
+    "Table des matières",
+    "4 Les droits d'enregistrement",
+    "4.1 Les droits en vigueur",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_glossaire.html": {
+   "empreinte": "37042a2557099cbe6f7af64ac02ce9f29e8253e1",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a54acf364ae760e1cc5abfc19b0985df13a2938f",
+   "figures": 0,
+   "mots_prose": 766,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Glossaire",
+    "Afrique occidentale française (AOF)",
+    "Année de base",
+    "Changement de base",
+    "Impôt cédulaire",
+    "Impôt de capitation",
+    "Impôt sur les traitements et salaires (ITS)",
+    "Prélèvements communautaires",
+    "Prélèvements obligatoires",
+    "Pression fiscale",
+    "Réduction pour charge de famille",
+    "Soudan français",
+    "Système de comptabilité nationale (SCN)",
+    "Tableau des opérations financières de l'État (TOFE)",
+    "Tarif extérieur commun (TEC)",
+    "Taux réduit (TVA)",
+    "Taxe sur la valeur ajoutée (TVA)"
+   ]
+  },
+  "fr/fiscalite/_impot_revenu.html": {
+   "empreinte": "c4b2735c69535a7dfec0f2fe44b3b1cb532be7d0",
+   "empreinte_cellules": "8ab57abafcd9ec3e7760372c74fa512819d16089",
+   "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
+   "figures": 2,
+   "mots_prose": 4848,
+   "n_cellules": 665,
+   "titres": [
+    "Table des matières",
+    "1 L'impôt sur les traitements et salaires",
+    "1.1 La mise en place, 1999",
+    "1.1.1 Ce qui précède : le Code de 1970, deux impôts sur les salaires",
+    "1.1.2 La loi de 1999",
+    "1.2 Comment se calcule l'impôt",
+    "1.3 Les grandes réformes",
+    "1.3.1 2004 : le salaire minimum hors de l'impôt",
+    "1.3.2 2006 : le Code général des impôts recodifié",
+    "1.3.3 2008 : la réduction de deux points",
+    "1.3.4 2015 : un nouveau barème",
+    "1.3.5 Le barème année par année, en FCFA constants",
+    "1.4 L'état du droit au 1 er janvier 2026",
+    "1.5 Les dispositifs secondaires",
+    "1.5.1 L'exonération du salaire minimum",
+    "1.5.2 La réduction de deux points",
+    "1.6 Ce que l'impôt rapporte, et à qui",
+    "1.6.1 À qui va le produit",
+    "1.6.2 Le rendement",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_impot_societes.html": {
+   "empreinte": "c42c46082fa857ad46f82593e996f8ad6b2d4e24",
+   "empreinte_cellules": "a9f8817a6bf3243bf1ac1d8376e668977248e6a9",
+   "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
+   "figures": 0,
+   "mots_prose": 731,
+   "n_cellules": 60,
+   "titres": [
+    "Table des matières",
+    "3 L'impôt sur les sociétés",
+    "3.1 Les taux et le minimum en vigueur",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_impots_indirects.html": {
+   "empreinte": "85cea94ae60e9f8e644531c786b8b8e4bd1fa6a8",
+   "empreinte_cellules": "253e457175eae9525f3646db9ead34a8a3a1d369",
+   "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
+   "figures": 3,
+   "mots_prose": 2426,
+   "n_cellules": 138,
+   "titres": [
+    "Table des matières",
+    "2 Les impôts indirects",
+    "2.1 La taxe sur la valeur ajoutée",
+    "2.1.1 Les assujettis",
+    "2.1.2 Continuités et ruptures",
+    "2.2 Les droits de douane",
+    "2.2.1 Les prélèvements communautaires",
+    "2.2.2 Continuités et ruptures",
+    "2.3 Le rendement",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/_taxe_fonciere.html": {
+   "empreinte": "371fe23e6b0eb2cbe3a5282e2b297db52fb2c90b",
+   "empreinte_cellules": "74062c0983e0a30e5b125d0a050c835558096068",
+   "empreinte_titres": "37f33c2cf2af1e8aedc5f6b2d82c6e4193b5cb0b",
+   "figures": 0,
+   "mots_prose": 442,
+   "n_cellules": 75,
+   "titres": [
+    "Table des matières",
+    "5 La taxe foncière",
+    "5.1 Le taux et la répartition en vigueur",
+    "Base législative"
+   ]
+  },
+  "fr/fiscalite/index.html": {
+   "empreinte": "3761f8f07132ca366ee9e7bd37b9f2586cb7e5e2",
+   "empreinte_cellules": "0276740dc37e46c09918c14a514066d0f6079a4c",
+   "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
+   "figures": 1,
+   "mots_prose": 1362,
+   "n_cellules": 83,
+   "titres": [
+    "Table des matières",
+    "Fiscalité",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/index.html": {
+   "empreinte": "6d4dc9a4cf73bcd7d15eb248c992016673884ddb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
+   "figures": 0,
+   "mots_prose": 265,
+   "n_cellules": 0,
+   "titres": [
+    "Guide des politiques publiques — Mali",
+    "Les parties",
+    "III. Les revenus du travail et de l'activité",
+    "IV. Impôts, cotisations et prestations",
+    "Autres pages"
+   ]
+  },
+  "fr/marche-travail/_salaire_minimum.html": {
+   "empreinte": "1ba9518f4155b8c7d62a72f771e21189ab273e0f",
+   "empreinte_cellules": "75e8c8c7e3cd4048c6042748c1a0b626c93f2b05",
+   "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
+   "figures": 1,
+   "mots_prose": 544,
+   "n_cellules": 147,
+   "titres": [
+    "Table des matières",
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "4894e28e8d8c8cfe80c03e2ca519a43674379688",
+   "empreinte_cellules": "8ea7c48b9abdb929491611d3d33881443fdcf2f8",
+   "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
+   "figures": 0,
+   "mots_prose": 211,
+   "n_cellules": 14,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "fr/retraites/_retraites_agents_publics.html": {
+   "empreinte": "a8fbab93c91d31f167ecba6edf1681de22f2d8a5",
+   "empreinte_cellules": "8ea23fbff26c6e30c91d14197baf51999113ddac",
+   "empreinte_titres": "f42382a74a0d057c5bd15ecfa4f869cb4926a638",
+   "figures": 0,
+   "mots_prose": 269,
+   "n_cellules": 30,
+   "titres": [
+    "Table des matières",
+    "2 Les retraites — les agents publics",
+    "2.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
+   "empreinte": "8c2f959b6757a4c4545e7f9cfd5542c92159c23a",
+   "empreinte_cellules": "b9ddf2e9f6546cb281af4fde556a2f36127e39e3",
+   "empreinte_titres": "cfd1ff07a11dcb26de2a9a0efb6ae8d8c1745448",
+   "figures": 0,
+   "mots_prose": 390,
+   "n_cellules": 46,
+   "titres": [
+    "Table des matières",
+    "1 Les retraites — les salariés du secteur privé",
+    "1.1 L'état du droit",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/index.html": {
+   "empreinte": "b41e5f9d2ce97e3677bf156395a0c667748f9cd9",
+   "empreinte_cellules": "b986867e115c3708c538adcd213cccfdbdbdeb2a",
+   "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
+   "figures": 0,
+   "mots_prose": 396,
+   "n_cellules": 12,
+   "titres": [
+    "Table des matières",
+    "Les retraites",
+    "Présentation",
+    "Les dispositifs et leurs textes",
+    "Le plan du volume",
+    "Les sujets limitrophes"
+   ]
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   }
+ }
 }

@@ -94,6 +94,7 @@ parametres:
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_de_solidarite
     valeurs: {"2015-01-01": 0.01}
   - id: prelevement_communautaire_cedeao
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_cedeao
     libelle: Prélèvement communautaire de la CEDEAO
     champ: valeur en douane des importations hors zone
     unite: "%"
