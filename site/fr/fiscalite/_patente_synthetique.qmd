@@ -447,26 +447,41 @@ est classé en sept catégories, de 14 700 F sans ouvrier à 300 000 F à partir
 l'atelier de couture est désormais imposé selon son chiffre d'affaires, de 14 700 F sous 1 million à
 900 000 F entre 25 et 30 millions. La grille des commerçants est celle de 2008.
 
-: Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010 (FCFA courants par an) {#tbl-patente-artisans .controle-source}
-
-| Nombre d'ouvriers | 1999 | 2008 | 2010 |
-|---|---:|---:|---:|
-| Aucun | 50 000 (moins de 2) | 14 700 | 14 700 |
-| 1 | 50 000 | 36 750 | 36 750 |
-| 2 | 120 000 (2 à 5) | 50 000 | 55 000 (2 à 3) |
-| 3 | 120 000 | 120 000 (3 à 5) | 55 000 |
-| 4 à 5 | 120 000 | 120 000 | 85 000 |
-| 6 à 7 | 180 000 (6 à 10) | 180 000 (6 à 10) | 120 000 |
-| 8 à 9 | 180 000 | 180 000 | 180 000 |
-| 10 | 180 000 | 180 000 | 300 000 (au moins 10) |
-| Plus de 10 | 300 000 | 300 000 | 300 000 |
-
-Source : [@mali1999loi011, art. 177, p. 374] ; [@mali2008loi009, art. 74, p. 486] ;
-[@mali2010loi014, art. 74, p. 1085].
-
-Note de lecture : entre parenthèses, la classe du texte quand elle couvre plusieurs lignes du
-tableau. En 1999, l'artisan sans ouvrier relève de la classe « moins de 2 ouvriers » ; la ligne
-« aucun » n'apparaît qu'en 2008. Montants en francs courants.
+```{python}
+#| echo: false
+#| output: asis
+import pandas as pd
+from ppg_core import quarto
+from ppg_core import figtools_riche as fr
+fr.register_provenance(
+    "patente-synthetique-artisans",
+    titre="Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010",
+    sources=["mali1999loi011", "mali2008loi009", "mali2010loi014"], unite="FCFA courants par an",
+    perimetre="Mali", caveats="Loi n°99-011, art. 177 ; loi n°08-009 et loi n°10-014, art. 74.")
+tab = pd.DataFrame(
+    [["Aucun", "50 000 (moins de 2)", "14 700", "14 700"],
+     ["1", "50 000", "36 750", "36 750"],
+     ["2", "120 000 (2 à 5)", "50 000", "55 000 (2 à 3)"],
+     ["3", "120 000", "120 000 (3 à 5)", "55 000"],
+     ["4 à 5", "120 000", "120 000", "85 000"],
+     ["6 à 7", "180 000 (6 à 10)", "180 000 (6 à 10)", "120 000"],
+     ["8 à 9", "180 000", "180 000", "180 000"],
+     ["10", "180 000", "180 000", "300 000 (au moins 10)"],
+     ["Plus de 10", "300 000", "300 000", "300 000"]],
+    columns=["Nombre d'ouvriers", "1999", "2008", "2010"])
+Markdown(quarto.figure_tabs(
+    None, tab, slug="patente-artisans", series_ids=("patente-synthetique-artisans",),
+    generated="{{< meta date >}}",
+    caption=("Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 "
+             "et 2010 (FCFA courants par an)"),
+    sources_md=("- Tarif de 1999 : loi n°99-011, art. 177 [@mali1999loi011, p. 374].\n"
+                "- Tarif de 2008 : loi n°08-009, art. 74 [@mali2008loi009, p. 486].\n"
+                "- Tarif de 2010 : loi n°10-014, art. 74 [@mali2010loi014, p. 1085]."),
+    note_lecture=("Entre parenthèses, la classe du texte quand elle couvre plusieurs lignes du "
+                  "tableau. En 1999, l'artisan sans ouvrier relève de la classe « moins de 2 "
+                  "ouvriers » ; la ligne « aucun » n'apparaît qu'en 2008. Montants en francs courants."),
+))
+```
 
 ```{python}
 #| echo: false
@@ -634,23 +649,35 @@ produit revient pour 75 % aux communes et pour 25 % aux régions. Dans le Distri
 répartition de 60 % au District et 40 % aux communes est maintenue à titre transitoire. L'ordonnance
 abroge la loi de 2011 et celle de 1996 sur le District [@mali2026ord022, art. 3, 11, 19 et 23].
 
-: Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%) {#tbl-patente-repartition .controle-source}
-
-| Bénéficiaire | 1997<br>(lois de 1996) | 2000<br>(loi de 2000) | 2011<br>(loi de 2011) | 2026<br>(ordonnance de 2026) |
-|---|---:|---:|---:|---:|
-| *Hors District de Bamako* | | | | |
-| Communes | 100 | 60 | 60 | 75 |
-| Cercles | — | 25 | 25 | — |
-| Régions | — | 15 | 15 | 25 |
-| *District de Bamako* | | | | |
-| District | 60 | 60 | 60 | 60 (transitoire) |
-| Communes du District | 40 | 40 | 40 | 40 (transitoire) |
-
-Source : [@mali1996loi058, art. 1 et 5] ; [@mali1996loi051, art. 5] ; [@mali2000loi044, art. 5] ;
-[@mali2011loi036, art. 3 et 11] ; [@mali2026ord022, art. 11 et 19].
-
-Note de lecture : la colonne 2000 reporte pour le District les clés de 1997, que la loi de 2000 ne
-mentionne pas et que la loi de 2011 reconduit. « — » : collectivité absente de la clé.
+```{python}
+#| echo: false
+#| output: asis
+fr.register_provenance(
+    "patente-repartition",
+    titre="Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026",
+    sources=["mali1996loi058", "mali1996loi051", "mali2000loi044", "mali2011loi036", "mali2026ord022"],
+    unite="%", perimetre="Mali",
+    caveats="Clés de répartition fixées par les lois de 1996, 2000 et 2011 et l'ordonnance de 2026.")
+tab = pd.DataFrame(
+    [["Hors District de Bamako", "Communes", "100", "60", "60", "75"],
+     ["Hors District de Bamako", "Cercles", "—", "25", "25", "—"],
+     ["Hors District de Bamako", "Régions", "—", "15", "15", "25"],
+     ["District de Bamako", "District", "60", "60", "60", "60 (transitoire)"],
+     ["District de Bamako", "Communes du District", "40", "40", "40", "40 (transitoire)"]],
+    columns=["Territoire", "Bénéficiaire", "1997 (lois de 1996)", "2000 (loi de 2000)",
+             "2011 (loi de 2011)", "2026 (ordonnance de 2026)"])
+Markdown(quarto.figure_tabs(
+    None, tab, slug="patente-repartition", series_ids=("patente-repartition",),
+    generated="{{< meta date >}}",
+    caption="Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%)",
+    sources_md=("- Lois de 1996 [@mali1996loi058, art. 1 et 5 ; @mali1996loi051, art. 5].\n"
+                "- Loi de 2000 [@mali2000loi044, art. 5].\n"
+                "- Loi de 2011 [@mali2011loi036, art. 3 et 11].\n"
+                "- Ordonnance de 2026 [@mali2026ord022, art. 11 et 19]."),
+    note_lecture=("La colonne 2000 reporte pour le District les clés de 1997, que la loi de 2000 ne "
+                  "mentionne pas et que la loi de 2011 reconduit. « — » : collectivité absente de la clé."),
+))
+```
 
 Une **taxe de voirie** s'ajoute à la patente au profit des collectivités : au plus 5 % de la
 patente, ou un forfait par famille porté de 2 000 F en 2011 à 3 000 F en 2026 [@mali2011loi036,

@@ -458,12 +458,12 @@
    ]
   },
   "fr/fiscalite/_patente_synthetique.html": {
-   "empreinte": "7aea833429fd24b1191f72f1fee4a1d5cb2a3403",
-   "empreinte_cellules": "bd7f687da9db9ee5434a39e086a1f275fae59f87",
+   "empreinte": "84e1a1e64c1a276c71de1548fd2c1762766a601c",
+   "empreinte_cellules": "cbb0d1aabd7519f556c808e9923edb6fed170188",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 2,
-   "mots_prose": 6662,
-   "n_cellules": 465,
+   "mots_prose": 7120,
+   "n_cellules": 469,
    "titres": [
     "Table des matières",
     "6 La contribution des patentes et l'impôt synthétique",

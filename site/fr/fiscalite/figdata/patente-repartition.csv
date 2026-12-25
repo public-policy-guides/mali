@@ -1,0 +1,12 @@
+# Figure-data — généré le 2026-12-25
+# séries : patente-repartition
+# sources (citation) : @mali1996loi058; @mali1996loi051; @mali2000loi044; @mali2011loi036; @mali2026ord022
+# fiches : 
+# méthode/hypothèses : Clés de répartition fixées par les lois de 1996, 2000 et 2011 et l'ordonnance de 2026.
+# note : Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%)
+Territoire,Bénéficiaire,1997 (lois de 1996),2000 (loi de 2000),2011 (loi de 2011),2026 (ordonnance de 2026)
+Hors District de Bamako,Communes,100,60,60,75
+Hors District de Bamako,Cercles,—,25,25,—
+Hors District de Bamako,Régions,—,15,15,25
+District de Bamako,District,60,60,60,60 (transitoire)
+District de Bamako,Communes du District,40,40,40,40 (transitoire)
