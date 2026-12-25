@@ -143,7 +143,9 @@ Le prix moyen de vente est « sans les primes fixes, pénalités, majoration, mi
   sources (Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema, Nouakchott, Zinder, Bolgatanga,
   Yamoussoukro) ; abroge l'arrêté 2020-1733 du 11 mai 2020 ; effet à la signature (art. 5). **L'annexe des taux
   n'est pas dans la couche texte du J.O.** (p. 776-777) : taux 2020 **non lus**. Même observation pour l'arrêté
-  2020-2178 (valeurs en douane). OCR de la page non tenté. **A**
+  2020-2178 (valeurs en douane). **Vérifié le 25/12/2026 sur l'image des pages** : p. 776 (arrêté 2020-2177), p. 777
+  (arrêté 2020-2178), p. 778 = annonces (états financiers COFINA) ; aucune annexe publiée, pas d'image de tableau
+  dans le fascicule (`pdfimages`). Les annexes ne sont pas au J.O. : à demander à la DGD/ONAP. **A**
 - Directive UEMOA et CGI : la TIPP est hors prélèvements communautaires (`mali-2019-36`, `mali-2020-33` :
   « dont le taux est fixé par voie réglementaire » ; `mali-2015-34`). **A** (non relus).
 - **Recettes de TIPP** (milliards F CFA, tableau TOFE, prévision / réalisation) : 2022 : 5,9 / 35,8 ; 2023 :
@@ -330,9 +332,9 @@ Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme
 - **Question** : annexe des taux de l'arrêté n°2020-2177 et arrêtés postérieurs.
 - **Déjà cherché** : Reports 1.
 - **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers"` (mêmes résultats que ci-dessus ; `mali-2020-19` contient le texte).
-- **Couverture** : 1997-2026 ; annexe en scan, p. 776-777 non lue.
+- **Couverture** : 1997-2026 ; annexe non publiée au J.O. n°19/2020 (p. 776-778 vues en image le 25/12/2026).
 - **Résultat** : indécidable en plein texte (annexe sans couche texte exploitable) ; non trouvé au corpus local pour les arrêtés postérieurs.
-- **Prochaine piste** : OCR ciblé de `mali-2020-19` p. 776-777 ; DGD.
+- **Prochaine piste** : DGD/ONAP (annexe non publiée) ; arrêtés postérieurs à juin 2020.
 
 ### carburants-butane
 - **Question** : textes instituant et supprimant la subvention du gaz butane, prix fixé fin mai 2022.
@@ -350,7 +352,8 @@ Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme
 - **Résultat** : texte présent au corpus, lecture non faite (report) ; pas de trouvaille nouvelle.
 - **Lu (25/12/2026)** : `mali-1998-12` (J.O. n°12 du 30 juin 1998, pp. 259-261) : **arrêté interministériel n°98-0501/MME-MICA-MF du 10 avril 1998** (abroge les arrêtés n°94-1089 du 9/3/1994 et n°94-442 du 31/1/1994 ; effet à la signature ; tarification applicable à toutes les localités, loi 62-58) ; tableau E1 p. 260 : social (2 fils 5 A) 58 / 90 / 105 F/kWh (0-50, 51-200, >200) ; normal 90 / 105 (0-200, >200) ; éclairage public 90 / 62 ; TVA 10 % en sus ; E2 MT : monôme 81, binôme pointe 81, pleines 58, creuses 36, prime fixe 13 890 F/kW/an. `mali-1999-28` (J.O. n°28 du 10 novembre 1999, pp. 1105-1108) : **arrêté interministériel n°99-0503/MME-MICA-MDRE-MF du 24 mars 1999** (abroge le 98-0501 ; effet à la signature) ; tableau E1 p. 1106 : social 64 / 99 / 115 ; normal (2 fils > 5 A et 4 fils) 99 / 115 ; éclairage public 99 / 68 ; TVA 10 % en sus ; E2 MT : monôme 89, pointe 89, pleines 64, creuses 40, prime fixe 15 251. Arrêté jumeau n°99-0504 (eau). Versé au chapitre (tableau des grilles, § cadre de 2000) et au registre (`bt-1998`, `bt-1999`).
 - **Lu (25/12/2026)** : `mali-2002-34` (J.O. n°34 du 10 décembre 2002, pp. 1329-1331) : **arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001**, effet au 1er juillet 2001 (art. 5) ; abroge l'**arrêté n°00-0059/MME-MICA-MF du 14 janvier 2000** (grille non trouvée au corpus : FTS `"00-0059"` → seulement cette mention) ; art. 2 : « augmentation moyenne cible de 5 % » ; redevance CREE 0,6 F/kWh HT en sus sauf tarif social ; redevance d'éclairage public par localité (annexe 1). Tableau E1 p. 1330 : social **65 / 100 / 100 / 117** (0-50, 51-100, 101-200, >200 : déjà 4 tranches) ; normal 120 / 140 ; éclairage public 120 / 82 ; TVA 18 % en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 A (0 % sur les deux premières tranches sociales). Arrêté jumeau n°01-1475 (eau). Versé au chapitre (§ 2001, tableau des grilles, TVA) et au registre (`tarifs-2001`, `compensation-2001`, `tva-premiers-kwh` daté du 1/7/2001).
-- **Prochaine piste** : arrêté n°00-0059 du 14 janvier 2000 (J.O. 2000, absent du FTS) ; arrêtés de 1994 (n°94-1089 et 94-442 : antérieurs au corpus FTS, qui commence en 1997) ; directive 03-003/C-CREE (grille 2003).
+- **Vérifié (25/12/2026)** : J.O. 2000 n°1-36 indexés (OCR) : `"00-0059"`, `"14 janvier 2000"`, `kwh`, `electricite AND tarif*` ne trouvent pas l'arrêté ; connu seulement par l'abrogation (2002-34). J.O. 2003 n°1-36 + spéciaux indexés : directive 03-003/C-CREE connue seulement par visa (2003-26).
+- **Prochaine piste** : arrêté n°00-0059 (non publié au J.O. : EDM-SA, DNE) ; arrêtés de 1994 (n°94-1089 et 94-442 : antérieurs au corpus FTS, qui commence en 1997) ; directive 03-003/C-CREE (grille 2003).
 
 ### electricite-contrat-2000
 - **Question** : texte du contrat de concession du 21 novembre 2000 et son article 54.

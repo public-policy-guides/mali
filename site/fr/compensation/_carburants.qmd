@@ -336,11 +336,12 @@ recouvrée comme les droits de douane (art. 593-1 à 593-6 du Code général des
 [@mali2001loi064, art. 4]. Ses taux sont ceux de l'arrêté n°2020-2177/MEF-SG du 10 juin 2020, qui
 les fixe pour onze sources d'approvisionnement [@mali2020arr2177]. Ils concernent tous les
 importateurs et distributeurs de produits pétroliers et, par le prix à la pompe, l'ensemble des
-consommateurs de carburant, sans condition. L'annexe des taux de cet arrêté n'est pas établie ici ;
-les montants de la taxe applicables au 10 juin 2020 ne sont donc pas connus par un texte lu.
+consommateurs de carburant, sans condition. L'annexe des taux de cet arrêté n'est pas publiée au
+Journal officiel, qui n'en reproduit que le dispositif [@mali2020arr2177] ; les montants de la taxe
+applicables au 10 juin 2020 ne sont donc pas connus par un texte publié.
 Aucun arrêté de taux postérieur n'est identifié au Journal officiel jusqu'à la fin de 2022.
-<!-- RECHERCHE carburants-annexe-2020 : annexe des taux de l'arrêté n°2020-2177 (OCR de mali-2020-19,
-p. 776-777) et arrêtés postérieurs à juin 2020 (voir docs/notes/depouillement-compensation.md,
+<!-- RECHERCHE carburants-annexe-2020 : annexe des taux de l'arrêté n°2020-2177 (absente du J.O. n°19
+du 28/7/2020, p. 776-778, vérifié sur l'image des pages le 25/12/2026 : à demander à la DGD) et arrêtés postérieurs à juin 2020 (voir docs/notes/depouillement-compensation.md,
 Reports 1) -->
 
 : La taxe intérieure sur les produits pétroliers au 10 juin 2020 {#tbl-carburants-etat}
