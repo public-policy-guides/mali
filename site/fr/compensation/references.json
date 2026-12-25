@@ -1093,6 +1093,24 @@
       "container-title": "Journal officiel de la République du Mali, n°28 de 1999",
       "page": "1105-1108",
       "URL": "https://sgg-mali.ml/JO/1999/mali-jo-1999-28.pdf"
+    },
+    {
+      "id": "mali2001arr1474",
+      "type": "legislation",
+      "title": "Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 portant fixation des tarifs de consommation d'électricité",
+      "issued": {
+        "date-parts": [
+          [
+            2001,
+            6,
+            28
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°34 de 2002",
+      "page": "1329-1331",
+      "URL": "https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf"
     }
   ]
 }

@@ -38,8 +38,10 @@ etapes:
     nature: >
       Hausse d'environ 10 % de la grille de 1998, même structure : tarif social 64, 99 et 115 F CFA/kWh
       (0-50, 51-200, plus de 200 kWh) ; tarif normal (compteurs 2 fils plus de 5 A et 4 fils) 99 et
-      115 F CFA/kWh ; TVA de 10 % en sus.
+      115 F CFA/kWh ; TVA de 10 % en sus. Remplacé par l'arrêté n°00-0059/MME-MICA-MF du 14 janvier
+      2000, connu par son abrogation en 2001 (grille non établie, absent du corpus).
     date_effet: "1999-03-24"   # prend effet à la date de signature (art. 5)
+    fin: "2000-01-13"
     portee: ajustement
     statut: verifie
     avant: social 58 / 90 / 105 ; normal 90 / 105
@@ -97,7 +99,9 @@ etapes:
     nature: >
       En 2001, l'indexation aurait dû faire monter les tarifs de 26,5 % ; la hausse appliquée est de
       5 %, « le solde ayant fait l'objet d'un accord pour la compensation de EDM-S.A par l'État ».
-      L'accord n'est connu que par ce considérant de la directive de 2004.
+      La hausse de 5 % est la « augmentation moyenne cible » de l'arrêté n°01-1474 (1er juillet 2001) ;
+      l'accord est le protocole du 20 avril 2001 (considérants de la directive 03-0006/C-CREE), non
+      publié : montant et durée non établis.
     date_effet: "2001-01-01"
     fin: "2001-12-31"
     portee: etape
@@ -112,7 +116,32 @@ etapes:
         fascicule: mali-2004-107
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf
         cle: cree2004dir0003
-
+      - titre: Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001
+        article: art. 2, 5 et tableau E1
+        jo: J.O. de la République du Mali, n°34 du 10 décembre 2002, p. 1329-1331 (tableau E1 p. 1330)
+        fascicule: mali-2002-34
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
+        cle: mali2001arr1474
+  - id: tarifs-2001
+    periode: 1er juillet 2001 — grille de l'arrêté de 2001
+    nature: >
+      Hausse « moyenne cible de 5 % » dans le cadre de 2000. Tarif social (compteurs 2 fils 5 A) à
+      quatre tranches, 65, 100, 100 et 117 F CFA/kWh hors TVA (0-50, 51-100, 101-200, plus de 200 kWh) ;
+      tarif normal 120 et 140 F CFA/kWh ; redevance de régulation de 0,6 F/kWh en sus, sauf au tarif
+      social ; TVA de 18 % en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 A. Abroge
+      l'arrêté n°00-0059/MME-MICA-MF du 14 janvier 2000.
+    date_effet: "2001-07-01"
+    fin: "2003-12-31"   # dernière grille lue avant celle de 2004 (grille de février 2003 non établie)
+    portee: ajustement
+    statut: verifie
+    apres: social 65 / 100 / 100 / 117 ; normal 120 / 140 (F CFA/kWh hors TVA)
+    textes:
+      - titre: Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001
+        article: art. 2, 5 et tableau E1
+        jo: J.O. de la République du Mali, n°34 du 10 décembre 2002, p. 1329-1331 (tableau E1 p. 1330)
+        fascicule: mali-2002-34
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
+        cle: mali2001arr1474
   - id: tarifs-2004
     periode: 1er janvier 2004 — grille de la directive de 2004
     nature: >
@@ -134,17 +163,25 @@ etapes:
         cle: cree2004dir0003
 
   - id: tva-premiers-kwh
-    periode: 1er janvier 2004 — TVA sur les premiers kWh
+    periode: 1er juillet 2001 — TVA sur les premiers kWh
     nature: >
-      En 2004, la TVA est à 0 % sur les deux premières tranches du tarif social (tableau E1). À partir
+      En 1998 et 1999, TVA de 10 % en sus sans exception mentionnée. Dès l'arrêté de 2001, TVA de 18 %
+      en sus « sauf sur les 100 premiers kwh des compteurs 2 fils 5 ampères ». En 2004, la TVA est à
+      0 % sur les deux premières tranches du tarif social (tableau E1). À partir
       de la grille de 2009, les tableaux portent : TVA de 18 % « facturée en sus sauf sur les 100
       premiers kWh des compteurs 2 fils 5 ampères ». Domicile : volume « Fiscalité », impôts
       indirects.
-    date_effet: "2004-01-01"
+    date_effet: "2001-07-01"
     portee: ajustement
     statut: verifie
     apres: TVA de 18 % en sus, sauf sur les 100 premiers kWh des compteurs 2 fils 5 A
     textes:
+      - titre: Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001
+        article: art. 2, 5 et tableau E1
+        jo: J.O. de la République du Mali, n°34 du 10 décembre 2002, p. 1329-1331 (tableau E1 p. 1330)
+        fascicule: mali-2002-34
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
+        cle: mali2001arr1474
       - titre: Directive n°04-0003/C-CREE du 18 mai 2004
         article: tableau E1
         jo: J.O. de la République du Mali, numéro spécial n°7 d'octobre 2004, p. 49
