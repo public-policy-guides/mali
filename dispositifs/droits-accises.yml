@@ -199,7 +199,9 @@ etapes:
       sirops, boissons énergisantes et autres boissons non alcoolisées (22 02 90) 12 % ; alcools 50 % ;
       tabacs 32 % (gamme 3 : 22 %) ; armes et munitions 40 % ; sachets plastiques biodégradables 10 % ;
       marbres et lingots d'or 5 % ; véhicules ≥ 13 CV 5 % ; cola 20 %. Fourchettes en vigueur à la
-      publication de l'ordonnance (7 août 2015), taux à celle du décret (4 septembre 2015).
+      publication de l'ordonnance (7 août 2015), taux à celle du décret (4 septembre 2015). Ces
+      fourchettes reprennent celles de la directive n° 03/2009/CM/UEMOA du 27 mars 2009 (art. 6
+      nouveau de la directive n° 03/98/CM/UEMOA), sauf pour le marbre (5-15 % dans la directive).
     date_effet: "2015-08-07"   # règle 3 (ordonnance du 6 août 2015 ; décret publié le 4 septembre 2015)
     rupture: true
     statut: verifie
@@ -215,6 +217,7 @@ etapes:
         fascicule: mali-2015-39
         url: https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf
         note: Taux vérifiés sur l'image des pages 1531-1532 (cellules fusionnées).
+      # Cadre communautaire cité dans la nature (pas dans les textes : il ne fixe pas les taux) : Directive n°03/2009/CM/UEMOA, https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/DIRECTIVE/Directive%20n%C2%B0%2003-2009%20modif.dir.03-98%20port.harm.l%C3%A9gislations%20droit%20d'accises..pdf
 
   - id: iscp-2018
     periode: 2018 (décrets n°2018-0323 et 2018-0738)
@@ -245,7 +248,14 @@ etapes:
       lingots d'or 5 % ; véhicules de tourisme (position 87.03) 10 % ; bouillons alimentaires 10 % ;
       café 10 % ; produits de beauté, préparations capillaires et de toilette 10 %. Le décret vise les
       articles 240 (nouveau) et 240 A du CGI ; la loi ayant étendu l'article 240 au café, aux bouillons
-      et aux cosmétiques n'est pas identifiée ici.
+      et aux cosmétiques n'est pas identifiée ici. Pour les tabacs, le cadre communautaire a changé :
+      la directive n° 01/2017/CM/UEMOA du 22 décembre 2017 abroge, pour ces produits, la directive
+      n° 03/98/CM/UEMOA modifiée (art. 7) et fixe un droit d'accise ad valorem de 50 % au moins et
+      150 % au plus (art. 6), assis sur la valeur en douane majorée des droits et taxes hors TVA ou
+      sur le prix ex-usine (art. 5), avec mise en conformité au plus tard le 31 décembre 2019
+      (art. 8). Le décret de 2022 vise encore l'article 240 A du CGI, dont aucune modification
+      postérieure à 2015 n'est repérée au corpus du Journal officiel ; ses taux de 37 % et 27 % sont
+      inférieurs au plancher communautaire, sur une assiette qui n'est pas établie ici.
     # TODO : loi étendant l'article 240 du CGI au café, aux bouillons et aux cosmétiques (avant septembre 2022) à retrouver.
     date_effet: "2022-09-30"   # règle 3 (décret du 20 septembre 2022)
     rupture: true
@@ -257,6 +267,7 @@ etapes:
         fascicule: mali-2022-31
         url: https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf
         note: Taux vérifiés sur l'image des pages 1243 et 1245.
+      # Cadre communautaire cité dans la nature (pas dans les textes : il ne fixe pas les taux) : Directive n°01/2017/CM/UEMOA, https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/DIRECTIVE/Directive%20n%C2%B0%2001-2017-CM-UEMOA%20portant%20harmonisation%20l%C3%A9gislations%20des%20Etats%20membre%20en%20mati%C3%A8re%20droits%20d'accise.pdf
 
   - periode: 2025 (ordonnance n°2025-015 ; décret n°2025-0732)
     nature: >

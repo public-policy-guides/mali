@@ -643,6 +643,66 @@
       "jurisdiction": "Côte d'Ivoire (colonie)",
       "container-title": "Journal officiel de la Côte d'Ivoire, 15 juillet 1901",
       "note": "Contexte seulement (autre colonie de l'AOF) ; référence relevée dans cote-divoire/docs/notes/inventaire-sources-coloniales-ci.md."
+    },
+    {
+      "id": "uemoa2022decision01",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "UEMOA, Conseil des ministres"
+        }
+      ],
+      "title": "Décision n° 01/2022/CM/UEMOA du 24 juin 2022 : contenu harmonisé de l’agrégat « recettes fiscales » des critères de convergence (Bulletin officiel de l'UEMOA n° 113, 2e trimestre 2022)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            24
+          ]
+        ]
+      },
+      "URL": "https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf"
+    },
+    {
+      "id": "uemoa2015pacte",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "UEMOA, Conférence des chefs d'État et de gouvernement"
+        }
+      ],
+      "title": "Acte additionnel n° 01/2015/CCEG/UEMOA du 19 janvier 2015 instituant un pacte de convergence, de stabilité, de croissance et de solidarité entre les États membres de l'UEMOA",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            1,
+            19
+          ]
+        ]
+      },
+      "URL": "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20Additionnel%20n%C2%B0%2001-2015%20instutuant%20un%20pacte%20de%20convegeance....pdf"
+    },
+    {
+      "id": "uemoa2020suspension",
+      "type": "legislation",
+      "author": [
+        {
+          "literal": "UEMOA, Conférence des chefs d'État et de gouvernement"
+        }
+      ],
+      "title": "Déclaration de la Conférence des chefs d'État et de gouvernement de l'UEMOA sur le pacte de convergence, de stabilité, de croissance et de solidarité (Abidjan, 27 avril 2020)",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            27
+          ]
+        ]
+      },
+      "URL": "https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html"
     }
   ]
 }

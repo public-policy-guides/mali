@@ -60,7 +60,9 @@ etapes:
       abroge la loi n°90-115/AN-RM du 30 décembre 1990 instituant la TVA et la taxe sur les
       prestations de services (TPS), qui disparaît comme taxe distincte (art. 2), et fixe à 15 % le
       taux d'une taxe sur les activités financières (art. 593-H). Effet à la date de promulgation
-      (art. 3).
+      (art. 3). Cadre communautaire : la directive n° 02/98/CM/UEMOA du 22 décembre 1998, signée trois
+      mois plus tôt, impose un taux unique compris entre 15 et 20 % (art. 29) ; le taux de 18 % s'y
+      inscrit. La directive est un cadre : c'est la loi nationale qui fixe le taux.
     date_effet: "1999-04-01"
     rupture: true
     statut: verifie
@@ -73,6 +75,7 @@ etapes:
         page: 413, 423
         url: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
         lecture: OCR local ocr/mali-1999-11.txt (art. 517, art. 2 et 3) ; taux vérifié sur l'image de la page 413 (openfisca-mali, PR n°82)
+      # Cadre communautaire cité dans la nature (pas dans les textes : il ne fixe pas les taux) : Directive n°02/98/CM/UEMOA, https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/DIRECTIVE/Directive%20n%C2%B0%2002-98%20portant%20harmonisation%20des%20legislatuion%20des%20Etas%20membres%20en%20matiere%20de%20TVA.pdf
 
   - periode: 2001 (taux de 18 % attesté par des textes d'application)
     nature: >
@@ -215,7 +218,10 @@ etapes:
     nature: >
       La loi de finances pour l'exercice 2012 institue un taux réduit de 5 % sur certains produits,
       ventes et prestations de services jusque-là exonérés de TVA, entre autres les matériels
-      agricoles et informatiques. Le taux standard reste de 18 %.
+      agricoles et informatiques. Le taux standard reste de 18 %. Cadre communautaire : la directive
+      n° 02/2009/CM/UEMOA du 27 mars 2009 (art. 29 nouveau) autorise un taux réduit de 5 à 10 %, sur
+      dix biens et services au plus choisis dans une liste communautaire qui comprend le matériel
+      agricole et le matériel informatique ; le taux de 5 % en est le plancher.
     date_effet: "2012-01-01"
     statut: annonce
     taux: 18 % (normal) ; 5 % (réduit)
@@ -228,6 +234,7 @@ etapes:
           23 décembre 2011 a institué un taux réduit de 5% » ; § 4.12, p. 361 (matériels agricoles
           au taux réduit). Effet au 1er janvier 2012 (loi de finances de l'année).
         url: https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
+      # Cadre communautaire cité dans la nature (pas dans les textes : il ne fixe pas les taux) : Directive n°02/2009/CM/UEMOA, https://www.aifo-uemoa.bj/assets/documents/directives-uemoa/directive_02_2009_CM_UEMOA.pdf
 
   - periode: 2018-2021 (contribution générale de solidarité)
     nature: >
@@ -253,6 +260,8 @@ etapes:
       informatique (position tarifaire 84.71), le matériel agricole (déjà au taux réduit selon
       l'OMC, 2017) et les équipements de production d'énergie solaire, éolienne et de bioénergie, il
       couvrirait les prestations des hôtels, restaurants et voyagistes agréés (article 195 E du CGI).
+      L'hébergement et la restauration agréés, les circuits touristiques agréés et les matériels
+      d'énergie solaire figurent dans la liste communautaire de la directive n° 02/2009/CM/UEMOA.
     date_effet: "2022-01-01"
     statut: annonce
     taux: 18 % (normal) ; 5 % (réduit, champ étendu)
