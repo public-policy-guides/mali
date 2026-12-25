@@ -142,6 +142,52 @@ etapes:
         fascicule: mali-2002-34
         url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
         cle: mali2001arr1474
+  - id: compensation-2003
+    periode: 30 juillet 2003 — compensation de la baisse tarifaire de 2003
+    nature: >
+      Compensation de « la baisse des tarifs de l'électricité et de l'eau potable intervenue suite à
+      l'indexation tarifaire de 2003 » fixée à 5 145 625 000 F CFA, payée en numéraire au
+      concessionnaire par le maître d'ouvrage selon un protocole (art. 1 et 2). Vise les directives
+      n°03-003 et 03-004/C-CREE du 26 février 2003 (tarifs, non trouvées au corpus).
+    date_effet: "2003-07-30"   # date de la décision, faute de clause d'effet
+    portee: ajustement
+    statut: verifie
+    apres: compensation de 5 145 625 000 F CFA (électricité et eau)
+    textes:
+      - titre: Décision n°03-005/C-CREE du 30 juillet 2003
+        article: art. 1 et 2, visas
+        jo: J.O. de la République du Mali, n°26 du 20 septembre 2003, p. 2838-2839
+        fascicule: mali-2003-26
+        url: https://sgg-mali.ml/JO/2003/mali-jo-2003-26.pdf
+        cle: cree2003dec005
+
+  - id: suspension-2003
+    periode: 1er décembre 2003 — suspension de l'indexation et de la compensation
+    nature: >
+      Suspension pour trois mois de la clause d'indexation (art. 54 al. 4.2 du contrat de concession)
+      et de la clause de compensation (art. 54 al. 8), prorogée de deux mois au 1er mars 2004
+      (décision 04-0001), puis de nouveau par la décision 04-0002 du 6 mai 2004 (connue par visa).
+      Motifs : variation de l'indice Dt de plus de 50 % en 2001, application impossible de la clause,
+      « préjudice significatif » pour les consommateurs.
+    date_effet: "2003-12-01"
+    fin: "2003-12-31"   # la grille de la directive 04-0003 s'applique au 1er janvier 2004
+    portee: ajustement
+    statut: verifie
+    apres: indexation automatique et compensation suspendues
+    textes:
+      - titre: Directive n°03-0006/C-CREE du 1er décembre 2003
+        article: art. 1 à 3, considérants
+        jo: J.O. de la République du Mali, n°34 du 10 décembre 2003, p. 3156-3158
+        fascicule: mali-2003-34
+        url: https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf
+        cle: cree2003dir0006
+      - titre: Décision n°04-0001/C-CREE du 26 février 2004
+        article: art. 1 à 3
+        jo: J.O. de la République du Mali, n°11 du 20 avril 2004, p. 436-437
+        fascicule: mali-2004-11
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-11.pdf
+        cle: cree2004dec0001
+
   - id: tarifs-2004
     periode: 1er janvier 2004 — grille de la directive de 2004
     nature: >

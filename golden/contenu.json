@@ -71,12 +71,12 @@
    ]
   },
   "fr/compensation/_electricite.html": {
-   "empreinte": "7fa449e3ae28f1be698ef2715dba215426500168",
-   "empreinte_cellules": "ae49269bb83d02e9df2b2270716a02de8a2536c2",
+   "empreinte": "20fdd2aaf55fcc78994345415cc318012c03c568",
+   "empreinte_cellules": "4ae2ad3b4b680c9def48182f8dea480f10dc2602",
    "empreinte_titres": "04d78e4e280ac067aefabe3338686b87b68d1610",
    "figures": 5,
-   "mots_prose": 8404,
-   "n_cellules": 390,
+   "mots_prose": 8539,
+   "n_cellules": 402,
    "titres": [
     "Table des matières",
     "1 L'électricité",
