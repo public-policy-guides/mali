@@ -7,9 +7,8 @@
 # n°99-011 (art. 2) fait courir les « autres impôts et taxes », dont la patente, « à compter de la
 # date de promulgation » : 1er avril 1999. Décision provisoire Q1 (plan § 7) : règle 3 pour les
 # textes sans clause, en attendant l'arbitrage humain.
-# Q5 (provisoire) : l'ordonnance n°2026-022 est classée ici en ÉTAPE de la rupture d'affectation
-# de 1997 (aucun bénéficiaire nouveau) ; dispositifs/taxe-fonciere.yml la classe en rupture et n'a
-# pas été modifié : désaccord de volume à trancher par l'humain.
+# Q5 (tranchée par l'utilisateur le 26/12/2026) : l'ordonnance n°2026-022 est une ÉTAPE de la
+# rupture d'affectation de 1997 (aucun bénéficiaire nouveau) ; dispositifs/taxe-fonciere.yml aligné.
 # Les clés `fascicule` et `note` sont des compléments de traçabilité, ignorés par le modèle.
 # Aucun `chemin` : aucun paramètre du modèle n'est connu pour cet impôt. Sources nationales ; le
 # contexte colonial (comptes du Sénégal, arrêté de Côte d'Ivoire) n'est que du contexte.
@@ -194,7 +193,7 @@ etapes:
       n°2011-036 et la loi n°96-058 (art. 23). Pas de clause d'effet (art. 24 : « sera
       enregistrée et publiée ») : date de publication.
     date_effet: "2026-09-11"   # règle 3 (ordonnance du 4 septembre 2026)
-    portee: etape              # Q5 : taxe-fonciere.yml la classe en rupture (non modifié)
+    portee: etape              # Q5 tranchée (26/12/2026), comme taxe-fonciere.yml
     rupture_de: patente-affectation-1997
     avant: communes 60 %, cercles 25 %, régions 15 %
     apres: communes 75 %, régions 25 % ; District de Bamako 60 % et communes du District 40 % (transitoire)
