@@ -1,0 +1,475 @@
+# Les denrées de base et les intrants agricoles {#sec-denrees}
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+import pandas as pd
+from IPython.display import Markdown
+from ppg_core import dispositif, quarto
+from ppg_core import figtools_riche as fr
+from ppg_core.quarto import racine
+
+fr.set_cache_dir(".figcache")
+fr.charger_catalogue(racine() / "catalog.yml")
+disp = dispositif.charger(racine() / "dispositifs" / "denrees-intrants.yml")
+PLAFONDS = "prix plafonds des denrées"
+ALLEGEMENTS = "allègements fiscaux sur les denrées"
+ENGRAIS = "engrais"
+```
+
+Ce chapitre réunit deux politiques par lesquelles l'État malien abaisse le prix de produits de
+première nécessité. La première s'adresse aux **consommateurs** de denrées de base : le riz, le
+sucre, l'huile alimentaire, le pain et, depuis 2022, la farine de blé, l'aliment bétail et le
+ciment. Elle ne passe par aucune dépense inscrite au budget. L'État fixe par arrêté des prix
+plafonds, à tous les stades de la commercialisation, et renonce en contrepartie à une partie des
+droits et taxes perçus à l'importation. La seconde s'adresse aux **producteurs agricoles** : depuis
+la campagne 2008-2009, l'État subventionne les engrais, que les producteurs achètent à un prix de
+cession inférieur à leur prix de marché. Cette fois, il s'agit d'un transfert budgétaire.
+
+Les deux politiques n'ont ni le même public, ni le même financeur, ni les mêmes textes ; elles se
+lisent donc en deux parties, chacune avec sa mise en place, son état du droit et ses chiffres
+(@sec-denrees-denrees et @sec-denrees-engrais). Pour les denrées, le texte fondateur est l'arrêté
+n°2021-4712/MIC-SG du 15 novembre 2021 « portant administration des prix du riz brisure non
+parfumé, de l'huile alimentaire, du sucre et du pain » [@mali2021arr4712]. Pour les engrais, aucun
+texte instituant la subvention n'est identifié : la politique est connue par une étude publiée en
+2019 [@kone2019engrais, pp. 9-10] et par les déclarations du gouvernement.
+<!-- RECHERCHE : texte instituant la subvention des engrais (Conseil des ministres de 2008,
+circulaires du ministère de l'Agriculture) (voir docs/notes/depouillement-compensation.md, Reports 4) -->
+
+::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
+Aucun des textes cités ne porte de clause d'effet distincte : chacun est daté du jour de sa
+publication au Journal officiel, la date de signature restant dans son intitulé. L'arrêté du
+15 novembre 2021 vaut ainsi à compter du [19 novembre 2021]{.insecable}, celui du 6 avril 2022 à
+compter du [29 avril 2022]{.insecable}, le décret du 7 octobre 2002 à compter du
+[10 octobre 2002]{.insecable}. La subvention des engrais se date par **campagne agricole**
+(2008-2009, 2023-2024…), comme dans les sources qui la décrivent. Les textes cités ont été
+recherchés au Journal officiel jusqu'à la fin de 2022 ; l'état du droit donné pour les prix
+plafonds est donc celui du [29 avril 2022]{.insecable}.
+:::
+
+## Vue d'ensemble {#sec-denrees-vue}
+
+Les deux politiques n'ont chacune qu'un petit nombre de textes lus. Aucune ne compte plusieurs
+ruptures : chacune se résume par un texte ou un événement fondateur et ses principales étapes
+(@tbl-denrees-etapes-denrees et @tbl-denrees-etapes-engrais).
+
+: Les denrées de base : principaux textes et étapes, 2002-2022 {#tbl-denrees-etapes-denrees}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [10 octobre 2002]{.insecable}, décret n°02-483 ([registre](#r-denrees-tva-2002)) [@mali2002dec483] | « suspension de la perception de la TVA sur certains produits » (intitulé) | TVA perçue sur le riz et le sel → perception suspendue sur 40 000 t de riz et sur le sel, jusqu'au 31 décembre 2002 | l'allègement fiscal temporaire sur une denrée importée |
+| [19 novembre 2021]{.insecable}, arrêté n°2021-4712 ([registre](#r-denrees-plafonds-2021)) [@mali2021arr4712] | « administration des prix du riz brisure non parfumé, de l'huile alimentaire, du sucre et du pain » (intitulé) | régime antérieur non établi → prix indicatifs plafonds à tous les stades sur quatre produits | les prix plafonds des denrées de base |
+| 2021-2022, sans texte identifié ([registre](#r-denrees-base-taxable-2021)) [@amap2022viechere] | objet non relevé (déclaration ministérielle) | base taxable entière → réduite de 50 % sur 300 000 t de riz, 60 000 t de sucre et 30 000 t d'huile | l'allègement des droits comme contrepartie des plafonds |
+| [29 avril 2022]{.insecable}, arrêté n°2022-0865 ([registre](#r-denrees-plafonds-2022)) [@mali2022arr0865] | « administration des prix de certaines marchandises » (intitulé) | quatre produits → onze lignes de prix, produits locaux et importés distingués ; plafonds relevés | l'extension à la farine, à l'aliment bétail et au ciment |
+
+: Les engrais : principales étapes, 2008-2024 {#tbl-denrees-etapes-engrais}
+
+| Date et source | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| campagne 2008-2009, sans texte identifié ([registre](#r-engrais-2008)) [@kone2019engrais, pp. 9-10] | objet non relevé (aucun texte identifié) | aucune subvention des engrais décrite → 51 779 t subventionnées pour 11,64 milliards de FCFA | la subvention des engrais, dans le cadre de l'« Initiative riz » |
+| campagne 2023-2024, annonce du Conseil supérieur de l'agriculture ([registre](#r-engrais-prix-2023)) [@infomatin2023csa] | objet non relevé (annonce) | prix de cession de l'engrais minéral : 15 000 F le sac de 50 kg pour le coton, 14 000 F pour les autres cultures | — |
+
+Trois traits ressortent de ces deux tableaux.
+
+- **Pour les denrées, l'État ne dépense pas : il renonce à des recettes.** Les prix plafonds ne
+  s'accompagnent d'aucun versement ; leur contrepartie est un allègement des droits à l'importation,
+  dont le manque à gagner au cordon douanier sur les produits alimentaires est chiffré par le
+  ministre des Finances à 11,882 milliards de FCFA du 1^er^ janvier au 31 juillet 2022
+  [@amap2022viechere].
+- **Pour les engrais, l'État dépense, sans texte fondateur identifié.** La subvention passe de
+  11,64 milliards de FCFA pour la campagne 2008-2009 à 36,70 milliards pour la campagne 2017-2018,
+  et les quantités subventionnées de 51 779 à 495 748 tonnes [@kone2019engrais, p. 10].
+- **Les chiffres récents ne concordent pas.** Pour la campagne 2022-2023, trois montants de la
+  subvention des intrants circulent, de 17 à plus de 57 milliards de FCFA ; ils ne portent pas sur
+  le même périmètre (@sec-denrees-engrais-etat).
+
+**Ce que pèsent ces politiques.** Pour la campagne 2017-2018, la subvention des engrais représente
+1,79 % des dépenses totales et prêts nets de l'État retracés au
+[tableau des opérations financières de l'État](#g-tofe) de 2017 et 0,35 % du PIB de la même année
+(base 2015) ; l'étude qui fournit le montant donne, sur sa propre base budgétaire, 1,57 %
+[@kone2019engrais, p. 10]. Le coût des allègements consentis sur les denrées n'est connu que pour
+les sept premiers mois de 2022 : 11,882 milliards de FCFA [@amap2022viechere]. Aucune série
+budgétaire de ces deux politiques n'est publiée dans les lois de finances relevées.
+<!-- TODO (documentaliste) : montants de la subvention des engrais 2018-2025 en source primaire
+(lois de finances, rapports d'exécution de la DGB) ; coût annuel des allègements sur les denrées. -->
+
+Le chapitre suit les deux politiques l'une après l'autre. Pour les denrées : la suspension de TVA
+de 2002 (@sec-denrees-2002), le fonctionnement des prix plafonds (@sec-denrees-plafonds), les
+arrêtés de novembre 2021 et d'avril 2022 (@sec-denrees-2021-2022), l'état du droit au 29 avril 2022
+(@sec-denrees-etat) et les allègements fiscaux à l'importation (@sec-denrees-allegements). Pour les
+engrais : l'origine de la subvention en 2008 (@sec-denrees-engrais-origine), le prix de cession
+(@sec-denrees-engrais-cession), la situation récente et ses montants discordants
+(@sec-denrees-engrais-etat) et la prise en charge des crédits d'intrants cotonniers
+(@sec-denrees-engrais-coton). La série de la subvention des engrais de 2008 à 2017 vient en fin de
+chapitre (@sec-denrees-longue).
+
+Pour la TVA et les droits de douane qui frappent ces produits hors mesure temporaire, voir le
+[chapitre « Les impôts indirects » du volume « Fiscalité »](../fiscalite/_impots_indirects.html#sec-indirects).
+
+## Les denrées de base {#sec-denrees-denrees}
+
+La politique des denrées de base vise les consommateurs. Elle combine deux instruments. Le premier
+est l'**administration des prix** : le ministre chargé du Commerce fixe par arrêté, pour une liste
+de produits, des prix indicatifs plafonds qui s'imposent à tous les stades de la commercialisation,
+du grossiste au détaillant. Le second est l'**allègement fiscal temporaire à l'importation** :
+suspension de la [taxe sur la valeur ajoutée](#g-tva) (TVA), réduction de la base sur laquelle
+sont liquidés les droits, exonération partielle des droits de douane. Le premier instrument est le
+cœur du dispositif, parce qu'il est le seul à reposer sur des textes récents lus ; le second en est
+la contrepartie, et c'est par lui que la politique coûte au budget.
+
+<!-- TODO (documentaliste) : antécédents de l'administration des prix des denrées (période
+coloniale, années 1960-2000) et base légale de l'administration des prix (texte sur la concurrence
+et les prix ?). -->
+
+### La suspension de la TVA sur le riz et le sel, 2002 {#sec-denrees-2002}
+
+Le premier allègement sur des denrées de base identifié au Journal officiel date d'octobre 2002.
+Par le décret n°02-483 du 7 octobre 2002, l'État suspend la perception de la TVA sur le riz, pour
+l'importation d'un contingent de 40 000 tonnes conduite comme une « opération spéciale », et sur le
+sel, jusqu'au 31 décembre 2002 [@mali2002dec483, art. 1-2] ([10 octobre 2002](#r-denrees-tva-2002)).
+La mesure porte donc sur une quantité déterminée de riz et sur une durée de moins de trois mois :
+elle ne modifie ni le taux de la TVA ni la liste des produits exonérés du Code général des impôts,
+mais suspend la perception de l'impôt sur une opération désignée.
+
+Le décret de 2002 ne fixe aucun prix de vente : il allège la charge fiscale de l'importateur sans
+lui imposer en retour de prix plafond. Ce lien entre allègement fiscal et prix administré
+n'apparaît dans les textes relevés qu'à partir de 2021.
+
+**Entre 2002 et 2021**, aucun texte d'administration des prix des denrées ni d'allègement fiscal
+temporaire sur ces produits n'est identifié au Journal officiel.
+<!-- RECHERCHE : textes d'administration des prix ou d'allègement fiscal sur les denrées entre 2003
+et 2020 (voir docs/notes/depouillement-compensation.md, Recherches et couverture) -->
+
+### Comment jouent les prix plafonds {#sec-denrees-plafonds}
+
+Un **prix indicatif plafond** est le prix maximal auquel un produit peut être vendu à un stade donné
+de la commercialisation. Les arrêtés de 2021 et de 2022 en fixent deux par produit : un prix de
+gros, exprimé par conditionnement (sac de 50 kg, bidon de 20 litres, tonne), et un prix de détail,
+exprimé au kilogramme, au litre ou à la pièce [@mali2021arr4712 ; @mali2022arr0865]. Ils valent
+« à tous les stades » : le grossiste comme le détaillant y sont tenus. L'arrêté de 2022 renvoie,
+pour les infractions, aux sanctions prévues « conformément à la réglementation en vigueur »
+[@mali2022arr0865, art. 2].
+
+Le mécanisme ne comporte aucun transfert. L'État n'achète ni ne revend le produit et ne verse rien
+aux commerçants ; ce sont les marges des importateurs et des distributeurs qui absorbent l'écart
+entre le prix plafond et le prix qui se serait formé sans lui. La contrepartie consentie par l'État
+est fiscale. Pour le sucre, le projet de loi de finances pour 2026 décrit explicitement le lien :
+il mentionne « l'exonération de 25 % des droits de douane accordée par le gouvernement en
+contrepartie de la fixation de prix plafonds pour le sucre » [@mali2025plf2026, p. 794]. Pour le
+riz, le sucre et l'huile, la réduction de moitié de la base taxable annoncée en 2022 joue le même
+rôle (@sec-denrees-allegements).
+
+Le coût de la politique ne se lit donc pas dans les dépenses de l'État mais dans ses recettes : il
+s'agit de droits et de taxes non perçus à l'importation.
+
+### Des plafonds de novembre 2021 à ceux d'avril 2022 {#sec-denrees-2021-2022}
+
+En novembre 2021, l'État fixe pour la première fois dans les textes relevés des prix plafonds sur
+des denrées de base. L'arrêté n°2021-4712/MIC-SG du 15 novembre 2021, pris par le ministre de
+l'Industrie et du Commerce, vise quatre produits : le riz brisure non parfumé importé, l'huile
+alimentaire importée, le sucre importé et le pain [@mali2021arr4712]
+([19 novembre 2021](#r-denrees-plafonds-2021)). Le riz est plafonné à 15 000 F le sac de 50 kg en
+gros et à 350 F le kg au détail ; l'huile à 17 000 F le bidon de 20 litres et à 1 000 F le litre ;
+le sucre à 22 500 F le sac de 50 kg et à 500 F le kg ; le pain à 200 F la miche de 300 g en gros
+et à 250 F au détail, la miche de 125 g à 100 F et 125 F.
+
+Le contexte de ces mesures est celui que le gouvernement décrit, en août 2022, comme ses « efforts
+contre la vie chère » : lors d'une conférence de presse commune, les ministres du Commerce et des
+Finances présentent ensemble les prix plafonds, les allègements à l'importation et les subventions
+à l'électricité, aux carburants et aux intrants [@amap2022viechere].
+
+**Entre novembre 2021 et avril 2022**, la liste s'étend et les plafonds montent. L'arrêté
+n°2022-0865/MIC-SG du 6 avril 2022, « portant administration des prix de certaines marchandises »
+[@mali2022arr0865] ([29 avril 2022](#r-denrees-plafonds-2022)), apporte trois changements. Il
+distingue d'abord, pour le sucre et l'huile, le produit local du produit importé, le local étant
+plafonné plus bas. Il relève ensuite les plafonds : le sucre importé passe de 500 à 600 F le kg au
+détail, l'huile importée de 1 000 à 1 200 F le litre, le riz de 350 à 375 F le kg. Il ajoute enfin
+trois produits : la farine de blé (25 000 F le sac de 50 kg), l'aliment bétail (9 000 F le sac) et
+le ciment (105 000 F la tonne pour le ciment local, 115 000 F pour le ciment importé). Avec le
+ciment, l'administration des prix déborde le champ alimentaire : la même procédure sert à plafonner
+le prix d'un matériau de construction.
+
+Le @tbl-denrees-plafonds met les deux arrêtés en regard.
+
+: Prix indicatifs plafonds des arrêtés de novembre 2021 et d'avril 2022 (FCFA) {#tbl-denrees-plafonds}
+
+| Produit | Unité | Arrêté de 2021<br>(gros / détail) | Arrêté de 2022<br>(gros / détail) |
+|---|---|---|---|
+| Riz brisure non parfumé | sac de 50 kg (2021), tonne (2022) / kg | 15 000 / 350 | 350 000 / 375 |
+| Sucre importé | sac de 50 kg / kg | 22 500 / 500 | 27 500 / 600 |
+| Sucre local | sac de 50 kg / kg | — | 23 000 / 500 |
+| Huile alimentaire importée | bidon de 20 l / litre | 17 000 / 1 000 | 22 000 / 1 200 |
+| Huile alimentaire locale | bidon de 20 l / litre | — | 18 000 / 1 000 |
+| Pain, grande miche | miche de 300 g (2021), de 250 g (2022) | 200 / 250 | 270 |
+| Pain, petite miche | miche de 125 g | 100 / 125 | 135 |
+| Farine de blé | sac de 50 kg | — | 25 000 |
+| Aliment bétail | sac | — | 9 000 |
+| Ciment local / importé | tonne | — | 105 000 / 115 000 |
+
+Source : arrêté n°2021-4712/MIC-SG du 15 novembre 2021 [@mali2021arr4712] (J.O. n°35 du
+19 novembre 2021, p. 1411) ; arrêté n°2022-0865/MIC-SG du 6 avril 2022, art. 1 [@mali2022arr0865]
+(J.O. n°11 du 29 avril 2022, p. 447).
+
+*Note de lecture.* Les unités ne sont pas les mêmes d'un arrêté à l'autre et ne sont pas
+harmonisées ici : le riz est plafonné au sac de 50 kg en 2021 et à la tonne en 2022 ; la grande
+miche de pain pèse 300 g en 2021 et 250 g en 2022. En 2021, seuls le sucre et l'huile importés sont
+visés ; le riz l'est comme produit importé en 2021, sans mention d'origine en 2022. Pour le pain,
+l'arrêté de 2022 donne un seul prix par miche, sans distinguer gros et détail. « — » : produit non
+visé par l'arrêté. Les deux arrêtés étant séparés de cinq mois, les montants sont donnés en FCFA
+courants.
+
+### L'état du droit au 29 avril 2022 {#sec-denrees-etat}
+
+Au [29 avril 2022]{.insecable}, onze lignes de prix indicatifs plafonds s'appliquent, à tous les
+stades, au riz brisure non parfumé, au sucre et à l'huile alimentaire (locaux et importés), à la
+farine de blé, au pain, à l'aliment bétail et au ciment ; leurs montants sont ceux de la dernière
+colonne du @tbl-denrees-plafonds [@mali2022arr0865]. Ils concernent tous les commerçants qui vendent
+ces produits, en gros ou au détail, et, par leurs achats, l'ensemble des consommateurs, sans
+condition de revenu ni de lieu. Aucun texte postérieur modifiant ces plafonds n'est identifié au
+Journal officiel ; les montants applicables après avril 2022 ne sont donc pas établis ici.
+<!-- RECHERCHE : arrêté de 2023 relevant les plafonds du sucre et de l'huile (ramadan 2023) et
+textes postérieurs à avril 2022 (voir docs/notes/depouillement-compensation.md, Reports 3) -->
+<!-- TODO (documentaliste) : la presse (allAfrica, 22 mars 2023 ; Mali24) rapporte des plafonds
+relevés pour le ramadan 2023 (sucre importé 30 000 F le sac, huile 21 000 F le bidon) : arrêté à
+identifier avant toute publication. -->
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(
+    disp, "2022-04-29", regime=PLAFONDS,
+    legende="Prix plafonds des denrées : les textes en vigueur au 29 avril 2022 "
+            "{#tbl-denrees-etat-plafonds}"))
+```
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Prix plafonds des denrées de base : les textes, date par date, 2021-2022",
+    regime=PLAFONDS, ancres=True))
+```
+
+### Les allègements fiscaux à l'importation {#sec-denrees-allegements}
+
+L'allègement fiscal est la contrepartie des prix plafonds et, à la différence de ceux-ci, il coûte
+à l'État des recettes. Il prend trois formes dans les sources relevées, dont une seule repose sur un
+texte lu.
+
+La première est la **suspension de la perception de la TVA** sur une opération désignée, dont le
+décret de 2002 est le seul exemple lu (@sec-denrees-2002).
+
+La deuxième est la **réduction de la base taxable**, c'est-à-dire de la valeur sur laquelle sont
+liquidés les droits et taxes à l'importation. Le 11 août 2022, le ministre des Finances annonce une
+réduction de 50 % de la base taxable à l'importation de 300 000 tonnes de riz, de 60 000 tonnes de
+sucre et de 30 000 tonnes d'huile alimentaire, ainsi que la suspension de la TVA sur les graines de
+coton [@amap2022viechere] ([2021-2022](#r-denrees-base-taxable-2021)). Aucun décret ni arrêté
+portant ces mesures n'est identifié : leur date d'effet, leur durée et leur base juridique ne sont
+donc pas établies. Le même ministre en chiffre le coût : sur un manque à gagner total de
+115,684 milliards de FCFA au cordon douanier du 1^er^ janvier au 31 juillet 2022, 11,882 milliards
+portent sur les produits alimentaires et 2,846 milliards sur les graines de coton, le reste
+(100,956 milliards) sur les produits pétroliers [@amap2022viechere].
+<!-- RECHERCHE : textes de la réduction de 50 % de la base taxable (riz, sucre, huile) et de la
+suspension de la TVA sur les graines de coton, 2021-2022 (voir docs/notes/depouillement-compensation.md,
+Reports 3) -->
+
+La troisième est l'**exonération partielle des droits de douane** : le projet de loi de finances
+pour 2026 fait état d'une exonération de 25 % des droits de douane sur le sucre, accordée « en
+contrepartie de la fixation de prix plafonds » [@mali2025plf2026, p. 794]
+([registre](#r-denrees-sucre-25)). Sa date et son texte ne sont pas donnés par ce document.
+
+Ces chiffres de 2022 sont des déclarations officielles faites hors du Journal officiel ; ils ne
+s'inscrivent dans aucune série et portent sur sept mois. Aucune série annuelle du coût de ces
+allègements n'est publiée dans les documents budgétaires relevés.
+<!-- TODO (documentaliste) : série annuelle des manques à gagner sur les denrées (rapports sur les
+dépenses fiscales, DGD) ; à défaut, TODO pour la construire. -->
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Allègements fiscaux sur les denrées importées : textes et annonces, 2002-2026",
+    regime=ALLEGEMENTS, ancres=True))
+```
+
+## La subvention des engrais {#sec-denrees-engrais}
+
+La seconde politique vise les producteurs agricoles. L'État prend en charge une partie du prix des
+engrais, que les producteurs achètent à un **prix de cession** fixé pour chaque campagne agricole,
+inférieur au prix du marché. À la différence des prix plafonds, il s'agit d'une dépense budgétaire.
+Son fondement juridique n'est pas établi : aucun texte instituant la subvention, en fixant les
+bénéficiaires ou les modalités, n'est identifié. Ses bénéficiaires, ses montants et son évolution
+sont donc décrits d'après une étude et d'après les déclarations du gouvernement.
+
+### L'origine : la crise alimentaire de 2007-2008 et l'« Initiative riz » {#sec-denrees-engrais-origine}
+
+La subvention naît d'une crise. Selon l'étude de Koné, Thériault, Kergna et Smale, l'État lance en
+2008, après la crise alimentaire de 2007-2008, l'« Initiative riz », et subventionne les engrais dès
+la campagne 2008-2009 [@kone2019engrais, pp. 9-10] ([campagne 2008-2009](#r-engrais-2008)). Pour
+cette première campagne, 51 779 tonnes d'engrais sont subventionnées, pour un montant de
+11,64 milliards de FCFA, selon les données du ministère de l'Agriculture reprises par l'étude
+[@kone2019engrais, p. 10]. L'« Initiative riz » apparaît au Journal officiel comme programme et
+comme cellule technique, sans texte qui fixe la subvention.
+
+<!-- TODO (documentaliste) : antécédents de la subvention des intrants avant 2008 (y compris
+filière coton) ; le dépouillement n'en donne aucun. -->
+
+**Entre la campagne 2008-2009 et la campagne 2017-2018**, la subvention s'étend : les quantités
+subventionnées sont multipliées par près de dix et le montant par trois, avant de se stabiliser
+entre 31 et 38 milliards de FCFA par an à partir de 2011 ; la série complète est donnée en fin de
+chapitre (@sec-denrees-longue).
+
+### Le prix de cession {#sec-denrees-engrais-cession}
+
+Le producteur paie l'engrais à un **prix de cession**, annoncé pour chaque campagne. Pour la campagne
+2023-2024, le Conseil supérieur de l'agriculture, réuni le 5 juin 2023, annonce un prix de cession
+de l'engrais minéral de 15 000 F le sac de 50 kg pour le coton et de 14 000 F pour les autres
+cultures, et de 2 500 à 3 000 F pour l'engrais organique [@infomatin2023csa]
+([campagne 2023-2024](#r-engrais-prix-2023)). Ce prix est connu par la presse qui rend compte de
+la réunion ; aucun texte qui le fixe n'est identifié.
+<!-- TODO (documentaliste) : série des prix de cession par campagne (2008-2026) en source primaire ;
+les valeurs de 2022-2023 (12 500 F), 2025 (14 000 F) et 2026 (15 000 F) et les prix négociés de 2023
+(NPK, urée, DAP) ne sont connus que par des extraits de presse à vérifier. Montants courants et
+constants une fois la série établie. -->
+
+### La situation récente et des montants discordants {#sec-denrees-engrais-etat}
+
+La subvention se poursuit dans les années 2020. Le rapport de la Cour suprême sur l'exécution de la
+loi de finances pour 2023 décrit l'exercice comme marqué par « le filet social JIGISEME JIRI et des
+subventions (carburant, engrais et semences) », sans en donner le montant
+[@mali2023courexecution, p. 8]. Les projets de loi de finances pour 2026 et pour 2027 mentionnent le
+« soutien à l'agriculture à travers la subvention des intrants agricoles », également sans montant
+[@mali2025plf2026, p. 309 ; @mali2026plf2027, p. 297].
+
+::: {.callout-important title="La subvention des intrants en 2022 : trois montants incompatibles"}
+Pour 2022, trois montants de la subvention des intrants agricoles circulent, qui ne peuvent être
+tous exacts sur un même périmètre :
+
+- « plus de 57 milliards de F CFA pour la subvention aux intrants agricoles », selon le ministre des
+  Finances, le 11 août 2022 [@amap2022viechere] ;
+- 54,9 milliards de FCFA, sur un financement total de la campagne 2022-2023 de 456 milliards, selon
+  le site d'information Malijet ;
+- 17 milliards de FCFA « pour la campagne 2022/2023 », selon l'Agence Ecofin.
+
+Ces montants peuvent porter sur des périmètres différents : la campagne, la subvention globale ou
+un supplément lié à la hausse des prix des engrais. Aucune source budgétaire primaire ne permet de
+les départager ; aucun n'est retenu ici comme montant de la subvention.
+:::
+<!-- TODO (bibliographe) : références des articles de Malijet (54,9 Md) et d'Agence Ecofin
+(17 Md ; repris par Orbite Info) ; statut A au dépouillement (extraits non lus en entier). -->
+<!-- TODO (documentaliste) : montant de la subvention des intrants 2022 en source primaire (loi de
+finances rectificative, exécution DGB) pour départager 57 / 54,9 / 17 Md. -->
+
+### La prise en charge des crédits d'intrants cotonniers {#sec-denrees-engrais-coton}
+
+À côté de la subvention des engrais, l'État soutient la filière cotonnière par d'autres canaux. Le
+ministre des Finances fait état, le 11 août 2022, de 87 milliards de FCFA consacrés à la relance de
+la filière coton [@amap2022viechere]. En juin 2023, l'État annonce la prise en charge, pour
+10 milliards de FCFA, des crédits d'intrants contractés sur les superficies cotonnières perdues
+[@infomatin2023csa]. Ces deux soutiens sont connus par des déclarations rapportées par la presse ;
+aucun texte qui les porte n'est identifié, et leur rapport avec la subvention des engrais n'est pas
+précisé par ces sources.
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.registre_md(
+    disp, "Subvention des engrais : étapes et sources, campagnes 2008-2009 à 2023-2024",
+    regime=ENGRAIS, ancres=True))
+```
+
+## Longue période {#sec-denrees-longue}
+
+Une seule famille de chiffres décrit ces politiques sur plusieurs années : celle des études. Aucune
+série budgétaire (lois de finances, tableau des opérations financières de l'État) n'isole la
+subvention des engrais ou le coût des allègements sur les denrées dans les documents relevés.
+
+### La subvention des engrais selon Koné et al. (2019), campagnes 2008-2009 à 2017-2018 {#sec-denrees-longue-kone}
+
+L'étude de Koné, Thériault, Kergna et Smale reproduit, dans son tableau 2, les quantités d'engrais
+subventionnées et le montant de la subvention pour chaque campagne de 2008-2009 à 2017-2018, d'après
+les données du ministère de l'Agriculture [@kone2019engrais, p. 10]. Elle rapporte aussi la
+subvention au budget de l'État : 1,1 % en 2008, 1,57 % en 2017, 1,96 % en moyenne sur la période
+(« 2 % ») [@kone2019engrais, p. 10], sur une base budgétaire qu'elle définit elle-même. La
+@fig-denrees-engrais rapporte en outre les mêmes montants aux dépenses totales et prêts nets de
+l'État et au PIB.
+
+```{python}
+#| label: fig-denrees-engrais
+#| echo: false
+#| output: asis
+# Données saisies d'après Koné et al. (2019), tableau 2 p. 10 ; dénominateurs (TOFE, PIB base 2015)
+# lus dans le cache du dépôt et parts précalculées dans le figdata (la cellule ne calcule rien).
+df = pd.read_csv("figdata/denrees-engrais.csv", comment="#")
+fr.register_provenance(
+    "denrees-engrais",
+    titre="Subvention des engrais : quantités et montants, campagnes 2008-2009 à 2017-2018",
+    sources=["kone2019engrais"], unite="tonnes ; milliards FCFA courants", perimetre="Mali",
+    caveats="Étude (famille « études ») sur données du ministère de l'Agriculture ; "
+            "campagne N/N+1 rapportée à l'année civile N.")
+annees = df["Année"].tolist()
+v_montant = quarto.figure_serie(
+    annees, df["Subvention (Md FCFA courants)"].tolist(), xlabel="Campagne (année de début)",
+    ylabel="Milliards de FCFA courants")
+v_part = quarto.figure_series(
+    annees, {"Part de la dépense de l'État (TOFE)": df["Part de la dépense de l'État (%)"].tolist(),
+             "Part du PIB (base 2015)": df["Part du PIB (%)"].tolist()},
+    xlabel="Campagne (année de début)", ylabel="%")
+v_tonnes = quarto.figure_serie(
+    annees, df["Quantités subventionnées (t)"].tolist(), xlabel="Campagne (année de début)",
+    ylabel="Tonnes d'engrais subventionnées")
+Markdown(quarto.figure_tabs(
+    [("Montant", v_montant), ("Part de la dépense de l'État et du PIB", v_part),
+     ("Quantités", v_tonnes)],
+    df, slug="denrees-engrais-serie",
+    series_ids=("denrees-engrais", "ml.tofe_depenses", "ml.pib_nominal"),
+    generated="{{< meta date >}}",
+    caption=("Subvention des engrais au Mali, campagnes 2008-2009 à 2017-2018 : montant "
+             "(milliards de FCFA courants), part de la dépense de l'État et du PIB (%), "
+             "quantités subventionnées (tonnes)"),
+    sources_md=("- Montants et quantités : Koné, Thériault, Kergna et Smale (2019), tableau 2, "
+                "d'après le ministère de l'Agriculture [@kone2019engrais, p. 10].\n"
+                "- Dépenses totales et prêts nets de l'État : BCEAO, base EDEN, TOFE "
+                "[@bceaoeden].\n"
+                "- PIB nominal : INSTAT, comptes nationaux SCN 2008, base 2015 "
+                "[@instat2026cnscn2008]."),
+    note_lecture=(
+        "Montants et quantités viennent d'une étude (famille « études »), non d'un document "
+        "budgétaire ; ils sont donnés par campagne agricole, rapportée ici à l'année civile de son "
+        "début (2008 pour 2008-2009). Part de la dépense de l'État : montant de la subvention "
+        "divisé par les dépenses totales et prêts nets de l'État (TOFE, BCEAO, réalisations), "
+        "première échelle retenue parce qu'elle ne dépend d'aucune base des comptes nationaux ; "
+        "elle diffère de la part du budget publiée par l'étude (1,1 % en 2008, 1,57 % en 2017), "
+        "calculée sur une autre base. Part du PIB : PIB nominal en base 2015 (SCN 2008), série "
+        "rétropolée par l'INSTAT, un seul segment de base sur la période ; voir l'annexe "
+        "[« Les comptes nationaux »](../fiscalite/_annexe_comptes_nation.html#sec-comptes-nation). "
+        "Parts calculées, non observées. Agrégat donné en FCFA courants, sans conversion en "
+        "monnaie constante. La subvention commence avec la campagne 2008-2009, première année de "
+        "la série."),
+))
+```
+
+**Le montant triple en neuf campagnes, puis plafonne.** La subvention passe de 11,64 milliards de
+FCFA pour la campagne 2008-2009 à 31,00 milliards en 2011-2012, puis reste comprise entre 34,08 et
+38,00 milliards jusqu'en 2017-2018 (36,70 milliards) ; les quantités subventionnées, elles,
+continuent de croître, de 51 779 tonnes en 2008-2009 à 254 807 tonnes en 2012-2013 et à
+495 748 tonnes en 2017-2018 (@fig-denrees-engrais). **Rapportée à la dépense de l'État**, la
+subvention passe de 1,41 % en 2008 à un maximum de 3,62 % en 2012, année où les dépenses totales et
+prêts nets de l'État retombent à 995,5 milliards de FCFA, puis redescend à 1,79 % en 2017.
+**Rapportée au PIB**, elle passe de 0,23 % en 2008 à 0,48 % en 2012, puis à 0,35 % en 2017
+(@fig-denrees-engrais). Les parts calculées sur le TOFE sont supérieures à celles que publie
+l'étude (1,41 % contre 1,1 % en 2008, 1,79 % contre 1,57 % en 2017) : les deux mesures reposent sur
+des dénominateurs différents et ne se raccordent pas.
+
+Après la campagne 2017-2018, la série s'interrompt : aucun montant annuel de la subvention n'est
+établi par une source primaire (@sec-denrees-engrais-etat).
+<!-- TODO (documentaliste) : prolonger la série 2018-2025 (lois de finances, exécution DGB) ; nature
+du dénominateur « budget de l'État » de l'étude (Koné et al. 2019, p. 10) à préciser. -->
+
+## Base législative {.unnumbered}
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "mali2000ord019",
+      "type": "legislation",
+      "title": "Ordonnance n°00-019/P-RM du 15 mars 2000",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            3,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 du 7 juin 2011",
+      "page": "4-13",
+      "URL": "https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf"
+    },
+    {
+      "id": "mali2000ord021",
+      "type": "legislation",
+      "title": "Ordonnance n°00-021/P-RM du 15 mars 2000 instituant la Commission de régulation de l'électricité et de l'eau",
+      "issued": {
+        "date-parts": [
+          [
+            2000,
+            3,
+            15
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°4 du 7 juin 2011",
+      "URL": "https://sgg-mali.ml/JO/2011/mali-jo-2011-04-sp.pdf"
+    },
+    {
+      "id": "cree2004dir0003",
+      "type": "legislation",
+      "title": "Directive n°04-0003/C-CREE du 18 mai 2004",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            5,
+            18
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°7 d'octobre 2004",
+      "page": "47-49",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-07-sp.pdf"
+    },
+    {
+      "id": "cree2009dir001",
+      "type": "legislation",
+      "title": "Directive n°09-001/C-CREE du 26 mai 2009",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            5,
+            26
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°23 du 5 juin 2009",
+      "page": "921-923",
+      "URL": "https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf"
+    },
+    {
+      "id": "cree2013dir001",
+      "type": "legislation",
+      "title": "Directive n°13-001/C-CREE du 6 février 2013",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            2,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, numéro spécial n°2 de février 2013",
+      "page": "2-5",
+      "URL": "https://sgg-mali.ml/JO/2013/mali-jo-2013-02-sp.pdf"
+    },
+    {
+      "id": "cree2014dir001",
+      "type": "legislation",
+      "title": "Directive n°14-001/C-CREE du 20 juin 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            6,
+            20
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°27 du 4 juillet 2014",
+      "page": "1060-1063",
+      "URL": "https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf"
+    },
+    {
+      "id": "cree2014dir002",
+      "type": "legislation",
+      "title": "Directive n°14-002/C-CREE du 25 novembre 2014",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            11,
+            25
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°49 du 5 décembre 2014",
+      "page": "1957-1958",
+      "URL": "https://sgg-mali.ml/JO/2014/mali-jo-2014-49.pdf"
+    },
+    {
+      "id": "cree2019dir001",
+      "type": "legislation",
+      "title": "Directive n°19-001/C-CREE du 23 juillet 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            7,
+            23
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°22 de 2019",
+      "page": "842-844",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-22.pdf"
+    },
+    {
+      "id": "cree2019dir002",
+      "type": "legislation",
+      "title": "Directive n°19-002/C-CREE du 8 août 2019",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            8,
+            8
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°37 du 5 novembre 2019",
+      "page": "1454-1455",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf"
+    },
+    {
+      "id": "mali2022loi051",
+      "type": "legislation",
+      "title": "Loi n°2022-051 du 13 décembre 2022 (loi de finances pour 2023)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            13
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°39 de 2022",
+      "page": "1550",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf"
+    },
+    {
+      "id": "maliPlf2026",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali"
+        }
+      ],
+      "title": "Projet de loi de finances 2026 — annexe « État Q » : subventions à Énergie du Mali (EDM-SA)",
+      "note": "Annexe lue p. 795-799 (pagination imprimée)"
+    },
+    {
+      "id": "maliDpbep20222024",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Ministère de l'Économie et des Finances du Mali"
+        }
+      ],
+      "title": "Document de programmation budgétaire et économique pluriannuelle (DPBEP) 2022-2024"
+    },
+    {
+      "id": "amap2022vieChere",
+      "type": "article-newspaper",
+      "author": [
+        {
+          "literal": "Agence malienne de presse (AMAP)"
+        }
+      ],
+      "title": "Mali : le gouvernement étale ses efforts contre la vie chère",
+      "container-title": "AMAP",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            12
+          ]
+        ]
+      },
+      "URL": "https://amap.ml/2022/08/12/mali-le-gouvernement-etale-ses-efforts-contre-la-vie-chere/"
+    }
+  ]
+}

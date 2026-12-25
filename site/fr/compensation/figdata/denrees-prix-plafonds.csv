@@ -1,0 +1,17 @@
+# Figure-data — généré le 2026-12-25
+# séries : denrees-prix-plafonds
+# sources (citation) : arrêté n°2021-4712/MIC-SG du 15 novembre 2021 (J.O. n°35 du 19 novembre 2021, p. 1411) ; arrêté n°2022-0865/MIC-SG du 6 avril 2022 (J.O. n°11 du 29 avril 2022, p. 447)
+# fiches : docs/notes/depouillement-compensation.md § 3.1
+# méthode/hypothèses : valeurs reprises telles que fixées par chaque arrêté, unités non harmonisées ; cellule vide = produit ou origine non visé par l'arrêté
+Produit,Origine,Unité (gros),Prix de gros 2021 (FCFA),Prix de gros 2022 (FCFA),Unité (détail),Prix de détail 2021 (FCFA),Prix de détail 2022 (FCFA)
+Riz brisure non parfumé,importé (2021) ; non précisé (2022),sac de 50 kg (2021) ; tonne (2022),15000,350000,kg,350,375
+Sucre,importé,sac de 50 kg,22500,27500,kg,500,600
+Sucre,local,sac de 50 kg,,23000,kg,,500
+Huile alimentaire,importée,bidon de 20 l,17000,22000,litre,1000,1200
+Huile alimentaire,locale,bidon de 20 l,,18000,litre,,1000
+Pain,—,miche de 300 g (2021) ; miche de 250 g (2022),200,270,miche de 300 g (2021),250,
+Pain (petite miche),—,miche de 125 g,100,135,miche de 125 g,125,
+Farine de blé,—,sac de 50 kg,,25000,,,
+Aliment bétail,—,sac,,9000,,,
+Ciment,local,tonne,,105000,,,
+Ciment,importé,tonne,,115000,,,

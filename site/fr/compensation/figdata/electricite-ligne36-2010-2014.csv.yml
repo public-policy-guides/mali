@@ -1,0 +1,10 @@
+series: [electricite-etat-q-ligne36]
+sources:
+  - "Projet de loi de finances 2026, annexe « État Q », tableau des autres indicateurs d'EDM-SA, ligne 36 (subvention), p. 799, millions de F CFA"
+citations: [mali2025plf2026]
+fiches: [docs/notes/depouillement-compensation.md]
+caveats:
+  - "Segment distinct de la série 2015-2024 du tableau p. 796 : autre tableau de la même annexe, non raccordé."
+  - "La ligne 36 donne aussi 340 000 pour 2017 (34 000 au tableau p. 796 : coquille probable, non corrigée ici), 25 000 pour 2022 (45 000 au tableau p. 796) et 30 000 pour 2025 « au 30 juin »."
+  - "La directive CREE 13-001 cite une subvention d'exploitation de 20 Md F CFA pour 2012 et de 2,3 Md « à titre provisoire » pour 2013 : périmètres non rapprochés de la ligne 36 (30 000 et 59 248,6 M)."
+generated: 2026-12-25
