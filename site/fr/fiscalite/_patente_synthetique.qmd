@@ -10,22 +10,17 @@ PATENTE = dispositif.charger(racine() / "dispositifs" / "patente.yml")
 SYNTH = dispositif.charger(racine() / "dispositifs" / "impot-synthetique.yml")
 ```
 
-<!-- TODO (terminologue) : ancres de glossaire à créer puis à poser à la première occurrence :
-patente, droit fixe, droit proportionnel, valeur locative, classe exceptionnelle (patente), zone
-(tarif), licence, impôt synthétique, effet libératoire, vignette, réel simplifié, taxe de voirie,
-collectivités territoriales. Seules #g-aof, #g-soudan-francais et #g-tva existent. -->
-
-La **contribution des patentes** est l'impôt que paie, chaque année, toute personne qui exerce au
+La **[contribution des patentes](#g-patente)** est l'impôt que paie, chaque année, toute personne qui exerce au
 Mali un commerce, une industrie ou une profession. Elle est « annuelle et personnelle » et se
-compose de deux éléments : un **droit fixe**, lu dans un tarif selon l'activité, le chiffre
-d'affaires et le lieu d'exercice, et un **droit proportionnel** égal à 10 % de la valeur locative
+compose de deux éléments : un **[droit fixe](#g-droit-fixe)**, lu dans un tarif selon l'activité, le chiffre
+d'affaires et le lieu d'exercice, et un **[droit proportionnel](#g-droit-proportionnel)** égal à 10 % de la [valeur locative](#g-valeur-locative)
 des locaux professionnels [@mali1999loi011, art. 276 ; @maliDgiCgiConsolide, art. 130 et 134]. Elle
-s'accompagne d'une **licence**, due par ceux qui vendent des boissons alcooliques ou fermentées.
-Depuis 1997, son produit ne va pas au budget de l'État mais à celui des collectivités territoriales :
+s'accompagne d'une **[licence](#g-licence)**, due par ceux qui vendent des boissons alcooliques ou fermentées.
+Depuis 1997, son produit ne va pas au budget de l'État mais à celui des [collectivités territoriales](#g-collectivites-territoriales) :
 communes, cercles, régions et District de Bamako [@mali1996loi058, art. 1 et 5 ; @mali1996loi051,
 art. 5].
 
-L'**impôt synthétique** est l'autre face du même champ. C'est un régime forfaitaire réservé aux
+L'**[impôt synthétique](#g-impot-synthetique)** est l'autre face du même champ. C'est un régime forfaitaire réservé aux
 exploitants individuels dont le chiffre d'affaires reste sous un plafond (30 millions de francs CFA
 en 1999). L'exploitant y acquitte, en une seule fois et avant le 31 mars, une somme fixée par un
 tarif, qui le libère de la patente, de la licence, de la [taxe sur la valeur ajoutée](#g-tva) et des
@@ -79,7 +74,7 @@ produit avant 1996 (plan, Q2). -->
 Trois traits résument le régime.
 
 - **La patente associe un droit fixe et un droit proportionnel.** Le droit fixe dépend de la
-  classe, déterminée par l'activité et le chiffre d'affaires, et de la zone : 350 000 F en
+  classe, déterminée par l'activité et le chiffre d'affaires, et de la [zone](#g-zone-tarif) : 350 000 F en
   1^re^ classe à Bamako, 252 000 F dans les petites localités, selon le tarif de 1999. Le droit
   proportionnel prend 10 % de la valeur locative des locaux [@mali1999loi011, art. 276].
 - **L'impôt synthétique est un forfait libératoire.** L'exploitant individuel sous le plafond ne
@@ -176,7 +171,7 @@ Source : [@mali1999loi011, art. 276, tableau A] (J.O. n°10 du [10 mai 1999]{.in
 pp. 384-389).
 
 Note de lecture : le droit fixe s'ajoute au droit proportionnel de 10 % de la valeur locative des
-locaux professionnels. La classe exceptionnelle comporte des paliers intermédiaires entre les deux
+locaux professionnels. La [classe exceptionnelle](#g-classe-exceptionnelle) comporte des paliers intermédiaires entre les deux
 lignes données ici, pour les commerçants, fabricants, entreprises de bâtiment et travaux publics,
 installateurs et imprimeurs ; les banques et assurances, les hôtels de quatre étoiles, le loto et
 le PMU paient le palier haut quel que soit leur chiffre d'affaires, et les « autres professions »
@@ -192,7 +187,7 @@ synthétique, et les assujettis à l'impôt synthétique en sont exempts [@mali1
 Pour l'impôt synthétique, la loi réécrit les articles 173 à 185 du code. Elle pose deux régimes
 d'imposition des bénéfices industriels et commerciaux, l'impôt synthétique et le bénéfice réel ;
 elle fixe le plafond à 30 millions de francs de chiffre d'affaires hors taxes ; elle donne au
-forfait un **effet libératoire** et organise sa perception par **vignette** [@mali1999loi011,
+forfait un **[effet libératoire](#g-effet-liberatoire)** et organise sa perception par **[vignette](#g-vignette)** [@mali1999loi011,
 art. 173-184, pp. 373-380]. Ce régime est présenté en @sec-patente-synthetique.
 
 La loi entre en vigueur à deux dates : le [1^er^ janvier 1999](#r-synth-refonte-1999) pour l'impôt
@@ -291,7 +286,7 @@ commence désormais à 300 millions de francs de chiffre d'affaires au lieu de 1
 docs/notes/depouillement-patente-synthetique.md, § 2, « Écart avec 1999 ») -->
 
 Deux naissances se produisent à la frontière de la patente. Le
-[31 octobre 2005](#r-synth-reel-simplifie-2005), un régime réel simplifié s'ouvre entre l'impôt
+[31 octobre 2005](#r-synth-reel-simplifie-2005), un régime [réel simplifié](#g-reel-simplifie) s'ouvre entre l'impôt
 synthétique et le bénéfice réel (@sec-patente-synthetique et @sec-is). De 1997 à 2026, la
 répartition du produit entre collectivités est revue trois fois (@sec-patente-produit).
 
@@ -397,7 +392,7 @@ synthétique ». Selon la copie consolidée de la Direction générale des impô
 1999 répartit le forfait entre neuf impôts : l'impôt sur les bénéfices pour 50,90 %, la TVA pour
 33 %, la patente pour 10,45 %, la contribution forfaitaire des employeurs pour 2,47 %, la cotisation
 à la chambre de commerce pour 1,10 %, les retenues d'impôt sur les traitements et salaires pour 1 %,
-la taxe de voirie pour 0,55 %, la taxe de logement pour 0,35 % et la taxe de formation
+la [taxe de voirie](#g-taxe-de-voirie) pour 0,55 %, la taxe de logement pour 0,35 % et la taxe de formation
 professionnelle pour 0,18 % [@maliDgiCgiConsolide, note sous l'art. 73]. Cet arrêté n'est pas publié
 au *Journal officiel* identifié ; ses fractions ne sont donc établies que par la copie consolidée.
 <!-- RECHERCHE synthetique-arrete-1999 : arrêté n°99-0893/MF-SG au J.O. (voir

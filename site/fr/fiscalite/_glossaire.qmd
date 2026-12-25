@@ -36,6 +36,20 @@ Rénovation des comptes nationaux qui actualise l'année de base (et parfois le 
 
 *Voir aussi :* [Année de base](#g-annee-de-base), [Système de comptabilité nationale](#g-scn).
 
+## Classe exceptionnelle (patente) {#g-classe-exceptionnelle}
+
+Classe la plus élevée du tableau A du tarif des patentes, réservée aux plus gros chiffres d'affaires et à certaines activités (banques, assurances, hôtels de quatre étoiles, loto) ; son droit fixe va de 300 000 F à 1 000 000 F selon la zone et le chiffre d'affaires.
+
+*Voir aussi :* [Droit fixe](#g-droit-fixe), [Zone (tarif des patentes)](#g-zone-tarif).
+
+## Collectivités territoriales {#g-collectivites-territoriales}
+
+Communes, cercles, régions et District de Bamako, qui disposent de budgets et de ressources fiscales propres ; la patente leur est affectée depuis 1997.
+
+*Synonymes :* collectivités, collectivités locales.
+
+*Voir aussi :* [Contribution des patentes](#g-patente), [Taxe de voirie](#g-taxe-de-voirie).
+
 ## Commission de régulation de l'électricité et de l'eau (CREE) {#g-cree}
 
 Autorité de régulation instituée par l'ordonnance n°00-021/P-RM du 15 mars 2000 : elle approuve les grilles tarifaires, veille à l'équilibre du secteur et défend les usagers.
@@ -59,6 +73,34 @@ Contrat du 21 novembre 2000, approuvé par le décret n°00-580/P-RM, par lequel
 *Synonymes :* contrat de concession.
 
 *Voir aussi :* [Commission de régulation de l'électricité et de l'eau](#g-cree), [Subvention d'exploitation](#g-subvention-exploitation).
+
+## Contribution des patentes {#g-patente}
+
+Impôt annuel et personnel dû par toute personne exerçant au Mali un commerce, une industrie ou une profession, composé d'un droit fixe tiré d'un tarif et d'un droit proportionnel à la valeur locative des locaux. Son produit revient aux collectivités territoriales.
+
+*Synonymes :* patente, contribution des patentes et licences.
+
+*Voir aussi :* [Droit fixe](#g-droit-fixe), [Droit proportionnel](#g-droit-proportionnel), [Licence](#g-licence), [Impôt synthétique](#g-impot-synthetique), [Collectivités territoriales](#g-collectivites-territoriales).
+
+## Droit fixe {#g-droit-fixe}
+
+Part de la patente lue dans un tarif, selon l'activité, le chiffre d'affaires et la zone d'exercice ; elle ne dépend pas des locaux occupés.
+
+*Voir aussi :* [Contribution des patentes](#g-patente), [Zone (tarif des patentes)](#g-zone-tarif), [Classe exceptionnelle (patente)](#g-classe-exceptionnelle).
+
+## Droit proportionnel {#g-droit-proportionnel}
+
+Part de la patente égale à 10 % de la valeur locative des locaux professionnels, sans pouvoir être inférieure au quart du droit fixe.
+
+*Voir aussi :* [Contribution des patentes](#g-patente), [Valeur locative](#g-valeur-locative).
+
+## Effet libératoire {#g-effet-liberatoire}
+
+Propriété du forfait de l'impôt synthétique : son paiement libère l'exploitant des impôts et taxes des titres I et II du Code général des impôts pour l'activité visée.
+
+*Synonymes :* forfait libératoire.
+
+*Voir aussi :* [Impôt synthétique](#g-impot-synthetique).
 
 ## Fait générateur {#g-fait-generateur}
 
@@ -87,6 +129,18 @@ Impôt malien sur les revenus du travail salarié (traitements, indemnités, pri
 *Synonymes :* ITS.
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Réduction pour charge de famille](#g-quotient-familial).
+
+## Impôt synthétique {#g-impot-synthetique}
+
+Régime forfaitaire des exploitants individuels dont le chiffre d'affaires annuel hors taxes ne dépasse pas 30 millions de francs CFA : une somme fixée par un tarif, payée avant le 31 mars, remplace la patente et les autres impôts de l'activité.
+
+*Voir aussi :* [Effet libératoire](#g-effet-liberatoire), [Vignette (impôt synthétique)](#g-vignette), [Réel simplifié](#g-reel-simplifie), [Contribution des patentes](#g-patente).
+
+## Licence {#g-licence}
+
+Droit annuel dû par ceux qui vendent des boissons alcooliques ou fermentées. Elle est indépendante de la patente, et les assujettis à l'impôt synthétique en sont exemptés.
+
+*Voir aussi :* [Contribution des patentes](#g-patente), [Impôt synthétique](#g-impot-synthetique).
 
 ## Livraison en droiture {#g-droiture}
 
@@ -154,6 +208,14 @@ Mécanisme qui module l'impôt sur les traitements et salaires selon la composit
 
 *Voir aussi :* [Impôt sur les traitements et salaires](#g-impot-traitements-salaires).
 
+## Réel simplifié {#g-reel-simplifie}
+
+Régime d'imposition des bénéfices créé en 2005 pour les exploitants individuels situés entre l'impôt synthétique et le réel normal ; on y entre sur option, au taux de 35 %.
+
+*Synonymes :* mode réel simplifié.
+
+*Voir aussi :* [Impôt synthétique](#g-impot-synthetique).
+
 ## Soudan français {#g-soudan-francais}
 
 Nom colonial du territoire devenu la République du Mali en 1960. Sa fiscalité directe relevait du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
@@ -210,6 +272,12 @@ Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. 
 
 *Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
 
+## Taxe de voirie {#g-taxe-de-voirie}
+
+Taxe locale due par les assujettis à la patente, au plus 5 % de la patente ou un forfait par famille (3 000 F en 2026), qui revient aux collectivités.
+
+*Voir aussi :* [Contribution des patentes](#g-patente), [Collectivités territoriales](#g-collectivites-territoriales).
+
 ## Taxe intérieure sur les produits pétroliers (TIPP) {#g-tipp}
 
 Taxe spécifique sur les produits pétroliers mis à la consommation, instituée par la loi n°01-064 du 9 juillet 2001 ; ses taux, en F CFA par kilo net, sont fixés par arrêté du ministre chargé des Finances.
@@ -224,6 +292,12 @@ Impôt général sur la consommation, assis sur la valeur ajoutée à chaque sta
 
 *Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).
 
+## Valeur locative {#g-valeur-locative}
+
+Loyer annuel que l'on tirerait d'un local professionnel, qui sert d'assiette au droit proportionnel de la patente ; à défaut d'appréciation par le loyer, elle est fixée à 5 % de la valeur d'acquisition.
+
+*Voir aussi :* [Droit proportionnel](#g-droit-proportionnel).
+
 ## Valeurs mercuriales {#g-valeurs-mercuriales}
 
 Valeurs de référence fixées par arrêté ministériel, sur lesquelles sont assis les droits à l'importation ; celles de 2000 portent sur les hydrocarbures, par produit et par axe.
@@ -231,3 +305,15 @@ Valeurs de référence fixées par arrêté ministériel, sur lesquelles sont as
 *Synonymes :* valeurs mercuriales à l'importation.
 
 *Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp), [Office national puis Office malien des produits pétroliers](#g-onap-omap).
+
+## Vignette (impôt synthétique) {#g-vignette}
+
+Reçu et timbre adhésif délivrés par les receveurs contre le paiement du forfait de l'impôt synthétique, qui constatent la perception.
+
+*Voir aussi :* [Impôt synthétique](#g-impot-synthetique).
+
+## Zone (tarif des patentes) {#g-zone-tarif}
+
+Découpage du territoire utilisé par le tarif : la 1re zone est le District de Bamako, la 2e les chefs-lieux de région, la 3e les autres localités. Le droit fixe baisse de la 1re à la 3e zone.
+
+*Voir aussi :* [Droit fixe](#g-droit-fixe), [Classe exceptionnelle (patente)](#g-classe-exceptionnelle).
