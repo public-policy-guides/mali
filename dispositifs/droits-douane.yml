@@ -10,16 +10,23 @@ etapes:
     nature: >
       Tarif extérieur commun de l'UEMOA (union douanière des huit États membres) : droit de douane
       sur les importations hors zone, à quatre taux (0, 5, 10 et 20 %), auquel s'ajoutent la
-      redevance statistique et le prélèvement communautaire de solidarité. La bande de 35 %
-      n'apparaît qu'avec le TEC de la CEDEAO (2015). Le texte qui fixe les quotités et leur date
-      d'entrée en vigueur au Mali n'est pas identifié ici.
-    # TODO : quotités du TEC UEMOA et date d'entrée en vigueur au Mali à établir sur source primaire.
+      redevance statistique (1 %) et le prélèvement communautaire de solidarité. Le règlement
+      communautaire, directement applicable dans les États membres, fixe les quatre taux et la
+      redevance et les met en vigueur le 1er janvier 2000. La bande de 35 % n'apparaît qu'avec le
+      TEC de la CEDEAO (2015).
+    # Prélèvement communautaire de solidarité : 0,5 % à l'origine (Acte additionnel n°04/96 du
+    # 10 mai 1996, art. 16) ; l'acte qui le porte à 1 % et sa date restent à établir.
     date_effet: "2000-01-01"
     rupture: true
-    statut: a_reconstituer
+    statut: verifie
     textes:
-      - titre: Tarif extérieur commun de l'UEMOA
-        url: https://www.uemoa.int/
+      - titre: Règlement n°02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur commun de l'UEMOA
+        article: art. 7 (catégories 0 à 3 au taux de 0, 5, 10 et 20 %), art. 8 (redevance statistique de 1 %) et art. 14 (art. 7 et 8 en vigueur le 1er janvier 2000)
+        note: >
+          Copie du texte publiée par le ministère du Commerce du Sénégal. Le règlement n°02/2000/CM/UEMOA
+          du 29 juin 2000 réécrit l'art. 8 (exonérations) et garde le taux de 1 %. Texte malien
+          d'application non retrouvé.
+        url: "https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF"
 
   - periode: à partir de 2015
     nature: >
@@ -58,9 +65,10 @@ etapes:
       - titre: Prélèvement confédéral de solidarité de l'AES (PC-AES, 0,5 %)
 
 # Paramètres chiffrés (socle.repere). Bandes du TEC CEDEAO, redevance statistique et prélèvements
-# communautaires saisis d'après l'étape 2015 (OMC, WT/TPR/S/362, p. 347), comme le modèle
-# (openfisca-mali ≥ 2.2.0 : 35 % au 1er janvier 2015 ; autres bandes, RS et PCS à une date
-# conventionnelle de 2007). Valeurs du TEC de l'UEMOA (2000-2014) et PC-AES non saisis.
+# communautaires saisis d'après l'étape 2015 (OMC, WT/TPR/S/362, p. 347) ; quatre bandes et RS du
+# TEC de l'UEMOA au 1er janvier 2000 (règlement 02/97, art. 7, 8 et 14), comme le modèle
+# (openfisca-mali ≥ 3.1.0 ; PCS encore à une date conventionnelle de 2007). PCS avant 2015 et
+# PC-AES non saisis.
 parametres:
   - id: bandes
     type: ensemble
@@ -69,6 +77,11 @@ parametres:
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane
     valeurs:
+      "2000-01-01":
+        exonere: 0
+        equipements: 0.05
+        consommation_intermediaire: 0.10
+        consommation_finale: 0.20
       "2015-01-01":
         exonere: 0
         equipements: 0.05
@@ -86,7 +99,7 @@ parametres:
     champ: valeur en douane des importations hors zone
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.redevance_statistique
-    valeurs: {"2015-01-01": 0.01}
+    valeurs: {"2000-01-01": 0.01, "2015-01-01": 0.01}
   - id: prelevement_communautaire_solidarite
     libelle: Prélèvement communautaire de solidarité (UEMOA)
     champ: valeur en douane des importations hors zone
