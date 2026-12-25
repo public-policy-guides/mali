@@ -295,26 +295,28 @@ entries:
     acronyme: null
     statut: valide
     source_definition: {ref: mali2025plf2026, locator: "pp. 796-797"}
-    references: [cree2019dir001]
+    references: [cree2019dir001, mali2002dec107]
     voir_aussi: [tarif-social]
     fr:
       terme: Basse tension et moyenne tension
       definition: >
         Deux niveaux de raccordement au réseau, à grilles tarifaires distinctes : la basse tension,
         pour les ménages et petits abonnés (tarifs social et normal), la moyenne tension, pour les
-        industriels et assimilés.
+        industriels et assimilés. La moyenne tension va de 1 kV à 33 kV inclus ; la basse tension
+        comprend les tensions inférieures à 1 kV (décret n°02-107/P-RM du 5 mars 2002, art. 2).
       synonymes: [basse tension, moyenne tension, BT, MT]
 
   - id: compteur-prepaye
     acronyme: null
     statut: provisoire
-    references: [mali2025plf2026]
+    references: [mali2025plf2026, cree2014dir001]
     voir_aussi: [tarif-social]
     fr:
       terme: Compteur prépayé
       definition: >
-        Compteur dont l'abonné paie l'énergie d'avance ; en 2024, 77,9 % des clients d'EDM-SA en
-        sont équipés.
+        Compteur dont l'abonné paie l'énergie d'avance ; la grille tarifaire du 1er juillet 2014 lui
+        consacre un « tarif basse tension – prépaiement » (directive n°14-001/C-CREE, tableau E1).
+        En 2024, 77,9 % des clients d'EDM-SA en sont équipés.
       synonymes: [prépayé]
 
   - id: subvention-exploitation
