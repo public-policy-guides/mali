@@ -17,4 +17,4 @@ speciaux:
   schema_url: https://sgg-mali.ml/JO/{annee}/mali-jo-{annee}-{numero:02d}-sp.pdf
   decalage: 100
   cadence_max_par_an: 40
-  arret_apres_absents: 5
+  arret_apres_absents: 40  # trous longs constatés (2015 : 10-18 absents, 19-23 présents)
