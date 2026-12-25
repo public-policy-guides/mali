@@ -281,7 +281,7 @@
    "empreinte_cellules": "5f75d6371f1898f8814b3703600ab97302d58583",
    "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
    "figures": 4,
-   "mots_prose": 2042,
+   "mots_prose": 2201,
    "n_cellules": 517,
    "titres": [
     "Table des matières",
@@ -307,8 +307,8 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "b32df01d63468b1aa2b70a4b91405f1fca4e4091",
-   "empreinte_cellules": "a9dc61c889c13dacdb2c044cce9a0bac01cdf05c",
+   "empreinte": "09e4154943a5c2c8a2b387c2cb5ddba785c4a171",
+   "empreinte_cellules": "38fabe7f3c49af1758a84f4a5b98118c70342875",
    "empreinte_titres": "1beb3e2e1358f4c42d8edd5f68c6d543c3026ff6",
    "figures": 0,
    "mots_prose": 890,
@@ -436,11 +436,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "5625cec08b7e1471235447b39c77519a078fef1b",
-   "empreinte_cellules": "589d4ddd8ff3e925fafee62eb9d4c0d9a8ed2382",
+   "empreinte": "65cfcb7178749c17551ac9dc394fb2a3de38dd93",
+   "empreinte_cellules": "c7c3c0f20f4477f4ad7fbf545d910768bd7597e0",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2635,
+   "mots_prose": 2646,
    "n_cellules": 141,
    "titres": [
     "Table des matières",

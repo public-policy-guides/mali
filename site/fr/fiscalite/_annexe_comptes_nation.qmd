@@ -65,6 +65,15 @@ fiscal agrégé** et son rapport au PIB nominal — c'est la
 calculée à partir des deux séries publiées, pour les seules années où les deux
 séries existent.
 
+Ce ratio n'est pas le taux de pression fiscale de la surveillance multilatérale de l'UEMOA. Le contenu
+de l'agrégat « recettes fiscales » de l'Union est harmonisé depuis la décision n° 01/2022/CM/UEMOA du
+24 juin 2022 : recettes nettes des exonérations, hors prélèvements communautaires (PCS de l'UEMOA,
+prélèvement de la CEDEAO), impôts des collectivités territoriales compris, cotisations sociales exclues
+[@uemoa2022decision01]. Avant 2022, le contenu variait d'un État à l'autre : une série longue n'est pas
+comparable d'une année à l'autre sans le dire. La norme de 20 % du PIB est un critère de second rang du
+pacte de convergence de 2015 [@uemoa2015pacte], dont l'application est suspendue depuis le 27 avril
+2020 [@uemoa2020suspension] : on ne parle donc pas ici de « respect » ou de « non-respect » du critère.
+
 ```{python}
 #| echo: false
 #| output: asis

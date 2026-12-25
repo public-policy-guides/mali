@@ -39,7 +39,10 @@ etapes:
       catégorie des marchandises, et, à titre transitoire de 2015 à 2020, une taxe d'ajustement à
       l'importation (TAI) de 5 à 15 % sur 176 lignes tarifaires. S'y ajoutent la redevance
       statistique (1 %), le prélèvement communautaire de solidarité de l'UEMOA (1 %) et le
-      prélèvement communautaire de la CEDEAO (0,5 %).
+      prélèvement communautaire de la CEDEAO (0,5 %). La TAI est un droit national temporaire que
+      le règlement C/REG.1/09/13 de la CEDEAO autorise (art. 3 : cinq ans au plus, plafonnée à l'écart
+      entre le droit national antérieur et le tarif commun) ; l'acte malien qui l'applique n'est pas
+      identifié ici.
     date_effet: "2015-01-01"
     rupture: true
     statut: verifie
@@ -54,7 +57,7 @@ etapes:
       - titre: Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République du Mali
         article: tarif extérieur commun de la CEDEAO (art. 7)
         jo: J.O. de la République du Mali, spécial n°09 du 7 juillet 2022
-        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
+      # Cadre communautaire cité dans la nature (pas dans les textes : il ne fixe pas les taux) : règlement C/REG.1/09/13 du 30 septembre 2013 (CEDEAO), https://www.wto.org/english/thewto_e/acc_e/lbr_e/WTACCLBR15_LEG_45.pdf
 
   - periode: à compter de juillet 2017
     nature: >
