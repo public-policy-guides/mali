@@ -1,0 +1,16 @@
+# Figure-data — généré le 2026-12-25
+# séries : patente-synthetique-artisans
+# sources (citation) : @mali1999loi011; @mali2008loi009; @mali2010loi014
+# fiches : 
+# méthode/hypothèses : Loi n°99-011, art. 177 ; loi n°08-009 et loi n°10-014, art. 74.
+# note : Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010 (FCFA courants par an)
+Nombre d'ouvriers,1999,2008,2010
+Aucun,50 000 (moins de 2),14 700,14 700
+1,50 000,36 750,36 750
+2,120 000 (2 à 5),50 000,55 000 (2 à 3)
+3,120 000,120 000 (3 à 5),55 000
+4 à 5,120 000,120 000,85 000
+6 à 7,180 000 (6 à 10),180 000 (6 à 10),120 000
+8 à 9,180 000,180 000,180 000
+10,180 000,180 000,300 000 (au moins 10)
+Plus de 10,300 000,300 000,300 000
