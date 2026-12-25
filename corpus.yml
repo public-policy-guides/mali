@@ -1,7 +1,7 @@
 # Manifeste du corpus JO Mali pour `ppg-corpus` (socle.corpus).
 # Avant 1997 : fascicules scannés illisibles -> hors couverture du pilote.
-# Les numéros « spéciaux » ont un autre motif d'URL (ex. mali-jo-2022-09-sp.pdf) : non couverts
-# par le schéma ; à traiter via un connecteur ou à la main.
+# Les numéros « spéciaux » ont un autre motif d'URL (ex. mali-jo-2022-09-sp.pdf) : série
+# `speciaux` (spécial n°N rangé au numéro 100+N, clé mali-2022-109).
 pays: mali
 source:
   nom: Secrétariat général du Gouvernement du Mali
@@ -13,3 +13,8 @@ couverture:
 cadence_max_par_an: 60
 delai_s: 3
 destination: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali
+speciaux:
+  schema_url: https://sgg-mali.ml/JO/{annee}/mali-jo-{annee}-{numero:02d}-sp.pdf
+  decalage: 100
+  cadence_max_par_an: 40
+  arret_apres_absents: 40  # trous longs constatés (2015 : 10-18 absents, 19-23 présents)
