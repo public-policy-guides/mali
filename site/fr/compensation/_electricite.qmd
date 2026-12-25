@@ -168,7 +168,7 @@ Deux ans plus tard, la compensation porte sur une baisse. La décision n°03-005
 2003 fixe à 5 145 625 000 F CFA « le montant de la compensation de la baisse des tarifs de
 l'électricité et de l'eau potable intervenue suite à l'indexation tarifaire de 2003 » ; ce montant
 est payé en numéraire au concessionnaire par le maître d'ouvrage, selon des modalités renvoyées à
-un protocole entre eux [@cree2003dec005, art. 1 et 2]. La décision vise les décisions n°03-001 et
+un protocole entre eux [@cree2003dec005, art. 1 et 2] ([30 juillet 2003](#r-compensation-2003)). La décision vise les décisions n°03-001 et
 03-002 relatives à l'application des formules d'indexation et les directives n°03-003 et
 03-004/C-CREE du 26 février 2003, qui fixent les tarifs de l'électricité et de l'eau
 [@cree2003dec005, visas]. Ces grilles de 2003 ne sont pas lues ici, et le montant ne sépare pas
@@ -180,7 +180,7 @@ tarifaire visée à l'article 54 alinéa 4,2 » du contrat de concession et « l
 compensation visée à l'article 54 alinéa 8 », pour que les parties s'accordent sur la
 modification ou la suppression de l'indexation automatique ; à l'expiration du délai, la
 Commission se réserve de suspendre définitivement ou de modifier les conditions d'indexation
-[@cree2003dir0006, art. 1 et 2]. Ses considérants motivent la suspension : l'indice Dt de la
+[@cree2003dir0006, art. 1 et 2] ([1^er^ décembre 2003](#r-suspension-2003)). Ses considérants motivent la suspension : l'indice Dt de la
 formule a varié de plus de 50 % en 2001, ce qui impose d'actualiser la formule ; les parties
 reconnaissent « les difficultés, voire l'impossibilité d'application de cette clause » ; leur
 désaccord a contribué à la non-réalisation des investissements promis par EDM-SA ; la clause
