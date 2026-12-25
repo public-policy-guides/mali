@@ -62,14 +62,16 @@ impôts. Trois ruptures organisent l'histoire que les textes permettent de suivr
 
 | Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
 |---|---|---|---|
-| [15 janvier 1997]{.insecable} et [31 janvier 1997]{.insecable}, lois n°96-058 et n°96-051 du 16 octobre 1996 ([District](#r-patente-affectation-1997), [communes](#r-patente-affectation-communes-1997)) | intitulés non relevés | attributaire antérieur non établi → District de Bamako 60 % et communes du District 40 % ; communes hors Bamako 100 % | le produit des patentes et licences devient une ressource des budgets locaux |
+| [15 janvier 1997]{.insecable} et [31 janvier 1997]{.insecable}, lois n°96-058 et n°96-051 du 16 octobre 1996 ([District](#r-patente-affectation-1997), [communes](#r-patente-affectation-communes-1997)) | « déterminant les ressources fiscales du District de Bamako et des Communes qui le composent » ; « déterminant les ressources fiscales des communes » | attributaire antérieur non établi → District de Bamako 60 % et communes du District 40 % ; communes hors Bamako 100 % | le produit des patentes et licences devient une ressource des budgets locaux |
 | [1^er^ janvier 1999]{.insecable} (impôt synthétique) et [1^er^ avril 1999]{.insecable} (patente), loi n°99-011 ([patente](#r-patente-tarif-1999), [impôt synthétique](#r-synth-refonte-1999)) | « portant modification du Code général des impôts » | tarif du Code de 1970, non identifié → tarif en trois zones, droit fixe par classe et droit proportionnel de 10 % ; impôt synthétique plafonné à 30 M F, libératoire | le régime tel qu'il se lit aujourd'hui, avec l'exemption réciproque des deux impôts |
 | [31 octobre 2005]{.insecable}, loi n°05-048 du 18 août 2005 ([texte](#r-synth-reel-simplifie-2005)) | « portant modification du Code général des impôts » | au-delà de 30 M F, bénéfice réel → entre 30 et 100 M F (ou 50 M F), réel simplifié sur option | un régime intermédiaire entre le forfait et le bénéfice réel |
 
 Note de lecture : aucune de ces lois ne comporte d'exposé des motifs identifié ; la deuxième
-colonne cite l'intitulé. Les intitulés exacts des lois de 1996 ne sont pas relevés.
-<!-- TODO (documentaliste) : intitulés exacts des lois n°96-058 et n°96-051 et attributaire du
-produit avant 1996 (plan, Q2). -->
+colonne cite l'intitulé. Les lois de 1996 disent les impôts « transférés » aux budgets locaux sans
+nommer leur attributaire antérieur ; elles abrogent les ordonnances n°79-78 et 79-79 de 1979 et la loi
+n°88-65, dont le texte n'est pas reproduit ici.
+<!-- RECHERCHE patente-attributaire-1996 : ordonnances n°79-78 et 79-79/CMLN et loi n°88-65
+(attributaire du produit avant 1997), hors du corpus du Journal officiel (1997 et après). -->
 
 Trois traits résument le régime.
 
@@ -272,9 +274,10 @@ docs/notes/depouillement-patente-synthetique.md, P5) -->
 collectivités reconduit les clés de répartition [@mali2011loi036, art. 3 et 11]. Le
 [30 août 2019](#r-patente-recouvrement-2019), un décret sur le régime financier des collectivités
 charge la Direction générale des impôts de l'assiette, de la liquidation et du recouvrement de la
-« Contribution des Patentes et Licences » pour leur compte [@mali2019dec0587, art. 49] ; sa clause
-d'effet n'est pas relevée, et la date retenue est celle de sa publication.
-<!-- TODO (documentaliste) : clause d'effet du décret n°2019-0587 (plan, Q4). -->
+« Contribution des Patentes et Licences » pour leur compte [@mali2019dec0587, art. 49] ; le décret,
+signé le 31 juillet 2019, ne fixe pas de date d'effet : son dernier article prévoit seulement qu'il
+« sera enregistré et publié au Journal officiel » [@mali2019dec0587, art. 149], et la date retenue
+est celle de sa publication.
 
 Le tarif, lui, n'est connu qu'à ses deux extrémités. Les montants des classes 1 à 4 sont les mêmes
 en 1999 et dans le Code consolidé actuel, de 350 000 F à 65 000 F en 1^re^ zone ; mais aucun texte
@@ -434,7 +437,7 @@ Le [28 mars 2008](#r-synth-tarif-2008), une loi du 28 février 2008 remplace le 
 [@mali2008loi009, art. unique]. Le commerçant en gros, demi-gros ou détail est désormais imposé sur
 huit tranches, de 55 000 F entre 2 et 3 millions de chiffre d'affaires à 900 000 F entre 25 et
 30 millions ; le revendeur paie 14 700 F jusqu'à 1 million et 36 750 F entre 1 et 2 millions
-(@tbl-patente-commercants). L'artisan est imposé en six classes selon le nombre de ses ouvriers,
+(@fig-patente-commercants-escalier). L'artisan est imposé en six classes selon le nombre de ses ouvriers,
 de 14 700 F sans ouvrier à 300 000 F au-delà de dix ; l'atelier de couture, selon le nombre de ses
 machines, de 14 700 F à 250 000 F.
 
@@ -465,49 +468,86 @@ Note de lecture : entre parenthèses, la classe du texte quand elle couvre plusi
 tableau. En 1999, l'artisan sans ouvrier relève de la classe « moins de 2 ouvriers » ; la ligne
 « aucun » n'apparaît qu'en 2008. Montants en francs courants.
 
-: Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, 1999 et 2008 (FCFA courants et FCFA de 2025 par an) {#tbl-patente-commercants .controle-source}
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/patente-synthetique-commercants.csv (lu sur les textes ; FCFA de 2025
+# précalculés). La cellule ne calcule rien : elle trace les tranches en escalier.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+df = pd.read_csv("figdata/patente-synthetique-commercants.csv")
+fr.register_provenance(
+    "patente-synthetique-commercants",
+    titre="Forfait de l'impôt synthétique d'un commerçant ou d'un revendeur selon le chiffre d'affaires, 1999 et 2008",
+    sources=["mali1999loi011", "mali2008loi009"], unite="FCFA par an", perimetre="Mali",
+    caveats="Loi n°99-011, art. 177, et loi n°08-009, art. 74 nouveau ; revendeur de 1999 : 1re zone.")
+# 1999 : revendeur de la 1re zone sous 2,5 M ; 2008 : une valeur par tranche.
+sel = df[(df["annee_tarif"] == 2008) | (df["zone"] != "2e zone") & (df["zone"] != "3e zone")]
 
-| Chiffre d'affaires annuel hors taxes<br>(millions de FCFA) | 1999<br>(courants) | 1999<br>(FCFA de 2025) | 2008<br>(courants) | 2008<br>(FCFA de 2025) |
-|---|---:|---:|---:|---:|
-| Au plus 1 (revendeur) | 14 700 | 26 400 | 14 700 | 20 600 |
-| 1 à 2 (revendeur) | 36 750 | 66 000 | 36 750 | 51 400 |
-| 2 à 2,5 | 36 750 (revendeur) | 66 000 | 55 000 | 77 000 |
-| 2,5 à 3 | 120 000 | 215 500 | 55 000 | 77 000 |
-| 3 à 4 | 120 000 | 215 500 | 85 000 | 119 000 |
-| 4 à 5 | 120 000 | 215 500 | 120 000 | 168 000 |
-| 5 à 10 | 180 000 | 323 300 | 180 000 | 251 900 |
-| 10 à 15 | 300 000 | 538 800 | 300 000 | 419 900 |
-| 15 à 20 | 600 000 | 1 077 700 | 500 000 | 699 800 |
-| 20 à 25 | 900 000 | 1 616 500 | 700 000 | 979 800 |
-| 25 à 30 | 900 000 | 1 616 500 | 900 000 | 1 259 700 |
+def vue(colonne, ylabel):
+    fig, ax = plt.subplots(figsize=style.TAILLE_COMPACTE)
+    style.appliquer(ax)
+    for annee, g in sel.groupby("annee_tarif"):
+        g = g.sort_values("ca_min_mfcfa")
+        xs = list(g["ca_min_mfcfa"]) + [g["ca_max_mfcfa"].iloc[-1]]
+        ys = list(g[colonne]) + [g[colonne].iloc[-1]]
+        ax.step(xs, ys, where="post", lw=2, label=f"Tarif de {annee}")
+    ax.set_xlabel("Chiffre d'affaires annuel hors taxes (millions de FCFA)")
+    ax.set_ylabel(ylabel)
+    ax.set_xlim(0, 30)
+    ax.set_ylim(bottom=0)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _p: f"{v:,.0f}".replace(",", "\u202f")))
+    ax.legend(frameon=False, fontsize="small")
+    fig.tight_layout()
+    return fig
 
-Source : [@mali1999loi011, art. 177, pp. 374-379] ; [@mali2008loi009, art. 74, pp. 486-490] ;
-indice harmonisé des prix à la consommation (BCEAO).
-
-Note de lecture : en 1999, le commerçant n'a pas de tranche sous 2,5 millions, et le revendeur
-paie selon la zone ; le tableau donne la 1^re^ zone (Bamako), les 2^e^ et 3^e^ zones payant
-13 230 F et 10 585 F jusqu'à 1 million, 33 075 F et 25 725 F entre 1 et 2,5 millions. Pour le
-commerçant de 1999 et pour le revendeur de 2008, une seule valeur par tranche est relevée. La grille
-de 2010 est identique à celle de 2008. Les montants en FCFA de 2025 multiplient le montant courant
-par le rapport entre l'indice harmonisé des prix à la consommation de 2025 et celui de l'année du
-tarif (base 2014 prolongée en 2025 par la variation de l'indice en base 2023), arrondis à la
-centaine : valeurs calculées, non observées.
+v_constant = vue("forfait_fcfa_2025", "FCFA de 2025 par an")
+v_courant = vue("forfait_fcfa", "FCFA courants par an")
+v_courant.denominateur_nature = "montant_individuel"   # forfait dû par un exploitant
+tab = sel.sort_values(["annee_tarif", "ca_min_mfcfa"])[[
+    "annee_tarif", "categorie", "ca_min_mfcfa", "ca_max_mfcfa", "forfait_fcfa", "forfait_fcfa_2025", "texte"]].rename(columns={
+    "annee_tarif": "Tarif", "categorie": "Rubrique",
+    "ca_min_mfcfa": "Chiffre d'affaires, de<br>(M FCFA, exclu)",
+    "ca_max_mfcfa": "à<br>(M FCFA, inclus)",
+    "forfait_fcfa": "Forfait<br>(FCFA courants)", "forfait_fcfa_2025": "Forfait<br>(FCFA de 2025)",
+    "texte": "Texte"})
+Markdown(quarto.figure_tabs(
+    [("FCFA de 2025", v_constant), ("FCFA courants", v_courant)],
+    tab, slug="patente-commercants-escalier",
+    series_ids=("patente-synthetique-commercants",),
+    generated="{{< meta date >}}",
+    caption=("Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, "
+             "tarifs de 1999 et de 2008 (FCFA de 2025 et FCFA courants par an)"),
+    sources_md=("- Tarif de 1999 : loi n°99-011, art. 177 [@mali1999loi011, pp. 374-379].\n"
+                "- Tarif de 2008 : loi n°08-009, art. 74 nouveau [@mali2008loi009, pp. 486-490].\n"
+                "- Indice des prix : BCEAO, indice harmonisé des prix à la consommation, base 2014, "
+                "prolongé en 2025 par l'indice base 2023 [@bceaoeden]."),
+    note_lecture=(
+        "En 1999, le commerçant n'a pas de tranche sous 2,5 millions : la courbe y suit la rubrique "
+        "du revendeur de la 1re zone (Bamako), les 2e et 3e zones payant 13 230 F et 10 585 F "
+        "jusqu'à 1 million, 33 075 F et 25 725 F entre 1 et 2,5 millions. Pour le commerçant de "
+        "1999, une seule valeur par tranche est relevée ; le tarif de 2008 n'a plus de zones "
+        "pour ces rubriques. La grille de "
+        "2010 est identique à celle de 2008. FCFA de 2025 : montant courant multiplié par le "
+        "rapport de l'indice des prix de 2025 à celui de l'année du tarif ; valeurs calculées, "
+        "non observées."),
+))
+```
 
 **Entre 1999 et 2008, le forfait du commerçant baisse en termes réels dans toutes les tranches
 que les deux tarifs ont en commun, et en francs courants au milieu de la grille.** Le haut de la grille reste à 900 000 F courants, soit
 environ 1 616 500 F de 2025 en 1999 et 1 259 700 F de 2025 en 2008 ; entre 15 et 25 millions de
 chiffre d'affaires, le forfait courant passe de 600 000 F et 900 000 F à 500 000 F et 700 000 F ;
-entre 2,5 et 4 millions, il passe de 120 000 F à 55 000 F ou 85 000 F (@tbl-patente-commercants).
+entre 2,5 et 4 millions, il passe de 120 000 F à 55 000 F ou 85 000 F (@fig-patente-commercants-escalier).
 Les montants courants des tranches inférieures (14 700 F et 36 750 F) sont ceux que payait en 1999
 le revendeur de la 1^re^ zone. Entre 2 et 2,5 millions, le commerçant reçoit en 2008 une tranche
-propre, à 55 000 F, là où le tarif de 1999 ne connaissait que la rubrique du revendeur.
-<!-- TODO (figures) : figure 1 du plan, escalier du forfait du commerçant selon le chiffre
-d'affaires, 1999 contre 2008, en FCFA de 2025 (données :
-site/fr/fiscalite/figdata/patente-synthetique-commercants.csv) ; fonction du socle à choisir
-(l'axe est le chiffre d'affaires, pas le temps). -->
-<!-- TODO (documentaliste) : les zones du tarif disparaissent-elles en 2008 pour les revendeurs ?
-(plan, Q7) ; relire le tarif de 1999 pp. 377-378, la loi n°08-009 p. 491 et suivantes et la loi
-n°10-014 pp. 1090-1091. -->
+propre, à 55 000 F, là où le tarif de 1999 ne connaissait que la rubrique du revendeur. Le tarif
+de 2008 n'a plus de zones pour la généralité des activités : il ne donne qu'un montant par tranche,
+et seules quelques rubriques (vulcanisation, bijoutier ou horloger simple, coiffeur seul, rôtisserie
+sans local, marchand de produits du pays au détail) gardent trois niveaux, District de Bamako,
+chef-lieu de région et autre localité [@mali2008loi009, art. 74].
 
 ### Le plafond de 50 millions et le taux de 3 % {#sec-patente-synthetique-2014}
 
