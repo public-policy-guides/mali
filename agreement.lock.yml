@@ -1,11 +1,11 @@
 # Floors of guide ↔ model agreement (ppg-agreement --write-lock); a component below its
 # floor fails. Rewrite after a measured improvement.
 value:
-  agree: 70
-  points: 72
+  agree: 73
+  points: 73
 date:
-  agree: 66
-  points: 68
+  agree: 69
+  points: 69
 text:
-  agree: 60
+  agree: 64
   points: 64

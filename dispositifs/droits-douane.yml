@@ -10,12 +10,12 @@ etapes:
     nature: >
       Tarif extérieur commun de l'UEMOA (union douanière des huit États membres) : droit de douane
       sur les importations hors zone, à quatre taux (0, 5, 10 et 20 %), auquel s'ajoutent la
-      redevance statistique (1 %) et le prélèvement communautaire de solidarité. Le règlement
+      redevance statistique (1 %) et le prélèvement communautaire de solidarité (PCS), porté le même
+      jour de 0,5 % à 1 % de la valeur en douane. Le règlement
       communautaire, directement applicable dans les États membres, fixe les quatre taux et la
       redevance et les met en vigueur le 1er janvier 2000. La bande de 35 % n'apparaît qu'avec le
       TEC de la CEDEAO (2015).
-    # Prélèvement communautaire de solidarité : 0,5 % à l'origine (Acte additionnel n°04/96 du
-    # 10 mai 1996, art. 16) ; l'acte qui le porte à 1 % et sa date restent à établir.
+    # PCS : 0,5 % à l'origine (Acte additionnel n°04/96 du 10 mai 1996, art. 16), taux avant 2000 non saisi.
     date_effet: "2000-01-01"
     rupture: true
     statut: verifie
@@ -27,6 +27,10 @@ etapes:
           du 29 juin 2000 réécrit l'art. 8 (exonérations) et garde le taux de 1 %. Texte malien
           d'application non retrouvé.
         url: "https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF"
+      - titre: Acte additionnel n°07/99 du 8 décembre 1999 portant relèvement du prélèvement communautaire de solidarité (PCS)
+        article: art. 1er (PCS porté de 0,5 % à 1 % de la valeur en douane) et art. 2 (en vigueur le 1er janvier 2000)
+        note: Copie publiée par la Direction générale de l'économie de Côte d'Ivoire.
+        url: "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf"
 
   - periode: à partir de 2015
     nature: >
@@ -52,6 +56,27 @@ etapes:
         jo: J.O. de la République du Mali, spécial n°09 du 7 juillet 2022
         url: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
 
+  - periode: à compter de juillet 2017
+    nature: >
+      L'UEMOA abaisse le prélèvement communautaire de solidarité de 1 % à 0,8 % de la valeur en douane
+      au 1er juillet 2017, avec l'objectif de le ramener à 0,5 % au 1er janvier 2019. Cet objectif
+      n'est pas appliqué : le taux de 0,8 % est maintenu pour 2019, puis à compter du 1er janvier
+      2020 sans terme.
+    date_effet: "2017-07-01"
+    statut: verifie
+    textes:
+      - titre: Acte additionnel n°03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction du prélèvement communautaire de solidarité (PCS)
+        article: art. 1er (0,8 % pour compter du 1er juillet 2017)
+        note: Copie numérisée publiée par la Direction générale de l'économie de Côte d'Ivoire (lue par OCR).
+        url: "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf"
+      - titre: Acte additionnel n°01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire de solidarité (PCS)
+        article: art. 1er (0,8 % maintenu à compter du 1er janvier 2019, pour un an)
+        url: "https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf"
+      - titre: Acte additionnel n°01/2019/CCEG/UEMOA du 12 juillet 2019 fixant le taux du prélèvement communautaire de solidarité (PCS)
+        article: art. 1er (0,80 % maintenu à compter du 1er janvier 2020)
+        jo: Bulletin officiel de l'UEMOA n°105 (2019)
+        url: https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
+
   - periode: à compter de 2025
     nature: >
       Après l'annonce de leur retrait de la CEDEAO, le Mali, le Niger et le Burkina Faso instituent au
@@ -67,8 +92,8 @@ etapes:
 # Paramètres chiffrés (socle.repere). Bandes du TEC CEDEAO, redevance statistique et prélèvements
 # communautaires saisis d'après l'étape 2015 (OMC, WT/TPR/S/362, p. 347) ; quatre bandes et RS du
 # TEC de l'UEMOA au 1er janvier 2000 (règlement 02/97, art. 7, 8 et 14), comme le modèle
-# (openfisca-mali ≥ 3.1.0 ; PCS encore à une date conventionnelle de 2007). PCS avant 2015 et
-# PC-AES non saisis.
+# (openfisca-mali ≥ 3.1.0) ; PCS à 1 % au 1er janvier 2000 puis 0,8 % au 1er juillet 2017 (actes
+# additionnels 07/99 et 03/2017 ; openfisca-mali ≥ 3.2.0). PC-AES non saisi.
 parametres:
   - id: bandes
     type: ensemble
@@ -105,7 +130,7 @@ parametres:
     champ: valeur en douane des importations hors zone
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_de_solidarite
-    valeurs: {"2015-01-01": 0.01}
+    valeurs: {"2000-01-01": 0.01, "2015-01-01": 0.01, "2017-07-01": 0.008}
   - id: prelevement_communautaire_cedeao
     chemin: prelevements_obligatoires.impots_indirects.droits_douane.prelevement_communautaire_cedeao
     libelle: Prélèvement communautaire de la CEDEAO
