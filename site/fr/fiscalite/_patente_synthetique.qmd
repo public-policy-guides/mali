@@ -449,7 +449,7 @@ est classé en sept catégories, de 14 700 F sans ouvrier à 300 000 F à partir
 l'atelier de couture est désormais imposé selon son chiffre d'affaires, de 14 700 F sous 1 million à
 900 000 F entre 25 et 30 millions. La grille des commerçants est celle de 2008.
 
-: Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010 (FCFA courants par an) {#tbl-patente-artisans}
+: Forfait de l'impôt synthétique d'un artisan selon le nombre d'ouvriers, 1999, 2008 et 2010 (FCFA courants par an) {#tbl-patente-artisans .controle-source}
 
 | Nombre d'ouvriers | 1999 | 2008 | 2010 |
 |---|---:|---:|---:|
@@ -470,7 +470,7 @@ Note de lecture : entre parenthèses, la classe du texte quand elle couvre plusi
 tableau. En 1999, l'artisan sans ouvrier relève de la classe « moins de 2 ouvriers » ; la ligne
 « aucun » n'apparaît qu'en 2008. Montants en francs courants.
 
-: Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, 1999 et 2008 (FCFA courants et FCFA de 2025 par an) {#tbl-patente-commercants}
+: Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, 1999 et 2008 (FCFA courants et FCFA de 2025 par an) {#tbl-patente-commercants .controle-source}
 
 | Chiffre d'affaires annuel hors taxes<br>(millions de FCFA) | 1999<br>(courants) | 1999<br>(FCFA de 2025) | 2008<br>(courants) | 2008<br>(FCFA de 2025) |
 |---|---:|---:|---:|---:|
@@ -599,7 +599,7 @@ produit revient pour 75 % aux communes et pour 25 % aux régions. Dans le Distri
 répartition de 60 % au District et 40 % aux communes est maintenue à titre transitoire. L'ordonnance
 abroge la loi de 2011 et celle de 1996 sur le District [@mali2026ord022, art. 3, 11, 19 et 23].
 
-: Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%) {#tbl-patente-repartition}
+: Répartition du produit de la contribution des patentes et licences entre collectivités, 1997-2026 (%) {#tbl-patente-repartition .controle-source}
 
 | Bénéficiaire | 1997<br>(lois de 1996) | 2000<br>(loi de 2000) | 2011<br>(loi de 2011) | 2026<br>(ordonnance de 2026) |
 |---|---:|---:|---:|---:|
