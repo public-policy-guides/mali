@@ -440,6 +440,66 @@
           ]
         ]
       }
+    },
+    {
+      "id": "mali2020courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport sur l'exécution des lois de finances — exercice 2020",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2020.pdf"
+    },
+    {
+      "id": "mali2021courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport définitif sur l'exécution des lois de finances — exercice 2021",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2021.pdf"
+    },
+    {
+      "id": "mali2022courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport définitif sur l'exécution des lois de finances — exercice 2022",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2022.pdf"
+    },
+    {
+      "id": "mali2023courexecution",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Cour suprême du Mali, Section des comptes"
+        }
+      ],
+      "title": "Rapport sur l'exécution des lois de finances — exercice 2023",
+      "publisher": "Cour suprême du Mali",
+      "URL": "https://www.sc-coursupreme.ml/pub/lf/RAPPORT_EXECUTION%20_LF_2023.pdf"
+    },
+    {
+      "id": "mali2019dgirapport",
+      "type": "report",
+      "author": [
+        {
+          "literal": "Direction générale des impôts du Mali"
+        }
+      ],
+      "title": "Rapport annuel 2019",
+      "publisher": "Ministère de l'Économie et des Finances",
+      "URL": "https://dgi.gouv.ml/wp-content/uploads/2021/01/Rapport-annuel-2019-DGI-Version-Finale.pdf"
     }
   ]
 }
