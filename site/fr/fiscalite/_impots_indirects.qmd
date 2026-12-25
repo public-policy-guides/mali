@@ -91,16 +91,18 @@ hors taxes, distincte de la TVA mais déclarée et payée avec elle.
 {{< include _gen/indirects-tva-chronologie.md >}}
 
 ::: {.callout-note title="Ce que le Journal officiel établit sur la TVA, 1997-2021"}
-Le Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance
-importante : **aucune loi fixant un taux de TVA n'y est lisible**. Le taux de **18 %** est attesté
-de façon continue de 2001 à 2021, mais par des **textes d'application** (prix des produits
-pétroliers, tarifs d'électricité) qui l'appliquent, non par le texte qui l'institue. Les taux de 1991
-à 2000, le texte qui fixe 18 %, l'article 229 du Code de 2006 et la liste du **taux réduit de
-5 %** ne sont pas identifiés ici, pas plus que les textes de 2022 à 2026 ; ces taux ne sont donc
-rattachés à aucun texte dans ce chapitre.
+Le Journal officiel (1997-2021) date la lignée ci-dessus. Le taux de **18 %** est fixé par la loi
+n°99-012 du 1er avril 1999 (article 517 nouveau du Code : « Le taux de la taxe est de 18% »), en
+vigueur à sa promulgation ; il est ensuite attesté de façon continue de 2001 à 2021 par des
+**textes d'application** (prix des produits pétroliers, tarifs d'électricité). Trois points restent
+hors de portée de ce chapitre : les taux de 1991 à mars 1999 ; l'article 229 du Code de 2006, que
+le Journal officiel ne publie que par extrait (la reprise de 18 % y est présumée) ; la loi de
+finances pour 2012 qui institue le **taux réduit de 5 %**, connue par l'examen des politiques
+commerciales de l'OMC (2017) et non retrouvée au Journal officiel, de même que la liste du taux
+réduit et les textes de 2022 à 2026.
 :::
 
-<!-- TODO (juriste) : taux de TVA 1991-2000 et texte fixant 18 % ; art. 229 du CGI 2006 et liste du taux réduit de 5 % (Code publié au JO par extrait seulement) ; textes 2022-2026 (corpus JO lacunaire). -->
+<!-- TODO (juriste) : taux de TVA 1991-mars 1999 (loi n°90-115) ; art. 229 du CGI 2006 (Code publié au JO par extrait seulement) ; loi n°2011-078 (LF 2012, taux réduit) et liste du taux réduit ; textes 2022-2026 (corpus JO lacunaire). -->
 
 ## Les droits de douane
 

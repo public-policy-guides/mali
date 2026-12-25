@@ -98,12 +98,12 @@ Droit de douane uniforme appliqué par les États d'une union douanière aux imp
 
 ## Taux réduit (TVA) {#g-taux-reduit}
 
-Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % sur une liste limitative : matériel informatique, équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
+Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % depuis la loi de finances pour 2012, sur une liste limitative (étendue en 2022) : matériel informatique, équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
 
 *Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva).
 
 ## Taxe sur la valeur ajoutée (TVA) {#g-tva}
 
-Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Mali : taux normal de 18 %, taux réduit de 5 % sur une liste limitative de biens et services (article 229 du Code général des impôts).
+Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Mali : taux normal de 18 % depuis 1999, taux réduit de 5 % depuis 2012 sur une liste limitative de biens et services (article 229 du Code général des impôts).
 
 *Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).
