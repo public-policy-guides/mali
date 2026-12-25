@@ -1,0 +1,22 @@
+texte,date_effet,annee_tarif,categorie,ca_min_mfcfa,ca_max_mfcfa,zone,forfait_fcfa,forfait_fcfa_2025,statut
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,0,1,1re zone,14700,26403,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,1,2.5,1re zone,36750,66007,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,0,1,2e zone,13230,23762,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,1,2.5,2e zone,33075,59406,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,0,1,3e zone,10585,19012,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,revendeur,1,2.5,3e zone,25725,46205,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,"commerçant en gros, demi-gros ou détail",2.5,5,valeur unique relevée,120000,215532,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,"commerçant en gros, demi-gros ou détail",5,10,valeur unique relevée,180000,323298,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,"commerçant en gros, demi-gros ou détail",10,15,valeur unique relevée,300000,538829,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,"commerçant en gros, demi-gros ou détail",15,20,valeur unique relevée,600000,1077659,verifie
+"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)",1999-01-01,1999,"commerçant en gros, demi-gros ou détail",20,30,valeur unique relevée,900000,1616488,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,revendeur,0,1,valeur unique relevée,14700,20575,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,revendeur,1,2,valeur unique relevée,36750,51438,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",2,3,valeur unique relevée,55000,76981,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",3,4,valeur unique relevée,85000,118971,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",4,5,valeur unique relevée,120000,167959,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",5,10,valeur unique relevée,180000,251939,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",10,15,valeur unique relevée,300000,419899,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",15,20,valeur unique relevée,500000,699831,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",20,25,valeur unique relevée,700000,979764,verifie
+"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)",2008-03-28,2008,"commerçant en gros, demi-gros ou détail",25,30,valeur unique relevée,900000,1259696,verifie
