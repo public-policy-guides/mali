@@ -8,7 +8,7 @@ pivots:
     # Somme des quatre trimestres du classeur tab-pib2004_4t2025_pub.xlsx (enregistré le 2026-04-07),
     # base 2015, 2004-2025. Le cache ml-pib-nominal en prend 2024-2025 (scripts/instat_pib.py) ;
     # 2004-2023 viennent des comptes annuels, égaux à la somme des trimestres à 0,1 près.
-    millesime: "2026-04-07"
+    millesime: "2026-09-30"
     series: [ml-pib-nominal]
   depenses-tofe-bceao-ml:
     # Ligne D1 du TOFE (EDEN A_2, DDDFP1023A0AP) via DBnomics ; cache identique au millésime (1967-2024).

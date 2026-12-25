@@ -113,8 +113,8 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "9fca811bf931f2eb11d4e2abc26cb0b4ae409f30",
-   "empreinte_cellules": "c38e4540a2a4aff33f14d3bbbc04350068036894",
+   "empreinte": "cfa368356a1248d4aae4d26518fd420cd29b77b9",
+   "empreinte_cellules": "5f75d6371f1898f8814b3703600ab97302d58583",
    "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
    "figures": 4,
    "mots_prose": 2042,
@@ -243,11 +243,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "b02ad0ae575cc485d673068a8111aa606c0ca6a4",
-   "empreinte_cellules": "e4c74bf99f16f672b7c1a5a4447809ee73a1a196",
+   "empreinte": "5625cec08b7e1471235447b39c77519a078fef1b",
+   "empreinte_cellules": "589d4ddd8ff3e925fafee62eb9d4c0d9a8ed2382",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2593,
+   "mots_prose": 2635,
    "n_cellules": 141,
    "titres": [
     "Table des matières",
@@ -277,8 +277,8 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "78271c1ee1e72b0100c838c08a0110220199f343",
-   "empreinte_cellules": "f7a40bec823561fe840bfdb37fae54f43071c95f",
+   "empreinte": "443b12ef09ebbb3e95cc5c3cf6471e6c731fd924",
+   "empreinte_cellules": "2aa895a9f630deb961df6d719266190adb38a48f",
    "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
    "figures": 1,
    "mots_prose": 1362,
