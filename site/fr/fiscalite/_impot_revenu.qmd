@@ -656,14 +656,80 @@ recettes et des dépenses. Le détail se trouve dans les rapports de la Section 
 suprême sur l'exécution des lois de finances, qui comparent, impôt par impôt, les prévisions, les
 émissions et les recouvrements ; ceux des exercices 2020 à 2023 sont en ligne.
 
-: Impôt sur les traitements et salaires recouvré, 2020-2023 (milliards de FCFA courants) {#tbl-ir-rendement}
+```{python}
+#| label: fig-ir-rendement
+#| echo: false
+#| output: asis
+import matplotlib.pyplot as plt
+from ppg_core import cache
+from ppg_core.quarto import racine
 
-| Exercice | Retenue sur le secteur privé | Retenue sur le secteur public | Total |
-|---|---:|---:|---:|
-| 2020 [@mali2020courexecution, tableau 13, p. 36] | 109,3 | 19,6 | 128,9 |
-| 2021 [@mali2021courexecution, tableau 16, p. 40] | 119,8 | 11,5 | 131,3 |
-| 2022 [@mali2022courexecution, tableau 16, p. 49] | 110,0 | 31,1 | 141,1 |
-| 2023 [@mali2023courexecution, tableau 15, p. 42] | 136,0 | 38,5 | 174,5 |
+# Recouvrements, milliers de FCFA (2020-2022) et FCFA (2023, en-tête « milliers » mais montants
+# en francs) des deux lignes « ITS retenue » des rapports de la Cour suprême (tableaux 13, 16, 16,
+# 15 ; pp. 36, 40, 49, 42), convertis en milliards de FCFA.
+ITS_RECOUVRE = {  # année: (secteur privé, secteur public), Md FCFA
+    2020: (109.256430, 19.624258),
+    2021: (119.802934, 11.534519),
+    2022: (109.997339, 31.104943),
+    2023: (135.973184, 38.521168),
+}
+fr.charger_catalogue(racine() / "catalog.yml")
+_base = racine() / "data" / "seriescache"
+def _serie(sid):
+    return {int(l["periode"]): float(l["valeur"]) for l in cache.lire(sid, _base) if l["valeur"]}
+_rf, _pib = _serie("ml-recettes-fiscales"), _serie("ml-pib-nominal")
+lignes_its = []
+for a, (prive, public) in ITS_RECOUVRE.items():
+    total = prive + public
+    lignes_its.append({
+        "Année": a,
+        "Retenue sur le secteur privé (Md FCFA courants)": round(prive, 1),
+        "Retenue sur le secteur public (Md FCFA courants)": round(public, 1),
+        "Total (Md FCFA courants)": round(total, 1),
+        "Part des recettes fiscales (%)": round(100 * total / _rf[a], 1) if a in _rf else None,
+        "Part du PIB (%)": round(100 * total / _pib[a], 2) if a in _pib else None,
+    })
+df_its = pd.DataFrame(lignes_its)
+
+ans = list(ITS_RECOUVRE)
+fig_md, ax = plt.subplots(figsize=(7, 3.2))
+ax.bar(ans, [v[0] for v in ITS_RECOUVRE.values()], color="#1f77b4", label="secteur privé")
+ax.bar(ans, [v[1] for v in ITS_RECOUVRE.values()], bottom=[v[0] for v in ITS_RECOUVRE.values()],
+       color="#8cb4d8", label="secteur public (compensation)")
+ax.set_xticks(ans); ax.set_ylabel("Milliards de FCFA courants"); ax.legend(frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+fig_pct, ax2 = plt.subplots(figsize=(7, 3.2))
+ax2.plot(df_its["Année"], df_its["Part des recettes fiscales (%)"], marker="o")
+ax2.set_xticks(ans); ax2.set_ylabel("% des recettes fiscales")
+ax2.spines[["top", "right"]].set_visible(False)
+fig_pib, ax3 = plt.subplots(figsize=(7, 3.2))
+ax3.plot(df_its["Année"], df_its["Part du PIB (%)"], marker="o", color="#2ca02c")
+ax3.set_xticks(ans); ax3.set_ylabel("% du PIB (base 2015)")
+ax3.spines[["top", "right"]].set_visible(False)
+
+fr.register_provenance(
+    "ir-rendement",
+    titre="Impôt sur les traitements et salaires recouvré, 2020-2023",
+    source_ligne=("Cour suprême du Mali, Section des comptes, rapports sur l'exécution des lois "
+                  "de finances 2020 (tableau 13, p. 36), 2021 (tableau 16, p. 40), 2022 "
+                  "(tableau 16, p. 49) et 2023 (tableau 15, p. 42), colonne « recouvrements », "
+                  "lignes « ITS retenue » ; recettes fiscales : BCEAO EDEN (2020-2022) et TOFE du "
+                  "DPBEP 2027-2029 (2023) ; PIB nominal : INSTAT, base 2015."),
+    unite="milliards de FCFA courants",
+    perimetre=("Retenue à la source sur les salaires du secteur privé et du secteur public ; "
+               "hors contribution forfaitaire des employeurs."))
+fr.figure_tabs(
+    [("Montants", fig_md), ("Part des recettes fiscales", fig_pct), ("Part du PIB", fig_pib)],
+    df_its, "ir-rendement", "ml-recettes-fiscales", "ml-pib-nominal", slug="ir-rendement",
+    caption="Impôt sur les traitements et salaires recouvré, Mali, 2020-2023",
+    note_lecture=("Recouvrements des deux lignes « ITS retenue » ; la retenue sur le secteur "
+                  "public est une écriture de compensation du Trésor. Part du PIB en base 2015."),
+    generated="{{< meta date >}}")
+```
+
+Sources : 2020 [@mali2020courexecution, tableau 13, p. 36] ; 2021 [@mali2021courexecution, tableau 16,
+p. 40] ; 2022 [@mali2022courexecution, tableau 16, p. 49] ; 2023 [@mali2023courexecution, tableau 15,
+p. 42].
 
 Les montants sont ceux de la colonne « recouvrements » ; le total est la somme des deux lignes
 « ITS retenue ». Le produit passe de 129 à 174 milliards de FCFA en quatre ans. Pour 2019, la

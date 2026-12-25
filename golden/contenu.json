@@ -21,7 +21,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "e8b2192403015cb27f59fe02b838f15d8bd60570",
    "figures": 0,
-   "mots_prose": 1545,
+   "mots_prose": 1492,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -175,7 +175,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "a54acf364ae760e1cc5abfc19b0985df13a2938f",
    "figures": 0,
-   "mots_prose": 766,
+   "mots_prose": 780,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -199,12 +199,12 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "c4b2735c69535a7dfec0f2fe44b3b1cb532be7d0",
-   "empreinte_cellules": "8ab57abafcd9ec3e7760372c74fa512819d16089",
+   "empreinte": "e18d30cdedf3d4b6834846b81c384442747d37c9",
+   "empreinte_cellules": "9df11dc68cf15b427a3e96b7b30f7fb71acebc90",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
-   "figures": 2,
-   "mots_prose": 4848,
-   "n_cellules": 665,
+   "figures": 5,
+   "mots_prose": 5584,
+   "n_cellules": 695,
    "titres": [
     "Table des matières",
     "1 L'impôt sur les traitements et salaires",
