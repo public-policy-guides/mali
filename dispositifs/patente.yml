@@ -74,10 +74,9 @@ etapes:
     textes:
       - titre: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes
         article: art. 5
-        jo: J.O. de la République du Mali n°2 du 31 janvier 1997, p. 45-46
+        jo: J.O. de la République du Mali n°2 du 31 janvier 1997, p. 45-47
         fascicule: mali-1997-02
         cle: mali1996loi051
-        note: La notice de references.json donne p. 44-45 ; la note de dépouillement p. 45-46 (à rapprocher).
 
   - id: patente-tarif-1999
     periode: à compter du 1er avril 1999 — tarif des patentes réécrit
