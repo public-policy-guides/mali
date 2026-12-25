@@ -3,8 +3,10 @@
 # statut : verifie | annonce | a_reconstituer.
 # Matériau : docs/notes/depouillement-compensation.md (§ 2) ; plan : docs/notes/plan-compensation.md (§ 2).
 # Dates : date d'effet quand le texte en porte une (arrêté 2020-2177, art. 5 : signature ;
-# communiqué ONAP : « à compter du 8 juin 2022 ») ; sinon date de signature du texte, la clause
-# d'effet n'étant pas relevée (loi 01-064, arrêté 03-0232, loi 2022-053) — à vérifier.
+# communiqué ONAP : « à compter du 8 juin 2022 » ; arrêtés de taux 2001-2013 : effet à la
+# signature, art. 4 ou 5) ; sinon date de signature du texte, la clause d'effet n'étant pas
+# relevée (loi 01-064, loi 2022-053) — à vérifier.
+# Arrêtés de taux 2001-2013 : docs/notes/tipp-arretes-2003-2014.md.
 # Les clés `fascicule`, `page` et `note` sont des compléments de traçabilité, ignorés par
 # socle.dispositif. La compensation des carburants est une perte de recettes (TIPP modulée par
 # arrêté), non une dépense : aucune subvention budgétaire explicite n'est fixée par un texte
@@ -93,45 +95,117 @@ etapes:
         fascicule: mali-2004-104
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-04-sp.pdf
 
-  - id: taux-2003
-    periode: 14 février 2003
+  - id: taux-2001
+    periode: 10 août 2001
     regime: taxe intérieure sur les produits pétroliers
     nature: >
       Le ministre chargé des Finances fixe les taux de la taxe en francs CFA par kilo net, par
       produit et par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou), pour les produits
-      sortis de dépôt et pour ceux livrés en droiture ; butane et fuel lourd II à taux nul.
-    date_effet: "2003-02-14"
+      sortis de dépôt et pour ceux livrés en droiture ; l'arrêté abroge celui du 11 juillet 2001
+      et prend effet à sa signature (art. 3 et 4). Butane à taux nul ou sans taux imprimé.
+    date_effet: "2001-08-10"
     portee: etape
     rupture_de: tipp-2001
     statut: verifie
-    avant: taux renvoyés à un arrêté du ministre chargé des Finances (art. 593-6 du CGI)
-    apres: "sortie de dépôt, super : 222,81 (Dakar), 200,93 (Abidjan), 165,78 (Lomé), 108,75 (Cotonou) F/kg net ; gas-oil : 66,36, 62,93, 26,32, 20,59 ; butane et fuel lourd II : 0"
+    avant: arrêté n°01-1610/MEF-SG du 11 juillet 2001 (cité par l'art. 3, texte non publié dans les numéros identifiés)
+    apres: "sortie de dépôt, axe de Dakar : super 147,55 ; ordinaire 137,75 ; gas-oil 32,08 ; pétrole lampant 15,12 F/kg net ; butane : non taxé"
+    textes:
+      - titre: Arrêté n°01-1958/MEF-SG du 10 août 2001 portant fixation des taux de la taxe intérieure sur les produits pétroliers (TIPP)
+        article: art. 3 et 4, annexe, tableaux 1 et 2
+        cle: mali2001arr1958
+        jo: J.O. de la République du Mali n°1 du 10 janvier 2003, p. 31-32
+        fascicule: mali-2003-01
+        url: https://sgg-mali.ml/JO/2003/mali-jo-2003-01.pdf
+        note: >-
+          Premier arrêté de taux publié identifié. Suivent, en abrogation successive :
+          01-2622 (10/10/2001), [01-3312, 10/12/2001], 02-0239 (11/2/2002), [02-0647, 10/4/2002],
+          02-0915 (10/5/2002), 02-2209 (10/10/2002) ; voir docs/notes/tipp-arretes-2003-2014.md.
+
+  - id: taux-2003
+    periode: 14 février - 10 octobre 2003
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Le ministre chargé des Finances révise le barème au moins huit fois en huit mois, de
+      l'arrêté du 14 février 2003 à celui du 10 octobre 2003, chacun abrogeant le précédent. De mai
+      à juillet 2003, le barème général ne compte plus que trois axes (Dakar, Lomé, Cotonou) et
+      l'axe d'Abidjan relève d'arrêtés propres aux « importations spéciales d'Abidjan » transitant
+      par le Ghana et le Burkina Faso ; l'arrêté du 10 octobre 2003 revient à quatre axes.
+    date_effet: "2003-02-14"
+    portee: ajustement
+    statut: verifie
+    avant: arrêté n°02-2209/MEF-SG du 10 octobre 2002 (super, sortie de dépôt, Dakar 177,72 F/kg net)
+    apres: "arrêté n°03-2144 du 10 octobre 2003, sortie de dépôt, axe de Dakar : super 252,56 ; gas-oil 106,21 F/kg net"
     textes:
       - titre: Arrêté n°03-0232/MEF-SG du 14 février 2003 fixant les taux de la taxe intérieure sur les produits pétroliers
-        article: annexe, tableaux 1 et 2
+        article: art. 3 et 4, annexe, tableaux 1 et 2
         cle: mali2003arr0232
         jo: J.O. de la République du Mali n°9 du 31 mars 2004, p. 328
         fascicule: mali-2004-09
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-09.pdf
-        note: Intitulé exact à vérifier.
+      - titre: Arrêté n°03-0962/MEF-SG du 12 mai 2003 fixant le taux de la TIPP (trois axes)
+        article: art. 1, annexe
+        cle: mali2003arr0962
+        jo: J.O. de la République du Mali n°28 du 10 octobre 2005, p. 1099-1100
+        fascicule: mali-2005-28
+        url: https://sgg-mali.ml/JO/2005/mali-jo-2005-28.pdf
+      - titre: Arrêté n°03-1072/MEF-SG du 27 mai 2003 fixant le taux de la TIPP au titre des importations spéciales d'Abidjan
+        article: art. 3, annexe
+        cle: mali2003arr1072
+        jo: J.O. de la République du Mali n°28 du 10 octobre 2005, p. 1108-1109
+        fascicule: mali-2005-28
+        url: https://sgg-mali.ml/JO/2005/mali-jo-2005-28.pdf
+      - titre: Arrêté n°03-2144/MEF-SG du 10 octobre 2003 fixant les taux de la TIPP (quatre axes)
+        article: art. 3 et 4, annexe
+        cle: mali2003arr2144
+        jo: J.O. de la République du Mali n°6 du 28 février 2006, p. 223-224
+        fascicule: mali-2006-06
+        url: https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf
+        note: Tableau 2 (droiture) tronqué à l'impression après la ligne du fuel domestique.
 
-  - id: taux-2003-2014
-    periode: 2003-2014
+  - id: axe-mauritanie-2008
+    periode: 11 août 2008
     regime: taxe intérieure sur les produits pétroliers
     nature: >
-      Une série d'arrêtés du ministre chargé des Finances révise les taux de la taxe ; deux
-      d'entre eux ouvrent de nouveaux axes : les importations en provenance de Mauritanie (2009)
-      et l'axe de Bobo-Dioulasso (2014).
-    date_effet: "2003-01-01"
+      Le ministre de l'Économie, de l'Industrie et du Commerce fixe les taux de la taxe applicables
+      aux importations en provenance de Mauritanie, sur un axe unique, en nomenclature à dix
+      chiffres et sans ligne d'essence ordinaire ; l'arrêté abroge celui du 10 juillet 2008 et
+      prend effet à sa signature (art. 3 et 4).
+    date_effet: "2008-08-11"
     portee: ajustement
-    statut: annonce
+    statut: verifie
+    avant: arrêté n°08-1994/MEIC-SG du 10 juillet 2008 (cité par l'art. 3)
+    apres: "axe Mauritanie, droiture : super 125,88 ; gas-oil 8,15 ; pétrole lampant 6,10 F/kg net"
     textes:
-      - titre: Arrêtés relatifs à la taxe intérieure sur les produits pétroliers
-        jo: J.O. de la République du Mali n°1 de 2003 ; n°10, 27 et 31 de 2004 ; n°4, 11, 28 et 35 de 2005 ; n°1 et 6 de 2006 ; n°43 de 2009 (Mauritanie) ; n°42 de 2014 (Bobo-Dioulasso)
-        note: >-
-          Fascicules mali-2003-01, 2004-10, 2004-27, 2004-31, 2005-04, 2005-11, 2005-28,
-          2005-35, 2006-01, 2006-06, 2009-43, 2014-42 (requête FTS ; textes à lire, numéros et
-          dates des arrêtés à relever). Date d'effet conventionnelle (premier fascicule).
+      - titre: Arrêté n°08-2280/MEIC-SG du 11 août 2008 fixant les taux de la TIPP au titre des importations de la Mauritanie
+        article: art. 3 et 4, annexe, tableau 2
+        cle: mali2008arr2280
+        jo: J.O. de la République du Mali n°43 du 23 octobre 2009, p. 1689-1690
+        fascicule: mali-2009-43
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-43.pdf
+        note: Tableau 1 (sortie de dépôt) mal aligné à l'impression (huit valeurs pour neuf produits) ; non exploité.
+
+  - id: taux-2013
+    periode: 10 juillet 2013
+    regime: taxe intérieure sur les produits pétroliers
+    nature: >
+      Le ministre de l'Économie et de l'Action humanitaire fixe les taux de la taxe pour neuf axes
+      (Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema, Nouakchott, Zinder), l'axe de
+      Bobo-Dioulasso valant pour les importations d'Abidjan transitant par le dépôt de la SONABHY
+      (art. 1 et 3) ; le butane y est taxé, de 100,66 à 190,48 F/kg net selon l'axe. L'arrêté
+      abroge celui du 11 juin 2013 et prend effet à sa signature (art. 4 et 5).
+    date_effet: "2013-07-10"
+    portee: ajustement
+    statut: verifie
+    avant: arrêté n°2013-2469/MEFB-SG du 11 juin 2013 (cité par l'art. 4)
+    apres: "sortie de dépôt, axe de Dakar : super 94,35 ; gas-oil 45,83 ; pétrole lampant 4,33 ; butane 184,49 F/kg net"
+    textes:
+      - titre: Arrêté n°2013-2796/MEAH-SG du 10 juillet 2013 fixant les taux de la TIPP
+        article: art. 1 à 5, annexe, tableaux 1 et 2
+        cle: mali2013arr2796
+        jo: J.O. de la République du Mali n°42 du 17 octobre 2014, p. 1654-1655
+        fascicule: mali-2014-42
+        url: https://sgg-mali.ml/JO/2014/mali-jo-2014-42.pdf
+        note: L'annexe intitule « Niamey » la colonne que l'art. 1 nomme Zinder.
 
   - id: taux-2020
     periode: 10 juin 2020
@@ -159,7 +233,8 @@ etapes:
     periode: fin mai 2022
     regime: gaz butane
     nature: >
-      Le butane, à taux de taxe nul depuis 2003, est subventionné ; lors de leur conférence de
+      Le butane, à taux de taxe nul dans les barèmes de 2001-2003 et taxé dans celui de 2013,
+      est subventionné ; lors de leur conférence de
       presse du 11 août 2022, les ministres du Commerce et des Finances indiquent que cette
       subvention a été maintenue « jusqu'en mai 2022 ». Aucun texte publié au Journal officiel
       n'est identifié.
