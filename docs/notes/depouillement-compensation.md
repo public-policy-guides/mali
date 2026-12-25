@@ -317,8 +317,9 @@ Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme
 - **Déjà cherché** : Reports 1 ; § 2.1.
 - **Requêtes (25/12/2026)** : `"taxe interieure sur les produits petroliers"` → derniers fascicules : `mali-2020-33`, `mali-2020-19`, `mali-2019-36`, `mali-2016-52` ; aucun arrêté postérieur à juin 2020.
 - **Couverture** : 1997-2026.
-- **Résultat** : non trouvé au corpus local pour les arrêtés après juin 2020 (couverture 1997-2026) ; 2003-2014 : annexes à lire (non fait).
-- **Prochaine piste** : lecture des fascicules du § 2.1 (tableaux, OCR au besoin) ; rejouer avec `TIPP` seul et `"produits petroliers" AND taux`.
+- **Résultat** : non trouvé au corpus local pour les arrêtés après juin 2020 (couverture 1997-2026). **Passe du 25/12/2026** (`docs/notes/tipp-arretes-2003-2014.md`) : 16 arrêtés de taux relevés (14 de 2001-2003, 08-2280 du 11/8/2008, 2013-2796 du 10/7/2013) ; versés au chapitre (@tbl-carburants-taux-serie, @sec-carburants-2013). Restent introuvables : les arrêtés cités par abrogation (01-1610, 01-3312, 02-0647, 03-0638, 03-1988, 03-1989, 08-1994, 2013-2469) et tout arrêté de taux 2004-2007, 2009-2012, 2014-2019.
+- **Requêtes ajoutées (25/12/2026)** : numéros cités entre guillemets ; `TIPP AND (axe OR droiture) AND arrete` ; `"produits petroliers" AND droiture`.
+- **Prochaine piste** : rejouer avec `"importations de la Mauritanie"`, `"axe Bobo"` et les numéros d'arrêtés postérieurs à 03-2144 ; fascicules sans couche texte ; SGG (Wayback), DGD.
 
 ### carburants-2022
 - **Question** : arrêtés de taux de TIPP ou de prix à la pompe de 2022.

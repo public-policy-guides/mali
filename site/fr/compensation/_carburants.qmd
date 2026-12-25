@@ -36,13 +36,16 @@ domicile de cette taxe dans le guide : sa création, ses taux et ses recettes y 
 [chapitre « Les droits d'accises »](../fiscalite/_droits_accises.qmd) du volume « Fiscalité » y renvoie.
 
 ::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
-Les textes cités sont datés du jour de leur signature, faute de clause d'effet distincte relevée,
-sauf deux : l'arrêté n°2020-2177/MEF-SG prend effet à sa signature, le
-[10 juin 2020]{.insecable} (art. 5), et la hausse des prix à la pompe annoncée par l'Office
-national des produits pétroliers vaut « à compter du [8 juin 2022]{.insecable} ». Plusieurs textes
-ont été publiés au Journal officiel bien après leur signature : la loi du 9 juillet 2001 l'est dans
-un numéro spécial de mars 2004, l'arrêté du 14 février 2003 dans le numéro du
-[31 mars 2004]{.insecable}. Les textes ont été recherchés au Journal officiel jusqu'à la fin de
+Les textes cités sont datés du jour de leur signature. Pour les arrêtés de taux, c'est aussi leur
+date d'effet : chacun « prend effet à compter de sa date de signature », de l'arrêté du
+[10 août 2001]{.insecable} [@mali2001arr1958, art. 4] à celui du [10 juin 2020]{.insecable}
+[@mali2020arr2177, art. 5]. La hausse des prix à la pompe annoncée par l'Office national des
+produits pétroliers vaut « à compter du [8 juin 2022]{.insecable} ». La loi de 2001, faute de
+clause d'effet relevée, est datée de sa signature. **La date du Journal officiel n'est donc pas
+celle du droit** : la plupart des textes y paraissent bien après leur signature, la loi du
+9 juillet 2001 dans un numéro spécial de mars 2004, l'arrêté du 10 août 2001 dans le numéro du
+[10 janvier 2003]{.insecable}, ceux de 2003 entre mars 2004 et février 2006, celui du
+[10 juillet 2013]{.insecable} dans le numéro du [17 octobre 2014]{.insecable}. Les textes ont été recherchés au Journal officiel jusqu'à la fin de
 2022 ; le dernier barème de la taxe identifié est celui du [10 juin 2020]{.insecable}. Les
 mesures de 2022 sur les prix à la pompe ne sont connues que par des communiqués et des
 déclarations officielles faites hors du Journal officiel, signalés comme tels.
@@ -62,8 +65,9 @@ ruptures.
 | Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
 |---|---|---|---|
 | [9 juillet 2001]{.insecable}, loi n°01-064, art. 4 ([registre](#r-tipp-2001)) [@mali2001loi064] | une « taxe frappant les produits pétroliers » (art. 593-1 du CGI) ; objet non relevé au-delà | fiscalité des hydrocarbures ajustée par des valeurs de référence à l'importation → taxe spécifique inscrite au Code général des impôts, à taux fixés par arrêté | la taxe intérieure sur les produits pétroliers et la délégation des taux au ministre chargé des Finances |
-| [14 février 2003]{.insecable}, arrêté n°03-0232/MEF-SG ([registre](#r-taux-2003)) [@mali2003arr0232] | objet non relevé (fixation des taux) | taux renvoyés à un arrêté → taux en F CFA par kilo net, par produit et par axe d'approvisionnement | le barème par axe (Dakar, Abidjan, Lomé, Cotonou) ; butane et fuel lourd II à taux nul |
-| [10 juin 2020]{.insecable}, arrêté n°2020-2177/MEF-SG ([registre](#r-taux-2020)) [@mali2020arr2177] | objet non relevé (fixation des taux) | arrêté du 11 mai 2020 → barème à onze sources d'approvisionnement | les axes de Banjul, Tema, Nouakchott, Zinder, Bolgatanga et Yamoussoukro au barème |
+| [10 août 2001]{.insecable}, arrêté n°01-1958/MEF-SG ([registre](#r-taux-2001)) [@mali2001arr1958] | objet non relevé (fixation des taux) | taux renvoyés à un arrêté (et arrêté du 11 juillet 2001, abrogé) → taux en F CFA par kilo net, par produit et par axe d'approvisionnement | le barème par axe (Dakar, Abidjan, Lomé, Cotonou), en sortie de dépôt et en droiture ; butane sans taxe |
+| [10 juillet 2013]{.insecable}, arrêté n°2013-2796/MEAH-SG ([registre](#r-taux-2013)) [@mali2013arr2796] | objet non relevé (fixation des taux) | arrêté du 11 juin 2013 → barème à neuf axes | les axes de Banjul, Bobo-Dioulasso, Tema, Nouakchott et Zinder ; un taux sur le butane |
+| [10 juin 2020]{.insecable}, arrêté n°2020-2177/MEF-SG ([registre](#r-taux-2020)) [@mali2020arr2177] | objet non relevé (fixation des taux) | arrêté du 11 mai 2020 → barème à onze sources d'approvisionnement | les axes de Bolgatanga et Yamoussoukro au barème |
 | [8 juin 2022]{.insecable}, communiqué de l'ONAP, sans texte publié au J.O. ([registre](#r-moderation-2022)) [@amap2022prixpompe] | « le Gouvernement continue de subventionner » (communiqué) | super 762 F et gas-oil 760 F le litre → 811 F et 809 F, sous un prix de revient de 1 024 F et 1 039 F | une hausse partielle des prix à la pompe, le reste étant compensé par des recettes non perçues |
 | [22 décembre 2022]{.insecable}, loi n°2022-053, art. 1-4 et 6 ([registre](#r-omap-2022)) [@mali2022loi053] | « participation à l'élaboration de la structure de prix » (art. 1-4) | Office national des produits pétroliers (1992) → Office malien des produits pétroliers | un opérateur public dont les ressources comprennent une « subvention du budget d'État » |
 
@@ -92,7 +96,7 @@ même périmètre, sont présentées en @sec-carburants-2022.
 Le chapitre présente d'abord ce qui précède la taxe, l'Office national des produits pétroliers et
 les [valeurs mercuriales](#g-valeurs-mercuriales) de 2000 (@sec-carburants-avant), puis la loi de 2001
 (@sec-carburants-2001). Il décrit ensuite la manière dont la taxe modère le prix
-(@sec-carburants-calcul), les principaux barèmes de 2003 et de 2020 et l'épisode de 2022
+(@sec-carburants-calcul), les barèmes de 2001 à 2013, celui de 2020 et l'épisode de 2022
 (@sec-carburants-etapes), et l'état du droit au 10 juin 2020 (@sec-carburants-etat). Deux
 dispositifs secondaires suivent : l'opérateur public et la structure des prix, de l'[ONAP](#g-onap-omap) à l'OMAP
 (@sec-carburants-operateur), et le gaz butane (@sec-carburants-butane). La série des recettes de
@@ -164,9 +168,10 @@ Dans cet empilement, la TIPP est la composante que l'État règle directement, p
 La taxe est **spécifique** : elle est due par unité de produit, non en proportion de sa valeur.
 Ses taux s'expriment en francs CFA par kilo net et varient selon deux critères : le produit (super,
 ordinaire, gas-oil, pétrole lampant, butane, fuel lourd) et l'**[axe d'approvisionnement](#g-axe-approvisionnement)**, c'est-à-
-dire le dépôt ou le port d'où le produit est acheminé (Dakar, Abidjan, Lomé, Cotonou en 2003 ;
-onze sources en 2020). Pour un même produit, l'arrêté de 2003 distingue en outre le produit sorti
-d'un dépôt et le produit livré en [droiture](#g-droiture), directement de l'origine [@mali2003arr0232, annexe].
+dire le dépôt ou le port d'où le produit est acheminé (Dakar, Abidjan, Lomé, Cotonou de 2001 à 2003 ;
+neuf en 2013, onze en 2020). Pour un même produit, les arrêtés distinguent en outre le produit
+sorti d'un dépôt et le produit livré en [droiture](#g-droiture), directement de l'origine
+[@mali2001arr1958, annexe ; @mali2003arr0232, annexe].
 
 ::: {.callout-note title="Encadré — Le montant de la taxe sur une livraison"}
 Pour une livraison d'un produit $p$ acheminé par l'axe $a$ :
@@ -199,12 +204,103 @@ Reports 1) -->
 
 ## Les principales étapes {#sec-carburants-etapes}
 
-### Le premier barème lu : l'arrêté du 14 février 2003 {#sec-carburants-2003}
+### Les premiers barèmes, 2001-2003 {#sec-carburants-2003}
 
-Le premier barème de la taxe identifié est celui de l'arrêté n°03-0232/MEF-SG du 14 février 2003,
-publié au Journal officiel du 31 mars 2004 [@mali2003arr0232] ([14 février 2003](#r-taux-2003)).
-Il fixe des taux par produit et par axe pour les quatre axes d'approvisionnement de l'époque :
-Dakar, Abidjan, Lomé et Cotonou (@tbl-carburants-taux-2003).
+**Dès l'été 2001**, l'État fixe les taux de la taxe nouvelle. Le premier arrêté de taux publié qui
+soit identifié est l'arrêté n°01-1958/MEF-SG du [10 août 2001]{.insecable}, pris un mois après la
+loi qu'il vise et publié au Journal officiel n°1 du [10 janvier 2003]{.insecable}
+[@mali2001arr1958, pp. 31-32] ([10 août 2001](#r-taux-2001)). Il n'est pourtant pas le premier
+barème : son article 3 abroge l'arrêté n°01-1610/MEF-SG du [11 juillet 2001]{.insecable}, signé
+deux jours après la loi, dont le texte n'est pas identifié [@mali2001arr1958, art. 3].
+<!-- RECHERCHE carburants-arretes-tipp : texte des arrêtés de taux cités par abrogation (01-1610,
+01-3312, 02-0647, 03-0638, 03-1988, 03-1989, 08-1994, 2013-2469) et arrêtés de taux de 2004-2012
+et 2014-2019 (voir docs/notes/depouillement-compensation.md ; relevé :
+docs/notes/tipp-arretes-2003-2014.md) -->
+L'arrêté du 10 août 2001 donne déjà au barème la forme qu'il garde ensuite : une taxe « assise sur
+le poids exprimé en kilogramme net » (art. 2), des taux en francs CFA par kilo net fixés produit par
+produit, pour quatre axes d'approvisionnement (Dakar, Abidjan, Lomé et Cotonou), dans deux
+tableaux, l'un pour les produits sortis d'entrepôt au « dépôt Mobil Oil – Bamako », l'autre pour
+les produits livrés en droiture. Sur l'axe de Dakar, en sortie de dépôt, le super est taxé
+147,55 F le kilo, l'ordinaire 137,75 F, le gas-oil 32,08 F et le pétrole lampant 15,12 F ; le
+butane n'est pas taxé [@mali2001arr1958, annexe, tableau 1]. L'arrêté prend effet à sa signature
+(art. 4).
+
+Ce premier barème est suivi d'une chaîne d'arrêtés dont chacun abroge le précédent. Entre
+août 2001 et octobre 2002, le ministre chargé des Finances signe successivement les arrêtés du
+10 octobre 2001 [@mali2001arr2622, art. 3], du 10 décembre 2001 (n°01-3312, cité par le suivant),
+du 11 février 2002 [@mali2002arr0239, art. 3], du 10 avril 2002 (n°02-0647, cité par le suivant),
+du 10 mai 2002 [@mali2002arr0915, art. 3] et du 10 octobre 2002 [@mali2002arr2209, art. 3]. Le
+barème change ainsi tous les deux mois environ, à une pause de cinq mois près, de mai à
+octobre 2002. L'arrêté du 14 février 2003, qui abroge celui du 10 octobre 2002, est le sixième de
+ces barèmes publiés [@mali2003arr0232, art. 3] ([14 février 2003](#r-taux-2003)).
+
+**En 2003, les révisions s'accélèrent.** Du 14 février au 10 octobre 2003, au moins huit arrêtés
+du barème général se succèdent : ceux du 14 février, du 10 mars [@mali2003arr0424], du 10 avril
+(n°03-0638, cité par le suivant), du 12 mai [@mali2003arr0962], du 10 juin [@mali2003arr1203], du
+10 juillet [@mali2003arr1472], du 10 septembre (n°03-1988, cité par le suivant) et du
+10 octobre [@mali2003arr2144]. Les arrêtés ne motivent pas ce rythme dans les dispositions
+relevées.
+
+La carte des axes change en même temps. De mai à juillet 2003, le barème général ne compte plus
+que trois axes : Dakar, Lomé et Cotonou. L'arrêté du 12 mai 2003 énumère encore quatre axes à son
+article 1, mais son tableau n'a pas de colonne pour Abidjan [@mali2003arr0962, art. 1 et annexe] ;
+ceux du 10 juin et du 10 juillet n'en citent plus que trois [@mali2003arr1203, art. 1 ;
+@mali2003arr1472]. L'axe d'Abidjan relève désormais d'arrêtés propres. Le premier, du
+27 mai 2003, fixe des taux « applicables exclusivement aux importations d'hydrocarbures d'Abidjan
+ayant transité par le Ghana et le Burkina-Faso » [@mali2003arr1072, art. 3] ; il est remplacé le
+10 juillet [@mali2003arr1473, art. 4], puis le 10 septembre (n°03-1989) et le 10 octobre 2003
+[@mali2003arr2145, art. 4]. Ces arrêtés des « importations spéciales d'Abidjan » ne disent pas
+pourquoi l'axe est détourné. Le 10 octobre 2003, le barème général revient à quatre axes, Abidjan
+compris [@mali2003arr2144, annexe], tandis qu'un arrêté du même jour maintient le régime spécial
+des importations transitant par le Ghana et le Burkina Faso [@mali2003arr2145].
+
+Tous ces arrêtés prennent effet à leur signature (art. 4, ou art. 5 pour ceux d'Abidjan), mais leur
+publication au Journal officiel intervient de treize mois à plus de deux ans et demi plus tard : l'arrêté du
+14 février 2003 paraît le 31 mars 2004, celui du 10 juillet 2003 le 10 janvier 2006, celui du
+10 octobre 2003 le 28 février 2006 [@mali2003arr0232 ; @mali2003arr1472 ; @mali2003arr2144]. Le
+barème applicable un jour donné ne se lit donc pas dans le Journal officiel de ce jour-là.
+
+**Le taux du super sorti de dépôt sur l'axe de Dakar passe de 147,55 F le kilo en août 2001 à
+271,13 F en juillet 2003, sans jamais baisser d'un barème publié à l'autre, puis revient à 252,56 F en
+octobre 2003 ; celui du gas-oil passe de 32,08 F à 110,39 F, avec un repli en mars 2003 (52,63 F),
+puis revient à 106,21 F** (@tbl-carburants-taux-serie). Les deux taux sont nettement plus bas dans
+le barème de 2013, seul autre barème général publié identifié avant 2020 : 94,35 F pour le super et
+45,83 F pour le gas-oil (@sec-carburants-2013).
+
+: Taux de la taxe intérieure sur les produits pétroliers sur le super et le gas-oil sortis de dépôt, axe de Dakar, barèmes publiés identifiés, 2001-2013 (F CFA courants par kilo net) {#tbl-carburants-taux-serie}
+
+| Arrêté | Signature<br>(= date d'effet) | Publication au J.O. | Axes du barème<br>(nombre) | Super<br>(F CFA par kilo net) | Gas-oil<br>(F CFA par kilo net) |
+|---|---|---|---|---|---|
+| n°01-1958/MEF-SG [@mali2001arr1958] | [10 août 2001]{.insecable} | n°1, [10 janvier 2003]{.insecable} | 4 | 147,55 | 32,08 |
+| n°01-2622/MEF-SG [@mali2001arr2622] | [10 octobre 2001]{.insecable} | n°10, [10 avril 2004]{.insecable} | 4 | 153,85 | 36,61 |
+| n°02-0239/MEF-SG [@mali2002arr0239] | [11 février 2002]{.insecable} | n°27, [30 septembre 2004]{.insecable} | 4 | 177,72 | 64,07 |
+| n°02-0915/MEF-SG [@mali2002arr0915] | [10 mai 2002]{.insecable} | n°31, [10 novembre 2004]{.insecable} | 4 | 177,72 | 64,07 |
+| n°02-2209/MEF-SG [@mali2002arr2209] | [10 octobre 2002]{.insecable} | n°4, [10 février 2005]{.insecable} | 4 | 177,72 | 64,07 |
+| n°03-0232/MEF-SG [@mali2003arr0232] | [14 février 2003]{.insecable} | n°9, [31 mars 2004]{.insecable} | 4 | 222,81 | 66,36 |
+| n°03-0424/MEF-SG [@mali2003arr0424] | [10 mars 2003]{.insecable} | n°11, [20 avril 2005]{.insecable} | 4 | 223,47 | 52,63 |
+| n°03-0962/MEF-SG [@mali2003arr0962] | [12 mai 2003]{.insecable} | n°28, [10 octobre 2005]{.insecable} | 3 | 245,69 | 96,22 |
+| n°03-1203/MEF-SG [@mali2003arr1203] | [10 juin 2003]{.insecable} | n°35, [20 décembre 2005]{.insecable} | 3 | 255,38 | 107,40 |
+| n°03-1472/MEF-SG [@mali2003arr1472] | [10 juillet 2003]{.insecable} | n°1, [10 janvier 2006]{.insecable} | 3 | 271,13 | 110,39 |
+| n°03-2144/MEF-SG [@mali2003arr2144] | [10 octobre 2003]{.insecable} | n°6, [28 février 2006]{.insecable} | 4 | 252,56 | 106,21 |
+| n°2013-2796/MEAH-SG [@mali2013arr2796] | [10 juillet 2013]{.insecable} | n°42, [17 octobre 2014]{.insecable} | 9 | 94,35 | 45,83 |
+
+Source : arrêtés cités, annexe, tableau 1 (J.O. n°1 de 2003, p. 31 ; n°10 de 2004, p. 396 ; n°27
+de 2004, p. 1077 ; n°31 de 2004, p. 1210 ; n°4 de 2005, p. 144 ; n°9 de 2004, p. 328 ; n°11 de
+2005, p. 430 ; n°28 de 2005, p. 1100 ; n°35 de 2005, p. 1371 ; n°1 de 2006, p. 16 ; n°6 de 2006,
+p. 224 ; n°42 de 2014, p. 1655).
+
+*Note de lecture.* Taux de la ligne des produits « sortis d'entrepôt » (dépôt Mobil Oil – Bamako de
+2001 à 2003, dépôts de Bamako en 2013), colonne de l'axe de Dakar, tels qu'imprimés, en francs CFA
+courants. Le barème de 2013 ne compte qu'une ligne de super-carburant, sans essence ordinaire. Les
+arrêtés cités par abrogation dont le texte n'est pas identifié (11 juillet et 10 décembre 2001,
+10 avril 2002, 10 avril et 10 septembre 2003, 11 juin 2013) ne figurent pas au tableau, non plus que
+les arrêtés des importations spéciales d'Abidjan (axe unique) et celui du 11 août 2008 (axe unique
+de Mauritanie, dont le tableau de sortie de dépôt est mal aligné à l'impression et n'est pas
+exploité). Quelques valeurs singulières d'autres cases de ces barèmes, peut-être des coquilles
+d'impression, ne sont pas reproduites ; aucune ne touche les cases du tableau.
+
+Le barème du 14 février 2003 montre la structure complète de ces arrêtés, par produit et par axe
+(@tbl-carburants-taux-2003).
 
 : Taux de la taxe intérieure sur les produits pétroliers au 14 février 2003, par produit et par axe d'approvisionnement (F CFA par kilo net) {#tbl-carburants-taux-2003}
 
@@ -232,15 +328,49 @@ pour le gas-oil. Le gas-oil est taxé plus de trois fois moins que le super sur 
 pétrole lampant l'est moins encore ; le butane et le fuel lourd II sont à taux nul
 [@mali2003arr0232, annexe]. L'arrêté ne motive pas ces écarts dans les dispositions relevées.
 
-**Entre 2003 et 2020**, les taux de la taxe sont révisés par des arrêtés publiés au Journal
-officiel de 2003 à 2006, puis en 2009, pour les importations en provenance de Mauritanie, et en
-2014, pour l'axe de Bobo-Dioulasso ([2003-2014](#r-taux-2003-2014)). Ces
-arrêtés sont signalés au registre ; leurs taux ne sont pas établis ici, et aucune série des taux de
-la taxe n'est donc présentée.
-<!-- RECHERCHE carburants-arretes-tipp : taux des arrêtés TIPP de 2003 à 2014 et après 2020 (voir
-docs/notes/depouillement-compensation.md, Reports 1) -->
-<!-- TODO (rédacteur) : une fois les annexes lues, tracer en escalier le taux de TIPP du super et
-du gas-oil (axe de Dakar), en F CFA courants et constants. -->
+### Deux barèmes isolés : la Mauritanie en 2008, neuf axes en 2013 {#sec-carburants-2013}
+
+**Entre octobre 2003 et août 2008**, aucun arrêté de taux n'est identifié au Journal officiel, pas
+plus qu'entre 2008 et 2013, ni de 2014 à 2019. Les barèmes étant révisés tous les un à deux mois
+en 2003, ce silence n'établit pas que les taux soient restés inchangés : il signifie seulement que
+les arrêtés de ces années ne sont pas connus, et qu'aucune série continue des taux ne peut être
+présentée au-delà d'octobre 2003.
+<!-- RECHERCHE carburants-arretes-tipp : arrêtés de taux de la TIPP de 2004-2012 et 2014-2019
+(voir docs/notes/depouillement-compensation.md ; relevé : docs/notes/tipp-arretes-2003-2014.md, § 4) -->
+
+Le [11 août 2008](#r-axe-mauritanie-2008), le ministre de l'Économie, de l'Industrie et du
+Commerce fixe par l'arrêté n°08-2280/MEIC-SG les taux de la taxe applicables aux importations en
+provenance de Mauritanie [@mali2008arr2280]. L'arrêté abroge celui du 10 juillet 2008
+(n°08-1994/MEIC-SG) et prend effet à sa signature (art. 3 et 4) ; il ne paraît au Journal officiel
+que le 23 octobre 2009. Son barème ne compte qu'un axe, « Axe Mauritanie », et adopte une
+nomenclature douanière à dix chiffres, sans ligne d'essence ordinaire. Pour les produits livrés en
+droiture, le super est taxé 125,88 F le kilo, le gas-oil 8,15 F et le pétrole lampant 6,10 F
+[@mali2008arr2280, annexe, tableau 2]. Le tableau des produits sortis de dépôt, mal aligné à
+l'impression (huit valeurs pour neuf produits), ne permet pas d'attribuer ses taux produit par
+produit.
+
+Le [10 juillet 2013](#r-taux-2013), le ministre de l'Économie et de l'Action humanitaire fixe par
+l'arrêté n°2013-2796/MEAH-SG un barème à neuf axes : Dakar, Abidjan, Lomé, Cotonou, Banjul,
+Bobo-Dioulasso, Tema, Nouakchott et Zinder [@mali2013arr2796, art. 1]. L'annexe intitule
+« Niamey » la dernière colonne, que l'article 1 nomme Zinder. L'axe de Bobo-Dioulasso reprend la
+logique des importations spéciales de 2003 : ses taux s'appliquent « exclusivement aux importations
+d'hydrocarbures d'Abidjan ayant transité par le dépôt de la SONABHY situé à Bobo-Dioulasso »
+[@mali2013arr2796, art. 3]. L'arrêté écarte l'application de l'article 19 du Code des douanes
+(art. 2), abroge celui du 11 juin 2013 (n°2013-2469/MEFB-SG, art. 4) et prend effet à sa signature
+(art. 5) ; il paraît au Journal officiel le 17 octobre 2014. Comme en 2008, la nomenclature est à
+dix chiffres et le barème ne connaît qu'une ligne de super-carburant. Sur l'axe de Dakar, en sortie
+de dépôt, le super est taxé 94,35 F le kilo, le gas-oil 45,83 F et le pétrole lampant 4,33 F
+[@mali2013arr2796, annexe, tableau 1] (@tbl-carburants-taux-serie).
+
+**Le butane, sans taxe dans les barèmes de 2001 à 2003, est taxé en 2013 : de 100,66 F le kilo
+(axe de Tema) à 190,48 F (axe d'Abidjan), et 184,49 F sur l'axe de Dakar**, aux mêmes taux en
+sortie de dépôt et en droiture [@mali2013arr2796, annexe, tableaux 1 et 2]. L'arrêté ne motive pas
+ce changement (@sec-carburants-butane).
+
+**Entre 2013 et 2020**, aucun autre barème n'est identifié ; celui du 10 juin 2020, présenté
+ci-après, reprend les neuf axes de 2013 et en ajoute deux.
+<!-- TODO (rédacteur) : tracer en escalier le taux de TIPP du super et du gas-oil (axe de Dakar,
+sortie de dépôt) d'après @tbl-carburants-taux-serie, en F CFA courants et constants. -->
 
 ### Le barème à onze sources : l'arrêté du 10 juin 2020 {#sec-carburants-2020}
 
@@ -249,8 +379,8 @@ n°2020-2177/MEF-SG, qui abroge l'arrêté n°2020-1733 du 11 mai 2020 et prend 
 (art. 5) [@mali2020arr2177] ([10 juin 2020](#r-taux-2020)). Le barème distingue onze sources
 d'approvisionnement : Dakar, Abidjan, Lomé, Cotonou, Banjul, Bobo-Dioulasso, Tema, Nouakchott,
 Zinder, Bolgatanga et Yamoussoukro. Aux quatre axes de 2003 se sont ajoutés des ports et des dépôts
-de pays voisins, dont deux, Nouakchott et Bobo-Dioulasso, étaient apparus dans les arrêtés de 2009
-et de 2014. Le barème du 11 mai 2020 n'est resté en vigueur qu'un mois. Les taux eux-mêmes figurent en annexe de l'arrêté et ne
+de pays voisins, dont cinq, Banjul, Bobo-Dioulasso, Tema, Nouakchott et Zinder, figuraient déjà dans
+l'arrêté du 10 juillet 2013 (@sec-carburants-2013) ; seuls Bolgatanga et Yamoussoukro sont nouveaux. Le barème du 11 mai 2020 n'est resté en vigueur qu'un mois. Les taux eux-mêmes figurent en annexe de l'arrêté et ne
 sont pas reproduits ici (@sec-carburants-etat).
 
 ### 2022 : la modération des prix à la pompe {#sec-carburants-2022}
@@ -401,9 +531,11 @@ Markdown(dispositif.registre_md(
 ## Le gaz butane {#sec-carburants-butane}
 
 Le gaz butane suit un régime à part. Il est expressément visé par la loi
-de 2001 parmi les produits soumis à la taxe [@mali2001loi064, art. 4], mais l'arrêté du
-14 février 2003 lui applique un taux nul sur tous les axes, comme au fuel lourd II
-[@mali2003arr0232, annexe, tableau 1] (@tbl-carburants-taux-2003). Le butane bénéficie en outre
+de 2001 parmi les produits soumis à la taxe [@mali2001loi064, art. 4], mais les barèmes de 2001
+à 2003 ne le taxent pas : l'arrêté du 14 février 2003, par exemple, lui applique un taux nul sur
+tous les axes, comme au fuel lourd II [@mali2003arr0232, annexe, tableau 1]
+(@tbl-carburants-taux-2003). Le barème du 10 juillet 2013 le taxe au contraire, de 100,66 à
+190,48 F le kilo selon l'axe [@mali2013arr2796, annexe] (@sec-carburants-2013). Le butane bénéficie en outre
 d'une subvention : lors de leur conférence de presse du 11 août 2022, les ministres du Commerce et
 des Finances indiquent que celle-ci a été maintenue « jusqu'en mai 2022 » [@amap2022viechere]
 ([fin mai 2022](#r-butane-2022)). Ni le texte qui instituait cette subvention, ni celui qui y met
