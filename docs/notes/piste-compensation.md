@@ -11,8 +11,8 @@ n'a aucune variable de subvention. Inventaire des sources déjà locales (aucune
    - série 2015-2024 : production (GWh), **subvention annuelle** (Md FCFA : 42,0 ; 33,7 ; 34,0 ; 42,0 ; 75,0 ;
      30,0 ; 63,3 ; 45,0 ; 35,0 ; 60,0), résultat d'EDM avant et après subvention (−122 à −255 Md avant),
      coût moyen de production (102 à 168 F/kWh) contre prix moyen de vente (94 à 104 F/kWh) ;
-   - 2024 : 40,72 F de subvention par kWh ; répartition des 60 Md : tarif social 27,75 %, tarif normal 34,32 %,
-     moyenne tension 37,93 %, puis une analyse des subventions croisées entre tranches.
+   - 2024 : 40,72 F de subvention par kWh ; parts de **consommation** : tarif social 27,75 %, tarif normal 34,32 %,
+     moyenne tension 37,93 % ; parts de la **subvention** : 39,58 %, 26,50 %, 33,92 % (correction du 25/12, p. 797), puis une analyse des subventions croisées entre tranches.
    - Grilles tarifaires au J.O. (index FTS, `"tarif social"` : 12 fascicules ; tableaux E1 « tarifs basse tension »
      avec tarif social à 4 tranches 0-50 / 51-100 / 101-200 / >200 kWh, p. ex. 59-91-91-105 F/kWh hors TVA) :
      mali-2004-107 (tarifs 2004), mali-2009-23, mali-2011-104, mali-2019-37 ; TVA à 0 % sur les 100 premiers kWh
