@@ -136,8 +136,8 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 <tr><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">1641.2</td><td style="border:1px solid #ddd;padding:8px">69.9</td><td style="border:1px solid #ddd;padding:8px">57.2</td><td style="border:1px solid #ddd;padding:8px">12.9</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">1590.7</td><td style="border:1px solid #ddd;padding:8px">67.4</td><td style="border:1px solid #ddd;padding:8px">54.3</td><td style="border:1px solid #ddd;padding:8px">11.3</td></tr>
 <tr><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">1901.7</td><td style="border:1px solid #ddd;padding:8px">70.7</td><td style="border:1px solid #ddd;padding:8px">59.6</td><td style="border:1px solid #ddd;padding:8px">12.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2185.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">63.9</td><td style="border:1px solid #ddd;padding:8px">13.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2466.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">13.5</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">2185.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">63.9</td><td style="border:1px solid #ddd;padding:8px">13.8</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">2466.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">13.6</td></tr>
 </tbody></table></div><script>document.getElementById("itables_rendement_fiscal")?.removeAttribute("hidden");document.getElementById("itables_rendement_fiscal_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
@@ -151,7 +151,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
           "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3, 4]}],
-          "data_json": "[[\"2018\", [\"1125.8\", 1125.8], [\"76.3\", 76.3], [\"58.5\", 58.5], [\"10.0\", 10.0]], [\"2019\", [\"1495.5\", 1495.5], [\"68.8\", 68.8], [\"63.8\", 63.8], [\"12.5\", 12.5]], [\"2020\", [\"1442.4\", 1442.4], [\"69.6\", 69.6], [\"54.9\", 54.9], [\"12.1\", 12.1]], [\"2021\", [\"1641.2\", 1641.2], [\"69.9\", 69.9], [\"57.2\", 57.2], [\"12.9\", 12.9]], [\"2022\", [\"1590.7\", 1590.7], [\"67.4\", 67.4], [\"54.3\", 54.3], [\"11.3\", 11.3]], [\"2023\", [\"1901.7\", 1901.7], [\"70.7\", 70.7], [\"59.6\", 59.6], [\"12.7\", 12.7]], [\"2024\", [\"2185.4\", 2185.4], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9], [\"13.7\", 13.7]], [\"2025\", [\"2466.1\", 2466.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"13.5\", 13.5]]]",
+          "data_json": "[[\"2018\", [\"1125.8\", 1125.8], [\"76.3\", 76.3], [\"58.5\", 58.5], [\"10.0\", 10.0]], [\"2019\", [\"1495.5\", 1495.5], [\"68.8\", 68.8], [\"63.8\", 63.8], [\"12.5\", 12.5]], [\"2020\", [\"1442.4\", 1442.4], [\"69.6\", 69.6], [\"54.9\", 54.9], [\"12.1\", 12.1]], [\"2021\", [\"1641.2\", 1641.2], [\"69.9\", 69.9], [\"57.2\", 57.2], [\"12.9\", 12.9]], [\"2022\", [\"1590.7\", 1590.7], [\"67.4\", 67.4], [\"54.3\", 54.3], [\"11.3\", 11.3]], [\"2023\", [\"1901.7\", 1901.7], [\"70.7\", 70.7], [\"59.6\", 59.6], [\"12.7\", 12.7]], [\"2024\", [\"2185.4\", 2185.4], [\"NaN\", \"___NaN___\"], [\"63.9\", 63.9], [\"13.8\", 13.8]], [\"2025\", [\"2466.1\", 2466.1], [\"NaN\", \"___NaN___\"], [\"NaN\", \"___NaN___\"], [\"13.6\", 13.6]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
           "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
           "order": [],
@@ -199,7 +199,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 - EDEN (BCEAO) (années 2018-2023)
 - BCEAO, base EDEN, via DBnomics (BCEAO/TOFE) (années 2018-2024)
 - INSTAT, comptes nationaux SCN 2008 base 2015, 1980-2023 (classeur du 2026-01-21) (années 2018-2023)
-- INSTAT, PIB trimestriel courant, somme des trimestres provisoires (tab-pib2004_4t2025), hors comptes annuels (années 2024-2025)
+- INSTAT, PIB trimestriel courant, somme des trimestres provisoires (tab-pib-2t2026), hors comptes annuels (années 2024-2025)
 :::
 
 :::

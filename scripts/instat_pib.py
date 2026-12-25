@@ -13,7 +13,7 @@ rétropolation officielle de l'INSTAT — classeur `comptes-nationaux-scn2008_pu
 (feuille « PIB_Chaine », « PIB chaîné (base 100 = 2015) en milliards FCFA ») ; contrôle : volume
 2015 = PIB courant 2015, et les croissances égalent la feuille « Croissance ». La feuille chaînée
 s'arrête en 2022 alors que les comptes vont jusqu'en 2023 : **2023 = somme des quatre trimestres**
-du classeur trimestriel INSTAT (`tab-pib2004_4t2025_pub.xlsx`, feuille « PIB_Trim_CHainé »),
+du classeur trimestriel INSTAT (`tab-pib-2t2026_pub.xlsx`, feuille « PIB_Trim_CHainé »),
 après contrôle que cette somme égale l'annuel sur 2004-2022 (à 0,1 Md) et que la croissance 2023
 qui en résulte égale la feuille « Croissance » (4,76 %).
 
@@ -46,7 +46,7 @@ CACHE = RACINE / "data" / "seriescache"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
 DEFAUT = SOURCES / "west-africa" / "corpus" / "mali" / "instat-cn"
 CLASSEUR = "comptes-nationaux-scn2008_pub.xlsx"
-TRIMESTRIEL = "tab-pib2004_4t2025_pub.xlsx"
+TRIMESTRIEL = "tab-pib-2t2026_pub.xlsx"
 FEUILLE_TRIM = "PIB_Trim_CHainé_Millards_Fcfa"
 FEUILLE_TRIM_COURANT = "PIB_Trim_CRT_Milliards_FCFA"
 LIBELLE_PIB = "Produit intérieur brut au prix du marché"
@@ -57,10 +57,10 @@ SOURCE_VOLUME = (
     "INSTAT, comptes nationaux SCN 2008, PIB chaîné référence 2015, 1980-2022 (classeur du 2026-01-21)"
 )
 SOURCE_VOLUME_TRIM = (
-    "INSTAT, PIB trimestriel chaîné référence 2015, somme des trimestres (tab-pib2004_4t2025)"
+    "INSTAT, PIB trimestriel chaîné référence 2015, somme des trimestres (tab-pib-2t2026)"
 )
 SOURCE_PROVISOIRE = (
-    "INSTAT, PIB trimestriel {quoi}, somme des trimestres provisoires (tab-pib2004_4t2025), "
+    "INSTAT, PIB trimestriel {quoi}, somme des trimestres provisoires (tab-pib-2t2026), "
     "hors comptes annuels"
 )
 
@@ -80,7 +80,7 @@ def annuel_trimestriel(dossier: Path, feuille: str = FEUILLE_TRIM) -> dict[int, 
     """PIB annuel = somme des quatre trimestres (années complètes seulement)."""
     ws = openpyxl.load_workbook(dossier / TRIMESTRIEL, read_only=True, data_only=True)[feuille]
     lignes = list(ws.iter_rows(values_only=True))
-    entete = next(l for l in lignes if l and l[0] == "Libellés")
+    entete = next(l for l in lignes if l and l[0] in ("Libellés", "Libellé branche"))
     pib = next(l for l in lignes if l and str(l[0] or "").strip() == "PIB")
     sommes: dict[int, list[float]] = {}
     for t, v in zip(entete, pib):
