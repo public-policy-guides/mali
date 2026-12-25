@@ -38,11 +38,13 @@ dépôt ne contient que le spécifique Mali.
 ### Installation
 
 ```bash
-uv sync            # tire le cœur socle-socio-fiscal (dépôt privé, via git SSH)
+uv sync            # tire le cœur ppg-core (dépôt privé public-policy-guides/core, via git SSH)
 ```
 
-> Le **modèle OpenFisca du Mali** n'existe pas encore comme dépôt voisin : le barème de l'impôt sur
-> le revenu est tracé directement à partir du **Code général des impôts** (article 10), sans modèle.
+> Le **modèle OpenFisca du Mali** ([openfisca-mali](https://github.com/openfisca/openfisca-mali),
+> dépôt voisin `../../openfisca-mali`) n'est pas une dépendance du rendu : ses paramètres sont
+> capturés dans `data/instantanes.yml` (`ppg-snapshots`, chemins déclarés dans `dispositifs/*.yml`)
+> et l'accord loi ↔ modèle se mesure par `ppg-agreement` (planchers dans `agreement.lock.yml`).
 
 ### Build du site
 
