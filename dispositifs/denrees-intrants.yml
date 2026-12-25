@@ -12,7 +12,7 @@
 # Non saisi (presse, statut A, non publié) : relèvement des plafonds du sucre et de l'huile pour le
 # ramadan 2023 (allAfrica, 22 mars 2023 ; Mali24), arrêté non identifié au J.O.
 # TODO (documentaliste) : arrêté de 2023 sur les prix plafonds ; base légale de l'administration
-# des prix ; textes de la réduction de 50 % de la base taxable (2021-2022) et de l'exonération de
+# des prix ; textes de la réduction de 50 % de la base taxable (2021-2022, riz, sucre, huile) et de l'exonération de
 # 25 % sur le sucre ; texte instituant la subvention des engrais (2008).
 # Les clés `fascicule`, `page` et `note` des textes sont des compléments de traçabilité, ignorés par
 # le modèle socle.dispositif.
@@ -43,6 +43,70 @@ etapes:
         page: 1094
         url: https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf
 
+  - id: denrees-tva-coton-2019
+    periode: du 31 janvier 2019, pour deux ans — suspension de la TVA sur les graines de coton des huileries
+    regime: allègements fiscaux sur les denrées
+    nature: >
+      Le décret n°2019-0032/P-RM du 28 janvier 2019 suspend pour deux ans la perception de la TVA due
+      sur les importations et les achats locaux de graines de coton destinées aux unités industrielles
+      de production d'huile alimentaire. Ses arrêtés d'application (n°2019-1468/MEF-SG du 11 juin 2019,
+      n°2020-0209/MEF-SG du 7 février 2020) subordonnent la suspension à la signature, avec le
+      ministère de l'Industrie et du Commerce, d'un cahier des charges fixant les prix de l'huile
+      raffinée et de l'aliment bétail, et soumettent les demandes annuelles à une commission
+      consultative.
+    avant: graines de coton des huileries soumises à la TVA
+    apres: perception de la TVA suspendue pour deux ans, contre un cahier des charges sur les prix de l'huile et de l'aliment bétail
+    date_effet: "2019-01-31"   # publication au J.O. (décret du 28 janvier 2019) ; terme : deux ans (art. 1), date exacte non fixée par le texte
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la TVA applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire
+        article: art. 1 (suspension pour deux ans), art. 2 (modalités par arrêté)
+        jo: J.O. de la République du Mali n°2 du 31 janvier 2019, p. 43
+        cle: mali2019dec0032
+        fascicule: mali-2019-02
+        page: 43
+        url: https://sgg-mali.ml/JO/2019/mali-jo-2019-02.pdf
+      - titre: Arrêté n°2019-1468/MEF-SG du 11 juin 2019 fixant les modalités d'application du décret n°2019-0032/P-RM
+        article: art. 2 (cahier des charges sur les prix de l'huile raffinée et de l'aliment bétail)
+        jo: J.O. de la République du Mali n°29 du 6 septembre 2019, p. 1124
+        cle: mali2019arr1468
+        fascicule: mali-2019-29
+        page: 1124
+        url: https://sgg-mali.ml/JO/2019/mali-jo-2019-29.pdf
+      - titre: Arrêté n°2020-0209/MEF-SG du 7 février 2020 fixant les modalités d'application du décret n°2019-0032/P-RM
+        article: art. 2 (cahier des charges), art. 5 (demandes annuelles, commission consultative)
+        jo: J.O. de la République du Mali n°5 du 21 février 2020, p. 197-198
+        cle: mali2020arr0209
+        fascicule: mali-2020-05
+        page: 197
+        url: https://sgg-mali.ml/JO/2020/mali-jo-2020-05.pdf
+
+  - id: denrees-tva-coton-2021
+    periode: du 12 mars 2021 au 31 janvier 2023 — exonération de TVA sur les graines de coton des huileries
+    regime: allègements fiscaux sur les denrées
+    nature: >
+      L'arrêté n°2021-0641/MEF-SG du 5 mars 2021 exonère de TVA les importations (position
+      tarifaire 12 07 10 00 00) et les achats locaux de graines de coton des unités industrielles de
+      production d'huile alimentaire, à condition qu'elles signent avec le ministère chargé de
+      l'Industrie et du Commerce un cahier des charges fixant les prix de l'huile raffinée et de
+      l'aliment bétail. Le titre d'exonération est délivré chaque année, après avis d'une commission
+      consultative placée auprès du ministre chargé du Commerce. L'arrêté vaut jusqu'au 31 janvier 2023.
+    avant: perception de la TVA suspendue pour deux ans (décret de 2019)
+    apres: importations et achats locaux de graines de coton des huileries exonérés de TVA, aux mêmes conditions, jusqu'au 31 janvier 2023
+    date_effet: "2021-03-12"   # publication au J.O. (arrêté du 5 mars 2021)
+    fin: "2023-01-31"   # art. 11
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Arrêté n°2021-0641/MEF-SG du 5 mars 2021 portant exonération de la TVA applicable aux importations et aux achats locaux de graines de coton des unités industrielles de production d'huile alimentaire
+        article: art. 1-3 (exonération, condition, position tarifaire), art. 5 et 10 (commission, titre annuel), art. 11 (validité jusqu'au 31 janvier 2023)
+        jo: J.O. de la République du Mali n°8 du 12 mars 2021, p. 311-312
+        cle: mali2021arr0641
+        fascicule: mali-2021-08
+        page: 311
+        url: https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf
+
   - id: denrees-base-taxable-2021
     periode: 2021-2022 — réduction de 50 % de la base taxable à l'importation (riz, sucre, huile)
     free_period: true
@@ -50,7 +114,9 @@ etapes:
     nature: >
       Selon le ministre des Finances (conférence de presse du 11 août 2022), l'État
       réduit de 50 % la base taxable à l'importation de 300 000 t de riz, 60 000 t de sucre et
-      30 000 t d'huile alimentaire, et suspend la TVA sur les graines de coton. Le manque à gagner
+      30 000 t d'huile alimentaire, et suspend la TVA sur les graines de coton (sur ce dernier
+      point, l'arrêté n°2021-0641/MEF-SG, en vigueur jusqu'au 31 janvier 2023, porte une exonération de
+      TVA : voir denrees-tva-coton-2021). Le manque à gagner
       au cordon douanier sur les produits alimentaires est chiffré à 11,882 milliards de FCFA du
       1er janvier au 31 juillet 2022. Aucun décret ni arrêté portant ces mesures n'est identifié :
       date d'effet, durée et base juridique non établies.
