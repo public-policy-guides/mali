@@ -58,6 +58,7 @@ ruptures : chacune se résume par un texte ou un événement fondateur et ses pr
 | Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
 |---|---|---|---|
 | [10 octobre 2002]{.insecable}, décret n°02-483 ([registre](#r-denrees-tva-2002)) [@mali2002dec483] | « suspension de la perception de la TVA sur certains produits » (intitulé) | TVA perçue sur le riz et le sel → perception suspendue sur 40 000 t de riz et sur le sel, jusqu'au 31 décembre 2002 | l'allègement fiscal temporaire sur une denrée importée |
+| [31 janvier 2019]{.insecable}, décret n°2019-0032 ([registre](#r-denrees-tva-coton-2019)) [@mali2019dec0032], prolongé en 2021 sous forme d'exonération ([registre](#r-denrees-tva-coton-2021)) [@mali2021arr0641] | « suspension de la perception de la taxe sur la valeur ajoutée (TVA) applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire » (intitulé) | graines de coton soumises à la TVA → TVA suspendue, puis exonérée jusqu'au 31 janvier 2023, pour les huileries qui signent un cahier des charges sur les prix | l'allègement fiscal conditionné à un engagement de prix |
 | [19 novembre 2021]{.insecable}, arrêté n°2021-4712 ([registre](#r-denrees-plafonds-2021)) [@mali2021arr4712] | « administration des prix du riz brisure non parfumé, de l'huile alimentaire, du sucre et du pain » (intitulé) | régime antérieur non établi → prix indicatifs plafonds à tous les stades sur quatre produits | les prix plafonds des denrées de base |
 | 2021-2022, sans texte identifié ([registre](#r-denrees-base-taxable-2021)) [@amap2022viechere] | objet non relevé (déclaration ministérielle) | base taxable entière → réduite de 50 % sur 300 000 t de riz, 60 000 t de sucre et 30 000 t d'huile | l'allègement des droits comme contrepartie des plafonds |
 | [29 avril 2022]{.insecable}, arrêté n°2022-0865 ([registre](#r-denrees-plafonds-2022)) [@mali2022arr0865] | « administration des prix de certaines marchandises » (intitulé) | quatre produits → onze lignes de prix, produits locaux et importés distingués ; plafonds relevés | l'extension à la farine, à l'aliment bétail et au ciment |
@@ -114,8 +115,8 @@ de produits, des prix indicatifs plafonds qui s'imposent à tous les stades de l
 du grossiste au détaillant. Le second est l'**allègement fiscal temporaire à l'importation** :
 suspension de la [taxe sur la valeur ajoutée](#g-tva) (TVA), réduction de la base sur laquelle
 sont liquidés les droits, exonération partielle des droits de douane. Le premier instrument est le
-cœur du dispositif, parce qu'il est le seul à reposer sur des textes récents lus ; le second en est
-la contrepartie, et c'est par lui que la politique coûte au budget.
+cœur du dispositif, parce que c'est lui que les textes récents lus organisent pour l'ensemble des
+denrées ; le second en est la contrepartie, et c'est par lui que la politique coûte au budget.
 
 <!-- TODO (documentaliste) : antécédents de l'administration des prix des denrées (période
 coloniale, années 1960-2000) et base légale de l'administration des prix (texte sur la concurrence
@@ -133,10 +134,13 @@ mais suspend la perception de l'impôt sur une opération désignée.
 
 Le décret de 2002 ne fixe aucun prix de vente : il allège la charge fiscale de l'importateur sans
 lui imposer en retour de prix plafond. Ce lien entre allègement fiscal et prix administré
-n'apparaît dans les textes relevés qu'à partir de 2021.
+n'apparaît dans les textes relevés qu'à partir de 2019, d'abord pour les graines de coton des
+huileries (@sec-denrees-allegements), puis, en 2021, pour les denrées elles-mêmes.
 
 **Entre 2002 et 2021**, aucun texte d'administration des prix des denrées ni d'allègement fiscal
-temporaire sur ces produits n'est identifié au Journal officiel.
+temporaire sur ces produits n'est identifié au Journal officiel ; le seul allègement relevé dans
+l'intervalle porte, à partir de 2019, sur la matière première des huileries
+(@sec-denrees-allegements).
 <!-- RECHERCHE denrees-prix-2003-2020 : textes d'administration des prix ou d'allègement fiscal sur les denrées entre 2003
 et 2020 (voir docs/notes/depouillement-compensation.md, Recherches et couverture) -->
 
@@ -256,21 +260,42 @@ L'allègement fiscal est la contrepartie des prix plafonds et, à la différence
 à l'État des recettes. Il prend trois formes dans les sources relevées, dont une seule repose sur un
 texte lu.
 
-La première est la **suspension de la perception de la TVA** sur une opération désignée, dont le
-décret de 2002 est le seul exemple lu (@sec-denrees-2002).
+La première est la **suspension ou l'exonération de la TVA** sur une opération désignée. Le
+décret de 2002 en est le premier exemple lu (@sec-denrees-2002). Le second porte non sur une
+denrée vendue au consommateur mais sur la matière première de deux d'entre elles, l'huile et
+l'aliment bétail. Par le décret n°2019-0032/P-RM du 28 janvier 2019, l'État suspend « pour une
+période de deux (02) ans » la perception de la TVA due sur les importations et les achats locaux
+de graines de coton destinées aux unités industrielles de production d'huile alimentaire
+[@mali2019dec0032, art. 1] ([31 janvier 2019](#r-denrees-tva-coton-2019)). La suspension n'est pas
+acquise : ses arrêtés d'application l'accordent « sur la base de la signature, avec le Ministère
+de l'Industrie et du Commerce, d'un cahier de charges fixant les prix de l'huile raffinée et de
+l'aliment/bétail » [@mali2019arr1468, art. 2 ; @mali2020arr0209, art. 2], sur demande annuelle
+soumise à une commission consultative placée auprès du ministre chargé du Commerce
+[@mali2020arr0209, art. 5]. Les achats locaux passent par des contrats de vente avec la Compagnie
+malienne pour le développement des textiles (CMDT) [@mali2020arr0209, art. 3].
+
+Au terme des deux ans, l'arrêté n°2021-0641/MEF-SG du 5 mars 2021 prend le relais sous une autre forme :
+il n'y a plus suspension de la perception mais exonération de TVA, pour les importations de la
+position tarifaire 12 07 10 00 00 et pour les achats locaux [@mali2021arr0641, art. 1 et 3]
+([12 mars 2021](#r-denrees-tva-coton-2021)). Les conditions sont reprises à l'identique, cahier des
+charges sur les prix compris [@mali2021arr0641, art. 2], le titre d'exonération est délivré chaque
+année et l'arrêté vaut jusqu'au 31 janvier 2023 [@mali2021arr0641, art. 10-11]. Ces textes sont les
+premiers relevés qui échangent un allègement fiscal contre un engagement sur les prix, près de
+trois ans avant le premier arrêté de prix plafonds.
 
 La deuxième est la **réduction de la base taxable**, c'est-à-dire de la valeur sur laquelle sont
 liquidés les droits et taxes à l'importation. Le 11 août 2022, le ministre des Finances annonce une
 réduction de 50 % de la base taxable à l'importation de 300 000 tonnes de riz, de 60 000 tonnes de
 sucre et de 30 000 tonnes d'huile alimentaire, ainsi que la suspension de la TVA sur les graines de
-coton [@amap2022viechere] ([2021-2022](#r-denrees-base-taxable-2021)). Aucun décret ni arrêté
-portant ces mesures n'est identifié : leur date d'effet, leur durée et leur base juridique ne sont
-donc pas établies. Le même ministre en chiffre le coût : sur un manque à gagner total de
+coton [@amap2022viechere] ([2021-2022](#r-denrees-base-taxable-2021)). Sur ce dernier point,
+l'annonce tombe dans la période de validité de l'arrêté de mars 2021, qui porte une exonération. Pour le riz, le sucre et
+l'huile, aucun décret ni arrêté n'est identifié : la date d'effet, la durée et la base juridique
+de la réduction de la base taxable ne sont donc pas établies. Le même ministre en chiffre le coût : sur un manque à gagner total de
 115,684 milliards de FCFA au cordon douanier du 1^er^ janvier au 31 juillet 2022, 11,882 milliards
 portent sur les produits alimentaires et 2,846 milliards sur les graines de coton, le reste
 (100,956 milliards) sur les produits pétroliers [@amap2022viechere].
 <!-- RECHERCHE denrees-base-taxable-2021 : textes de la réduction de 50 % de la base taxable (riz, sucre, huile) et de la
-suspension de la TVA sur les graines de coton, 2021-2022 (voir docs/notes/depouillement-compensation.md,
+suspension de la TVA sur les graines de coton, 2021-2022 ; pour le coton : décret 2019-0032 et arrêté 2021-0641 trouvés (voir docs/notes/depouillement-compensation.md,
 Reports 3) -->
 
 La troisième est l'**exonération partielle des droits de douane** : le projet de loi de finances

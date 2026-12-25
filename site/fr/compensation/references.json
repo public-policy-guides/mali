@@ -1448,6 +1448,82 @@
       "container-title": "Journal officiel de la République du Mali, n°8 de 2002",
       "page": "307-308",
       "URL": "https://sgg-mali.ml/JO/2002/mali-jo-2002-08.pdf"
+    },
+    {
+      "id": "mali2021arr0641",
+      "type": "legislation",
+      "title": "Arrêté n°2021-0641/MEF-SG du 5 mars 2021 portant exonération de la taxe sur la valeur ajoutée (TVA) applicable aux importations et aux achats locaux de graines de coton des unités industrielles de production d'huile alimentaire",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            3,
+            5
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°8 du 12 mars 2021",
+      "page": "311-312",
+      "URL": "https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf",
+      "title-short": "Arrêté n° 2021-0641/MEF-SG du 5 mars 2021"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2019dec0032",
+      "title": "Décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la taxe sur la valeur ajoutée (TVA) applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            1,
+            28
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°2 du 31 janvier 2019",
+      "page": "43",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-02.pdf",
+      "title-short": "Décret n° 2019-0032/P-RM du 28 janvier 2019"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2019arr1468",
+      "title": "Arrêté n°2019-1468/MEF-SG du 11 juin 2019 fixant les modalités d'application du décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la taxe sur la valeur ajoutée (TVA) applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            6,
+            11
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°29 du 6 septembre 2019",
+      "page": "1124",
+      "URL": "https://sgg-mali.ml/JO/2019/mali-jo-2019-29.pdf",
+      "title-short": "Arrêté n° 2019-1468/MEF-SG du 11 juin 2019"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2020arr0209",
+      "title": "Arrêté n°2020-0209/MEF-SG du 7 février 2020 fixant les modalités d'application du décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la taxe sur la valeur ajoutée (TVA) applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            2,
+            7
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°5 du 21 février 2020",
+      "page": "197-198",
+      "URL": "https://sgg-mali.ml/JO/2020/mali-jo-2020-05.pdf",
+      "title-short": "Arrêté n° 2020-0209/MEF-SG du 7 février 2020"
     }
   ]
 }
