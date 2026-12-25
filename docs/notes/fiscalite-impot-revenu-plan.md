@@ -28,8 +28,9 @@ ce qui suit renvoie à une page du J.O. inscrite dans ces notes.
      bénéficiaire ; placée avec le rendement (« ce que l'impôt rapporte et à qui »), règle 20.
 - **Hors du chapitre** : l'impôt sur les sociétés et les revenus fonciers modifiés par la même loi
   99-011 (chapitres propres) ; la contribution spéciale de solidarité de 2025 (assise sur le chiffre
-  d'affaires) ; le régime « IGR du personnel expatrié » des conventions minières (non relevé page par
-  page : question Q5).
+  d'affaires) ; le régime « IGR du personnel expatrié à 15 % » des agréments au régime des zones franches
+  du Code des investissements (loi 91-048), et non des conventions minières (relevé le 25/12/2026 :
+  question Q5, `depouillement-its.md`).
 
 ## 2. Ruptures, étapes, ajustements (classement de chaque texte)
 
@@ -145,7 +146,8 @@ rien n'est écrit.
   extraits déjà repérés) — rien n'est écrit sans eux.
 - Q4. Imposition des salaires sous l'AOF et de 1960 à 1970 (JO de l'AOF, du Soudan français, de la
   République du Mali 1960-1970).
-- Q5. Conventions minières « IGR du personnel expatrié à 15 % » : fascicules et pages.
+- Q5. ~~Conventions minières~~ « IGR du personnel expatrié à 15 % » : relevé le 25/12/2026 — clause des
+  agréments en zone franche (Code des investissements, loi 91-048), 1997-2008 ; voir `depouillement-its.md`.
 - Q6. Série budgétaire du produit de l'ITS (lois de règlement, rapports DGI, TOFE détaillé).
 - Q7. ~~Indice des prix pour les FCFA constants~~ : IHPC BCEAO (`ml-ipc`) employé (2026-12-09,
   @fig-ir-annuel) ; l'indice de l'INSTAT reste une option.

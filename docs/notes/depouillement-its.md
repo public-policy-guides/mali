@@ -12,7 +12,7 @@ L'index plein-texte couvre : 1997 (20 fasc.), 2002-2021 (quasi complet), 2022 (1
 
 ## Requêtes FTS utilisées (principales)
 
-- `"impot general sur le revenu" OR "impôt général sur le revenu"` → mentions IGR 1997-2008 (surtout conventions minières « IGR du personnel expatrié à 15 % ») ;
+- `"impot general sur le revenu" OR "impôt général sur le revenu"` → mentions IGR 1997-2008 (surtout la clause « IGR du personnel expatrié à 15 % » des agréments en zone franche — et non des conventions minières, corrigé le 25/12/2026, voir ci-dessous) ;
 - `"impôt sur les traitements et salaires"` (borné < mali-2007) → bascule terminologique IGR→ITS entre 1997 et 2002 ;
 - `"06-067"` → publication du CGI 2006 (mali-2007-05) et ses modifications ;
 - `"PORTANT MODIFICATION DE LA LOI" NEAR("06-067", 8)` → recensement exhaustif des lois modifiant le CGI dans les années indexées ;
@@ -46,12 +46,47 @@ L'index plein-texte couvre : 1997 (20 fasc.), 2002-2021 (quasi complet), 2022 (1
    cités côte à côte (1997-02 p. 45 ; 1997-15 p. 634). L'ITS n'est donc *pas* créé en 2006 : la
    loi 06-067 le réinstitue dans le nouveau code.
 2. **La bascule terminologique** : après 1997, « IGR » ne subsiste dans le corpus que dans des
-   conventions minières figées (taux 15 % expatriés) ; dès 2002, les exonérations ne citent plus
-   que l'ITS.
+   clauses figées d'agréments en zone franche (taux 15 % expatriés, voir « Clause 15 % » ci-dessous) ;
+   dès 2002, les exonérations ne citent plus que l'ITS — mais la même clause d'agrément garde la
+   phrase « L'impôt général sur le revenu du personnel expatrié sera calculé au taux de 15 % » jusqu'en
+   2008, juste après une exception libellée « ITS ».
 3. **Loi 08-002** (et non « 2008-002 ») : référence corrigée, JO et page établis.
 4. **Aucune modification du barème ITS après la loi 2016-010** dans les fascicules indexés
    jusqu'en 2021 (recensement des lois modifiant le CGI : 08-001, 08-002, 08-020, 2015-012,
    2015-013, ord. 2015-019, 2016-010, 2018-009 — seules 08-002 et 2016-010 touchent l'ITS).
+
+## Clause « IGR du personnel expatrié à 15 % » (Q5, 25/12/2026)
+
+Requête FTS `NEAR("personnel expatrié" "15", 12)` : 15 fascicules ; lecture `pdftotext` des pages en cause
+(ou texte de l'index pour les scans OCRisés). **Tous les cas lisibles sont des arrêtés d'agrément au régime
+des zones franches du Code des investissements** (loi n°91-048/AN-RM du 26-2-1991, décret n°95-423/P-RM du
+6-12-1995) — entreprises exportatrices, exonération de 30 ans « à l'exception de » la TVA sur le marché
+national, la vignette et l'IGR (puis l'ITS) des salariés « y compris le personnel expatrié. L'impôt général
+sur le revenu du personnel expatrié sera calculé au taux de 15 % ». **Aucune convention minière** :
+l'hypothèse antérieure (« conventions minières ») était fausse ; le seul hit minier (mali-2001-12, art. 15
+« Emploi du personnel expatrié ») est un faux positif du NEAR.
+
+| Fascicule | Page PDF | Bénéficiaire | Exception libellée |
+|---|---|---|---|
+| mali-1997-04 | 31 | SOTERKO SA (terminal de Korofina) | IGR |
+| mali-1997-19 | 26 | SAPRA SARL (calebasses) | IGR |
+| mali-1998-16 | scan (index) | zone franche | IGR |
+| mali-1999-03 | scan (index) | entreprise exportatrice, 30 ans | IGR |
+| mali-2002-35 | 34 | GADECO SA | ITS + phrase IGR 15 % |
+| mali-2004-15 | 31 | Bamako Catering SA | ITS + phrase IGR 15 % |
+| mali-2004-32 | 28 | BIOMALI SA | ITS + phrase IGR 15 % |
+| mali-2005-17 | 28 | Ouest African Safari SARL (arrêté 03-0572/MIC-SG, filature de Banankoro) | ITS + phrase IGR 15 % |
+| mali-2006-15 | 30 | Boulangerie moderne THA SARL | ITS + phrase IGR 15 % |
+| mali-2006-36 | 36 | (non relevé) | ITS + phrase IGR 15 % |
+| mali-2007-32 | 21 | (non relevé) | ITS + phrase IGR 15 % |
+| mali-2008-19 | 23 | New Bridge Industrie SARL | ITS + phrase IGR 15 % |
+| mali-2008-26 | 19 | (non relevé) | ITS + phrase IGR 15 % |
+| mali-2008-27 | 20 | Société fruitière de Yanfolila SA (arrêté 05-1993/MPIPME-SG) | ITS + phrase IGR 15 % |
+
+Pages : numéros de page du PDF, pas de la pagination imprimée. **Report** : la source du taux de 15 %
+(loi 91-048, art. relatifs aux zones franches, ou décret 95-423) n'est pas dans le corpus (avant 1997) ;
+à lire pour savoir si le taux est légal ou fixé agrément par agrément. Sort de la clause après le CGI 2006
+(abrogation du régime des zones franches par le Code des investissements de 2012 ?) : non vérifié.
 
 ## Impasses et reports (→ backlog)
 
