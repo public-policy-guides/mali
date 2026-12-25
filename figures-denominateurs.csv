@@ -1,0 +1,3 @@
+volume,slug,nature,verdict,denominateurs,vues,series,unites,libelles,exemption,defects
+fr/fiscalite,its-bareme-reel,taux,sans_objet,constant,Taux d'un revenu réel constant | Seuils en FCFA de 2025,,,Taux d'un revenu réel constant :: Taux du barème (%) || Seuils en FCFA de 2025 :: Seuil | # Fin de la tranche à taux nul | Année de revenus | # Début de la tranche au taux le plus élevé,,
+fr/fiscalite,rendement-fiscal,taux,sans_objet,,,ml-recettes-fiscales ml-tofe-recettes ml-tofe-depenses ml-pib-nominal,milliards FCFA ; milliards FCFA ; milliards FCFA ; milliards FCFA, :: Parts (%),,
