@@ -237,6 +237,18 @@ _metadonnees:
           du Mali, art. 5 à 7 (le tarif des douanes est le tarif extérieur commun
           de la CEDEAO, dont le Conseil des ministres de la CEDEAO fixe les taux),
           J.O. spécial n°09 du 7 juillet 2022
+  droits-douane.prelevement_communautaire_solidarite:
+    reference:
+      '2000-01-01':
+      - href: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
+        title: Acte additionnel n°07/99 du 8 décembre 1999 portant relèvement du prélèvement
+          communautaire de solidarité (PCS), art. 1er (0,5 % porté à 1 % de la valeur
+          en douane) et art. 2 (en vigueur le 1er janvier 2000)
+      '2017-07-01':
+      - href: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
+        title: 'Acte additionnel n°03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction
+          du prélèvement communautaire de solidarité (PCS), art. 1er : fixé à 0,8
+          % pour compter du 1er juillet 2017'
   droits-douane.redevance_statistique:
     reference:
       '2000-01-01':
@@ -475,13 +487,15 @@ droits-douane.bandes:
   prelevement_communautaire_cedeao:
     '2015-01-01': 0.005
   prelevement_communautaire_de_solidarite:
-    '2007-01-01': 0.01
+    '2000-01-01': 0.01
+    '2017-07-01': 0.008
   redevance_statistique:
     '2000-01-01': 0.01
 droits-douane.prelevement_communautaire_cedeao:
   '2015-01-01': 0.005
 droits-douane.prelevement_communautaire_solidarite:
-  '2007-01-01': 0.01
+  '2000-01-01': 0.01
+  '2017-07-01': 0.008
 droits-douane.redevance_statistique:
   '2000-01-01': 0.01
 droits-enregistrement.actes_societes:
