@@ -364,7 +364,8 @@ Passe du 25/12/2026, requêtes FTS5 sur `corpus_cache.db` (lecture seule), forme
 - **Requêtes (25/12/2026)** : `"energie du mali" AND (compensation OR "article 54")` → **`mali-2003-26`** : décision/arrêté fixant « le montant de la compensation de la baisse des tarifs de l'électricité et de l'eau potable intervenue suite à l'indexation tarifaire de 2003 » à 5 145 625 000 F CFA, payé au concessionnaire par le maître d'ouvrage (extrait lu, texte entier non lu).
 - **Couverture** : 1997-2026.
 - **Résultat** : accord de 2001 non trouvé au corpus local ; piste voisine (compensation 2003) à lire.
-- **Prochaine piste** : lire `mali-2003-26` (auteur, date, numéro) ; chercher les textes de 2001-2002 sur l'indexation tarifaire.
+- **Lu (25/12/2026)** : `mali-2003-26` = J.O. n°26 du 20 septembre 2003, pp. 2838-2839 : **décision n°03-005/C-CREE du 30 juillet 2003** (président Moctar Touré) ; art. 1 : compensation de 5 145 625 000 F CFA, payée en numéraire au concessionnaire par le maître d'ouvrage ; art. 2 : modalités par protocole. Visas : décisions n°03-001 (30/1/2003) et 03-002 (26/2/2003) sur les formules d'indexation ; **directives n°03-003 et 03-004/C-CREE du 26 février 2003** fixant les tarifs de l'électricité et de l'eau (non lues ; FTS `"03-003" AND tarifs` : rien). Cité au chapitre (`cree2003dec005`, § « La compensation de la baisse de 2003 »).
+- **Prochaine piste** : directive n°03-003/C-CREE (grille 2003, J.O. mars-avril 2003) ; textes de 2001-2002 sur l'indexation tarifaire.
 
 ### electricite-indexation-2013
 - **Question** : formule d'indexation de l'avenant n°1 (décret n°2013-703/P-RM du 2 sept. 2013).

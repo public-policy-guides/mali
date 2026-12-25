@@ -968,6 +968,24 @@
       },
       "container-title": "Journal officiel de la République du Mali, spécial n°13 de 2026",
       "URL": "https://sgg-mali.ml/JO/2026/mali-jo-2026-13-sp.pdf"
+    },
+    {
+      "id": "cree2003dec005",
+      "type": "legislation",
+      "title": "Décision n°03-005/C-CREE du 30 juillet 2003 fixant le montant de la compensation de la baisse tarifaire 2003 de l'électricité et de l'eau",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            7,
+            30
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°26 de 2003",
+      "page": "2838-2839",
+      "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-26.pdf"
     }
   ]
 }
