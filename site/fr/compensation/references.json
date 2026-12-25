@@ -1039,6 +1039,24 @@
       "jurisdiction": "Mali",
       "container-title": "Journal officiel de la République du Mali, n°34 de 2003",
       "URL": "https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf"
+    },
+    {
+      "id": "cree2004dec0001",
+      "type": "legislation",
+      "title": "Décision n°04-0001/C-CREE du 26 février 2004 relative à la prorogation du délai de suspension temporaire des clauses d'indexation du contrat de concession du service public de l'électricité et du cahier des charges du service public de l'eau potable",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            2,
+            26
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°11 de 2004",
+      "page": "436-437",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-11.pdf"
     }
   ]
 }
