@@ -354,12 +354,12 @@ parametres:
 - **Q3 (documentaliste)** : le tarif d'avant 1999 (CGI de 1970), pour trancher entre rupture et étape
   en 1999, et dire si les zones sont nouvelles.
 - **Q4 (documentaliste)** : clause d'effet du décret 2019-0587.
-- **Q5 (humain, pour tout le volume)** : l'ordonnance 2026-022 est-elle une rupture ou une étape de
+- **Q5 — TRANCHÉ 26/12 : étape (taxe-fonciere.yml aligné)** (humain, pour tout le volume) : l'ordonnance 2026-022 est-elle une rupture ou une étape de
   l'affectation ? Elle est classée rupture dans `taxe-fonciere.yml`, ajustement dans le plan de l'ITS.
   Recommandation : étape, et aligner `taxe-fonciere.yml`.
   - Pour : aucun bénéficiaire nouveau.
   - Contre : la disparition du cercle change la carte des attributaires.
-- **Q6 (humain)** : état du droit au 1er janvier 2026 fondé sur la copie consolidée de la DGI.
+- **Q6 — TRANCHÉ 26/12 : signalé, non saisi (pas de date d'effet)** (humain) : état du droit au 1er janvier 2026 fondé sur la copie consolidée de la DGI.
   Recommandation : oui, signalé, non saisi.
 - **Q7 (documentaliste)** : les zones du tarif synthétique disparaissent-elles en 2008, pour les
   revendeurs ? La note ne le dit pas.

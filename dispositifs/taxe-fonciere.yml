@@ -119,7 +119,9 @@ etapes:
       clé) ; dans le District de Bamako, elle est transférée **pour son montant intégral** au
       budget du District (art. 12). Pas de clause d'effet : date de publication au J.O. retenue.
     date_effet: "2026-09-11"   # règle 3 (ordonnance du 4 septembre 2026)
-    rupture: true
+    id: repartition-2026
+    portee: etape              # décision Q5 (26/12/2026) : aucun bénéficiaire nouveau, aligné sur patente.yml
+    rupture_de: creation-2011
     statut: verifie
     textes:
       - titre: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des Collectivités territoriales
