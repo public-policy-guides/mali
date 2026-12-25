@@ -103,7 +103,7 @@ facturée en sus [@mali1998arr0501, tableau E1]. L'arrêté n°99-0503 du 24 mar
 d'environ 10 % : 64, 99 et 115 F au tarif social, 99 et 115 F au tarif normal
 [@mali1999arr0503, tableau E1] ([24 mars 1999](#r-bt-1999)). Un arrêté n°00-0059/MME-MICA-MF du
 14 janvier 2000, connu seulement parce que l'arrêté de 2001 l'abroge, les fixe à nouveau
-[@mali2001arr1474, art. 1] ; sa grille n'est pas établie. Le cadre de 2000 hérite donc d'une
+[@mali2001arr1474, art. 1] ; ni l'arrêté ni sa grille ne figurent aux Journaux officiels de 2000. Le cadre de 2000 hérite donc d'une
 grille nationale qui comporte déjà un tarif social défini par la puissance du compteur ; il en
 transfère l'approbation à la CREE (@sec-electricite-cadre).
 <!-- TODO (documentaliste) : histoire du service public de l'électricité de la période coloniale à
@@ -344,7 +344,7 @@ depuis 2013, sa valeur réelle baisse avec la hausse des prix (@sec-electricite-
 en 1999, le tarif social n'a que trois tranches (0-50, 51-200, plus de 200 kWh) : le prix de la
 tranche 51-200 kWh est reporté dans les deux colonnes correspondantes ; la TVA, de 10 %, est
 facturée en sus. Les grilles de l'arrêté n°00-0059 du 14 janvier 2000 et de la directive
-n°03-003/C-CREE de 2003 ne sont pas établies.
+n°03-003/C-CREE de 2003 ne sont pas établies : aucun de ces deux textes ne figure au Journal officiel.
 
 ### La grille de 2004 et la première compensation écrite {#sec-electricite-2004}
 
