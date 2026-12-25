@@ -90,9 +90,112 @@ rendement de la patente ni de l'impôt synthétique n'est identifiée dans les c
 budgets locaux (@sec-patente-rendement).
 <!-- RECHERCHE patente-rendement : rendement de la patente et de l'impôt synthétique (voir
 docs/notes/depouillement-patente-synthetique.md, § 5) -->
-<!-- TODO (figures) : frise des textes de la patente et de l'impôt synthétique, 1997-2026. -->
 
-Le chapitre suit l'ordre des dates. Il présente ce qui précède 1999 et le régime posé cette année-là
+```{python}
+#| echo: false
+#| output: asis
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import frise, quarto, style
+# Frise : étapes datées des deux registres (dispositifs/patente.yml, impot-synthetique.yml).
+# Rien n'est calculé ; les libellés courts abrègent la `periode` de chaque étape.
+COULOIRS = [("synth", "Impôt synthétique"), ("tarif", "Patente : tarif,\ncode, recouvrement"),
+            ("affectation", "Patente : affectation\ndu produit")]
+COURT = {
+    "patente-affectation-1997": "District de Bamako et ses communes",
+    "patente-affectation-communes-1997": "communes hors Bamako",
+    "patente-tarif-1999": "tarif réécrit",
+    "patente-affectation-2000": "communes, cercles et régions",
+    "patente-cgi-2006": "CGI de 2006",
+    "patente-affectation-2011": "ressources des collectivités",
+    "patente-recouvrement-2019": "recouvrement par la DGI",
+    "patente-affectation-2026": "communes et régions",
+    "synth-refonte-1999": "refonte du régime",
+    "synth-reel-simplifie-2005": "naissance du réel simplifié",
+    "synth-cgi-2006": "tarif à l'art. 74 du CGI",
+    "synth-tarif-2008": "nouveau tarif",
+    "synth-tarif-2010": "artisans et couture",
+}
+# position de l'étiquette (niveau au-dessus/au-dessous du couloir, alignement) : choisie à l'œil
+POSITION = {
+    "patente-affectation-1997": (1, "l"), "patente-affectation-communes-1997": (-1, "l"),
+    "patente-affectation-2000": (2, "l"), "patente-affectation-2011": (-1, "l"),
+    "patente-affectation-2026": (1, "r"),
+    "patente-tarif-1999": (1, "l"), "patente-cgi-2006": (-1, "l"),
+    "patente-recouvrement-2019": (1, "r"),
+    "synth-refonte-1999": (1, "l"), "synth-reel-simplifie-2005": (-1, "r"),
+    "synth-cgi-2006": (1, "l"), "synth-tarif-2008": (-1, "l"), "synth-tarif-2010": (2, "l"),
+}
+PORTEE = {"rupture": "rupture", "etape": "étape", "ajustement": "ajustement"}
+TAILLE = {"rupture": 120, "etape": 55, "ajustement": 30}
+lignes = []
+for disp, nom in ((PATENTE, "patente"), (SYNTH, "synth")):
+    for e in disp.etapes:
+        if not e.date_effet:
+            continue
+        couloir = nom if nom == "synth" else ("affectation" if "affectation" in e.id else "tarif")
+        lignes.append({
+            "couloir": couloir, "id": e.id, "date": str(e.date_effet), "portee": e.portee,
+            "court": COURT[e.id], "publie": e.statut == "verifie"})
+ev = pd.DataFrame(lignes).sort_values("date")
+cles = sorted({t.cle for disp in (PATENTE, SYNTH) for e in disp.etapes if e.date_effet
+               for t in e.textes if t.cle})
+from ppg_core import figtools_riche as fr
+fr.register_provenance(
+    "patente-frise",
+    titre="Textes de la contribution des patentes et de l'impôt synthétique, 1997-2026",
+    sources=cles, unite="dates d'effet", perimetre="Mali",
+    caveats="Étapes datées des registres du chapitre ; textes sans date d'effet établie exclus.")
+
+fig, ax = plt.subplots(figsize=style.TAILLE_LARGE)
+y = {k: len(COULOIRS) - 1 - i for i, (k, _l) in enumerate(COULOIRS)}
+for i, (k, _l) in enumerate(COULOIRS):
+    ax.axhline(y[k], color="0.85", lw=0.8, zorder=0)
+for _i, r in ev.iterrows():
+    x = frise.abscisse_date(r["date"])
+    c = style.couleur(list(y).index(r["couloir"]))
+    if r["portee"] == "rupture":
+        ax.axvline(x, color="0.6", lw=0.8, ls="--", zorder=0)
+    ax.scatter(x, y[r["couloir"]], s=TAILLE[r["portee"]], color=c if r["publie"] else "white",
+               edgecolor=c, lw=1.3, zorder=3)
+    niveau, aligne = POSITION[r["id"]]
+    ax.text(x + (0.25 if aligne == "l" else -0.25), y[r["couloir"]] + 0.22 * niveau,
+            f"{r['date'][:4]} : {r['court']}", fontsize=7, color="0.15",
+            ha="left" if aligne == "l" else "right", va="center")
+ax.set_yticks([y[k] for k, _l in COULOIRS], [lab for _k, lab in COULOIRS], fontsize=8)
+ax.set_ylim(-0.6, len(COULOIRS) - 0.4)
+ax.set_xlim(1996, 2027.5)
+ax.set_xticks(range(1996, 2028, 2))
+ax.tick_params(axis="x", labelsize=7)
+ax.tick_params(axis="y", length=0)
+ax.spines[["top", "right", "left"]].set_visible(False)
+fig.tight_layout()
+fig.denominateur_exempt = "frise de dates d'effet, aucun montant"
+tab = ev.assign(
+    couloir=ev["couloir"].map({k: lab.replace("\n", " ") for k, lab in COULOIRS}),
+    portee=ev["portee"].map(PORTEE),
+    publie=ev["publie"].map({True: "publié au J.O.", False: "connu par un autre document"}),
+)[["date", "couloir", "court", "portee", "publie"]].rename(columns={
+    "date": "Date d'effet", "couloir": "Couloir", "court": "Ce qui change",
+    "portee": "Portée", "publie": "Texte"})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="patente-frise",
+    series_ids=("patente-frise",),
+    generated="{{< meta date >}}",
+    caption="Textes de la contribution des patentes et de l'impôt synthétique, 1997-2026 (dates d'effet)",
+    sources_md=("- Étapes des deux impôts : textes cités aux sections suivantes du chapitre "
+                "(@sec-patente-mise-en-place, @sec-patente-etapes, @sec-patente-synthetique)."),
+    note_lecture=(
+        "Un point par texte, à sa date d'effet ; sa taille dit la portée (gros : rupture, moyen : "
+        "étape, petit : ajustement) ; les ruptures portent un trait vertical. Point plein : texte "
+        "publié au Journal officiel ; point creux : texte connu par un autre document (le Code général "
+        "des impôts de 2006 n'est publié que par extrait). Les textes sans date d'effet établie "
+        "(arrêté de 1999 sur la fraction de chaque impôt, plafond de 50 millions et taux de 3 %, "
+        "tarif à neuf classes) et le régime antérieur à 1997 n'y figurent pas."),
+))
+```
+
+Le chapitre suit l'ordre des dates (@fig-patente-frise). Il présente ce qui précède 1999 et le régime posé cette année-là
 (@sec-patente-mise-en-place), le calcul de la patente et du forfait (@sec-patente-calcul), ce qui a
 changé depuis (@sec-patente-etapes), l'état du droit au 1^er^ janvier 2026
 (@sec-patente-etat-du-droit), puis les deux dispositifs secondaires, l'impôt synthétique
