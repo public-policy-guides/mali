@@ -1,4 +1,4 @@
-# Le salaire minimum {#sec-smig}
+# Le salaire minimum {#sec-smig .domicile-unique}
 
 ```{python}
 #| echo: false
@@ -8,9 +8,271 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
 
-Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers : le décret n°04-253/P-RM du 5 juillet 2004 fixe un montant unique [@mali2004dec253] ; le décret n°2015-0363/P-RM du 19 mai 2015 le porte à 35 000 FCFA au 1^er^ janvier 2015, puis à 40 000 FCFA au 1^er^ janvier 2016 [@mali2015dec0363].
+Le **[salaire minimum interprofessionnel garanti](#g-smig)** (SMIG) est le plancher légal de rémunération des
+salariés au Mali. Aucun employeur ne peut payer un salarié en dessous de ce montant, que l'État fixe
+par décret sous deux formes : un **taux horaire** et un **taux mensuel**. Depuis 2004, ce minimum
+est le même « pour les secteurs agricole et non agricole » [@mali2004smig, art. 1er] : le salarié
+des champs et celui de l'atelier, du commerce ou du bureau ont droit au même plancher.
 
-## Le montant dans le temps
+Le texte fondateur du régime actuel est le décret n°04-253/P-RM du
+[5 juillet 2004](#r-smig-2004). Il remplace les deux minima qui coexistaient jusque-là, le SMIG des
+secteurs non agricoles et le [salaire minimum agricole garanti](#g-smag) (SMAG), par un montant unique de
+28 460 FCFA par mois [@mali2004smig, p. 793]. Le décret n°2015-0363/P-RM du 19 mai 2015 le
+revalorise ensuite en deux paliers, à 35 000 FCFA au 1^er^ janvier 2015 puis à 40 000 FCFA au
+1^er^ janvier 2016 [@mali2015smig, art. 1er, p. 973].
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Un montant est daté par sa **date d'effet**, celle que fixe le décret lui-même ; la date de
+signature reste dans le titre du texte. Le décret de 2004 prend effet « à compter de sa date de
+signature », soit le [5 juillet 2004]{.insecable} [@mali2004smig, art. 3], quinze jours avant sa
+publication au *Journal officiel* du [20 juillet 2004]{.insecable}. Le décret du
+[19 mai 2015]{.insecable} est rétroactif : ses montants valent « à compter du 1^er^ janvier 2015 »,
+puis « à compter du 1^er^ janvier 2016 » [@mali2015smig, art. 1er]. Les salaires des premiers
+mois de 2015 relèvent donc d'un montant fixé après qu'ils ont été versés.
+:::
+
+## Vue d'ensemble {#sec-smig-vue}
+
+Le salaire minimum malien tient en un seul décret à la fois : chaque texte fixe le montant, son
+champ et sa forme, et abroge le précédent. Le décret de 2004 abroge celui de 1994
+[@mali2004smig, art. 4] ; le décret de 2015 abroge celui de 2004 [@mali2015smig, art. 3]. Une
+seule rupture organise cette histoire telle que les textes permettent de la suivre : l'unification
+des deux minima en 2004. Les deux paliers de 2015 et de 2016 en sont des ajustements de montant, qui
+ne changent ni le public ni l'objet du dispositif (@tbl-smig-etapes).
+
+: Le salaire minimum : la loi fondatrice et les principales étapes, 2004-2016 {#tbl-smig-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [5 juillet 2004]{.insecable}, décret n°04-253/P-RM ([registre](#r-smig-2004)) | « fixant le salaire minimum interprofessionnel garanti » « pour les secteurs agricole et non agricole » | SMIG et SMAG distincts, montants non établis → minimum unique de 164,19 FCFA de l'heure et 28 460 FCFA par mois | un seul plancher pour tous les salariés ; le salaire minimum hors de l'impôt sur les traitements et salaires |
+| [1^er^ janvier 2015]{.insecable}, décret n°2015-0363/P-RM du 19 mai 2015 ([registre](#r-smig-2015)) | « fixant le salaire minimum interprofessionnel garanti » | 28 460 → 35 000 FCFA par mois ; 164,19 → 201,92 FCFA de l'heure | ajustement du montant, à effet rétroactif |
+| [1^er^ janvier 2016]{.insecable}, même décret, second palier ([registre](#r-smig-2016)) | « fixant le salaire minimum interprofessionnel garanti » | 35 000 → 40 000 FCFA par mois ; 201,92 → 230,77 FCFA de l'heure | ajustement du montant ; dernier montant fixé par décret |
+
+Note de lecture : les montants sont en FCFA courants [@mali2004smig, p. 793 ;
+@mali2015smig, p. 973]. Aucun des deux décrets ne comporte d'exposé des motifs ; la deuxième
+colonne cite l'intitulé et, pour 2004, l'article 1^er^. Le décret n°94-383/P-RM du
+[2 décembre 1994]{.insecable}, qui fixait le SMIG et le SMAG avant 2004, n'est connu que par son
+intitulé (@sec-smig-avant).
+
+Trois traits résument le régime.
+
+- **Un seul minimum pour tous les secteurs depuis 2004.** Le décret du 5 juillet 2004 met fin à la
+  distinction entre le salaire minimum des secteurs non agricoles et celui de l'agriculture
+  [@mali2004smig, art. 1er].
+- **Deux revalorisations en douze ans, puis un montant inchangé dans les textes identifiés.** Le
+  montant de 2004 vaut jusqu'à la fin de 2014 ; un même décret le relève en 2015 et en 2016
+  [@mali2015smig, art. 1er]. Le montant de 2016, 40 000 FCFA par mois, est encore celui que
+  reprend en 2022 la grille des salaires du Code du travail ; sa continuité au-delà n'est pas
+  établie (@sec-smig-etat).
+- **Le SMIG sert de référence à d'autres règles.** L'impôt sur les traitements et salaires,
+  l'assurance maladie obligatoire, les pensions du secteur privé et l'apprentissage prennent le
+  salaire minimum pour seuil ou pour unité (@sec-smig-reference).
+
+<!-- TODO (rédacteur) : poids du salaire minimum (nombre de salariés payés au SMIG, effectifs du
+secteur formel, masse salariale correspondante) — aucune série au dépôt ; voir plan, LACUNES L6-L7. -->
+
+Le chapitre présente d'abord les deux minima qui précèdent 2004 (@sec-smig-avant), puis la façon
+dont se fixe le salaire minimum (@sec-smig-calcul) et ses [revalorisations](#g-revalorisation) de 2004 à 2016
+(@sec-smig-reformes). Il dit ensuite l'état du droit au 1^er^ décembre 2026 (@sec-smig-etat), les
+règles d'autres domaines qui renvoient au SMIG (@sec-smig-reference), enfin le pouvoir d'achat du
+minimum de 2004 à 2026 (@sec-smig-temps).
+
+## Avant 2004 : deux minima distincts {#sec-smig-avant}
+
+Jusqu'en 2004, le Mali connaît deux salaires minimaux. Le **SMIG** couvre les secteurs non agricoles ;
+le **salaire minimum agricole garanti** (SMAG) couvre l'agriculture. Tous deux sont fixés par décret,
+en application du Code du travail. Les textes qui les fixent avant 1994 et leurs montants ne sont pas
+établis.
+
+Le dernier texte de ce régime est le décret n°94-383/P-RM du [2 décembre 1994]{.insecable}, « fixant
+le salaire minimum interprofessionnel garanti et le salaire minimum agricole garanti ». Il est visé
+par un texte publié au *Journal officiel* n°10 du 10 avril 2003 (p. 2166), et le décret du
+5 juillet 2004 l'abroge nommément [@mali2004smig, art. 4]. Son contenu n'est pas connu : ce
+chapitre ne donne donc aucun montant du salaire minimum antérieur à juillet 2004, ni pour le SMIG ni
+pour le SMAG.
+<!-- RECHERCHE smig-montants-1994 : texte et montants du décret n°94-383/P-RM du 2 décembre 1994 et
+des décrets SMIG/SMAG antérieurs (voir docs/notes/depouillement-smig-is.md, partie A) -->
+<!-- TODO (bibliographe) : clé pour le décret n°94-383/P-RM du 2 décembre 1994 (J.O. de 1994 à
+identifier). -->
+
+La coexistence des deux minima est encore attestée en 2001 : la loi pénitentiaire de cette année
+prévoit que la rémunération du travail des détenus est « au moins égale au SMIG ou au SMAG ». Le
+décret de 2004 met fin à ce double plancher.
+<!-- TODO (bibliographe) : numéro, date et clé de la loi pénitentiaire de 2001 (fascicule
+mali-2001-09) ; plan, LACUNES L4. -->
+
+## Comment se fixe le salaire minimum {#sec-smig-calcul}
+
+Le salaire minimum n'est pas le produit d'une formule d'indexation : chaque décret en arrête le
+montant, sans règle de revalorisation automatique dans les textes identifiés. Le décret fixe deux
+taux, qui disent la même chose sous deux formes : un **taux horaire**, applicable au salarié payé à
+l'heure, et un **taux mensuel** [@mali2004smig, art. 1er ; @mali2015smig, art. 1er]. Depuis
+2004, ces deux taux valent « pour les secteurs agricole et non agricole ».
+
+Le décret de 2004 précise aussi ce que le montant contient. Le salaire minimum de 28 460 FCFA
+comprend « toutes les augmentations légales antérieures, y compris l'indemnité spéciale de
+solidarité » [@mali2004smig, art. 1er]. Le montant est donc un **tout** : il absorbe les
+compléments que des textes antérieurs avaient ajoutés au minimum, et l'employeur ne les doit pas
+en sus. Les textes qui avaient institué ces compléments ne sont pas établis.
+
+Le rapport entre le taux mensuel et le taux horaire est le même aux trois dates : environ 173,33.
+Il se lit comme un nombre d'heures de travail par mois implicite dans les décrets. C'est un rapport
+calculé : aucun texte cité ici ne fixe la durée légale du travail, et ce chapitre ne l'en déduit pas.
+
+::: {.callout-note title="Le taux mensuel et le taux horaire du SMIG"}
+$$S_m = h \times S_h$$
+
+où $S_m$ est le taux mensuel du salaire minimum (FCFA par mois), $S_h$ son taux horaire (FCFA par
+heure) et $h$ le nombre d'heures implicite, rapport des deux taux, d'environ 173,33 heures par mois
+(valeur calculée).
+
+- Au [5 juillet 2004]{.insecable} : $28\,460 \approx 173{,}33 \times 164{,}19$ [@mali2004smig, p. 793].
+- Au [1^er^ janvier 2015]{.insecable} : $35\,000 \approx 173{,}33 \times 201{,}92$.
+- Au [1^er^ janvier 2016]{.insecable} : $40\,000 \approx 173{,}33 \times 230{,}77$
+  [@mali2015smig, p. 973].
+
+Plusieurs de ces valeurs ont changé depuis 2004 ; le montant en vigueur est donné en @sec-smig-etat.
+:::
+
+## Les revalorisations, de 2004 à 2016 {#sec-smig-reformes}
+
+### Le 5 juillet 2004 : un minimum unique {#sec-smig-2004}
+
+Le [5 juillet 2004](#r-smig-2004), l'État fixe par le décret n°04-253/P-RM un salaire minimum unique
+de **164,19 FCFA de l'heure** et de **28 460 FCFA par mois**, « pour les secteurs agricole et non
+agricole » [@mali2004smig, art. 1er, p. 793]. Avant ce décret, deux minima coexistaient, dont les
+montants ne sont pas établis (@sec-smig-avant) ; après lui, un seul plancher couvre tous les
+salariés. Le décret n'a pas d'exposé des motifs : ce que la loi cherche ne se lit que dans son
+intitulé, « fixant le salaire minimum interprofessionnel garanti », et dans le champ que lui donne son
+article 1^er^.
+
+Le même décret fait naître une règle fiscale. Son article 2 dispose que « le Salaire minimum
+ci-dessus fixé n'est pas soumis à l'Impôt sur les traitements et salaires (ITS) »
+[@mali2004smig, art. 2]. Cette exonération, qui relève de l'impôt sur le revenu, est présentée
+en @sec-smig-ref-its. Le décret prend effet à sa signature (art. 3) et abroge le décret de 1994
+(art. 4).
+
+### Entre 2004 et 2015
+
+**Entre 2004 et 2015**, aucun décret de revalorisation du salaire minimum n'est identifié. Le décret
+du 19 mai 2015 abroge nommément le décret n°04-253 [@mali2015smig, art. 3], ce qui conforte la
+continuité : pendant un peu plus de dix ans, le montant de 28 460 FCFA par mois reste celui que fixe
+le texte en vigueur.
+<!-- TODO (documentaliste) : verser la grille du personnel relevant du Code du travail (J.O. 2005-14),
+dont le 1er échelon vaut 28 460 FCFA, comme indice de la continuité ; plan, LACUNES L9. -->
+
+### Le 1^er^ janvier 2015 et le 1^er^ janvier 2016 : deux paliers d'un même décret {#sec-smig-2015}
+
+Le décret n°2015-0363/P-RM du 19 mai 2015 revalorise le salaire minimum en deux temps, avec effet
+rétroactif. À compter du [1^er^ janvier 2015](#r-smig-2015), le SMIG est porté à **201,92 FCFA de
+l'heure** et **35 000 FCFA par mois** ; à compter du [1^er^ janvier 2016](#r-smig-2016), à
+**230,77 FCFA de l'heure** et **40 000 FCFA par mois** [@mali2015smig, art. 1er, p. 973]. Le
+décret reprend le champ de 2004, « pour les secteurs agricole et non agricole », maintient les
+salaires minima hors de l'impôt sur les traitements et salaires (art. 2) et abroge le décret de 2004
+(art. 3). Comme en 2004, il ne comporte pas d'exposé des motifs, et le contexte de cette
+revalorisation n'est pas documenté ici.
+
+En FCFA courants, le premier palier relève le minimum mensuel de 23,0 % par rapport à 2004, le
+second de 14,3 % par rapport à 2015 ; de 2004 à 2016, la hausse cumulée est de 40,5 % (valeurs
+calculées sur les montants des décrets). Ces hausses s'apprécient au regard de l'évolution des prix
+sur la même période, que mesure la lecture en monnaie constante (@sec-smig-temps).
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-smig-etat}
+
+En décembre 2026, le dernier montant du salaire minimum fixé par décret est de **40 000 FCFA par
+mois**, soit **230,77 FCFA de l'heure**, en vigueur depuis le [1^er^ janvier 2016](#r-smig-2016)
+pour les secteurs agricole et non agricole [@mali2015smig, art. 1er]. Ce montant est corroboré
+en 2022 : le décret n°2022-0125/PT-RM du 4 mars 2022, qui modifie le décret d'application du Code du
+travail, fixe le salaire minimum de la catégorie I de la grille à 40 000 FCFA par mois
+(art. D.86-10 nouveau ; *Journal officiel* n°07 du 11 mars 2022, p. 252-253), soit le montant du
+SMIG de 2016.
+
+Aucun décret fixant le SMIG postérieur à celui du 19 mai 2015 n'est identifié jusqu'en 2026.
+Plusieurs numéros du *Journal officiel* parus après 2019 ne sont toutefois pas disponibles : la
+continuité du montant de 2016 au-delà de 2022 n'est donc pas établie.
+<!-- RECHERCHE smig-apres-2016 : décret éventuel de revalorisation du SMIG dans les numéros du J.O.
+absents après 2019 (voir docs/notes/depouillement-smig-is.md, partie A) -->
+
+Le nombre de salariés payés au salaire minimum, comme celui des salariés du secteur formel auxquels
+il s'applique, n'est pas établi.
+<!-- TODO (rédacteur) : population couverte par le SMIG (salariés au SMIG, salariés du secteur formel)
+quand une série existe ; plan, LACUNES L6. -->
+
+```{python}
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01"))
+```
+
+## Le SMIG comme référence d'autres règles {#sec-smig-reference}
+
+Au-delà du salaire qu'il garantit, le salaire minimum sert de seuil ou d'unité à des règles qui
+relèvent d'autres domaines : l'impôt, l'assurance maladie, les pensions et l'apprentissage. Chacune
+est dite ici une fois, avec son texte ; son détail reste dans le chapitre qui la traite.
+
+### Hors de l'impôt sur les traitements et salaires {#sec-smig-ref-its}
+
+Depuis le 5 juillet 2004, le salaire minimum n'est pas soumis à l'[impôt sur les traitements et
+salaires](#g-impot-traitements-salaires) (ITS), l'impôt retenu à la source sur les rémunérations des
+salariés. La règle figure dans le décret qui fixe le salaire minimum lui-même : « le Salaire minimum
+ci-dessus fixé n'est pas soumis à l'Impôt sur les traitements et salaires (ITS) »
+[@mali2004smig, art. 2]. Le décret de 2015 la reconduit : « les salaires minima ci-dessus fixés ne
+sont pas soumis à l'impôt sur les traitements et salaires » [@mali2015smig, art. 2]. Les textes
+ne disent pas expressément comment l'exonération s'applique au salaire qui dépasse le minimum. Cette
+exonération est présentée, avec sa portée face au barème de l'impôt, au chapitre
+[« L'impôt sur le revenu »](../fiscalite/_impot_revenu.html#sec-ir-smig) du volume « Fiscalité ».
+
+### Le plancher d'assiette de l'assurance maladie obligatoire {#sec-smig-ref-amo}
+
+L'[assurance maladie obligatoire](#g-assurance-maladie-obligatoire) (AMO), instituée en 2009, est financée par une [cotisation](#g-cotisation-sociale) assise sur
+l'ensemble des rémunérations du salarié. Le décret n°09-552/P-RM du 12 octobre 2009, qui en fixe les
+modalités d'application, retient le SMIG comme plancher de cette [assiette](#g-assiette) (art. 106 ;
+*Journal officiel* n°47 du 20 novembre 2009, p. 1858) : la cotisation ne peut être calculée sur
+moins que le salaire minimum. Les taux et l'assiette de l'AMO sont présentés au chapitre
+[« Les cotisations — les salariés du secteur privé »](../cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html)
+du volume « Cotisations sociales ».
+<!-- TODO (bibliographe) : clé pour le décret n°09-552/P-RM du 12 octobre 2009 (J.O. n°47 du
+20 novembre 2009) dans le volume marché du travail. -->
+
+### Le plancher de la pension des salariés du secteur privé {#sec-smig-ref-pension}
+
+Le Code de prévoyance sociale, modifié par la loi n°03-036 du 30 décembre 2003, emploie le SMIG pour
+borner par le bas le calcul de la pension : aucune pension n'est calculée sur un salaire moyen
+inférieur au « SMIG annuel multiplié par le coefficient 2 » (art. 156 ; *Journal officiel* n°01 du
+10 janvier 2004, p. 4). Le libellé est cité tel qu'il est imprimé ; sa portée exacte (salaire de
+référence au moins égal à deux fois le SMIG annuel) appelle une lecture juridique. Le calcul des
+pensions est présenté au chapitre
+[« Les retraites — les salariés du secteur privé »](../retraites/_retraites_salaries_du_secteur_prive.html)
+du volume « Retraites ».
+<!-- TODO (bibliographe) : la clé mali2003loi036 existe au volume retraites ; la verser au
+references.json du volume marché du travail pour la citer ici. -->
+
+### L'allocation d'apprentissage et la grille des salaires {#sec-smig-ref-apprentissage}
+
+Le décret n°2022-0125/PT-RM du 4 mars 2022, qui modifie le décret d'application du Code du travail,
+exprime l'allocation versée à l'apprenti en pourcentage du SMIG : 25 %, puis 50 %, puis 100 % du
+salaire minimum selon l'année d'apprentissage (art. D.7-8 nouveau). Le même décret fixe le salaire
+minimum de la première catégorie de la grille à 40 000 FCFA par mois (art. D.86-10 nouveau), égal au
+SMIG en vigueur depuis 2016 (*Journal officiel* n°07 du 11 mars 2022, p. 252-253). Ni l'apprentissage
+ni la grille des salaires ne sont traités dans un autre chapitre de ces repères.
+<!-- TODO (bibliographe) : clé pour le décret n°2022-0125/PT-RM du 4 mars 2022 (J.O. n°07 du
+11 mars 2022, p. 252-253). -->
+
+## Le montant dans le temps, 2004-2026 {#sec-smig-temps}
+
+Le salaire minimum est un montant individuel : sa valeur se juge à ce qu'il permet d'acheter. La
+figure le présente en FCFA courants, tel que les décrets le fixent, et en FCFA constants, c'est-à-dire
+déflaté par l'indice harmonisé des prix à la consommation publié par la BCEAO (@fig-smig).
+
+**Le pouvoir d'achat du minimum s'érode entre deux décrets.** Le montant nominal reste fixe de juillet
+2004 à la fin de 2014, alors que l'indice des prix augmente d'environ 35 % entre 2004 et 2014
+(valeur calculée sur les moyennes annuelles de l'indice) : en FCFA constants, le minimum de 2014
+vaut nettement moins que celui de 2004 (@fig-smig).
+
+**Les paliers de 2015 et de 2016 rattrapent cette érosion, puis elle reprend.** Le premier palier
+laisse le minimum réel en dessous de son niveau de 2004 ; le second le porte légèrement au-dessus.
+Depuis 2016, le montant nominal ne change plus dans les textes identifiés, tandis que l'indice des
+prix augmente d'environ un quart entre 2016 et 2025 (valeur calculée) : en 2025, le minimum en FCFA
+constants retombe sous son niveau de 2004 (@fig-smig).
 
 ```{python}
 #| echo: false
@@ -29,6 +291,11 @@ fr.figure_escalier_csv(
     source_ligne="décrets fixant le SMIG (texte et publication de chacun dans l'onglet Données)",
     unite="FCFA par mois", ylabel="FCFA par mois",
     format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    annotations={("smig", "2004-07-05"): "décret n°04-253",
+                 ("smig", "2015-01-01"): {"texte": "décret n°2015-0363, 1er palier",
+                                          "xytext": (-6, -8), "ha": "right", "va": "top"},
+                 ("smig", "2016-01-01"): {"texte": "2e palier", "xytext": (6, -8),
+                                          "ha": "left", "va": "top"}},
     constants=True, ipc=ipc, series_ipc=SERIES_IPC,
     ylabel_constants="FCFA de {base} par mois",
     note_lecture=("Deux vues : montants en FCFA courants, fixés par chaque décret ; montants en FCFA "
@@ -39,12 +306,16 @@ fr.figure_escalier_csv(
     generated="{{< meta date >}}")
 ```
 
-## L'état du droit
+Le salaire minimum n'est rapporté ici ni au salaire moyen ni à la production par habitant : aucune
+série de salaire moyen ni de masse salariale n'est établie pour le Mali dans ces repères.
+<!-- TODO (rédacteur) : rapport SMIG / salaire moyen quand une série existe ; plan, LACUNES L7. -->
+
+## Annexe : les textes du salaire minimum {#sec-smig-annexe}
 
 ```{python}
 #| output: asis
-Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
-         + dispositif.registre_md(disp, "Le salaire minimum : les textes, date par date", ancres="all"))
+Markdown(dispositif.registre_md(disp, "Le salaire minimum : les textes, date par date, 1994-2026",
+                                ancres="all"))
 ```
 
 ## Base législative {.unnumbered}

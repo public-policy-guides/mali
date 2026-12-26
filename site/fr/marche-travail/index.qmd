@@ -1,6 +1,12 @@
 # Présentation {.unnumbered}
 
-Ce volume présente les institutions du **marché du travail**, à commencer par le **salaire minimum interprofessionnel garanti** (SMIG) : ses montants successifs depuis 2004, en FCFA courants et constants, et les décrets qui les fixent.
+Ce volume présente les institutions du **marché du travail** au Mali, à commencer par le **salaire
+minimum interprofessionnel garanti** (SMIG), le plancher légal de rémunération des salariés que
+l'État fixe par décret. Il en retrace les montants successifs depuis 2004, en FCFA courants et
+constants, les décrets qui les fixent et le passage, en 2004, de deux minima distincts, l'un pour
+l'agriculture et l'autre pour les autres secteurs, à un minimum unique [@mali2004smig, art. 1er].
+Il montre aussi comment le salaire minimum sert de référence à l'impôt sur les traitements et
+salaires, à l'assurance maladie, aux pensions et à l'apprentissage.
 
 {{< include _gen/overview-policies.md >}}
 
@@ -8,7 +14,23 @@ Ce volume présente les institutions du **marché du travail**, à commencer par
 
 ## Le plan du volume {#sec-marche-travail-plan}
 
-- @sec-smig — Le salaire minimum interprofessionnel garanti, distinct du salaire minimum agricole jusqu'au décret du 5 juillet 2004, qui fixe un montant unique de 28 460 FCFA par mois ; le décret du 19 mai 2015 le porte à 35 000 FCFA au 1^er^ janvier 2015, puis à 40 000 FCFA au 1^er^ janvier 2016, dernier montant fixé par décret. Le chapitre suit ce montant en FCFA courants et en FCFA constants.
+- @sec-smig — Le salaire minimum interprofessionnel garanti, distinct du salaire minimum agricole
+  jusqu'au décret du 5 juillet 2004, qui fixe un montant unique de 28 460 FCFA par mois
+  [@mali2004smig, p. 793] ; le décret du 19 mai 2015 le porte à 35 000 FCFA au 1^er^ janvier 2015,
+  puis à 40 000 FCFA au 1^er^ janvier 2016, dernier montant fixé par décret
+  [@mali2015smig, p. 973]. Le chapitre suit ce montant en FCFA courants et en FCFA constants, et
+  présente les règles qui prennent le SMIG pour seuil : son exonération de l'impôt sur les traitements
+  et salaires, inscrite dans les décrets mêmes qui le fixent [@mali2004smig, art. 2 ;
+  @mali2015smig, art. 2], le plancher d'assiette de l'assurance maladie obligatoire, le plancher
+  de la pension des salariés du secteur privé et l'allocation d'apprentissage.
+
+::: {.callout-note title="Conventions de lecture"}
+Un montant est daté par sa **date d'effet**, celle que fixe le décret : le décret de 2015 est
+rétroactif et ses montants valent à compter du 1^er^ janvier 2015 et du 1^er^ janvier 2016. Les
+montants sont en FCFA courants, sauf mention de FCFA constants : ceux-ci sont déflatés par l'indice
+harmonisé des prix à la consommation publié par la BCEAO et sont des valeurs calculées, non
+observées.
+:::
 
 {{< include _gen/overview-families.md >}}
 

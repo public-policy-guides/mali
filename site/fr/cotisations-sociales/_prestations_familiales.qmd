@@ -8,15 +8,234 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "prestations-familiales.yml")
 ```
 
-Les **prestations familiales** — allocations familiales, prestations de maternité — sont servies par les caisses de sécurité sociale et financées par les cotisations patronales. Le taux des allocations familiales est fixé par décret : décret n°08-530/P-RM du 18 septembre 2008 [@mali2008dec530], puis décret n°2015-0362/P-RM du 19 mai 2015 [@mali2015dec0362].
+Les **prestations familiales** sont les sommes versées aux familles en raison de leurs enfants :
+les **[allocations familiales](#g-allocations-familiales)**, payées chaque mois pour chaque enfant à charge, et les
+**[prestations de maternité](#g-prestations-maternite)** — prime de premier établissement, allocation prénatale, allocation de
+maternité —, liées à la grossesse et à la naissance. Elles sont servies par l'[Institut national de
+prévoyance sociale](#g-inps) (INPS) aux salariés et aux assurés volontaires, et par l'État à ses agents. Leur
+montant est fixé par décret. Pour les assurés volontaires, elles sont financées par une cotisation de
+8 % à leur charge [@mali2004dec567, art. 10] ; pour le régime général des salariés, le taux de la
+branche n'est fixé par aucun texte identifié (@sec-cotisations_sociales-salaries_du_secteur_prive).
 
-## L'état du droit
+Le régime repose sur le Code de prévoyance sociale de 1999 et sur des textes antérieurs, qui ne
+sont connus que par les visas d'autres textes. Le premier barème que l'on peut lire est celui du
+décret n°03-110/P-RM du 20 mars 2003 [@mali2003dec110] ; le montant de l'allocation familiale est
+ensuite fixé par le décret n°08-530/P-RM du 18 septembre 2008 [@mali2008dec530], puis par le décret
+n°2015-0362/P-RM du 19 mai 2015 [@mali2015dec0362]. Ce chapitre dit à qui ces prestations sont
+dues et combien elles valent ; leur traitement fiscal relève du volume consacré à la fiscalité.
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Un montant est daté par sa **date d'effet** : celle que fixe le texte quand il comporte une clause
+d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel*. Les trois décrets de
+montants portent une telle clause : [1^er^ avril 2003]{.insecable} [@mali2003dec110, art. 2],
+[1^er^ juillet 2008]{.insecable} [@mali2008dec530, art. 1er] et [1^er^ juillet 2015]{.insecable}
+[@mali2015dec0362, art. 1er-2]. La loi de 1998 sur les fonctionnaires partis volontairement prend
+effet au [1^er^ janvier 1997]{.insecable}, avant sa propre date [@mali1998loi044]. Le décret
+n°04-567, qui fixe les conditions des assurés volontaires, n'a pas de clause d'effet : il s'applique
+à compter de sa publication, le [31 mars 2005]{.insecable} [@mali2004dec567].
+:::
+
+## Vue d'ensemble {#sec-pf-vue}
+
+Le régime des prestations familiales n'a pas de loi fondatrice lisible : le Code de prévoyance
+sociale de 1999 et les textes qui l'ont précédé ne sont pas publiés dans les numéros disponibles du
+*Journal officiel*. Ce qui se lit est une suite de décrets qui fixent ou relèvent des montants
+(@tbl-pf-etapes).
+
+: Les prestations familiales : le fondement et les principales étapes, 2003-2015 {#tbl-pf-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| Code de prévoyance sociale (loi n°99-041 du 12 août 1999) et textes antérieurs | — (texte non publié dans les numéros disponibles) | — | le régime des prestations familiales de l'INPS |
+| [1^er^ avril 2003](#r-pf-2003), décret n°03-110 du 20 mars 2003 | « portant revalorisation des prestations familiales » | montants antérieurs non identifiés → allocation familiale 1 000 FCFA par mois ; prime de premier établissement 9 155 FCFA ; allocations prénatale et de maternité 915 FCFA par mois | le premier barème lisible des quatre prestations |
+| [31 mars 2005](#r-pf-conditions-2005), décret n°04-567 du 8 décembre 2004 | modalités d'application de l'assurance volontaire | — → stage, âges limites et modalités de paiement pour les assurés volontaires | les conditions d'attribution, pour les volontaires |
+| [1^er^ juillet 2008](#r-pf-2008), décret n°08-530 du 18 septembre 2008 | « portant fixation du taux des allocations familiales » | 1 000 FCFA → 1 500 FCFA par mois et par enfant | — |
+| [1^er^ juillet 2015](#r-pf-2015), décret n°2015-0362 du 19 mai 2015 | « fixant le taux des allocations familiales » | 1 500 FCFA → 3 500 FCFA par mois et par enfant | un montant majoré de 4 000 FCFA pour l'enfant vivant avec un handicap |
+
+Note de lecture : la deuxième colonne cite l'intitulé du texte ; aucun exposé des motifs n'est
+identifié. Les trois décrets de montants sont des ajustements : ils changent un montant sans
+changer le dispositif.
+
+Quatre traits résument le régime.
+
+- **L'allocation familiale passe de 1 000 FCFA par mois en 2003 à 3 500 FCFA par enfant en 2015**
+  [@mali2003dec110, art. 1er ; @mali2015dec0362, art. 1er].
+- **Un montant majoré apparaît en 2015** : 4 000 FCFA par mois pour l'enfant vivant avec un
+  handicap [@mali2015dec0362, art. 1er].
+- **Depuis 2015, un même décret vaut pour l'État et pour l'INPS** : ses visas couvrent le statut des
+  fonctionnaires comme le Code de prévoyance sociale.
+- **Aucune revalorisation n'est identifiée après 2015**, sur des numéros du *Journal officiel*
+  incomplets pour 2019-2026.
+
+Le nombre d'allocataires et la dépense de prestations ne sont pas documentés dans ces repères.
+
+Le chapitre présente la mise en place (@sec-pf-mise-en-place), les conditions et le calcul
+(@sec-pf-calcul), l'évolution des montants (@sec-pf-montants), l'état du droit au 1^er^ décembre
+2026 (@sec-pf-etat-du-droit), puis deux dispositifs secondaires : les prestations de maternité
+(@sec-pf-maternite) et les fonctionnaires partis volontairement (@sec-pf-depart-volontaire).
+
+## La mise en place {#sec-pf-mise-en-place}
+
+Le régime des prestations familiales de l'INPS existe avant les textes que l'on peut lire : le
+décret de 2003 se présente comme une « revalorisation », ce qui suppose des montants antérieurs, mais
+ceux-ci ne sont fixés par aucun texte identifié, pas plus que les conditions du régime général des
+salariés.
+<!-- RECHERCHE pf-avant-2003 : montants et conditions des prestations familiales du régime
+général avant avril 2003 (Code de prévoyance sociale de 1999 et textes antérieurs) -->
+Le seul fait daté antérieur à 2003 est fiscal : depuis 1999, le Code général des impôts affranchit
+de l'impôt sur les traitements et salaires « les allocations familiales et les allocations
+d'assistance à la famille versées par l'Etat et les Organismes de Prévoyance Sociale »
+[@mali1999loi011, art. 3 nouveau]. Ce traitement est présenté au volume consacré à la fiscalité.
+
+Le décret n°03-110/P-RM du 20 mars 2003 fixe, à compter du [1^er^ avril 2003](#r-pf-2003), les
+montants des quatre prestations servies par l'INPS [@mali2003dec110, art. 1er-2] :
+
+- prime de premier établissement : 9 155 FCFA ;
+- allocation prénatale : 915 FCFA par mois ;
+- allocation de maternité : 915 FCFA par mois ;
+- allocation familiale : 1 000 FCFA par mois.
+
+Source : [@mali2003dec110, art. 1er-2] (J.O. n°10 du 10 avril 2003, p. 2166-2167).
+
+Le décret ne précise pas que l'allocation familiale de 1 000 FCFA est due « par enfant », précision
+que portent les décrets de 2008 et de 2015. La même année, la loi n°03-036 du 30 décembre 2003
+maintient de plein droit les allocations familiales aux titulaires de pensions de retraite et
+d'invalidité, et en faveur des enfants des assurés décédés ; elle dispose que la pension d'orphelin
+ne peut être inférieure aux allocations familiales [@mali2003loi036, art. 145, 148, 154 et
+suivants].
+
+## À qui et combien {#sec-pf-calcul}
+
+Les conditions d'attribution ne sont connues que pour les **assurés volontaires** de l'INPS, par le
+décret n°04-567, applicable depuis le [31 mars 2005](#r-pf-conditions-2005) [@mali2004dec567,
+art. 20 et 23-34]. L'assuré doit justifier d'un stage de deux trimestres d'affiliation. Les enfants
+doivent être déclarés à l'état civil, à sa charge et résider au Mali. L'allocation familiale est due
+pour chaque enfant âgé de plus d'un an et de moins de 14 ans ; la limite est portée à 18 ans pour
+l'enfant en apprentissage et à 21 ans pour l'enfant qui poursuit des études ou qui est atteint d'une
+infirmité ou d'une maladie incurable. Elle est due à partir du mois qui suit le premier anniversaire
+de l'enfant, liquidée par mois et payée par trimestre. Ces règles valent pour les volontaires ; celles
+du régime général des salariés ne sont fixées par aucun texte publié identifié, et ne peuvent en
+être déduites que par analogie.
+
+::: {.callout-note title="Allocations familiales d'un ménage, depuis 2015"}
+$$AF = a \times n + a_h \times n_h$$
+
+où $n$ est le nombre d'enfants éligibles sans handicap, $n_h$ le nombre d'enfants éligibles vivant
+avec un handicap, $a$ et $a_h$ les montants mensuels par enfant. Au [1^er^ juillet 2015]{.insecable},
+$a$ = 3 500 FCFA et $a_h$ = 4 000 FCFA [@mali2015dec0362, art. 1er-2]. Du 1^er^ juillet 2008 au
+30 juin 2015, $a$ = 1 500 FCFA [@mali2008dec530, art. 1er] ; plusieurs de ces valeurs ont donc
+changé depuis 2003 (@sec-pf-montants).
+:::
+
+Pour un ménage de trois enfants éligibles, dont aucun ne vit avec un handicap, l'allocation vaut
+3 × 3 500 = 10 500 FCFA par mois depuis juillet 2015, soit 31 500 FCFA par trimestre (valeurs
+calculées).
+
+Les agents publics perçoivent les allocations familiales du statut général des fonctionnaires.
+Les statuts particuliers renvoient à ce régime commun sans fixer de montant propre : c'est le cas du
+décret de 2016 sur les fonctionnaires de la Protection civile [@mali2016dec0415, art. 31-32]. Aux
+pensions d'ancienneté et d'invalidité du Code des pensions de 2018 « s'ajoutent, le cas échéant, les
+allocations familiales servies aux fonctionnaires en activité » [@mali2018loi053, art. 26].
+
+## Les montants dans le temps, 2003-2026 {#sec-pf-montants}
+
+L'allocation familiale est un montant individuel : sa valeur se juge à ce qu'elle permet d'acheter.
+La figure la présente en FCFA courants, tels que les décrets la fixent, et en FCFA constants,
+déflatés par l'indice harmonisé des prix à la consommation publié par la BCEAO (@fig-pf-allocation).
+
+**Entre 2003 et 2008**, l'allocation vaut 1 000 FCFA par mois, sans que le décret précise qu'elle
+est due par enfant. Le décret du 18 septembre 2008 la porte à 1 500 FCFA par mois et par enfant à
+compter du [1^er^ juillet 2008](#r-pf-2008) [@mali2008dec530, art. 1er]. Ses visas ne citent que la
+loi sur la rémunération des fonctionnaires et leur statut général : son application aux allocataires
+de l'INPS n'est pas établie par le texte, bien que le ministre du Développement social, tutelle de
+l'INPS, le cosigne.
+
+**Entre 2008 et 2015**, le montant reste à 1 500 FCFA. Un « projet de décret fixant le taux des
+allocations familiales » figure dans une liste de projets de textes publiée au *Journal officiel* du
+8 mai 2015. Le décret du 19 mai 2015 porte l'allocation à 3 500 FCFA par mois et par enfant, et à
+4 000 FCFA pour l'enfant vivant avec un handicap, à compter du [1^er^ juillet 2015](#r-pf-2015) ; il
+abroge le décret de 2008 [@mali2015dec0362, art. 1er-2]. Ses visas couvrent à la fois le statut des
+fonctionnaires, le Code du travail et le Code de prévoyance sociale : il vaut pour le secteur public
+et pour les allocataires de l'INPS.
+
+**Le montant de 2015 est plus du double de celui de 2008 en FCFA courants, et le gain subsiste en
+FCFA constants** : l'indice des prix n'augmente que d'environ 14 % entre 2008 et 2015 (valeur
+calculée sur les moyennes annuelles de l'indice) (@fig-pf-allocation). **Depuis 2015, le montant
+nominal ne change plus dans les textes identifiés**, tandis que l'indice des prix augmente
+d'environ 23 % entre 2015 et 2025 (valeur calculée) : en FCFA constants, l'allocation de 2025 vaut
+environ un cinquième de moins que celle de 2016, première année entière à 3 500 FCFA
+(@fig-pf-allocation).
+
+```{python}
+#| echo: false
+#| output: asis
+from ppg_core import figtools_riche as fr, plan as _plan
+fr.charger_catalogue(racine() / "catalog.yml")
+# IHPC base 2014 (DBnomics, jusqu'en 2024) prolongé par la variation de la base 2023 (EDEN, 2025).
+SERIES_IPC = ("ml-ipc", "ml-ipc-base2023")
+ipc = {int(a): v for a, v in
+       _plan.lire_indice_prix(list(SERIES_IPC), racine() / "data" / "seriescache").items()}
+fr.figure_escalier_csv(
+    racine() / "site" / "fr" / "cotisations-sociales" / "figdata" / "allocations-familiales.csv",
+    {"enfant": "Allocation familiale par enfant",
+     "handicap": "Enfant vivant avec un handicap"},
+    slug="pf-allocation", fin=2026,
+    caption="Montant mensuel de l'allocation familiale par enfant (FCFA), 2003-2026, montants établis sur les textes",
+    colonnes_valeur=("montant_mensuel",), colonnes_lien=("jo",),
+    titre="Allocation familiale mensuelle par enfant",
+    source_ligne="décrets fixant le montant des allocations familiales (texte et publication de chacun dans l'onglet Données)",
+    unite="FCFA par mois et par enfant", ylabel="FCFA par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ipc=ipc, series_ipc=SERIES_IPC,
+    ylabel_constants="FCFA de {base} par mois",
+    note_lecture=("Montants mensuels fixés par les décrets du 20 mars 2003 (effet au 1er avril 2003), "
+                  "du 18 septembre 2008 (1er juillet 2008) et du 19 mai 2015 (1er juillet 2015). "
+                  "De 2003 à 2008, le décret ne précise pas que le montant est dû par enfant ; de 2008 à "
+                  "2015, le décret ne vise que les fonctionnaires. Après 2015, aucun texte identifié ne "
+                  "modifie le montant, mais la continuité n'est pas établie sur des numéros du Journal "
+                  "officiel incomplets. Deux vues : FCFA courants ; FCFA de la dernière année dont "
+                  "l'indice harmonisé des prix à la consommation (BCEAO) est publié (indice en base 2014 "
+                  "prolongé en 2025 par la variation de l'indice en base 2023), moyenne annuelle des "
+                  "montants en vigueur au 1er de chaque mois, déflatée par l'indice : valeurs calculées, "
+                  "non observées."),
+    generated="{{< meta date >}}")
+```
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-pf-etat-du-droit}
+
+Au 1^er^ décembre 2026, l'allocation familiale vaut 3 500 FCFA par mois et par enfant, et 4 000 FCFA
+pour l'enfant vivant avec un handicap, pour les agents publics comme pour les allocataires de
+l'INPS. Les prestations de maternité restent aux montants de 2003, les seuls fixés par un texte
+identifié. Aucun texte postérieur au décret de 2015 n'est identifié ; plusieurs numéros du
+*Journal officiel* de 2019 à 2026 manquent, et la continuité de ces montants n'est donc pas établie.
+<!-- RECHERCHE pf-apres-2015 : revalorisation des prestations familiales après 2015 et montants de
+maternité après 2003, dans les numéros manquants du J.O. 2019-2026 -->
 
 ```{python}
 #| output: asis
 Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01") + "\n\n"
-         + dispositif.registre_md(disp, "Les prestations familiales : les textes, date par date", ancres="all"))
+         + dispositif.registre_md(disp, "Les prestations familiales : les textes, date par date, 1997-2018", ancres="all"))
 ```
+
+## Les prestations de maternité {#sec-pf-maternite}
+
+Les prestations de maternité couvrent un autre risque que les allocations familiales : la grossesse
+et la naissance. Le décret de 2003 en fixe trois, servies par l'INPS [@mali2003dec110, art. 1er] :
+une **prime de premier établissement** de 9 155 FCFA ; une **allocation prénatale** de 915 FCFA par
+mois ; une **allocation de maternité** de 915 FCFA par mois. Pour les assurés volontaires, le décret
+de 2004 précise leur versement : l'allocation prénatale est due sur neuf mois et versée en trois
+fois, après trois examens médicaux ; l'allocation de maternité est payée en trois fractions, la
+moitié à la naissance, un quart à six mois et un quart à un an [@mali2004dec567, art. 20 et 23-34].
+Aucun montant postérieur à 2003 n'est fixé par un texte identifié.
+
+## Les fonctionnaires partis volontairement {#sec-pf-depart-volontaire}
+
+L'État a ouvert à ses fonctionnaires et aux agents des forces armées et de sécurité un programme de
+départ volontaire à la retraite. La loi n°98-044 du 3 août 1998 leur
+attribue, à compter du [1^er^ janvier 1997](#r-pf-depart-volontaire-1997), des allocations
+familiales pour leurs enfants nés avant la date du départ ; en sont exclus ceux qui ont obtenu le
+remboursement intégral de leurs retenues pour pension [@mali1998loi044, art. 1er-2]. La loi ne fixe
+aucun montant.
 
 ## Base législative {.unnumbered}
 

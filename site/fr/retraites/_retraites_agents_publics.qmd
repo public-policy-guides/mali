@@ -9,15 +9,386 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics** : fonctionnaires, militaires et parlementaires. Depuis le 1^er^ janvier 2019, il relève du Code des pensions institué par la loi n°2018-053 du 11 juillet 2018 [@mali2018loi053], dont le décret n°2018-0707/P-RM du 4 septembre 2018 fixe les paramètres techniques [@mali2018dec0707].
+Ce chapitre traite des **pensions des agents publics** : fonctionnaires, militaires et
+parlementaires. Ces agents ne relèvent pas de l'[Institut national de prévoyance sociale](#g-inps), qui sert
+les salariés du secteur privé (@sec-retraites-salaries_du_secteur_prive), mais d'une caisse propre
+et d'un code propre. Leur pension est financée par une retenue sur leur rémunération et par un
+**[abondement](#g-abondement)** de l'État, c'est-à-dire la part que l'État verse en qualité d'employeur ; les taux
+en sont présentés au volume des cotisations
+([Les cotisations — les agents publics](../cotisations-sociales/_cotisations_sociales_agents_publics.html)).
 
-## L'état du droit
+Depuis le 1^er^ janvier 2019, ces pensions relèvent du Code des pensions des fonctionnaires, des
+militaires et des parlementaires, institué par la loi n°2018-053 du 11 juillet 2018
+[@mali2018loi053], dont le décret n°2018-0707/P-RM du 4 septembre 2018 fixe les paramètres
+techniques [@mali2018dec0707]. Le Code confie la gestion des trois régimes à la [Caisse malienne de
+sécurité sociale](#g-cmss) (CMSS) et abroge les textes qui les régissaient jusque-là
+[@mali2018loi053, art. 1er-2 et 143].
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une règle est datée par sa **date d'effet** : celle que fixe le texte quand il comporte une clause
+d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel* ; la date de
+signature reste dans le titre du texte. Le Code des pensions s'applique au
+[1^er^ janvier 2019]{.insecable}, date fixée par son décret d'application [@mali2018dec0707,
+art. 9]. La loi n°2019-024, qui relève les limites d'âge des fonctionnaires, n'a pas de clause
+d'effet ; elle s'applique à sa publication, le [12 juillet 2019]{.insecable}, bien que la grille
+indiciaire qui lui est annexée vaille « pour compter du 1^er^ janvier 2019 » [@mali2019loi024]. Le
+Statut général des fonctionnaires de 2002 est daté de sa publication, le
+[31 décembre 2002]{.insecable} [@mali2002loi053], et le décret de 2021 sur la retraite
+complémentaire de la sienne, le [19 novembre 2021]{.insecable} [@mali2021dec0768], aucune clause
+d'effet n'étant relevée dans l'un ni dans l'autre.
+:::
+
+## Vue d'ensemble {#sec-rap-vue}
+
+Le fonctionnaire qui atteint la [limite d'âge](#g-limite-age) de son corps après au moins vingt-sept ans de service
+reçoit une [pension d'ancienneté](#g-pension-anciennete) égale à 2 % de sa rémunération brute moyenne des cinq dernières
+années par [annuité](#g-annuite-liquidable) de service, dans la limite de quarante annuités [@mali2018loi053, art. 20-21 ;
+@mali2018dec0707, art. 4-6]. Le militaire y accède après vingt-cinq ans de service. Le parlementaire
+acquiert 8 % de sa rémunération par annuité, dans la limite de 80 % de l'indemnité parlementaire
+[@mali2018loi053, art. 103-104]. Le régime antérieur à 2019 n'étant pas reproduit ici, le chapitre
+s'organise autour du Code de 2018 et des étapes qui le suivent (@tbl-rap-etapes).
+
+: Le texte fondateur et les principales étapes des pensions des agents publics, 2019-2021 {#tbl-rap-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| avant 2019 : ordonnances n°33/CMLN du 30 septembre 1971 (militaires) et n°79-7/CMLN du 18 janvier 1979 (fonctionnaires), régime de la Caisse des retraites du Mali ([registre](#r-retraites-crm-avant-2019)) | « fixant le régime des pensions des fonctionnaires » (ordonnance de 1979) | — | régime antérieur, dont les règles de calcul ne sont pas reproduites ici |
+| [1^er^ janvier 2019]{.insecable}, loi n°2018-053 et décret n°2018-0707 ([registre](#r-retraites-cmss-2019)) | « portant Code des pensions des fonctionnaires, des militaires et des parlementaires » | ordonnances de 1971 et de 1979, loi n°95-071 → un code unique géré par la CMSS ; 2 % par annuité, cinq dernières années, quarante annuités au plus | le Code des pensions ; la retraite complémentaire par capitalisation, dans son principe |
+| [12 juillet 2019]{.insecable}, loi n°2019-024 ([registre](#r-retraites-limite-age-2019)) | « portant modification de la loi n°02-053 [...] portant Statut général des fonctionnaires » | limite d'âge de 55 à 62 ans → de 58 à 65 ans selon la catégorie | — |
+| [19 novembre 2021]{.insecable}, décret n°2021-0768 ([registre](#r-retraites-complementaire-2021)) | « fixant les modalités d'application du Code des pensions » | principe posé en 2018 → part obligatoire de 1 % de la rémunération brute, rente viagère | l'organisation de la retraite complémentaire |
+
+Note de lecture : la deuxième colonne cite l'intitulé des textes, faute d'exposé des motifs
+reproduit. Le tiret signale une case sans objet ou sans information disponible.
+<!-- RECHERCHE retraites-crm-ordonnances : ordonnances n°79-7/CMLN (1979) et n°33/CMLN (1971), régime de la CRM (voir docs/notes/plan-retraites.md, § 8, L-T2 et L-P3) -->
+
+Trois traits résument le régime.
+
+- **La pension croît linéairement avec la durée de service.** Chaque annuité vaut 2 % de la
+  rémunération de référence, si bien que vingt-sept annuités donnent 54 % et quarante annuités,
+  le maximum, 80 % ; ces pourcentages sont le produit des paramètres du Code, non des valeurs
+  observées [@mali2018loi053, art. 21 ; @mali2018dec0707, art. 4-6].
+- **La limite d'âge commande la pension d'ancienneté.** Elle est fixée par le Statut général des
+  fonctionnaires selon la catégorie et a été relevée de trois ans en 2019, de 58 ans pour la
+  catégorie C à 65 ans pour la catégorie A [@mali2019loi024, art. 1er].
+- **Le financement associe l'agent et l'État.** Fonctionnaires et militaires subissent une retenue
+  de 4 % de leur rémunération brute, que l'État abonde de 13 % ; les parlementaires cotisent 12 %
+  de leur indemnité, abondés de 16 % [@mali2018dec0707]. S'y ajoute depuis 2021 une cotisation de
+  1 % pour la retraite complémentaire [@mali2021dec0768].
+
+Le poids de ces pensions dans la dépense de l'État ne peut être donné : aucune série de dépense de
+pensions des agents publics ni d'effectif de pensionnés n'est disponible ici (@sec-rap-cout).
+<!-- RECHERCHE retraites-cmss-depense : dépense de pensions des agents publics et effectifs (voir docs/notes/plan-retraites.md, § 8, L-D1 et L-D2) -->
+
+Le chapitre présente le passage de la Caisse des retraites du Mali au Code des pensions
+(@sec-rap-mise-en-place), le calcul de la pension d'un fonctionnaire (@sec-rap-calcul), ce qui a
+changé depuis 2019 (@sec-rap-reformes) et l'état du droit au 1^er^ décembre 2026 (@sec-rap-etat).
+Viennent ensuite les régimes des militaires (@sec-rap-militaires) et des parlementaires
+(@sec-rap-parlementaires), la pension des survivants (@sec-rap-survivants), la retraite
+complémentaire par capitalisation (@sec-rap-complementaire) et ce que l'on peut dire du coût de ces
+pensions (@sec-rap-cout).
+
+## La mise en place : de la Caisse des retraites du Mali au Code des pensions {#sec-rap-mise-en-place}
+
+### Le régime de la Caisse des retraites du Mali, jusqu'en 2018 {#sec-rap-crm}
+
+Jusqu'en 2018, les pensions des fonctionnaires relèvent de l'ordonnance n°79-7/CMLN du
+18 janvier 1979, celles des militaires de l'ordonnance n°33/CMLN du 30 septembre 1971, celles des
+parlementaires de la loi n°95-071 ; elles sont servies par la [Caisse des retraites du Mali](#g-crm) (CRM).
+Ces textes ne sont connus ici que par les visas et les abrogations d'autres textes
+[@mali2018loi053, art. 143]. La durée de service exigée, le taux par annuité et le salaire de
+référence de ce régime ne peuvent donc être donnés, et le Code de 2018 ne peut être comparé, règle
+par règle, à ce qui le précède. Le gestionnaire, en revanche, change avant le Code : la loi n°10-029
+du 12 juillet 2010, publiée au *Journal officiel* du 6 août 2010, crée la Caisse malienne de
+sécurité sociale (CMSS), chargée de « la gestion des régimes de pensions des fonctionnaires, des
+militaires, des Députés », et abroge la loi n°93-013 du 11 février 1993 qui avait créé la CRM
+[@mali2010loi029, art. 1, 2 et 7]. La CMSS sert donc, dès 2010, les pensions calculées selon les
+ordonnances de 1971 et de 1979, avant que le Code de 2018 n'en change les règles.
+<!-- RECHERCHE retraites-crm-ordonnances : texte des ordonnances n°79-7/CMLN (1979) et n°33/CMLN (1971), antérieures au corpus du J.O. (1997-2026), et loi n°95-071 (voir docs/notes/plan-retraites.md, § 8, L-T2 et L-T3) -->
+
+Trois éléments de ce régime sont néanmoins attestés. La loi n°04-015 du 16 juillet 2004 instaure le
+paiement mensuel, à terme échu, des pensions des fonctionnaires, en modifiant l'article 51 de
+l'ordonnance de 1979 ([2004](#r-retraites-crm-avant-2019)) [@mali2004loi015] ; une loi n°04-016 du
+même jour fait de même pour les pensions militaires. Des arrêtés de détachement publiés au
+*Journal officiel* en 2004 et en 2013 mentionnent une « contribution de 12 % prévue par la
+réglementation en vigueur, dont 4 % de retenue sur son traitement et 8 % à la charge de
+l'organisme employeur », versée à la CRM ; le texte réglementaire qui fixe ces taux n'est pas
+identifié. Enfin, le Statut général des fonctionnaires de 2002 fixe la **limite d'âge** — l'âge
+auquel le fonctionnaire est admis d'office à la retraite — à 55, 58, 59 ou 62 ans selon la
+catégorie C, B1, B2 ou A, et ouvre la retraite sur demande à 52, 55, 56 ou 58 ans
+[@mali2002loi053, art. 111 et 112].
+
+### Ce que pose le Code des pensions de 2018 {#sec-rap-2018}
+
+La loi n°2018-053 réunit dans un seul code les pensions des trois catégories d'agents publics et en
+confie la gestion à la CMSS [@mali2018loi053, art. 1er-2]. Elle abroge les ordonnances de 1971 et de
+1979 et la loi n°95-071 sur la retraite parlementaire [@mali2018loi053, art. 143, p. 1287]. Elle
+distingue trois pensions pour le fonctionnaire : la **pension d'ancienneté**, acquise à la limite
+d'âge après une durée minimale de service ; la **[pension proportionnelle](#g-pension-proportionnelle)**, acquise après une durée
+plus courte ; la pension d'invalidité [@mali2018loi053, art. 13-22]. Les durées elles-mêmes sont
+renvoyées au décret.
+
+Le passage d'un régime à l'autre ménage les situations acquises : les droits ouverts avant
+l'entrée en vigueur du Code restent régis par les anciens textes [@mali2018loi053, art. 138-140].
+Le Code prévoit en outre que ses paramètres sont liés à des études actuarielles
+[@mali2018loi053, art. 142] ; ces études, comme les exposés des motifs ou les débats qui
+accompagnent la loi, ne sont pas reproduites ici.
+
+Le Code fait naître ou refond, dans le même texte, plusieurs régimes particuliers : celui des
+militaires (@sec-rap-militaires), celui des parlementaires (@sec-rap-parlementaires) et le principe
+d'une retraite complémentaire par capitalisation (@sec-rap-complementaire). Le décret
+n°2018-0707, pris le 4 septembre 2018, fixe les durées de service et le nombre maximal d'annuités,
+ainsi que les taux de cotisation, et rend le tout applicable au 1^er^ janvier 2019
+[@mali2018dec0707, art. 4-6 et 9].
+
+::: {.chronologie-repliable titre="Loi n°2018-053 : articles cités (1er-2, 13-22, 30-33, 73-74, 103-104, 135-143), 2018"}
+
+| Articles | Objet | Règle |
+|---|---|---|
+| 1er-2 | Champ et gestion | Code des pensions des fonctionnaires, des militaires et des parlementaires ; gestion par la CMSS |
+| 13-22 | Pension du fonctionnaire | pensions d'ancienneté, proportionnelle, d'invalidité ; salaire de référence des cinq dernières années (art. 20) ; 2 % par annuité liquidable, 1 % par semestre (art. 21) ; pension proportionnelle d'au moins 30 % de la dernière rémunération brute (art. 22) |
+| 30-33 | Survivants | réversion de 50 % ; orphelins 50 %, part de chacun au plus 10 % |
+| 73-74 | Militaires | 2 % des émoluments de base par annuité ; part au-delà de dix fois le minimum vital comptée pour moitié |
+| 103-104 | Parlementaires | 8 % de la rémunération brute par annuité ; plafond de 80 % de l'indemnité |
+| 135-137 | Retraite complémentaire | régime par capitalisation |
+| 138-140 | Transition | droits acquis régis par les anciens textes |
+| 142 | Paramètres | liés à des études actuarielles |
+| 143 | Abrogations | ordonnances n°79-7/CMLN et n°33/CMLN, loi n°95-071 |
+
+Source : [@mali2018loi053, pp. 1275-1287].
+:::
+
+## Comment se calcule la pension d'un fonctionnaire {#sec-rap-calcul}
+
+La pension d'un fonctionnaire se détermine en quatre temps.
+
+1. **L'ouverture du droit.** La pension d'ancienneté est acquise au fonctionnaire atteint par la
+   limite d'âge qui compte au moins vingt-sept ans de service ; la pension proportionnelle, au
+   fonctionnaire qui compte au moins quinze ans de service [@mali2018loi053, art. 13-22 ;
+   @mali2018dec0707, art. 4-6].
+2. **Le [salaire de référence](#g-salaire-de-reference).** Le salaire de référence $\bar S_5$ est la moyenne des
+   rémunérations brutes des cinq dernières années soumises à retenue [@mali2018loi053, art. 20,
+   p. 1277].
+3. **Les annuités.** Chaque année de service donne une **annuité liquidable**, c'est-à-dire une
+   année prise en compte dans le calcul ; un semestre vaut une demi-annuité. Le nombre d'annuités
+   $n$ est plafonné à quarante [@mali2018loi053, art. 21 ; @mali2018dec0707, art. 4-6].
+4. **Le montant.** Chaque annuité vaut 2 % de $\bar S_5$. La pension proportionnelle ne peut être
+   inférieure à 30 % de la dernière rémunération brute du fonctionnaire [@mali2018loi053, art. 21
+   et 22].
+
+::: {.callout-note title="La pension d'un fonctionnaire au Code de 2018"}
+Avec $n$ le nombre d'annuités liquidables (une par année de service, une demie par semestre) et
+$\bar S_5$ la moyenne des rémunérations brutes des cinq dernières années soumises à retenue, la
+pension annuelle est
+
+$$P = 2\,\% \times n \times \bar S_5, \qquad 15 \leq n \leq 40,$$
+
+avec une pension d'ancienneté dès $n = 27$ à la limite d'âge, et, pour la pension proportionnelle
+($15 \leq n < 27$), un minimum de 30 % de la dernière rémunération brute. Ces valeurs sont celles du
+Code et du décret applicables au 1^er^ janvier 2019 [@mali2018loi053, art. 20-22 ;
+@mali2018dec0707, art. 4-6] ; aucun texte identifié ne les a modifiées depuis (@sec-rap-etat).
+:::
+
+Le taux de pension croît ainsi d'un même pas sur toute la carrière : 30 % à quinze ans de service,
+54 % à vingt-sept ans, 80 % à quarante ans (@fig-retraites-cmss-taux). Le Code ne fixe ni pension
+minimale générale ni règle de revalorisation des pensions servies, et aucun autre texte identifié
+n'en fixe pour les agents publics [@mali2018loi053, art. 142].
+<!-- RECHERCHE retraites-cmss-minimum : pension minimale et revalorisations des pensions CRM et CMSS (voir docs/notes/plan-retraites.md, § 8, L-P4) -->
+
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/retraites-cmss-taux-donnees.csv (2 % ou 8 % par annuité, plafonds, d'après la
+# loi n°2018-053 et le décret n°2018-0707 ; valeurs calculées). La cellule ne calcule rien.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+df = pd.read_csv("figdata/retraites-cmss-taux-donnees.csv")
+fr.register_provenance(
+    "retraites-cmss-taux",
+    titre="Taux de pension selon le nombre d'annuités, Code des pensions de 2018",
+    sources=["mali2018loi053", "mali2018dec0707"], unite="% de la rémunération de référence",
+    perimetre="Mali, fonctionnaires, militaires et parlementaires",
+    caveats="Loi n°2018-053, art. 21, 74 et 103-104 ; décret n°2018-0707, art. 4-6 ; valeurs calculées.")
+fig, ax = plt.subplots(figsize=style.TAILLE_COMPACTE)
+style.appliquer(ax)
+fm = df.dropna(subset=["taux_fonctionnaires_militaires_pct"])
+ax.plot(fm["annuites"], fm["taux_fonctionnaires_militaires_pct"], lw=2, color=style.couleur(0),
+        label="Fonctionnaires et militaires (2 % par annuité)")
+ax.plot(df["annuites"], df["taux_parlementaires_pct"], lw=2, color=style.couleur(1),
+        label="Parlementaires (8 % par annuité, plafond 80 %)")
+ax.hlines(30, 15, 27, colors=style.couleur(2), linestyles=":", lw=1.5,
+          label="Minimum de la pension proportionnelle (30 %)")
+for x, lab, ha in [(25, "25 ans : ancienneté\n(militaires)", "right"),
+                   (27, "27 ans : ancienneté\n(fonctionnaires)", "left")]:
+    ax.axvline(x, color=style.GRIS_REPERE, lw=0.8, ls="--", zorder=0)
+    ax.text(x + (0.4 if ha == "left" else -0.4), 8, lab, fontsize=7, ha=ha, va="bottom",
+            color=style.GRIS_TEXTE)
+ax.set_xlim(0, 41)
+ax.set_ylim(0, 118)
+ax.set_xticks(range(0, 41, 5))
+ax.set_xlabel("Annuités liquidables (années de service)")
+ax.set_yticks(range(0, 81, 20))
+ax.set_ylabel("Taux de pension (%)")
+ax.legend(frameon=False, fontsize="small", loc="upper left")
+fig.tight_layout()
+fig.denominateur_exempt = "taux de pension, aucun montant"
+tab = df.rename(columns={
+    "annuites": "Annuités liquidables",
+    "taux_fonctionnaires_militaires_pct": "Fonctionnaires et militaires<br>(% par rapport à la rémunération de référence)",
+    "taux_parlementaires_pct": "Parlementaires<br>(% de la rémunération brute)"})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="retraites-cmss-taux",
+    series_ids=("retraites-cmss-taux",),
+    generated="{{< meta date >}}",
+    caption=("Taux de pension selon le nombre d'annuités liquidables, fonctionnaires, militaires et "
+             "parlementaires, Code des pensions applicable au 1er janvier 2019 (%)"),
+    sources_md=("- Loi n°2018-053 du 11 juillet 2018, art. 20-22, 73-74 et 103-104 "
+                "[@mali2018loi053, pp. 1277-1278, 1282, 1284].\n"
+                "- Décret n°2018-0707/P-RM du 4 septembre 2018, art. 4-6 "
+                "[@mali2018dec0707, p. 1546]."),
+    note_lecture=(
+        "Valeurs calculées à partir des paramètres du Code, non observées : nombre d'annuités "
+        "multiplié par 2 % (fonctionnaires, militaires) ou par 8 % (parlementaires), dans la limite "
+        "de quarante annuités ou de 80 %. La référence est la rémunération brute moyenne des cinq "
+        "dernières années pour le fonctionnaire, les émoluments de base pour le militaire (dont la "
+        "part au-delà de dix fois le minimum vital compte pour moitié), la rémunération brute pour "
+        "le parlementaire, le plafond de 80 % portant sur l'indemnité parlementaire. La courbe des "
+        "fonctionnaires part de quinze ans, durée de la pension proportionnelle. Le minimum de "
+        "30 % porte sur la dernière rémunération brute, non sur la moyenne des cinq ans. Traits "
+        "verticaux : durées ouvrant la pension d'ancienneté. La durée minimale de mandat ouvrant "
+        "droit à pension aux parlementaires n'est pas représentée."),
+))
+```
+
+: Les trois régimes du Code des pensions au 1^er^ janvier 2019 {#tbl-rap-regimes}
+
+| Régime | Rémunération de référence | Taux par annuité | Durée de service pour la pension d'ancienneté | Plafond |
+|---|---|---|---|---|
+| Fonctionnaires | moyenne des rémunérations brutes des cinq dernières années soumises à retenue | 2 % | 27 ans (pension proportionnelle dès 15 ans) | 40 annuités |
+| Militaires | émoluments de base ; part au-delà de dix fois le minimum vital comptée pour moitié | 2 % | 25 ans | — |
+| Parlementaires | rémunération brute | 8 % | — | 80 % de l'indemnité parlementaire |
+
+Source : [@mali2018loi053, art. 20-22, 73-74, 103-104 ; @mali2018dec0707, art. 4-6]. Note : le
+tiret signale une valeur que les articles cités ne fixent pas pour ce régime.
+
+## De 2019 à aujourd'hui : ce qui a changé {#sec-rap-reformes}
+
+Six mois après l'entrée en vigueur du Code, la loi n°2019-024 relève de trois ans les limites d'âge
+du Statut général des fonctionnaires ([2019](#r-retraites-limite-age-2019)). La limite d'âge passe
+de 55 à 58 ans pour la catégorie C, de 58 à 61 ans pour la catégorie B1, de 59 à 62 ans pour la
+catégorie B2 et de 62 à 65 ans pour la catégorie A ; l'âge de la retraite sur demande passe de 52,
+55, 56 et 58 ans à 55, 58, 59 et 62 ans [@mali2002loi053, art. 111-112 ; @mali2019loi024,
+art. 1er]. Les catégories restent les mêmes, comme le principe d'une limite d'âge propre à chacune :
+le relèvement porte sur la valeur des âges. Le même numéro du *Journal officiel* publie la loi
+n°2019-025, qui relève l'âge de la retraite des agents des établissements publics
+(@sec-rsp-age).
+
+```{python}
+#| echo: false
+#| output: asis
+import pandas as pd
+from IPython.display import Markdown
+from ppg_core import quarto
+from ppg_core import figtools_riche as fr
+fr.register_provenance(
+    "retraites-limites-age-fonctionnaires",
+    titre="Limites d'âge des fonctionnaires selon la catégorie, 2002 et 2019",
+    sources=["mali2002loi053", "mali2019loi024"], unite="ans", perimetre="Mali",
+    caveats="Loi n°02-053, art. 111 et 112 ; loi n°2019-024, art. 1er.")
+tab = pd.DataFrame(
+    [["A", 62, 65, 58, 62], ["B2", 59, 62, 56, 59], ["B1", 58, 61, 55, 58], ["C", 55, 58, 52, 55]],
+    columns=["Catégorie", "Limite d'âge, 2002", "Limite d'âge, 2019",
+             "Retraite sur demande, 2002", "Retraite sur demande, 2019"])
+Markdown(quarto.figure_tabs(
+    None, tab, slug="rap-limites", series_ids=("retraites-limites-age-fonctionnaires",),
+    generated="{{< meta date >}}",
+    caption="Limites d'âge des fonctionnaires selon la catégorie, 2002 et 2019 (ans)",
+    sources_md=("- 2002 : loi n°02-053, art. 111 et 112 [@mali2002loi053, p. 1412].\n"
+                "- 2019 : loi n°2019-024, art. 1er [@mali2019loi024, p. 778]."),
+))
+```
+Note : 2002, date de publication du Statut ([31 décembre 2002]{.insecable}) ; 2019, date de
+publication de la loi n°2019-024 ([12 juillet 2019]{.insecable}).
+
+**Entre 2019 et 2021**, aucun texte identifié ne modifie le calcul de la pension. En 2021, le décret
+n°2021-0768 organise la retraite complémentaire dont le Code avait posé le principe
+(@sec-rap-complementaire).
+
+<!-- TODO (modéliste) : figure F-A2, escalier des limites d'âge et âges sur demande par catégorie, 2002-2019, après saisie en paramètres du registre (docs/notes/plan-retraites.md, § 4.4) -->
 
 ```{python}
 #| output: asis
-Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
-         + dispositif.registre_md(disp, "Les retraites — les agents publics : les textes, date par date", regime=REGIME, ancres="all"))
+Markdown(dispositif.registre_md(disp, "Pensions des agents publics : textes datés, 1979-2021", regime=REGIME, ancres="all"))
 ```
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-rap-etat}
+
+Au 1^er^ décembre 2026, les pensions des agents publics obéissent au Code de 2018 et à son décret de
+paramètres, les limites d'âge des fonctionnaires sont celles de 2019 et la retraite complémentaire
+est organisée par le décret de 2021. Aucun texte postérieur modifiant ces règles n'est identifié.
+Aucune pension minimale générale ni règle de revalorisation des pensions servies n'est fixée. Les
+limites d'âge des militaires par grade, fixées par leur statut général, ne sont pas reproduites ici.
+Le nombre d'agents et de pensionnés couverts n'est pas connu.
+<!-- RECHERCHE retraites-militaires-ages : limites d'âge des militaires par grade et montant du minimum vital (voir docs/notes/plan-retraites.md, § 8, L-T5, L-P5, L-P6) -->
+
+```{python}
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME))
+```
+
+## Les militaires {#sec-rap-militaires}
+
+Le militaire relève du Code des pensions sous des règles propres. Chaque annuité lui vaut 2 % de ses
+**[émoluments de base](#g-emoluments-de-base)** [@mali2018loi053, art. 74]. La part de ces émoluments qui dépasse dix fois le
+**[minimum vital](#g-minimum-vital)** ne compte que pour moitié : au-delà de ce seuil, la pension croît deux fois moins vite que les
+émoluments [@mali2018loi053, art. 73]. Le montant du minimum vital n'est pas fixé par les textes identifiés, de
+sorte que le seuil ne peut être chiffré. Le militaire acquiert une pension d'ancienneté après
+vingt-cinq ans de service, deux ans plus tôt que le fonctionnaire [@mali2018dec0707, art. 4-6].
+Avant 2019, ses pensions relevaient de l'ordonnance n°33/CMLN de 1971, dont les règles ne sont pas
+reproduites ici ; la loi n°04-016 en avait modifié l'article 74 pour instaurer le paiement mensuel.
+
+## Les parlementaires {#sec-rap-parlementaires}
+
+Le parlementaire acquiert, par annuité de mandat, 8 % de sa rémunération brute, quatre fois le taux
+du fonctionnaire ; la pension est plafonnée à 80 % de l'indemnité parlementaire
+[@mali2018loi053, art. 103-104, p. 1284]. Le plafond est donc atteint après dix annuités
+(@fig-retraites-cmss-taux). Le parlementaire cotise 12 % de son indemnité, que l'État abonde de
+16 % [@mali2018dec0707]. Le régime remplace celui de la loi n°95-071,
+abrogée par le Code et dont les règles ne sont pas reproduites ici [@mali2018loi053, art. 143].
+
+## Les survivants {#sec-rap-survivants}
+
+Au décès de l'agent ou du pensionné, la **[réversion](#g-reversion)** attribue au conjoint survivant 50 % de la
+pension. Les orphelins reçoivent ensemble 50 %, la part de chacun ne pouvant dépasser 10 %
+[@mali2018loi053, art. 30-33]. La pension d'invalidité, troisième pension du fonctionnaire, est
+nommée par le Code sans que ses règles soient détaillées ici.
+
+## La retraite complémentaire par capitalisation {#sec-rap-complementaire}
+
+Le Code de 2018 ajoute aux pensions des agents publics une **[retraite complémentaire par
+capitalisation](#g-capitalisation)** : les cotisations sont placées et portent un rendement, et c'est le capital ainsi
+constitué qui est servi à la retraite [@mali2018loi053, art. 135-137]. Le décret n°2021-0768 du 3 novembre 2021 l'organise
+([2021](#r-retraites-complementaire-2021)). Le régime comporte une part obligatoire de 1 % de la
+rémunération brute, exclusivement à la charge de l'assuré, et une part facultative, non plafonnée.
+La part obligatoire est servie sous forme de **[rente viagère](#g-rente-viagere)**, une somme versée périodiquement
+jusqu'au décès ; la part facultative peut l'être en capital. Le droit n'est soumis à aucune
+condition de durée, et le taux de rendement est fixé chaque année par le conseil d'administration de
+la CMSS [@mali2021dec0768, art. 7-21].
+
+Le calcul et la revalorisation de la rente sont renvoyés à un arrêté, qui n'est pas identifié ; la
+rente ne peut donc être chiffrée. Le décret ne fixe pas non plus de date d'entrée en vigueur propre :
+il se borne à prévoir sa publication au *Journal officiel*, intervenue le 19 novembre 2021, date
+retenue ici [@mali2021dec0768, art. 36].
+<!-- RECHERCHE retraites-complementaire : arrêté de calcul et de revalorisation de la rente complémentaire (voir docs/notes/plan-retraites.md, § 8, L-P7) -->
+
+## Ce que coûtent les pensions {#sec-rap-cout}
+
+Le coût des pensions des agents publics ne peut être chiffré ici. Aucune série de dépense de
+pensions de la CRM ou de la CMSS, ni du montant de l'abondement de l'État, ni d'effectif de
+pensionnés n'est disponible ; la part de ces pensions dans la dépense de l'État ou dans le produit
+intérieur brut ne peut donc être établie.
+<!-- RECHERCHE retraites-cmss-depense : dépense de pensions des agents publics et effectifs (voir docs/notes/plan-retraites.md, § 8, L-D1 et L-D2) -->
 
 ## Base législative {.unnumbered}
 

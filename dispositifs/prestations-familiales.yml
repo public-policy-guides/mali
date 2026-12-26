@@ -11,6 +11,8 @@ id: prestations-familiales
 titre: Prestations familiales (allocations familiales, prénatales et de maternité)
 etapes:
   - periode: avant avril 2003
+    id: pf-avant-2003
+    fin: "2003-03-31"          # montants remplacés par le décret n°03-110 au 1er avril 2003
     nature: >
       Régime des prestations familiales servies par l'Institut National de Prévoyance Sociale
       (INPS) sous le Code de prévoyance sociale (loi n°99-041 du 12 août 1999, et textes
@@ -24,6 +26,7 @@ etapes:
       - titre: Loi n°99-041 du 12 août 1999 instituant un Code de prévoyance sociale en République du Mali
         note: Hors corpus (cité par visas seulement) ; montants et conditions du régime général à retrouver.
       - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        cle: mali1999loi011
         article: art. 3 nouveau du CGI (exonération d'ITS des allocations familiales)
         jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 362
         fascicule: mali-1999-10
@@ -31,6 +34,7 @@ etapes:
         note: Fascicule lu par OCR ; aucun chiffre repris.
 
   - periode: à compter du 1er janvier 1997 (fonctionnaires partis volontairement)
+    id: pf-depart-volontaire-1997
     nature: >
       La loi n°98-044 du 3 août 1998 attribue, à compter du 1er janvier 1997, des allocations
       familiales aux fonctionnaires et agents des forces armées et de sécurité admis au Programme
@@ -41,6 +45,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°98-044 du 3 août 1998 portant attribution d'allocations familiales à des fonctionnaires et aux agents des forces armées et de sécurité admis au programme de départ volontaire à la retraite
+        cle: mali1998loi044
         article: art. 1er et 2
         jo: J.O. de la République du Mali n°23 du 15 décembre 1998, p. 1013
         fascicule: mali-1998-23
@@ -48,6 +53,7 @@ etapes:
         note: Fascicule lu par OCR ; date d'effet (1er janvier 1997) vérifiée visuellement sur l'image de la page 1013 (PDF p. 23).
 
   - periode: à compter du 1er avril 2003 (INPS)
+    id: pf-2003
     nature: >
       Le décret n°03-110/P-RM du 20 mars 2003 revalorise les prestations familiales servies par
       l'INPS : prime de premier établissement **9 155 FCFA** ; allocation prénatale **915 FCFA par
@@ -56,16 +62,18 @@ etapes:
       montants antérieurs ne sont pas identifiés ici.
     # TODO : montants des prestations familiales INPS antérieurs à avril 2003 à retrouver.
     date_effet: "2003-04-01"
-    rupture: true
+    portee: ajustement         # revalorisation (intitulé du décret) ; premier barème lu
     statut: verifie
     textes:
       - titre: Décret n°03-110/P-RM du 20 mars 2003 portant revalorisation des prestations familiales
+        cle: mali2003dec110
         article: art. 1er (montants) et 2 (effet)
         jo: J.O. de la République du Mali n°10 du 10 avril 2003, p. 2166-2167
         fascicule: mali-2003-10
         url: https://sgg-mali.ml/JO/2003/mali-jo-2003-10.pdf
 
   - periode: 2004-2005 (conditions d'attribution)
+    id: pf-conditions-2005
     nature: >
       Conditions connues par deux textes. (1) La loi n°03-036 du 30 décembre 2003 modifiant le Code
       de prévoyance sociale maintient de plein droit les allocations familiales aux titulaires de
@@ -80,7 +88,9 @@ etapes:
       (versées en trois fois après trois examens) ; allocations de maternité payées en trois
       fractions (1/2 à la naissance, 1/4 à six mois, 1/4 à un an). Les conditions du régime général
       des salariés (Code de 1999) ne sont pas publiées au corpus : par analogie seulement.
-    date_effet: "2004-12-08"
+    # Date d'effet : publication du décret n°04-567 au J.O. n°09 du 31 mars 2005 (sans clause
+    # d'effet ; règle du dépôt). Signature : 8 décembre 2004.
+    date_effet: "2005-03-31"
     statut: verifie
     textes:
       - titre: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale
@@ -90,6 +100,7 @@ etapes:
         fascicule: mali-2004-01
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
       - titre: Décret n°04-567/P-RM du 8 décembre 2004 fixant les modalités d'application de la loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire
+        cle: mali2004dec567
         article: art. 20 et 23 à 34
         jo: J.O. de la République du Mali n°09 du 31 mars 2005, p. 330-331
         fascicule: mali-2005-09
@@ -100,6 +111,7 @@ etapes:
           porte par erreur « 20 Janvier 2002 ».
 
   - periode: à compter du 1er juillet 2008
+    id: pf-2008
     nature: >
       Le décret n°08-530/P-RM du 18 septembre 2008 fixe le taux des allocations familiales à
       **1 500 FCFA par mois et par enfant** à compter du 1er juillet 2008. Ses visas ne citent que la
@@ -107,7 +119,8 @@ etapes:
       application aux allocataires de l'INPS n'est pas établie par le texte (le ministre du
       Développement social, tutelle de l'INPS, est toutefois cosignataire).
     date_effet: "2008-07-01"
-    rupture: true
+    fin: "2015-06-30"          # décret abrogé par le décret n°2015-0362 (art. 2)
+    portee: ajustement
     statut: verifie
     textes:
       - titre: Décret n°08-530/P-RM du 18 septembre 2008 portant fixation du taux des allocations familiales
@@ -119,6 +132,7 @@ etapes:
         note: Le titre courant de la p. 1729 porte par erreur « 30 Novembre 2006 ».
 
   - periode: à compter du 1er juillet 2015
+    id: pf-2015
     nature: >
       Le décret n°2015-0362/P-RM du 19 mai 2015 porte le taux des allocations familiales à
       **3 500 FCFA par mois et par enfant** et **4 000 FCFA par mois et par enfant vivant avec un
@@ -129,7 +143,7 @@ etapes:
       familiales » figure déjà dans une liste de projets de textes publiée au J.O. n°22 du 8 mai
       2015, p. 848.
     date_effet: "2015-07-01"
-    rupture: true
+    portee: ajustement         # nouveau montant ; montant majoré pour l'enfant vivant avec un handicap
     statut: verifie
     textes:
       - titre: Décret n°2015-0362/P-RM du 19 mai 2015 fixant le taux des allocations familiales
@@ -140,6 +154,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf
 
   - periode: fonctionnaires, militaires et pensionnés de l'État (2016-2018)
+    id: pf-statuts-2016
     nature: >
       Les statuts renvoient au régime commun sans fixer de montant propre : allocations familiales
       mensuelles pour chaque enfant à charge des fonctionnaires de la Protection civile, « nature,
@@ -151,17 +166,20 @@ etapes:
     statut: verifie
     textes:
       - titre: Décret n°2016-0415/P-RM du 14 juin 2016 fixant la liste, les conditions, les modalités d'octroi et les taux des indemnités et allocations accordées aux fonctionnaires de la Protection civile
+        cle: mali2016dec0415
         article: art. 31-32
         jo: J.O. de la République du Mali n°27 du 1er juillet 2016, p. 1068
         fascicule: mali-2016-27
         url: https://sgg-mali.ml/JO/2016/mali-jo-2016-27.pdf
       - titre: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires
+        cle: mali2018loi053
         article: art. 26
         jo: J.O. de la République du Mali n°32 du 14 septembre 2018, p. 1277
         fascicule: mali-2018-32
         url: https://sgg-mali.ml/JO/2018/mali-jo-2018-32.pdf
 
   - periode: après 2015 (veille) et prestations de maternité après 2003
+    id: pf-apres-2015
     nature: >
       Aucun texte postérieur au décret n°2015-0362 n'est identifié ; plusieurs numéros du Journal
       officiel de 2019 à 2026 manquent toutefois, et la continuité à 3 500 / 4 000 FCFA n'est donc

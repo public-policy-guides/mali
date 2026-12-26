@@ -1,0 +1,15 @@
+# Figure-data — généré le 2026-12-26
+# séries : cs-pension-taux-escalier
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux de la cotisation de pension des agents publics, part de l'agent et part de l'État (% de la rémunération), 2004-2026
+Grandeur,Date d'effet,Valeur,Ce que fait le texte,Texte,Journal officiel
+Retenue de l'agent (fonctionnaires et militaires),2004-07-28,4.0,fixe la valeur,"Arrêté de détachement du 28 juillet 2004, art. 2 : 4 % de retenue « prévue par la réglementation en vigueur » (taux attesté, non fixé par ce texte)","J.O. n°08 du 20 mars 2007, p. 288"
+Retenue de l'agent (fonctionnaires et militaires),2013-12-20,4.0,reprend la valeur sans la changer,"Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013, art. 2 : même formule (taux attesté)","J.O. n°29 du 18 juillet 2014, p. 1146"
+Retenue de l'agent (fonctionnaires et militaires),2019-01-01,4.0,reprend la valeur sans la changer,"Décret n°2018-0707/P-RM du 4 septembre 2018, art. 2, 3 et 9 : retenue de 4 % de la rémunération brute, primes et indemnités comprises","J.O. n°39 du 26 octobre 2018, p. 1545-1546"
+Part de l'État employeur (fonctionnaires et militaires),2004-07-28,8.0,fixe la valeur,"Arrêté de détachement du 28 juillet 2004, art. 2 : 8 % à la charge de l'organisme employeur (taux attesté, non fixé par ce texte)","J.O. n°08 du 20 mars 2007, p. 288"
+Part de l'État employeur (fonctionnaires et militaires),2013-12-20,8.0,reprend la valeur sans la changer,"Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013, art. 2 : même formule (taux attesté)","J.O. n°29 du 18 juillet 2014, p. 1146"
+Part de l'État employeur (fonctionnaires et militaires),2019-01-01,13.0,change la valeur,"Décret n°2018-0707/P-RM du 4 septembre 2018, art. 2, 3 et 9 : abondement de l'État de 13 %","J.O. n°39 du 26 octobre 2018, p. 1545-1546"
+Retenue (parlementaires),2019-01-01,12.0,fixe la valeur,Décret n°2018-0707/P-RM du 4 septembre 2018 : retenue de 12 % de l'indemnité des parlementaires,"J.O. n°39 du 26 octobre 2018, p. 1545-1546"
+Abondement de l'État (parlementaires),2019-01-01,16.0,fixe la valeur,Décret n°2018-0707/P-RM du 4 septembre 2018 : abondement de 16 % pour les parlementaires,"J.O. n°39 du 26 octobre 2018, p. 1545-1546"

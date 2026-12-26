@@ -9,15 +9,385 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**, géré par l'Institut national de prévoyance sociale (INPS). Les conditions d'ouverture et le calcul de la pension relèvent du Code de prévoyance sociale, dont la loi n°03-036 du 30 décembre 2003 réécrit les articles 143 à 157 [@mali2003loi036] ; l'âge de la retraite est fixé dans le Code du travail par la loi n°03-037 du même jour [@mali2003loi037].
+Ce chapitre traite de la **pension de vieillesse des salariés** relevant du Code du travail,
+servie par l'[Institut national de prévoyance sociale](#g-inps) (INPS). Le salarié qui a cotisé pendant sa vie
+active reçoit, à partir d'un âge fixé par la loi, une pension calculée sur son salaire de fin de
+carrière et sur la durée de son assurance ; à son décès, une part en revient à son conjoint et à ses
+enfants. Le financement de ce régime repose sur les cotisations des employeurs et des salariés, dont
+les taux sont présentés au volume des cotisations
+([Les cotisations — les salariés du secteur privé](../cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html)) ;
+l'impôt dû sur les pensions relève de l'impôt sur les traitements et salaires
+([L'impôt sur le revenu](../fiscalite/_impot_revenu.html)).
 
-## L'état du droit
+Les conditions d'ouverture du droit et le calcul de la pension relèvent du Code de prévoyance
+sociale, dont la loi n°03-036 du 30 décembre 2003 réécrit les articles 143 à 157
+[@mali2003loi036]. Le même numéro du *Journal officiel* publie la loi n°03-037, qui fixe dans le
+Code du travail l'âge auquel le salarié part à la retraite [@mali2003loi037]. Ces deux lois, l'une
+sur la pension, l'autre sur la fin du contrat de travail, forment le socle du régime tel qu'il se
+lit aujourd'hui ; les textes postérieurs l'aménagent sans le refondre.
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une règle est datée par sa **date d'effet** : celle que fixe le texte quand il comporte une clause
+d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel*, aucun délai général
+ne séparant au Mali la publication de l'entrée en vigueur ; la date de signature reste dans le titre
+du texte. La loi n°03-036 ne comporte pas de clause d'effet. Elle est datée du 30 décembre 2003 dans
+son titre, mais l'exemplaire du *Journal officiel* la dit signée « le 30 octobre 2003 » ; elle
+s'applique donc à sa publication, le [10 janvier 2004]{.insecable} [@mali2003loi036, pp. 3-4].
+Une exception : l'article 144, qui fixe l'âge de liquidation, est rendu applicable au
+[1^er^ janvier 2003]{.insecable} par la loi n°06-008, qui le réécrit avec effet rétroactif
+[@mali2006loi008, art. 2]. La loi n°03-037 porte sa propre clause et s'applique au
+1^er^ janvier 2003 [@mali2003loi037, art. 2]. La loi n°2019-025, qui modifie à nouveau le Code du
+travail, n'a pas de clause d'effet relevée : elle est datée de sa publication, le
+[12 juillet 2019]{.insecable} [@mali2019loi025].
+:::
+
+## Vue d'ensemble {#sec-rsp-vue}
+
+Le régime de l'INPS ouvre un droit à pension à l'assuré âgé d'au moins 53 ans qui compte au moins
+treize années d'activité salariée cotisée. La pension est égale à 26 % du salaire mensuel moyen des
+huit dernières années, majorée avec la durée d'assurance [@mali2003loi036, art. 143 et 156]. Elle se
+liquide normalement à 58 ans ; depuis la loi de 2006, l'assuré peut la demander sans abattement dès
+55 ans [@mali2006loi008, art. 144]. Aucun des textes antérieurs au Code de 2003 n'est reproduit
+ici : le régime se présente donc par sa loi de référence et les étapes qui la suivent
+(@tbl-rsp-etapes).
+
+: La loi de référence et les principales étapes de la pension des salariés, 2003-2021 {#tbl-rsp-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [10 janvier 2004]{.insecable}, loi n°03-036 ([registre](#r-retraites-inps-2004)), avec la loi n°03-037 (effet au [1^er^ janvier 2003]{.insecable}) | « portant modification du Code de prévoyance sociale » ; « portant modification du Code du travail » | rédaction de 1999 des articles 143 à 157, non reproduite ici → 53 ans et 13 ans d'activité cotisée ; 26 % du salaire moyen des huit dernières années ; liquidation à 58 ans | le calcul de la pension tel qu'il s'applique aujourd'hui ; l'âge de la retraite inscrit au Code du travail |
+| [1^er^ janvier 2003]{.insecable} (art. 144, effet rétroactif) et [1^er^ janvier 2006]{.insecable} (art. 158), loi n°06-008 ([registre](#r-retraites-inps-anticipation-2006)) | « portant modification du Code de prévoyance sociale » | abattement de 5 % par année d'anticipation de 53 à 58 ans → abattement entre 53 et 55 ans seulement ; paiement mensuel des pensions | la liquidation sans abattement à 55 ans |
+| [1^er^ janvier 2012]{.insecable}, loi n°2011-079 ([registre](#r-retraites-code-travail-2012)) | « portant modification du Code du travail » | 58 ans pour tous les salariés → 60 ans pour la catégorie A, 58 ans pour les catégories B à E | des âges de retraite différenciés selon la catégorie |
+| [12 juillet 2019]{.insecable}, loi n°2019-025, et [1^er^ janvier 2019]{.insecable}-[1^er^ janvier 2021]{.insecable}, décret n°2019-0286 ([registre](#r-retraites-inps-revalorisations-2008)) | « portant modification du Code du travail » ; « portant revalorisation des pensions de retraite et des rentes servies par l'INPS » | âges de 2012 réservés au privé → étendus aux contractuels de l'État, âges propres aux établissements publics ; trois hausses de 5 % des pensions servies | un article L.60 bis pour les établissements publics |
+
+Note de lecture : la deuxième colonne cite l'intitulé des textes, faute d'exposé des motifs
+reproduit. Les [revalorisations](#g-revalorisation) de 2005, 2008 et 2015 sont présentées à la @sec-rsp-revalorisation.
+<!-- RECHERCHE retraites-inps-1999 : rédaction de 1999 des art. 143-158 du Code de prévoyance sociale (loi n°99-041) et régime antérieur (voir docs/notes/plan-retraites.md, § 8, L-T1) -->
+
+Trois traits résument le régime.
+
+- **La pension dépend du salaire de fin de carrière et de la durée d'assurance.** Le salaire de
+  référence est la moyenne des rémunérations cotisées des huit dernières années ; le taux part de
+  26 % et croît de 2 points par année d'assurance supplémentaire [@mali2003loi036, art. 156].
+- **L'âge de la pension et l'âge de la retraite relèvent de deux codes.** Le Code de prévoyance
+  sociale fixe l'âge de liquidation à 58 ans, le Code du travail l'âge auquel le contrat de travail
+  prend fin, porté en 2012 à 60 ans pour la catégorie A [@mali2003loi036, art. 144 ;
+  @mali2011loi079, art. L.60].
+- **Les pensions servies ne sont revalorisées que par décret.** Six hausses sont datées entre 2005 et
+  2021, sans règle d'indexation qui les rende automatiques [@mali2006dec445 ; @mali2019dec0286].
+
+Le poids de ces pensions dans la dépense publique et le nombre de leurs bénéficiaires ne peuvent
+être donnés : aucune série de dépense de pensions de l'INPS ni d'effectif de pensionnés n'est
+disponible ici (@sec-rsp-cout).
+<!-- RECHERCHE retraites-inps-depense : dépense de pensions et effectifs de l'INPS (voir docs/notes/plan-retraites.md, § 8, L-D1 et L-D2) -->
+
+Le chapitre présente la mise en place du régime par le Code de prévoyance sociale et sa réécriture
+de 2003 (@sec-rsp-mise-en-place), le calcul de la pension (@sec-rsp-calcul), ce qui a changé depuis
+2003 (@sec-rsp-reformes) et l'état du droit au 1^er^ décembre 2026 (@sec-rsp-etat). Viennent
+ensuite trois dispositifs secondaires : l'allocation des carrières courtes et la pension des
+survivants (@sec-rsp-secondaires), l'âge de la retraite du Code du travail (@sec-rsp-age) et la
+revalorisation des pensions servies (@sec-rsp-revalorisation), avant ce que l'on peut dire de leur
+coût (@sec-rsp-cout).
+
+## La mise en place : le Code de prévoyance sociale et sa réécriture de 2003 {#sec-rsp-mise-en-place}
+
+### Ce qui existait avant 2003 {#sec-rsp-avant}
+
+La protection sociale des salariés est confiée à l'Institut national de prévoyance sociale, créé
+par la loi n°96-004 du 26 janvier 1996. Le Code de prévoyance sociale, qui organise les branches
+qu'il gère, est institué par la loi n°99-041 du 12 août 1999 ; il n'est connu ici que par les visas
+d'autres textes. La rédaction de 1999 des articles 143 à 158, qui fixaient l'âge, la durée
+d'assurance et la formule de la pension, n'est pas reproduite ici, pas plus que le régime antérieur
+à 1999. Ce que la réécriture de 2003 reprend ou écarte de ces textes ne peut donc pas être mesuré :
+le régime se lit à partir de 2003.
+<!-- RECHERCHE retraites-inps-1999 : rédaction de 1999 des art. 143-158 du Code de prévoyance sociale (loi n°99-041) et régime antérieur (voir docs/notes/plan-retraites.md, § 8, L-T1 et L-T3) -->
+
+### Ce que pose la loi de 2003 {#sec-rsp-2003}
+
+La loi n°03-036 réécrit d'un seul tenant les articles 143 à 157 du Code de prévoyance sociale,
+c'est-à-dire l'ensemble de la branche des pensions de vieillesse [@mali2003loi036]. Elle fixe les
+conditions d'ouverture du droit (53 ans, treize années d'activité cotisée), l'âge de
+**[liquidation](#g-liquidation)** — le moment où le droit à pension est calculé et mis en paiement — à 58 ans, la
+liquidation anticipée et son abattement, le régime de l'assuré inapte au travail, l'allocation
+servie aux carrières trop courtes pour ouvrir une pension, le [salaire de référence](#g-salaire-de-reference), le taux et son
+plancher, enfin la pension des survivants [@mali2003loi036, art. 143-157]. Son intitulé la présente
+comme une simple « modification » du Code ; aucun exposé des motifs ni débat parlementaire n'est
+reproduit ici qui en dirait les raisons.
+
+Le même jour, la loi n°03-037 inscrit dans le Code du travail l'âge de la retraite des salariés :
+58 ans, avec la possibilité de poursuivre l'activité jusqu'à 60 ans d'accord parties et de liquider
+sa pension dès 55 ans [@mali2003loi037, art. L.60]. Les deux lois avancent ainsi de concert : l'une
+dit quand le salarié peut quitter son emploi, l'autre quand et comment il perçoit sa pension.
+
+::: {.chronologie-repliable titre="Loi n°03-036 : les articles 143 à 157 du Code de prévoyance sociale, un par un (2004)"}
+
+| Article | Objet | Règle |
+|---|---|---|
+| 143 | Droit à pension | assuré de 53 ans comptant au moins 13 années d'activité salariée cotisée |
+| 144 | Âge de liquidation | 58 ans ; liquidation anticipée dès 53 ans, abattement de 5 % par année d'anticipation (réécrit en 2006) |
+| 145 | Inaptitude | liquidation sans abattement dès 53 ans pour l'assuré inapte au travail |
+| 147 | Allocation uniforme | assuré de 53 ans comptant au moins 6 ans d'assurance sans droit à pension ; montant égal au minimum de l'art. 156 |
+| 156 | Salaire de référence, taux, plancher | 1/96 des rémunérations cotisées des huit dernières années ; 26 %, majoré de 2 % par période de 12 mois ; plancher lié au SMIG |
+| 157 | Survivants | 50 % au(x) conjoint(s) ; 10 % par orphelin ; total des orphelins au plus 50 % |
+
+Source : [@mali2003loi036, art. 143-157, pp. 3-4]. Les articles 148, 150 et 154, également
+réécrits, ne sont pas détaillés ici.
+:::
+
+## Comment se calcule la pension de l'INPS {#sec-rsp-calcul}
+
+La pension se détermine en cinq temps : l'ouverture du droit, le salaire de référence, le taux,
+l'âge de départ et le plancher.
+
+1. **Le droit.** Il faut avoir au moins 53 ans et compter une durée d'activité salariée cotisée
+   $M$ d'au moins 156 mois, soit treize ans [@mali2003loi036, art. 143].
+2. **Le salaire de référence.** Le **salaire de référence** $\bar S$ est le salaire mensuel moyen
+   des huit dernières années : la somme des rémunérations soumises à cotisation au cours de ces
+   huit années, divisée par 96 [@mali2003loi036, art. 156].
+3. **Le taux.** Le taux de base $\tau$ est de 26 % de $\bar S$. Il est majoré de 2 % par période
+   de douze mois d'assurance. Le libellé publié de l'article 156 accorde cette majoration pour
+   chaque période « au-delà de 120 mois » lorsque le total des périodes « dépasse 156 mois »
+   [@mali2003loi036, art. 156, p. 4]. Les deux seuils ne se concilient pas, et aucun texte
+   identifié ne fixe lequel s'applique : le point de départ de la majoration n'est donc pas
+   établi.
+4. **L'âge.** La pension se liquide à 58 ans. Entre 53 et 55 ans, l'assuré peut demander une
+   liquidation anticipée, diminuée d'un **abattement** de 5 % par année d'anticipation ; à 55 ans
+   révolus, la liquidation anticipée se fait sans abattement [@mali2006loi008, art. 144].
+   L'assuré reconnu inapte au travail liquide sans abattement dès 53 ans
+   [@mali2003loi036, art. 145].
+5. **Le plancher.** Aucune pension ne peut être calculée sur un salaire moyen inférieur au « SMIG
+   annuel multiplié par le coefficient 2 », selon le libellé publié [@mali2003loi036, art. 156].
+   Le salaire minimum interprofessionnel garanti (SMIG) est fixé à 28 460 F par mois en 2004,
+   35 000 F en 2015 et 40 000 F en 2016 [@mali2004smig ; @mali2015smig] ; son histoire est
+   présentée au volume du marché du travail
+   ([Le salaire minimum](../marche-travail/_salaire_minimum.html)). Le montant minimal de pension
+   qui résulte de ce plancher n'est chiffré par aucun texte identifié.
+
+::: {.callout-note title="La pension de l'INPS à treize ans d'assurance"}
+Avec $\bar S$ le salaire mensuel moyen des huit dernières années (somme des rémunérations
+cotisées sur 96 mois, divisée par 96) et $\tau$ le taux de liquidation, la pension mensuelle
+liquidée à 58 ans est
+
+$$P = \tau \cdot \bar S, \qquad \tau = 26\,\% \text{ pour 156 mois (treize ans) d'assurance.}$$
+
+Au-delà, $\tau$ croît de 2 points par période de douze mois, à partir d'un seuil que le libellé
+publié de l'article 156 fixe de deux façons (120 ou 156 mois). En cas de liquidation anticipée entre
+53 et 55 ans, $P$ est diminuée de 5 % par année d'anticipation. Ces valeurs sont celles de la loi
+de 2003 et de la loi de 2006 [@mali2003loi036, art. 156 ; @mali2006loi008, art. 144] ; aucun texte
+identifié ne les a modifiées depuis (@sec-rsp-etat).
+:::
+<!-- RECHERCHE retraites-art156 : seuil de la majoration (120 ou 156 mois), plancher « SMIG annuel × 2 » et montant minimal de l'art. 156 al. 3 (voir docs/notes/plan-retraites.md, § 7, Q1, et § 8, L-P1, L-P2) -->
+
+## De 2003 à aujourd'hui : ce qui a changé {#sec-rsp-reformes}
+
+La seule modification des règles de la pension identifiée depuis 2003 est la loi n°06-008 du
+23 janvier 2006 ([2006](#r-retraites-inps-anticipation-2006)). Elle réécrit l'article 144 :
+alors que la loi de 2003 appliquait l'abattement de 5 % à toute liquidation demandée entre 53 et
+58 ans, la loi de 2006 le limite à la période de 53 à 55 ans et permet, à 55 ans révolus, une
+liquidation anticipée sans abattement [@mali2006loi008, art. 144]. La loi donne à cette règle un
+effet rétroactif au 1^er^ janvier 2003, avant même la publication de la loi de 2003.
+Elle ajoute un article 158, qui prévoit le paiement mensuel, à terme échu, des pensions à compter
+du 1^er^ janvier 2006 [@mali2006loi008, art. 2 et 158] ; les pensions des fonctionnaires étaient
+passées au paiement mensuel dès 2004 (@sec-retraites-agents_publics).
+
+**Entre 2006 et 2026**, le registre ne compte aucun texte qui modifie les articles 143 à 157 du
+Code de prévoyance sociale. Le régime évolue pourtant par deux autres voies : le Code du travail,
+qui relève en 2012 puis en 2019 l'âge de la retraite de certaines catégories de salariés
+(@sec-rsp-age), et les décrets de revalorisation, qui augmentent les pensions déjà servies
+(@sec-rsp-revalorisation).
 
 ```{python}
 #| output: asis
-Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
-         + dispositif.registre_md(disp, "Les retraites — les salariés du secteur privé : les textes, date par date", regime=REGIME, ancres="all"))
+Markdown(dispositif.registre_md(disp, "Pension de l'INPS et âge de la retraite du Code du travail : textes datés, 1999-2021", regime=REGIME, ancres="all"))
 ```
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-rsp-etat}
+
+Au 1^er^ décembre 2026, la pension des salariés obéit aux règles de la loi de 2003, telles que la loi
+de 2006 a modifié l'anticipation ; l'âge de la retraite est celui du Code du travail dans sa
+rédaction de 2019. Aucun texte postérieur modifiant ces règles n'est identifié. Le tableau suivant
+en donne la teneur, texte par texte. Ni pension minimale chiffrée ni règle d'indexation des pensions
+n'y figure : aucun texte identifié n'en fixe. Le nombre d'assurés et de pensionnés couverts n'est
+pas connu ici.
+<!-- RECHERCHE retraites-inps-etat : textes postérieurs à 2006 sur la pension de l'INPS et effectifs couverts (voir docs/notes/plan-retraites.md, § 8, L-T4 et L-D2) -->
+
+```{python}
+#| output: asis
+Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME))
+```
+
+## Les carrières courtes et les survivants {#sec-rsp-secondaires}
+
+### L'allocation uniforme des carrières courtes {#sec-rsp-allocation}
+
+L'assuré qui atteint 53 ans sans réunir les treize années d'activité cotisée exigées pour la pension
+n'est pas privé de tout droit. S'il compte au moins six ans d'assurance, il reçoit une
+**allocation uniforme**, dont le montant est égal au minimum de pension prévu à l'article 156
+[@mali2003loi036, art. 147]. Ce minimum lui-même n'est pas chiffré par les textes identifiés, de
+sorte que le montant de l'allocation ne peut être donné.
+
+### La pension des survivants {#sec-rsp-survivants}
+
+Au décès de l'assuré, sa pension se transmet en partie à sa famille : c'est la **[réversion](#g-reversion)**. Le ou
+les conjoints survivants reçoivent ensemble 50 % de la pension ; chaque orphelin reçoit 10 %, le
+total des parts des orphelins ne pouvant dépasser 50 % [@mali2003loi036, art. 157].
+
+## L'âge de la retraite dans le Code du travail {#sec-rsp-age}
+
+L'âge de la retraite du Code du travail règle la fin du contrat de travail : il fixe l'âge auquel
+l'employeur peut mettre fin à l'emploi du salarié et auquel celui-ci quitte son poste. Il n'est pas
+l'âge de la pension, que fixe le Code de prévoyance sociale, mais les deux se répondent.
+
+En 2003, l'âge de la retraite est fixé à 58 ans, comme l'âge de liquidation. Le salarié peut
+poursuivre son activité jusqu'à 60 ans si l'employeur et lui en conviennent, et liquider sa pension
+dès 55 ans [@mali2003loi037, art. L.60]. La loi n°2011-079, applicable au 1^er^ janvier 2012
+([2012](#r-retraites-code-travail-2012)), différencie l'âge selon la catégorie professionnelle :
+60 ans pour la catégorie A, 58 ans pour les catégories B à E. Le salarié de la catégorie A peut
+poursuivre son activité jusqu'à 62 ans ; la liquidation est possible dès 57 ans pour la catégorie A
+et dès 55 ans pour les autres [@mali2011loi079, art. L.60].
+
+La loi n°2019-025, applicable au 12 juillet 2019, étend ces âges de 60 et 58 ans aux contractuels de
+l'État, avec une liquidation anticipée dès 57 et 55 ans. Elle crée un article L.60 bis pour les
+établissements publics administratifs et industriels et commerciaux : leurs agents partent à 65,
+62 ou 58 ans selon la catégorie, avec une liquidation anticipée possible dès 59, 56 et 55 ans
+[@mali2019loi025, art. L.60 et L.60 bis]. L'âge des agents de ces établissements se rapproche
+ainsi des limites d'âge des fonctionnaires, relevées la même semaine (@sec-retraites-agents_publics).
+
+Depuis 2012, l'âge de la retraite d'un salarié de la catégorie A (60 ans) dépasse donc l'âge de
+liquidation du Code de prévoyance sociale (58 ans). Aucun texte identifié ne règle l'articulation
+des deux âges, par exemple le sort de la pension d'un salarié qui travaille entre 58 et 60 ans.
+<!-- RECHERCHE retraites-age-l60-cps : articulation de l'âge de la retraite du Code du travail (60 ans, cat. A) et de l'âge de liquidation de l'INPS (58 ans, art. 144) (voir docs/notes/plan-retraites.md, § 7, Q2) -->
+
+: Âge de la retraite des salariés dans le Code du travail, 2003-2019 {#tbl-rsp-ages}
+
+| Date d'effet et texte | Champ | Âge de la retraite<br>(ans) | Poursuite possible jusqu'à<br>(ans) | Liquidation possible dès<br>(ans) |
+|---|---|---|---|---|
+| [1^er^ janvier 2003]{.insecable}, loi n°03-037 | tous les salariés | 58 | 60 (d'accord parties) | 55 |
+| [1^er^ janvier 2012]{.insecable}, loi n°2011-079 | catégorie A | 60 | 62 | 57 |
+| | catégories B à E | 58 | — | 55 |
+| [12 juillet 2019]{.insecable}, loi n°2019-025 | privé et contractuels de l'État, catégorie A | 60 | — | 57 |
+| | privé et contractuels de l'État, autres catégories | 58 | — | 55 |
+| | établissements publics (EPA, EPIC), selon la catégorie | 65, 62 ou 58 | — | 59, 56 ou 55 |
+
+Source : [@mali2003loi037, art. L.60, p. 4 ; @mali2011loi079, art. L.60, p. 2043 ;
+@mali2019loi025, art. L.60 et L.60 bis, pp. 780-781]. Note : un tiret signale une possibilité
+que le texte ne prévoit pas pour cette ligne, ou qui n'est pas relevée ; la correspondance entre les
+trois âges des établissements publics et leurs catégories suit l'ordre du texte.
+
+<!-- TODO (modéliste) : figure F-P2, escalier des âges 2003-2026 (liquidation CPS et L.60), après saisie des âges en paramètres du registre (docs/notes/plan-retraites.md, § 3.4) -->
+
+## La revalorisation des pensions servies {#sec-rsp-revalorisation}
+
+Une pension liquidée garde son montant nominal tant qu'un texte ne le relève pas. La
+**revalorisation** est l'augmentation, par décision publique, des pensions déjà en paiement. Aucun
+texte identifié ne prévoit pour l'INPS d'indexation automatique, sur les prix ou sur les salaires :
+chaque hausse est décidée par décret, pour un champ et une date propres.
+
+La première revalorisation identifiée prend effet au [1^er^ octobre 2005]{.insecable}
+([2005](#r-retraites-inps-revalorisation-2005)), par un décret pris un an plus tard. Elle n'est pas
+uniforme : son taux décroît avec le montant de la pension, exprimé en arrérages trimestriels. Les
+arrérages de 44 397 F sont relevés de 13 %, ceux de 44 398 à 150 000 F de 15 %, ceux de 150 001 à
+350 000 F de 6 %, ceux de 350 001 à 750 000 F de 3,5 %, ceux de 750 001 à 1 250 000 F de 2,5 %, et
+les arrérages supérieurs de 2,15 % [@mali2006dec445, art. 1er] (@fig-retraites-inps-revalorisation-2005).
+Le même décret relève les rentes d'[accidents du travail](#g-accidents-travail-maladies-professionnelles) de 10 % pour celles liquidées avant le
+1^er^ janvier 1996 et de 5 % pour les autres. Le premier palier ne vise qu'un montant, 44 397 F par
+trimestre ; le décret ne dit pas à quoi correspond ce montant.
+
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/retraites-inps-revalorisation-2005-donnees.csv (lu sur le décret n°06-445,
+# art. 1er). La cellule ne calcule rien : elle trace le taux de chaque tranche en escalier.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+df = pd.read_csv("figdata/retraites-inps-revalorisation-2005-donnees.csv")
+fr.register_provenance(
+    "retraites-inps-revalorisation-2005",
+    titre="Taux de revalorisation des pensions de l'INPS au 1er octobre 2005 selon les arrérages trimestriels",
+    sources=["mali2006dec445"], unite="% des arrérages", perimetre="Mali, pensions servies par l'INPS",
+    caveats="Décret n°06-445/P-RM, art. 1er ; tranches d'arrérages trimestriels en FCFA courants.")
+fig, ax = plt.subplots(figsize=style.TAILLE_COMPACTE)
+style.appliquer(ax)
+FIN = 2_000_000
+tr = df[df["arrerages_min_fcfa"] < df["arrerages_max_fcfa"].fillna(FIN)]
+xs = list(tr["arrerages_min_fcfa"]) + [FIN]
+ys = list(tr["taux_pct"]) + [tr["taux_pct"].iloc[-1]]
+ax.step(xs, ys, where="post", lw=2, color=style.couleur(0), label="Taux de la tranche")
+p = df[df["arrerages_min_fcfa"] == df["arrerages_max_fcfa"]]
+ax.scatter(p["arrerages_min_fcfa"], p["taux_pct"], color=style.couleur(1), zorder=3,
+           label="Palier de 44 397 F")
+ax.set_xscale("log")
+ax.set_xlim(30_000, FIN)
+ax.set_xticks([50_000, 150_000, 350_000, 750_000, 1_250_000])
+ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _p: f"{v:,.0f}".replace(",", "\u202f")))
+ax.set_xlabel("Arrérages trimestriels (FCFA de 2005, échelle logarithmique)")
+ax.set_ylabel("Taux de revalorisation (%)")
+ax.set_ylim(0, 17)
+ax.legend(frameon=False, fontsize="small")
+fig.tight_layout()
+fig.denominateur_exempt = "taux de revalorisation par tranche, aucun agrégat"
+tab = df.rename(columns={
+    "arrerages_min_fcfa": "Arrérages trimestriels, de<br>(FCFA)",
+    "arrerages_max_fcfa": "à<br>(FCFA)", "taux_pct": "Taux de revalorisation<br>(%)"})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="retraites-inps-revalorisation-2005",
+    series_ids=("retraites-inps-revalorisation-2005",),
+    generated="{{< meta date >}}",
+    caption=("Taux de revalorisation des pensions de l'INPS au 1er octobre 2005, selon le montant "
+             "des arrérages trimestriels (%)"),
+    sources_md="- Décret n°06-445/P-RM du 24 octobre 2006, art. 1er [@mali2006dec445, pp. 1296-1297].",
+    note_lecture=(
+        "Chaque palier donne le taux que le décret fixe pour une tranche d'arrérages trimestriels, "
+        "bornes incluses ; la dernière tranche est ouverte au-delà de 1 250 000 F. Le premier taux "
+        "(13 %) ne vise qu'un montant, 44 397 F, représenté par un point. Abscisse en échelle "
+        "logarithmique, en francs CFA de 2005. Les rentes d'accidents du travail, revalorisées de "
+        "10 % ou 5 %, ne figurent pas."),
+))
+```
+
+**Entre 2008 et 2021, les revalorisations prennent la forme de hausses uniformes de 5 %**, chacune
+limitée aux pensions acquises à une date donnée ([2008](#r-retraites-inps-revalorisations-2008)).
+Les pensions sont relevées de 5 % au 1^er^ janvier 2008, y compris celles des travailleurs atteints
+par la limite d'âge au 31 décembre 2007 [@mali2008dec197, art. 1er], puis de 5 % au
+1^er^ avril 2015 pour les pensions en service et les droits consolidés au 31 décembre 2014
+[@mali2015dec0793, art. 1er]. Le décret du 2 avril 2019 prévoit trois hausses successives de 5 %,
+au 1^er^ janvier 2019, 2020 et 2021, pour les pensions et rentes acquises avant le
+31 décembre 2018 [@mali2019dec0286, art. 1er]. Le décret de 2015 est pris en décembre pour un effet
+au mois d'avril, celui de 2019 en avril pour un effet au mois de janvier : la revalorisation
+s'applique alors avec effet rétroactif.
+
+: Revalorisations des pensions de l'INPS, 2005-2021 {#tbl-rsp-revalorisations}
+
+| Date d'effet | Texte | Taux | Pensions concernées |
+|---|---|---|---|
+| [1^er^ octobre 2005]{.insecable} | décret n°06-445 du 24 octobre 2006 | 13 % à 2,15 % selon la tranche d'arrérages | pensions servies par l'INPS |
+| [1^er^ janvier 2008]{.insecable} | décret n°08-197 du 31 mars 2008 | 5 % | pensions servies, y compris celles des travailleurs atteints par la limite d'âge au 31 décembre 2007 |
+| [1^er^ avril 2015]{.insecable} | décret n°2015-0793 du 7 décembre 2015 | 5 % | pensions en service et droits consolidés au 31 décembre 2014 |
+| [1^er^ janvier 2019]{.insecable} | décret n°2019-0286 du 2 avril 2019 | 5 % | pensions et rentes acquises avant le 31 décembre 2018 |
+| [1^er^ janvier 2020]{.insecable} | décret n°2019-0286 du 2 avril 2019 | 5 % | idem |
+| [1^er^ janvier 2021]{.insecable} | décret n°2019-0286 du 2 avril 2019 | 5 % | idem |
+
+Source : [@mali2006dec445, art. 1er, pp. 1296-1297 ; @mali2008dec197, art. 1er, p. 808 ;
+@mali2015dec0793, art. 1er, p. 2167 ; @mali2019dec0286, art. 1er, pp. 460-461]. Note : les
+périodes sans ligne sont des périodes sans décret de revalorisation identifié, ce qui n'établit pas
+qu'aucune revalorisation n'a eu lieu.
+<!-- RECHERCHE retraites-inps-revalorisations : revalorisations INPS avant 2005 et entre les décrets identifiés (voir docs/notes/plan-retraites.md, § 8, L-P8) -->
+
+Les intervalles entre ces hausses sont inégaux : deux ans et trois mois entre 2005 et 2008, sept ans
+entre 2008 et 2015, près de quatre ans entre 2015 et 2019, puis trois hausses annuelles. Ce que vaut
+une pension de 2005 à la suite de ces décrets, en monnaie courante et en monnaie constante, reste à
+établir sur un cas type.
+<!-- TODO (modéliste) : figure F-P3, pension d'un retraité en service au 30 septembre 2005 (indice 100), monnaie courante et constante, 2005-2024, pour trois tranches de 2005 (docs/notes/plan-retraites.md, § 3.4) -->
+
+## Ce que coûtent les pensions {#sec-rsp-cout}
+
+Le coût des pensions de l'INPS ne peut être chiffré ici. Aucune série de dépense de pensions, de
+recettes de cotisations de la branche vieillesse ou d'effectif de pensionnés n'est disponible ; la
+part de ces pensions dans la dépense publique ou dans le produit intérieur brut ne peut donc être
+établie.
+<!-- RECHERCHE retraites-inps-depense : dépense de pensions et effectifs de l'INPS (voir docs/notes/plan-retraites.md, § 8, L-D1 et L-D2) -->
 
 ## Base législative {.unnumbered}
 

@@ -16,6 +16,8 @@ book:
   - index.qmd
   - _retraites_salaries_du_secteur_prive.qmd
   - _retraites_agents_publics.qmd
+  appendices:
+  - _glossaire.qmd
 bibliography:
 - references.json
 csl: _socle_guide.csl

@@ -9,14 +9,251 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics**. Leurs cotisations de retraite relèvent, depuis le 1^er^ janvier 2019, du Code des pensions des fonctionnaires, des militaires et des parlementaires [@mali2018loi053] ; la loi n°2017-020 du 12 juin 2017 institue pour les fonctionnaires, les militaires et les parlementaires une branche de prévention et de réparation des accidents du travail et des maladies professionnelles [@mali2017loi020].
+Ce chapitre présente les **cotisations des agents publics** : fonctionnaires de l'État et des
+collectivités territoriales, militaires et parlementaires. Ces agents ne relèvent pas de
+l'[Institut national de prévoyance sociale](#g-inps) (INPS), qui gère le régime des salariés soumis au Code du
+travail, mais d'une caisse propre, la [Caisse des retraites du Mali](#g-crm) (CRM), devenue [Caisse malienne
+de sécurité sociale](#g-cmss) (CMSS). Trois prélèvements se partagent aujourd'hui leur rémunération : la
+**cotisation de pension**, faite d'une retenue sur le traitement de l'agent et d'une part à la
+charge de l'État employeur ; la **cotisation pour les [accidents du travail et les maladies
+professionnelles](#g-accidents-travail-maladies-professionnelles)**, payée par le seul employeur ; et, depuis 2021, une **cotisation de retraite
+complémentaire** par capitalisation, payée par le seul agent. S'y ajoute la cotisation d'[assurance
+maladie obligatoire](#g-assurance-maladie-obligatoire), commune aux salariés et aux agents publics, présentée au chapitre des salariés
+du privé (@sec-cs-prive-amo).
 
-## L'état du droit
+Le texte fondateur du régime actuel est la loi n°2018-053 du 11 juillet 2018 portant Code des
+pensions des fonctionnaires, des militaires et des parlementaires, qui pose la retenue de l'agent
+et l'« [abondement](#g-abondement) » de l'État et renvoie leurs taux à un décret [@mali2018loi053, art. 5, 6 et 41].
+Le décret n°2018-0707/P-RM du 4 septembre 2018 fixe ces taux à compter du 1^er^ janvier 2019
+[@mali2018dec0707, art. 2, 3, 7 et 9]. Les pensions elles-mêmes — âge de départ, calcul, pension
+minimale — ont leur domicile au volume consacré aux retraites ; ce chapitre ne traite que de ce qui
+est prélevé pour les financer.
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une cotisation est datée par sa **date d'effet** : celle que fixe le texte quand il comporte une
+clause d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel* ; la date de
+signature reste dans le titre du texte. Le décret n°2018-0707 porte une telle clause : ses taux
+s'appliquent au [1^er^ janvier 2019]{.insecable} [@mali2018dec0707, art. 9]. Le décret
+n°2017-1001/P-RM du 20 décembre 2017, qui fixe le taux de la cotisation pour les accidents du
+travail, n'en porte pas : il s'applique à compter de sa publication, le
+[29 décembre 2017]{.insecable} [@mali2017dec1001]. La date d'effet de la retraite complémentaire
+de 2021 n'est pas précisée aux articles qui la fixent [@mali2021dec0768, art. 7, 10-13].
+:::
+
+## Vue d'ensemble {#sec-cs-agents-vue}
+
+Pendant plusieurs décennies, la pension du fonctionnaire malien est financée par une contribution
+unique de 12 % de son traitement, partagée entre une retenue de 4 % et une part de 8 % à la charge
+de l'employeur. Entre 2017 et 2021, l'État reconstruit la protection sociale de ses agents : il crée
+une branche des accidents du travail, refond le Code des pensions et ouvre une retraite
+complémentaire. Quatre ruptures organisent cette histoire (@tbl-cs-agents-ruptures).
+
+: Les quatre ruptures des cotisations des agents publics, 2010-2021 {#tbl-cs-agents-ruptures}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [26 novembre 2010]{.insecable}, décret n°10-578 du 26 octobre 2010 ([texte](#r-cs-amo-2010)) | « fixant le taux de cotisations du régime de l'AMO » | aucune cotisation maladie documentée → agent 3,06 %, État ou collectivité employeur 4,48 %, pensionnés 0,75 % | une cotisation d'assurance maladie sur la rémunération des agents (@sec-cs-prive-amo) |
+| [29 décembre 2017]{.insecable}, loi n°2017-020 du 12 juin 2017 et décret n°2017-1001 ([texte](#r-cs-atmp-2017)) | « instituant la branche de prévention et de réparation des accidents du travail et des maladies professionnelles » applicable aux fonctionnaires, militaires et parlementaires | aucune cotisation documentée pour ce risque → 1,5 % à la charge de l'employeur | une branche de sécurité sociale propre aux agents publics |
+| [1^er^ janvier 2019]{.insecable}, loi n°2018-053 du 11 juillet 2018 et décret n°2018-0707 ([texte](#r-cs-cmss-2019)) | « portant Code des pensions des fonctionnaires, des militaires et des parlementaires » | retenue 4 % et part employeur 8 % (attestées) → retenue 4 % et abondement de l'État 13 % ; parlementaires 12 % et 16 % | l'abondement de l'État, part patronale nommée par la loi |
+| 2021 (date d'effet non précisée), décret n°2021-0768 du 3 novembre 2021 ([texte](#r-cs-cmss-2019)) | « fixant les modalités d'application du Code des pensions » | aucune retraite complémentaire → part obligatoire de 1 % à la charge de l'assuré | une retraite complémentaire par capitalisation |
+
+Note de lecture : la deuxième colonne cite l'intitulé du texte ; aucun exposé des motifs de ces
+textes n'est identifié. Le taux de 12 % antérieur à 2019 est attesté par des arrêtés de
+détachement, non par le texte qui le fixe (@sec-cs-agents-crm).
+
+Trois traits résument le régime.
+
+- **La part de l'État passe de 8 % à 13 % en 2019, la retenue de l'agent restant à 4 %.** L'effort
+  supplémentaire porte entièrement sur l'employeur public [@mali2018dec0707, art. 2-3].
+- **Les cotisations n'ont pas toutes la même [assiette](#g-assiette).** La pension et la retraite complémentaire se
+  calculent sur la rémunération brute, primes et indemnités comprises ; la cotisation pour les
+  accidents du travail sur la rémunération brute hors allocations familiales ; l'assurance maladie
+  sur l'ensemble des rémunérations [@mali2018dec0707 ; @mali2017dec1001, art. 22-23 ;
+  @mali2009loi015, art. 44].
+- **Trois cotisations nouvelles apparaissent en cinq ans** : accidents du travail en
+  [2017](#r-cs-atmp-2017), nouveau Code des pensions en [2019](#r-cs-cmss-2019), retraite
+  complémentaire en 2021.
+
+Le poids de ces cotisations dans les finances publiques n'est pas mesuré : aucune série des
+recettes de la CMSS ni de la part employeur payée par l'État n'est établie dans ces repères.
+
+Le chapitre présente d'abord le régime de la Caisse des retraites du Mali (@sec-cs-agents-crm),
+puis le calcul des cotisations en vigueur (@sec-cs-agents-calcul), les grandes réformes de 2017 à
+2021 (@sec-cs-agents-reformes) et l'état du droit au 1^er^ décembre 2026
+(@sec-cs-agents-etat-du-droit).
+
+## La mise en place : le régime de la Caisse des retraites du Mali {#sec-cs-agents-crm}
+
+Le régime des pensions des fonctionnaires repose, avant 2019, sur l'ordonnance n°79-7/CMLN du
+18 janvier 1979, que cite encore en visa le décret de 2017 sur les accidents du travail. Ce texte
+n'est pas reproduit dans les numéros disponibles du *Journal officiel*, pas plus que le texte
+réglementaire qui fixe le taux des cotisations.
+<!-- RECHERCHE cs-crm-taux : ordonnance n°79-7/CMLN du 18 janvier 1979 et texte fixant la
+contribution de 12 % (4 + 8) à la CRM ; assiette du régime (voir docs/notes/depouillement-cotisations.md, Restes 2) -->
+Le taux en vigueur se lit pourtant au *Journal officiel*, de façon indirecte. Lorsqu'un
+fonctionnaire est détaché auprès d'un organisme, l'arrêté de détachement rappelle que l'organisme
+d'accueil verse pour lui à la Caisse des retraites du Mali une « contribution de 12 % prévue par la
+réglementation en vigueur, dont 4 % de retenue sur son traitement et 8 % à la charge de l'organisme
+employeur ». La même formule se lit dans un arrêté du 28 juillet 2004, publié en 2007, et dans un
+arrêté du 20 décembre 2013, publié en 2014. Ces arrêtés ne fixent pas le taux : ils attestent celui
+qui s'applique à leur date. On sait donc que le partage 4 % et 8 % vaut en 2004 et en 2013, sans
+connaître ni sa date d'origine ni l'assiette exacte sur laquelle il porte.
+
+La loi n°10-029 du 12 juillet 2010 crée la Caisse malienne de sécurité sociale (CMSS), chargée
+de « la gestion des régimes de pensions des fonctionnaires, des militaires, des Députés », et
+abroge la loi de 1993 qui avait créé la Caisse des retraites du Mali [@mali2010loi029, art. 2 et 7].
+Cette caisse reçoit,
+depuis 2017 et 2019, les trois cotisations propres aux agents publics. Le régime des pensions qu'elle
+sert, avant et après 2019, est présenté au volume consacré aux retraites.
+
+## Comment se calculent les cotisations {#sec-cs-agents-calcul}
+
+Chaque cotisation se calcule en appliquant un taux à une assiette. Pour un agent dont la
+rémunération mensuelle brute, primes et indemnités comprises, vaut $R$, les cotisations dues au
+titre de la pension s'écrivent :
+
+::: {.callout-note title="Cotisation de pension d'un fonctionnaire ou d'un militaire, depuis 2019"}
+$$C_{\text{agent}} = t_a \times R \qquad C_{\text{État}} = t_e \times R$$
+
+où $R$ est la rémunération brute, primes et indemnités comprises, $t_a$ le taux de la retenue et
+$t_e$ le taux de l'abondement de l'État. Au [1^er^ janvier 2019]{.insecable}, $t_a$ = 4 % et
+$t_e$ = 13 % ; pour un parlementaire, $R$ est l'indemnité, $t_a$ = 12 % et $t_e$ = 16 %
+[@mali2018dec0707, art. 2-3 et 9]. Aucune de ces valeurs n'a changé depuis dans les textes
+identifiés.
+:::
+
+Le tableau suivant rassemble, au 1^er^ décembre 2026, les cotisations qui frappent la rémunération
+d'un agent public. Les taux ne s'additionnent pas en un taux global, parce que leurs assiettes
+diffèrent.
+
+: Cotisations assises sur la rémunération des agents publics, au 1^er^ décembre 2026 {#tbl-cs-agents-calcul}
+
+| Cotisation | Public | Assiette | À la charge<br>de l'agent | À la charge<br>de l'employeur | Texte |
+|---|---|---|---|---|---|
+| Pension (CMSS) | fonctionnaires et militaires | rémunération brute, primes et indemnités comprises | 4 % | 13 % (abondement) | [@mali2018dec0707] |
+| Pension (CMSS) | parlementaires | indemnité | 12 % | 16 % (abondement) | [@mali2018dec0707] |
+| Retraite complémentaire | assurés du Code des pensions | rémunération brute | 1 % (part obligatoire) | — | [@mali2021dec0768, art. 7, 10-13] |
+| Accidents du travail et maladies professionnelles | fonctionnaires, militaires, parlementaires | rémunération brute mensuelle, hors allocations familiales | — | 1,5 % | [@mali2017dec1001, art. 22-23] |
+| Assurance maladie obligatoire | agents de l'État et des collectivités | ensemble des rémunérations, sans plafond | 3,06 % | 4,48 % | [@mali2010dec578, art. 3-7] |
+
+Note de lecture : la retraite complémentaire comporte aussi une part facultative, à la charge de
+l'assuré, sans plafond. L'assurance maladie est présentée au chapitre des salariés du privé
+(@sec-cs-prive-amo).
+
+**Les taux de pension depuis 2004.** La part de l'État passe de 8 % à 13 % au 1^er^ janvier 2019,
+pendant que la retenue de l'agent reste à 4 % ; les parlementaires reçoivent à cette date des taux
+propres, plus élevés (@fig-cs-pension-taux).
+
+```{python}
+#| echo: false
+#| output: asis
+from ppg_core import figtools_riche as fr
+fr.charger_catalogue(racine() / "catalog.yml")
+fr.figure_escalier_csv(
+    racine() / "site" / "fr" / "cotisations-sociales" / "figdata" / "pension-fonctionnaires-taux.csv",
+    {"agent": "Retenue de l'agent (fonctionnaires et militaires)",
+     "employeur": "Part de l'État employeur (fonctionnaires et militaires)",
+     "parlementaire": "Retenue (parlementaires)",
+     "abondement_parlementaire": "Abondement de l'État (parlementaires)"},
+    slug="cs-pension-taux", fin=2026,
+    caption="Taux de la cotisation de pension des agents publics, part de l'agent et part de l'État (% de la rémunération), 2004-2026",
+    colonnes_valeur=("taux",), colonnes_lien=("jo",),
+    titre="Taux de la cotisation de pension des agents publics",
+    source_ligne="arrêtés de détachement de 2004 et 2013 ; décret n°2018-0707/P-RM (texte et publication de chacun dans l'onglet Données)",
+    unite="% de la rémunération", ylabel="% de la rémunération",
+    format_valeur=lambda v: f"{v:g} %",
+    note_lecture=(
+        "Taux appliqués à la rémunération (fonctionnaires et militaires : rémunération brute, primes "
+        "et indemnités comprises, depuis 2019 ; parlementaires : indemnité). De 2004 à 2018, les "
+        "taux de 4 % et de 8 % sont attestés par deux arrêtés de détachement (2004 et 2013), qui "
+        "rappellent la réglementation en vigueur sans la fixer : leur date d'origine et leur assiette "
+        "ne sont pas connues, et le trait commence à la première attestation. Les taux des "
+        "parlementaires avant 2019 ne sont pas connus. La cotisation pour les accidents du travail "
+        "(1,5 %, depuis 2017) et la retraite complémentaire (1 %, depuis 2021) ne sont pas tracées : "
+        "elles ont d'autres assiettes ou d'autres payeurs."),
+    denominateur_exempt="taux légaux, aucun montant",
+    generated="{{< meta date >}}")
+```
+
+## Les grandes réformes, 2010-2021 {#sec-cs-agents-reformes}
+
+### 2010 : l'assurance maladie obligatoire {#sec-cs-agents-amo}
+
+L'assurance maladie obligatoire, instituée par la loi n°09-015 du 26 juin 2009, couvre les
+fonctionnaires comme les salariés. Depuis le [26 novembre 2010](#r-cs-amo-2010), l'agent public
+cotise 3,06 % de l'ensemble de ses rémunérations et l'État ou la collectivité qui l'emploie 4,48 % ;
+les titulaires de pension et les veuves cotisent 0,75 % [@mali2010dec578, art. 3-7]. La genèse et
+le calcul de cette cotisation sont présentés une seule fois, au chapitre des salariés du privé
+(@sec-cs-prive-amo).
+
+**Entre 2010 et 2017**, aucun texte identifié ne modifie les cotisations des agents publics ; le
+partage de 4 % et 8 % pour la pension est encore attesté en décembre 2013.
+
+### 2017 : la branche des accidents du travail et des maladies professionnelles {#sec-cs-agents-atmp}
+
+La loi n°2017-020 du 12 juin 2017 institue une « branche de prévention et de réparation des
+accidents du travail et des maladies professionnelles » applicable aux fonctionnaires de l'État et
+des collectivités territoriales, aux militaires et aux parlementaires [@mali2017loi020]. Les
+salariés du privé disposent d'une branche de ce nom à l'INPS ; aucun texte identifié ne prévoit, avant
+2017, de cotisation propre à ce risque pour les agents publics. La loi pose le principe du
+financement : la cotisation est « entièrement supportée par l'employeur » [@mali2017loi020, art. 8],
+et son taux est fixé par décret [@mali2017loi020, art. 10].
+
+Le décret n°2017-1001/P-RM du 20 décembre 2017 fixe ce taux à **1,5 %**, assis sur la rémunération
+brute mensuelle de l'agent, à l'exclusion des allocations familiales [@mali2017dec1001, art. 22-23].
+Il s'applique à compter de sa publication, le [29 décembre 2017](#r-cs-atmp-2017). L'agent ne
+supporte aucune part de cette cotisation.
+
+**Entre 2017 et 2019**, la pension reste régie par l'ordonnance de 1979, avec ses taux attestés de
+4 % et 8 %.
+
+### 2019 : le Code des pensions et l'abondement de l'État {#sec-cs-agents-code-2018}
+
+La loi n°2018-053 du 11 juillet 2018 donne aux fonctionnaires, aux militaires et aux parlementaires
+un Code des pensions commun. Elle distingue deux contributions : la retenue opérée sur la
+rémunération de l'agent et l'**abondement** de l'État, terme par lequel la loi désigne la part
+patronale [@mali2018loi053, art. 5, 6 et 41]. Le décret n°2018-0707/P-RM du 4 septembre 2018 en
+fixe les taux, à compter du [1^er^ janvier 2019](#r-cs-cmss-2019) [@mali2018dec0707, art. 9] :
+
+- pour les fonctionnaires et les militaires, une retenue de 4 % de la rémunération brute, primes et
+  indemnités comprises, et un abondement de l'État de 13 % ;
+- pour les parlementaires, une retenue de 12 % de l'indemnité et un abondement de 16 %
+  [@mali2018dec0707, art. 2-3].
+
+Source : [@mali2018dec0707, art. 2, 3, 7 et 9] (J.O. n°39 du 26 octobre 2018, p. 1545-1546).
+
+Avant → après : la retenue du fonctionnaire reste à 4 %, comme dans la formule attestée en 2004 et
+en 2013 ; la part de l'employeur passe de 8 % à 13 %. Le décret de 2018 nomme expressément
+l'assiette de 2019, qui comprend les primes et indemnités ; celle du régime antérieur n'est pas
+connue, si bien qu'on ne peut dire si l'assiette s'est élargie. Les taux applicables aux
+parlementaires avant 2019 ne sont fixés par aucun texte identifié.
+
+### 2021 : la retraite complémentaire par capitalisation {#sec-cs-agents-complementaire}
+
+Le décret n°2021-0768/PT-RM du 3 novembre 2021, pris pour l'application du Code des pensions,
+ajoute au régime une **retraite complémentaire par capitalisation**, technique dans laquelle les
+cotisations sont placées pour constituer la retraite de ceux qui les versent. Elle
+comporte une part obligatoire de 1 % de la rémunération brute, exclusivement à la charge de
+l'assuré, et une part facultative, sans plafond [@mali2021dec0768, art. 7, 10-13]. Le décret ne
+fixe aucune date d'entrée en vigueur propre : il prévoit seulement sa publication au *Journal
+officiel*, intervenue le 19 novembre 2021, date retenue ici [@mali2021dec0768, art. 36].
+
+**Depuis 2021**, aucun texte identifié ne modifie les taux des cotisations des agents publics.
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-cs-agents-etat-du-droit}
+
+Au 1^er^ décembre 2026, le fonctionnaire ou le militaire supporte une retenue de pension de 4 % et
+une cotisation de retraite complémentaire de 1 % ; l'État verse pour lui un abondement de 13 % et
+une cotisation de 1,5 % pour les accidents du travail. La cotisation d'assurance maladie s'y ajoute
+(@sec-cs-prive-amo). Aucun texte postérieur au décret de 2021 n'est identifié. Le nombre d'agents
+cotisants n'est pas documenté dans ces repères.
+<!-- RECHERCHE cs-agents-apres-2021 : textes postérieurs à 2021 sur les taux CMSS (numéros du
+J.O. 2020-2026 manquants ; voir docs/notes/depouillement-cotisations.md) -->
 
 ```{python}
 #| output: asis
 Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
-         + dispositif.registre_md(disp, "Les cotisations — les agents publics : les textes, date par date", regime=REGIME, ancres="all"))
+         + dispositif.registre_md(disp, "Les cotisations des agents publics : les textes, date par date, 1979-2021", regime=REGIME, ancres="all"))
 ```
 
 ## Base législative {.unnumbered}

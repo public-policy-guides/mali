@@ -9,15 +9,201 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**. Depuis le 26 octobre 2010, ils cotisent à l'assurance maladie obligatoire, instituée par la loi n°09-015 du 26 juin 2009 [@mali2009loi015], aux taux fixés par le décret n°10-578/P-RM du 26 octobre 2010 [@mali2010dec578].
+Ce chapitre présente les **cotisations assises sur le salaire** des travailleurs relevant du Code
+du travail. Une [cotisation sociale](#g-cotisation-sociale) est un prélèvement proportionnel à la rémunération, versé par
+l'employeur et, pour une part, par le salarié, qui ouvre des droits à des prestations : allocations
+familiales, soins, pensions, réparation des [accidents du travail](#g-accidents-travail-maladies-professionnelles). Au Mali, ces cotisations
+financent d'abord le régime général géré par l'[Institut national de prévoyance sociale](#g-inps) (INPS), régi
+par la loi n°99-041 du 12 août 1999 portant Code de prévoyance sociale ; depuis 2010, elles
+financent aussi l'**[assurance maladie obligatoire](#g-assurance-maladie-obligatoire)** (AMO), commune aux salariés et aux agents
+publics. Deux prélèvements plus étroits complètent le tableau : une cotisation patronale pour
+l'emploi, et un forfait propre aux apprentis.
 
-## L'état du droit
+Le texte fondateur qu'on peut lire est la loi n°09-015 du 26 juin 2009 portant institution du
+régime d'assurance maladie obligatoire [@mali2009loi015]. Le Code de prévoyance sociale de 1999,
+lui, n'est connu que par les visas d'autres textes : il n'est pas reproduit dans les numéros
+disponibles du *Journal officiel*, et ses deux lois modificatives, de 2003 et 2006, ne traitent que
+des pensions [@mali2003loi036 ; @mali2006loi008]. Les taux des branches du régime général
+— prestations familiales, accidents du travail et maladies professionnelles,
+vieillesse-invalidité-décès — ne sont donc fixés par aucun texte identifié ici.
+<!-- RECHERCHE cotisations-inps-1999 : loi n°99-041 du 12 août 1999 (Code de prévoyance sociale)
+et décret fixant les taux par branche, le partage et le plafond (voir docs/notes/depouillement-cotisations.md, Restes 1) -->
+Ce chapitre présente l'AMO pour tous les publics qu'elle couvre ; les chapitres des agents publics
+et des non-salariés y renvoient. Les pensions que financent les cotisations de vieillesse sont
+présentées au volume consacré aux retraites.
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une cotisation est datée par sa **date d'effet** : celle que fixe le texte quand il comporte une
+clause d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel* ; la date de
+signature reste dans le titre du texte. Le décret n°10-578/P-RM du 26 octobre 2010, qui fixe les
+taux de l'AMO, ne porte pas de clause d'effet : ses taux s'appliquent à compter de sa publication,
+le [26 novembre 2010]{.insecable} [@mali2010dec578]. Une ordonnance entre en vigueur dès son
+adoption : la cotisation pour l'emploi est datée du [24 décembre 2020]{.insecable}, jour de
+l'ordonnance qui la crée, publiée le [28 décembre 2020]{.insecable} [@mali2020ord015]. L'arrêté
+sur les apprentis est publié le jour de sa signature, le [27 décembre 2024]{.insecable}
+[@mali2024arr4363].
+:::
+
+## Vue d'ensemble {#sec-cs-prive-vue}
+
+Le salarié du privé et son employeur cotisent depuis longtemps à l'INPS, sans que les taux de ce
+régime soient connus par un texte publié. Le seul élément national est indirect : la protection
+contre la maladie servie par l'INPS était financée par une cotisation patronale de 2 %, que le décret
+de 2010 intègre dans le taux patronal de l'AMO [@mali2010dec578, art. 5, al. 2]. Une seule rupture se
+lit donc au cœur du chapitre, l'institution de l'AMO, déployée par trois textes ; une cotisation
+pour l'emploi s'y ajoute en 2020 (@tbl-cs-prive-etapes).
+
+: L'assurance maladie obligatoire : la loi fondatrice et les principales étapes, 2009-2022 {#tbl-cs-prive-etapes}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| Loi n°09-015 du 26 juin 2009 (J.O. n°30 du 24 juillet 2009) | « portant institution du régime d'assurance maladie obligatoire » | branche maladie de l'INPS, 2 % patronal → régime d'assurance maladie distinct, cotisation des salariés et des fonctionnaires | la cotisation maladie assise sur l'ensemble des rémunérations, sans plafond |
+| Décret n°09-552 du 12 octobre 2009 (J.O. n°47 du 20 novembre 2009) | « fixant les modalités d'application de la loi portant institution du régime d'AMO » | assiette sans plancher → plancher égal au SMIG ; part ouvrière plafonnée à la moitié du taux | les règles de partage entre salarié et employeur |
+| [26 novembre 2010](#r-cs-amo-2010), décret n°10-578 du 26 octobre 2010 | « fixant le taux de cotisations du régime de l'AMO » | aucun taux → salarié 3,06 %, employeur privé 3,50 % | les premiers taux de l'AMO |
+| [24 décembre 2020](#r-cs-emploi-2020), ordonnance n°2020-015 (dispositif secondaire) | cotisation « à la charge des employeurs pour le financement de l'ANPE et de l'ONEF » | ordonnance de 1961 au profit de l'Office national de la main-d'œuvre, taux non identifié → 1 % de la masse salariale | le financement de l'ANPE et de l'ONEF par une cotisation patronale |
+
+Note de lecture : la deuxième colonne cite l'intitulé du texte ; aucun exposé des motifs n'est
+identifié. Les deux textes de 2009 n'ont pas de ligne propre au registre : ils déploient l'étape
+datée de 2010.
+
+Quatre traits résument le régime.
+
+- **Depuis 2010, la cotisation maladie n'a pas de plafond.** Elle porte sur l'ensemble des
+  rémunérations, primes et indemnités comprises, avec pour plancher le salaire minimum
+  [@mali2009loi015, art. 44 ; @mali2009dec552, art. 106].
+- **La branche maladie de l'INPS est fondue dans l'AMO.** Le taux patronal de 3,50 % comprend
+  « les 2 % versés par les employeurs au titre de la branche protection contre la maladie servie par
+  l'INPS avant l'instauration de l'AMO » [@mali2010dec578, art. 5, al. 2].
+- **Les autres branches du régime général restent sans taux publié** : prestations familiales,
+  accidents du travail et maladies professionnelles, vieillesse-invalidité-décès.
+- **Depuis 2020, l'employeur verse 1 % de la masse salariale pour l'emploi**, recouvré par l'INPS
+  [@mali2020ord015, art. 1er-3].
+
+Le poids de ces cotisations n'est pas mesuré : aucune série des recettes de l'INPS ni de l'AMO
+n'est établie dans ces repères, et le nombre de cotisants n'est pas documenté.
+
+Le chapitre présente la naissance de l'AMO (@sec-cs-prive-amo), son calcul
+(@sec-cs-prive-calcul), ce qui a changé depuis 2010 (@sec-cs-prive-depuis), l'état du droit au
+1^er^ décembre 2026 (@sec-cs-prive-etat-du-droit), puis les deux dispositifs secondaires : la
+cotisation pour l'emploi (@sec-cs-prive-emploi) et le forfait des apprentis
+(@sec-cs-prive-apprentis).
+
+## La mise en place : de la branche maladie de l'INPS à l'assurance maladie obligatoire {#sec-cs-prive-amo}
+
+### Ce qui existait avant 2010 {#sec-cs-prive-inps}
+
+Le régime général des travailleurs salariés est géré par l'Institut national de prévoyance sociale,
+créé par la loi n°96-004 du 26 janvier 1996, et
+régi depuis 1999 par le Code de prévoyance sociale. Ce régime sert des prestations familiales, la
+réparation des accidents du travail et des maladies professionnelles, des pensions de vieillesse,
+d'invalidité et de décès, et, jusqu'en 2010, une protection contre la maladie. De ce régime, les
+textes publiés ne laissent voir qu'un taux : les 2 % à la charge de l'employeur pour la protection
+contre la maladie, que le décret de 2010 nomme au moment de les intégrer dans l'AMO
+[@mali2010dec578, art. 5, al. 2]. Le partage des autres taux entre employeur et salarié, et
+l'existence d'un plafond de salaire, ne sont fixés par aucun texte identifié.
+
+### La loi de 2009 et ses décrets {#sec-cs-prive-loi-2009}
+
+La loi n°09-015 du 26 juin 2009 institue un régime d'assurance maladie obligatoire distinct de
+l'INPS. Pour les salariés et les fonctionnaires, la cotisation est assise sur l'ensemble des
+rémunérations perçues, primes et indemnités comprises, sans plafond [@mali2009loi015, art. 44].
+L'employeur est débiteur de la cotisation : il précompte la part du salarié sur sa rémunération et
+la verse avec la sienne [@mali2009loi015, art. 47]. La loi n°09-016 du même jour crée la Caisse
+nationale d'assurance maladie (CANAM), qui « a pour mission la gestion du régime d'Assurance Maladie
+Obligatoire » [@mali2009loi016, art. 2].
+
+Le décret d'application n°09-552/P-RM du 12 octobre 2009 complète ces règles. Il fixe un plancher :
+l'[assiette](#g-assiette) ne peut être inférieure au salaire minimum interprofessionnel garanti (SMIG)
+[@mali2009dec552, art. 106] ; il limite la part ouvrière à la moitié du taux total
+[@mali2009dec552, art. 110] ; il renvoie les taux à un décret [@mali2009dec552, art. 111]. Le
+montant du SMIG est présenté au volume consacré au marché du travail.
+
+Le décret n°10-578/P-RM du 26 octobre 2010 fixe enfin les taux, pour cinq publics, à compter du
+[26 novembre 2010](#r-cs-amo-2010) [@mali2010dec578, art. 3-7] :
+
+- salarié, du secteur privé comme du secteur public : 3,06 % ;
+- employeur privé : 3,50 %, dont les 2 % de l'ancienne branche maladie de l'INPS ;
+- État ou collectivité territoriale employeur : 4,48 % ;
+- titulaires de pension et veuves : 0,75 % ;
+- assurés volontaires de l'INPS : 6,56 %.
+
+Source : [@mali2010dec578, art. 3-7] (J.O. n°48 du 26 novembre 2010, p. 1894).
+
+Pour le salarié du privé, la part ouvrière (3,06 %) représente un peu moins de la moitié du taux
+total de 6,56 %, ce qui respecte la règle de 2009. Pour l'agent public, le taux total atteint
+7,54 % (3,06 % et 4,48 %) ; ce cas est repris au chapitre des agents publics
+(@sec-cotisations_sociales-agents_publics). Le taux de 6,56 % des assurés volontaires est égal à la
+somme des parts salariale et patronale du privé ; son articulation avec la cotisation maladie de
+2 % de l'assurance volontaire de 2004 n'est précisée par aucun texte identifié
+(@sec-cotisations_sociales-non_salaries_et_regimes_universels). L'organisme qui gère l'AMO
+n'est pas nommé par les articles cités.
+
+## Comment se calcule la cotisation d'assurance maladie {#sec-cs-prive-calcul}
+
+::: {.callout-note title="Cotisation d'assurance maladie obligatoire d'un salarié du privé, depuis 2010"}
+$$A = \max(R,\ S) \qquad C_{\text{salarié}} = t_s \times A \qquad C_{\text{employeur}} = t_p \times A$$
+
+où $R$ est l'ensemble des rémunérations du mois, primes et indemnités comprises, $S$ le SMIG
+mensuel, $A$ l'assiette, $t_s$ le taux salarial et $t_p$ le taux patronal, avec la contrainte
+$t_s \le (t_s + t_p)/2$. Au [26 novembre 2010]{.insecable}, $t_s$ = 3,06 % et $t_p$ = 3,50 %
+[@mali2009loi015, art. 44 ; @mali2009dec552, art. 106 et 110 ; @mali2010dec578, art. 3-7]. Aucun
+taux postérieur n'est identifié ; la règle du plancher et du partage est reprise en 2022 par le
+décret d'application du régime d'assurance maladie universelle (@sec-cs-ns-ramu).
+:::
+
+Au plancher, pour un salarié payé au SMIG de 40 000 FCFA par mois en vigueur depuis le
+1^er^ janvier 2016 [@mali2015smig], la part salariale vaut 3,06 % × 40 000 = 1 224 FCFA par mois et
+la part patronale 3,50 % × 40 000 = 1 400 FCFA (valeurs calculées). Les cotisations des autres
+branches du régime général ne peuvent pas être calculées : leurs taux ne sont fixés par aucun texte
+identifié.
+
+## Depuis 2010 : ce qui a changé {#sec-cs-prive-depuis}
+
+**Entre 2010 et 2018**, aucun texte identifié ne modifie les taux de l'AMO. En 2018, la loi
+n°2018-074 du 31 décembre 2018 institue un régime d'assurance maladie universelle, destiné à couvrir
+l'ensemble de la population [@mali2018loi074, art. 40-41]. Son décret d'application, du 28 janvier
+2022, reprend l'assiette et la règle de partage de l'AMO et abroge le décret n°09-552, mais ne fixe
+aucun taux [@mali2022dec0018, art. 107, 121 et 133]. Les taux de 2010, que ce décret n'abroge pas
+nommément, restent les derniers taux publiés. Ce régime est présenté au chapitre des non-salariés
+et des régimes universels (@sec-cs-ns-ramu).
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-cs-prive-etat-du-droit}
+
+Au 1^er^ décembre 2026, le salarié du privé cotise 3,06 % de l'ensemble de ses rémunérations à
+l'assurance maladie et son employeur 3,50 % ; l'employeur verse en outre 1 % de la masse salariale
+pour l'emploi, et les allocations des apprentis supportent un forfait de 2 %. Les cotisations dues à
+l'INPS au titre des autres branches ne sont fixées par aucun texte identifié. Le nombre de salariés
+cotisants n'est pas documenté dans ces repères.
 
 ```{python}
 #| output: asis
 Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
-         + dispositif.registre_md(disp, "Les cotisations — les salariés du secteur privé : les textes, date par date", regime=REGIME, ancres="all"))
+         + dispositif.registre_md(disp, "Les cotisations des salariés du privé : les textes, date par date, 1999-2024", regime=REGIME, ancres="all"))
 ```
+
+## La cotisation pour l'emploi (ANPE et ONEF) {#sec-cs-prive-emploi}
+
+La cotisation pour l'emploi finance d'autres organismes que les caisses de sécurité sociale :
+l'ANPE et l'ONEF, deux organismes de la politique de l'emploi. Elle a un antécédent ancien. Une ordonnance n°1/PG-RM du 7 février 1961 organisait le
+financement de l'Office national de la main-d'œuvre ; elle n'est connue que par son abrogation, et
+son taux n'est fixé par aucun texte identifié ici.
+<!-- RECHERCHE cs-emploi-1961 : ordonnance n°1/PG-RM du 7 février 1961 (ONMO) et son taux
+(voir docs/notes/depouillement-cotisations.md, Restes 5) -->
+
+L'ordonnance n°2020-015/PT-RM du 24 décembre 2020 crée une cotisation à la charge des employeurs
+égale à **1 % de la masse salariale**, au profit de l'ANPE et de l'ONEF [@mali2020ord015, art. 1er-2].
+Elle est recouvrée par l'INPS, selon les règles d'assiette des cotisations familiales
+[@mali2020ord015, art. 3], et l'ordonnance de 1961 est abrogée [@mali2020ord015, art. 8]. Le
+salarié ne supporte aucune part de cette cotisation. Elle s'applique depuis le
+[24 décembre 2020](#r-cs-emploi-2020).
+
+## Les apprentis {#sec-cs-prive-apprentis}
+
+L'apprenti ne reçoit pas un salaire mais une allocation, dont le montant est présenté au volume
+consacré au marché du travail. Depuis le [27 décembre 2024](#r-cs-apprentis-2024), les cotisations
+sociales légales dues sur cette allocation sont forfaitaires : elles valent 2 % de l'allocation
+mensuelle [@mali2024arr4363, art. A.7-1 nouveau]. Le texte ne précise pas, à l'article cité, le
+partage de ce forfait entre l'employeur et l'apprenti.
 
 ## Base législative {.unnumbered}
 
