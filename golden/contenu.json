@@ -279,12 +279,12 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "cfa368356a1248d4aae4d26518fd420cd29b77b9",
-   "empreinte_cellules": "5f75d6371f1898f8814b3703600ab97302d58583",
+   "empreinte": "ea849798e996100d39de249be20a921e4dbb5e2a",
+   "empreinte_cellules": "84cd2393350e4f4aab5d835f2ed798cc1d07dcca",
    "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
    "figures": 4,
-   "mots_prose": 2291,
-   "n_cellules": 517,
+   "mots_prose": 2431,
+   "n_cellules": 482,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
