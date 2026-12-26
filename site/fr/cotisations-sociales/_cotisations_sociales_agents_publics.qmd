@@ -99,8 +99,10 @@ arrêté du 20 décembre 2013, publié en 2014. Ces arrêtés ne fixent pas le t
 qui s'applique à leur date. On sait donc que le partage 4 % et 8 % vaut en 2004 et en 2013, sans
 connaître ni sa date d'origine ni l'assiette exacte sur laquelle il porte.
 
-La Caisse des retraites du Mali est devenue la Caisse malienne de sécurité sociale par la loi
-n°10-029 du 12 juillet 2010. Cette caisse reçoit,
+La loi n°10-029 du 12 juillet 2010 crée la Caisse malienne de sécurité sociale (CMSS), chargée
+de « la gestion des régimes de pensions des fonctionnaires, des militaires, des Députés », et
+abroge la loi de 1993 qui avait créé la Caisse des retraites du Mali [@mali2010loi029, art. 2 et 7].
+Cette caisse reçoit,
 depuis 2017 et 2019, les trois cotisations propres aux agents publics. Le régime des pensions qu'elle
 sert, avant et après 2019, est présenté au volume consacré aux retraites.
 
@@ -232,11 +234,9 @@ Le décret n°2021-0768/PT-RM du 3 novembre 2021, pris pour l'application du Cod
 ajoute au régime une **retraite complémentaire par capitalisation**, technique dans laquelle les
 cotisations sont placées pour constituer la retraite de ceux qui les versent. Elle
 comporte une part obligatoire de 1 % de la rémunération brute, exclusivement à la charge de
-l'assuré, et une part facultative, sans plafond [@mali2021dec0768, art. 7, 10-13]. La date à
-laquelle les premières cotisations sont prélevées n'est pas précisée aux articles qui fixent le
-taux.
-<!-- RECHERCHE cs-complementaire-effet : date d'effet de la retraite complémentaire du décret
-n°2021-0768 (voir docs/notes/depouillement-cotisations.md, Restes 4) -->
+l'assuré, et une part facultative, sans plafond [@mali2021dec0768, art. 7, 10-13]. Le décret ne
+fixe aucune date d'entrée en vigueur propre : il prévoit seulement sa publication au *Journal
+officiel*, intervenue le 19 novembre 2021, date retenue ici [@mali2021dec0768, art. 36].
 
 **Depuis 2021**, aucun texte identifié ne modifie les taux des cotisations des agents publics.
 

@@ -108,7 +108,9 @@ La loi n°09-015 du 26 juin 2009 institue un régime d'assurance maladie obligat
 l'INPS. Pour les salariés et les fonctionnaires, la cotisation est assise sur l'ensemble des
 rémunérations perçues, primes et indemnités comprises, sans plafond [@mali2009loi015, art. 44].
 L'employeur est débiteur de la cotisation : il précompte la part du salarié sur sa rémunération et
-la verse avec la sienne [@mali2009loi015, art. 47].
+la verse avec la sienne [@mali2009loi015, art. 47]. La loi n°09-016 du même jour crée la Caisse
+nationale d'assurance maladie (CANAM), qui « a pour mission la gestion du régime d'Assurance Maladie
+Obligatoire » [@mali2009loi016, art. 2].
 
 Le décret d'application n°09-552/P-RM du 12 octobre 2009 complète ces règles. Il fixe un plancher :
 l'[assiette](#g-assiette) ne peut être inférieure au salaire minimum interprofessionnel garanti (SMIG)

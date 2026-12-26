@@ -291,6 +291,11 @@ fr.figure_escalier_csv(
     source_ligne="décrets fixant le SMIG (texte et publication de chacun dans l'onglet Données)",
     unite="FCFA par mois", ylabel="FCFA par mois",
     format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    annotations={("smig", "2004-07-05"): "décret n°04-253",
+                 ("smig", "2015-01-01"): {"texte": "décret n°2015-0363, 1er palier",
+                                          "xytext": (-6, -8), "ha": "right", "va": "top"},
+                 ("smig", "2016-01-01"): {"texte": "2e palier", "xytext": (6, -8),
+                                          "ha": "left", "va": "top"}},
     constants=True, ipc=ipc, series_ipc=SERIES_IPC,
     ylabel_constants="FCFA de {base} par mois",
     note_lecture=("Deux vues : montants en FCFA courants, fixés par chaque décret ; montants en FCFA "

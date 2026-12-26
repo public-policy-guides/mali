@@ -100,12 +100,22 @@ l'assuré volontaire cotise aussi 6,56 % à l'assurance maladie obligatoire
 
 Pour un assuré de la première classe, la cotisation trimestrielle vaut 19 % × 125 000 =
 23 750 FCFA, dont 10 000 FCFA pour les prestations familiales, 2 500 FCFA pour la maladie et
-11 250 FCFA pour la vieillesse (valeurs calculées). Les revenus forfaitaires des classes 2 et 3,
-ainsi que la borne de la classe 4, ne sont pas reportés ici ; la classe 5 est imprimée
-« Plus de 1.500.000 F CFA » alors que la classe 4 s'arrête à 1 000 000 FCFA, de sorte que le texte
-publié ne dit pas quelle classe couvre les revenus compris entre ces deux montants.
-<!-- RECHERCHE cs-volontaire-classes : revenus forfaitaires des classes 2 à 4 du décret n°04-567,
-art. 9 (J.O. n°09 du 31 mars 2005, p. 329), à reporter au registre pour la figure par classe -->
+11 250 FCFA pour la vieillesse (valeurs calculées). Le tableau suivant reprend les cinq classes
+telles que le décret les imprime.
+
+| Classe | Revenu trimestriel | Revenu forfaitaire (assiette) | Cotisation trimestrielle à 19 % |
+|---|---|---|---|
+| 1 | moins de 150 000 FCFA | 125 000 FCFA | 23 750 FCFA |
+| 2 | de 150 000 à 450 000 FCFA | 400 000 FCFA | 76 000 FCFA |
+| 3 | de 450 000 à 750 000 FCFA | 675 000 FCFA | 128 250 FCFA |
+| 4 | de 750 000 à 1 000 000 FCFA | 900 000 FCFA | 171 000 FCFA |
+| 5 | plus de 1 500 000 FCFA | 1 000 000 FCFA | 190 000 FCFA |
+
+Source : [@mali2004dec567, art. 9 et 10] (J.O. n°09 du 31 mars 2005, p. 329) ; cotisations calculées.
+Note de lecture : la classe 5 est imprimée « Plus de 1.500.000 F CFA » alors que la classe 4
+s'arrête à 1 000 000 FCFA ; le texte publié ne dit pas quelle classe couvre les revenus compris
+entre ces deux montants. L'assiette de la classe 5 (1 000 000 FCFA) est en outre inférieure au bas
+de la tranche qu'elle couvre.
 
 L'institution de l'AMO en 2010 pose une question que les textes ne règlent pas. Le décret de 2010
 soumet les assurés volontaires à une cotisation maladie de 6,56 % [@mali2010dec578, art. 3-7] ;
