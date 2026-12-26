@@ -680,8 +680,14 @@ et zone disparaît : le régime passe d'un tarif à un taux.
 imf2016mali désigne le rapport n°16/149, autre document. À citer ici une fois la notice versée. -->
 Les articles des lois de finances pour 2014 et 2015 ne sont pas identifiés au *Journal officiel*,
 où seule figure, par son titre, la loi n°2014-020 qui ratifie l'ordonnance portant loi de finances
-pour 2014. Le plafond de 50 millions et le taux de 3 % n'ont donc, en l'état des textes identifiés,
-pas de date d'effet. Faute d'un barème de 3 % daté, le passage du tarif au taux est signalé au
+pour 2014. Un document budgétaire du ministère de l'Économie et des Finances rattache cependant le
+seuil à ce texte : l'exposé des motifs de l'annexe fiscale du projet de loi de finances pour 2017
+écrit que l'annexe fiscale de l'ordonnance n°2013-021/P-RM du 3 décembre 2013 portant loi de
+finances pour 2014 « fixe à 50 millions de francs de chiffre d'affaires annuel le seuil
+d'assujettissement des entreprises à la Taxe sur la Valeur Ajoutée et à l'impôt sur les bénéfices »
+[@mali2016plf2017etatO, p. 251]. Il n'en cite pas l'article et ne dit rien du taux de 3 %. Le
+plafond de 50 millions et le taux de 3 % n'ont donc, en l'état des textes identifiés, pas de date
+d'effet. Faute d'un barème de 3 % daté, le passage du tarif au taux est signalé au
 registre sans être classé.
 <!-- RECHERCHE synthetique-lf-2014-2015 : articles des lois de finances 2014 et 2015 (voir
 docs/notes/depouillement-patente-synthetique.md, S7 et § 8) -->

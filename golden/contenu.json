@@ -458,11 +458,11 @@
    ]
   },
   "fr/fiscalite/_patente_synthetique.html": {
-   "empreinte": "cdc4b56e28996eafbf23d82933f156b9f94dc7e2",
-   "empreinte_cellules": "e4e429d56217fc6923ed97eaaff98e6d29b4439c",
+   "empreinte": "647042e1e86b36876a19b9fa4b1116a4d09eb8d9",
+   "empreinte_cellules": "5cabf9a1b3d24c4927f38b9a5e0769e5a898a5a6",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 3,
-   "mots_prose": 7751,
+   "mots_prose": 7904,
    "n_cellules": 553,
    "titres": [
     "Table des matières",
