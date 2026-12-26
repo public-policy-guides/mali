@@ -1,0 +1,9 @@
+# Figure-data — généré le 2026-12-01
+# séries : tva-taux
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux de la taxe sur la valeur ajoutée, Mali
+Taux,Niveau (%),Champ
+Taux normal,18.0,cas général
+Taux réduit,5.0,"liste limitative : matériel informatique (position 84.71), équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés"
