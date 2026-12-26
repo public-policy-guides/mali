@@ -158,7 +158,11 @@ etapes:
       chiffre d'affaires, la première année civile d'activité est exonérée et l'impôt est égal à
       3 % du chiffre d'affaires hors taxes ; le tarif par activité disparaît. Les articles des lois
       de finances 2014 et 2015 ne sont pas identifiés au J.O. ; seule la loi de ratification
-      n°2014-020 y figure par son titre.
+      n°2014-020 y figure par son titre. L'exposé des motifs de l'annexe fiscale du projet de loi de
+      finances pour 2017 (ministère de l'Économie et des Finances, p. 251) attribue le seuil de 50 M F
+      (assujettissement à la TVA et à l'impôt sur les bénéfices) à l'annexe fiscale de l'ordonnance
+      n°2013-021/P-RM du 3 décembre 2013 portant loi de finances pour 2014, sans en citer l'article ni
+      parler du taux de 3 %.
     # RECHERCHE synthetique-lf-2014-2015 : textes des lois de finances 2014 et 2015.
     statut: annonce
     textes:
@@ -167,6 +171,10 @@ etapes:
         cle: maliDgiCgiConsolide
       - titre: Ordonnance n°2013-021/P-RM du 3 décembre 2013 portant loi de finances pour 2014, ratifiée par la loi n°2014-020
         note: Titre de la loi de ratification seul au J.O. (mali-2014-32, sommaire p. 1245).
+      - titre: Ministère de l'Économie et des Finances, État O, annexe fiscale au projet de loi de finances pour 2017, exposé des motifs
+        article: p. 251 (seuil de 50 M F fixé par l'annexe fiscale de l'ordonnance n°2013-021)
+        cle: mali2016plf2017etatO
+        url: https://finances.ml/sites/default/files/Loi_des_finances_2017/fichiers/docs/ETAT_O.pdf
 
 # Paramètres chiffrés d'après les textes des étapes (ils font foi). Plafond de 50 M F et taux de 3 % :
 # non saisis (statut annonce, non datés). Tarifs forfaitaires : non saisis (grilles reproduites au

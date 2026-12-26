@@ -10,3 +10,4 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 - Loi n°10-014 du 31 mai 2010 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 74 nouveau du CGI [@mali2010loi014]
 - Code général des impôts, copie consolidée de la Direction générale des impôts, art. 70 à 74 [@maliDgiCgiConsolide]
 - Ordonnance n°2013-021/P-RM du 3 décembre 2013 portant loi de finances pour 2014, ratifiée par la loi n°2014-020
+- [Ministère de l'Économie et des Finances, État O, annexe fiscale au projet de loi de finances pour 2017, exposé des motifs, p. 251 (seuil de 50 M F fixé par l'annexe fiscale de l'ordonnance n°2013-021)](https://finances.ml/sites/default/files/Loi_des_finances_2017/fichiers/docs/ETAT_O.pdf) [@mali2016plf2017etatO]
