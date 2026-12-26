@@ -97,12 +97,13 @@ parlementaires de la loi n°95-071 ; elles sont servies par la [Caisse des retra
 Ces textes ne sont connus ici que par les visas et les abrogations d'autres textes
 [@mali2018loi053, art. 143]. La durée de service exigée, le taux par annuité et le salaire de
 référence de ce régime ne peuvent donc être donnés, et le Code de 2018 ne peut être comparé, règle
-par règle, à ce qui le précède. La date à laquelle la CRM devient la CMSS n'est pas non plus établie
-ici : une loi n°10-029 du 12 juillet 2010 est mentionnée comme l'ayant transformée, sans que sa
-publication au *Journal officiel* soit identifiée, alors que la gestion des pensions par la CMSS
-n'apparaît dans les textes identifiés qu'avec le Code de 2018.
-<!-- RECHERCHE retraites-crm-ordonnances : ordonnances n°79-7/CMLN (1979) et n°33/CMLN (1971), loi n°95-071, régime de la CRM (voir docs/notes/plan-retraites.md, § 8, L-T2 et L-T3) -->
-<!-- RECHERCHE retraites-cmss-2010 : loi n°10-029 du 12 juillet 2010 (CRM devenue CMSS) (voir docs/notes/plan-retraites.md, § 7, Q5) -->
+par règle, à ce qui le précède. Le gestionnaire, en revanche, change avant le Code : la loi n°10-029
+du 12 juillet 2010, publiée au *Journal officiel* du 6 août 2010, crée la Caisse malienne de
+sécurité sociale (CMSS), chargée de « la gestion des régimes de pensions des fonctionnaires, des
+militaires, des Députés », et abroge la loi n°93-013 du 11 février 1993 qui avait créé la CRM
+[@mali2010loi029, art. 1, 2 et 7]. La CMSS sert donc, dès 2010, les pensions calculées selon les
+ordonnances de 1971 et de 1979, avant que le Code de 2018 n'en change les règles.
+<!-- RECHERCHE retraites-crm-ordonnances : texte des ordonnances n°79-7/CMLN (1979) et n°33/CMLN (1971), antérieures au corpus du J.O. (1997-2026), et loi n°95-071 (voir docs/notes/plan-retraites.md, § 8, L-T2 et L-T3) -->
 
 Trois éléments de ce régime sont néanmoins attestés. La loi n°04-015 du 16 juillet 2004 instaure le
 paiement mensuel, à terme échu, des pensions des fonctionnaires, en modifiant l'article 51 de
@@ -376,9 +377,10 @@ condition de durée, et le taux de rendement est fixé chaque année par le cons
 la CMSS [@mali2021dec0768, art. 7-21].
 
 Le calcul et la revalorisation de la rente sont renvoyés à un arrêté, qui n'est pas identifié ; la
-rente ne peut donc être chiffrée. La date à laquelle les premières cotisations sont prélevées n'est
-pas non plus fixée par les articles du décret reproduits ici.
-<!-- RECHERCHE retraites-complementaire : arrêté de calcul et de revalorisation de la rente complémentaire ; date d'effet du décret n°2021-0768 (voir docs/notes/plan-retraites.md, § 8, L-P7) -->
+rente ne peut donc être chiffrée. Le décret ne fixe pas non plus de date d'entrée en vigueur propre :
+il se borne à prévoir sa publication au *Journal officiel*, intervenue le 19 novembre 2021, date
+retenue ici [@mali2021dec0768, art. 36].
+<!-- RECHERCHE retraites-complementaire : arrêté de calcul et de revalorisation de la rente complémentaire (voir docs/notes/plan-retraites.md, § 8, L-P7) -->
 
 ## Ce que coûtent les pensions {#sec-rap-cout}
 

@@ -255,12 +255,12 @@
    ]
   },
   "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
-   "empreinte": "97fc67a3e60cd25b305178e733ab01daf151ce29",
-   "empreinte_cellules": "d4ced17f502f075fb85d8d0b7896629ffab69565",
+   "empreinte": "a790e8ceefeeaca6821246ff2e2a00cb73293d07",
+   "empreinte_cellules": "1ee35ade196da030a08a28798b2c482d28dc5e9b",
    "empreinte_titres": "ede1a89bf294145e7d83b5f3b28db496cd519af1",
    "figures": 0,
-   "mots_prose": 1448,
-   "n_cellules": 33,
+   "mots_prose": 1487,
+   "n_cellules": 57,
    "titres": [
     "Table des matières",
     "2 Les cotisations — les non-salariés et les régimes universels",

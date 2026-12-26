@@ -738,7 +738,7 @@
         ]
       },
       "container-title": "Journal officiel de la République du Mali, n°35 du 19 novembre 2021",
-      "page": "1404-1405",
+      "page": "1404-1406",
       "URL": "https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf",
       "title-short": "Décret n° 2021-0768/PT-RM du 3 novembre 2021"
     },
@@ -855,6 +855,44 @@
       "page": "1068",
       "URL": "https://sgg-mali.ml/JO/2016/mali-jo-2016-27.pdf",
       "title-short": "Décret n° 2016-0415/P-RM du 14 juin 2016"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2009loi016",
+      "title": "Loi n°09-016 du 26 juin 2009 portant création de la Caisse nationale d'assurance maladie (CANAM)",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            6,
+            26
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°30 du 24 juillet 2009",
+      "page": "1171",
+      "URL": "https://sgg-mali.ml/JO/2009/mali-jo-2009-30.pdf",
+      "title-short": "Loi n° 09-016 du 26 juin 2009"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2010loi029",
+      "title": "Loi n°10-029 du 12 juillet 2010 portant création de la Caisse malienne de sécurité sociale",
+      "issued": {
+        "date-parts": [
+          [
+            2010,
+            7,
+            12
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°32 du 6 août 2010",
+      "page": "1262",
+      "URL": "https://sgg-mali.ml/JO/2010/mali-jo-2010-32.pdf",
+      "title-short": "Loi n° 10-029 du 12 juillet 2010"
     }
   ]
 }
