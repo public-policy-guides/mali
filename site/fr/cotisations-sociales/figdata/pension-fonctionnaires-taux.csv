@@ -1,0 +1,9 @@
+courbe,date_effet,taux,texte,jo,statut
+agent,2004-07-28,4,"Arrêté de détachement du 28 juillet 2004, art. 2 : 4 % de retenue « prévue par la réglementation en vigueur » (taux attesté, non fixé par ce texte)","J.O. n°08 du 20 mars 2007, p. 288",verifie
+employeur,2004-07-28,8,"Arrêté de détachement du 28 juillet 2004, art. 2 : 8 % à la charge de l'organisme employeur (taux attesté, non fixé par ce texte)","J.O. n°08 du 20 mars 2007, p. 288",verifie
+agent,2013-12-20,4,"Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013, art. 2 : même formule (taux attesté)","J.O. n°29 du 18 juillet 2014, p. 1146",verifie
+employeur,2013-12-20,8,"Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013, art. 2 : même formule (taux attesté)","J.O. n°29 du 18 juillet 2014, p. 1146",verifie
+agent,2019-01-01,4,"Décret n°2018-0707/P-RM du 4 septembre 2018, art. 2, 3 et 9 : retenue de 4 % de la rémunération brute, primes et indemnités comprises","J.O. n°39 du 26 octobre 2018, p. 1545-1546",verifie
+employeur,2019-01-01,13,"Décret n°2018-0707/P-RM du 4 septembre 2018, art. 2, 3 et 9 : abondement de l'État de 13 %","J.O. n°39 du 26 octobre 2018, p. 1545-1546",verifie
+parlementaire,2019-01-01,12,"Décret n°2018-0707/P-RM du 4 septembre 2018 : retenue de 12 % de l'indemnité des parlementaires","J.O. n°39 du 26 octobre 2018, p. 1545-1546",verifie
+abondement_parlementaire,2019-01-01,16,"Décret n°2018-0707/P-RM du 4 septembre 2018 : abondement de 16 % pour les parlementaires","J.O. n°39 du 26 octobre 2018, p. 1545-1546",verifie

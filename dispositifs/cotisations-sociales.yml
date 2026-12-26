@@ -10,6 +10,7 @@ titre: Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)
 etapes:
   # ---------------------------------------------------------------- Régime général INPS (salariés)
   - periode: régime général des salariés (INPS), avant 1999 et depuis le Code de 1999
+    id: cs-inps-1999
     regime: salariés du secteur privé
     nature: >
       Le régime général des travailleurs salariés relevant du Code du travail est géré par l'Institut
@@ -37,6 +38,7 @@ etapes:
         jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 3-4
         fascicule: mali-2004-01
       - titre: Loi n°06-008 du 23 janvier 2006 portant modification du Code de prévoyance sociale
+        cle: mali2006loi008
         article: art. 144 et 158 nouveaux (âge de liquidation ; aucun taux de cotisation)
         jo: J.O. de la République du Mali n°06 du 28 février 2006, p. 208
         fascicule: mali-2006-06
@@ -47,7 +49,8 @@ etapes:
         fascicule: mali-2010-48
 
   # ---------------------------------------------------------------- Assurance volontaire INPS
-  - periode: assurance volontaire INPS (non-salariés), depuis 2004
+  - periode: assurance volontaire INPS (non-salariés), depuis 2005
+    id: cs-volontaire-2005
     regime: non-salariés et régimes universels
     nature: >
       La loi n°99-047 du 28 décembre 1999 ouvre aux non-salariés (professions libérales, artisanales,
@@ -57,7 +60,9 @@ etapes:
       8 décembre 2004 fixe cinq classes de revenu trimestriel forfaitaire (assiettes de 125 000 à
       1 000 000 FCFA par trimestre) et les taux, entièrement à la charge de l'assuré : prestations
       familiales 8 %, protection contre la maladie 2 %, vieillesse-invalidité-décès 9 % (total 19 %).
-    date_effet: "2004-12-08"
+    # Date d'effet : publication au J.O. n°09 du 31 mars 2005 (décret sans clause d'effet ;
+    # règle du dépôt, docs/notes/delai-entree-en-vigueur-mali.md). Signature : 8 décembre 2004.
+    date_effet: "2005-03-31"
     statut: verifie
     textes:
       - titre: Loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS
@@ -67,6 +72,7 @@ etapes:
         fascicule: mali-2000-04
         note: Scan lu par OCR (pas de chiffre en jeu).
       - titre: Décret n°04-567/P-RM du 8 décembre 2004 fixant les modalités d'application de la loi n°99-047
+        cle: mali2004dec567
         article: art. 9 (classes de revenus) et art. 10 (taux 8 % / 2 % / 9 %)
         jo: J.O. de la République du Mali n°09 du 31 mars 2005, p. 328-329
         fascicule: mali-2005-09
@@ -77,6 +83,7 @@ etapes:
 
   # ---------------------------------------------------------------- AMO
   - periode: assurance maladie obligatoire (AMO), depuis 2010
+    id: cs-amo-2010
     regime: salariés du secteur privé
     nature: >
       La loi n°09-015 du 26 juin 2009 institue l'AMO ; la cotisation des salariés et fonctionnaires
@@ -86,7 +93,9 @@ etapes:
       taux : salarié (privé et public) 3,06 % ; employeur privé 3,50 % (intégrant les 2 % de l'ancienne
       branche maladie INPS) ; État ou collectivité employeur 4,48 % ; pensionnés et veuves 0,75 % ;
       assurés volontaires INPS 6,56 %.
-    date_effet: "2010-10-26"
+    # Date d'effet : publication au J.O. n°48 du 26 novembre 2010 (décret sans clause d'effet ;
+    # règle du dépôt). Signature : 26 octobre 2010.
+    date_effet: "2010-11-26"
     rupture: true
     statut: verifie
     textes:
@@ -96,6 +105,7 @@ etapes:
         jo: J.O. de la République du Mali n°30 du 24 juillet 2009, p. 1164, 1168-1169
         fascicule: mali-2009-30
       - titre: Décret n°09-552/P-RM du 12 octobre 2009 fixant les modalités d'application de la loi portant institution du régime d'AMO
+        cle: mali2009dec552
         article: art. 106 (plancher SMIG), 110 (part ouvrière ≤ 50 %), 111 (taux par décret)
         jo: J.O. de la République du Mali n°47 du 20 novembre 2009, p. 1858, 1867
         fascicule: mali-2009-47
@@ -104,9 +114,10 @@ etapes:
         article: art. 3 à 7
         jo: J.O. de la République du Mali n°48 du 26 novembre 2010, p. 1894
         fascicule: mali-2010-48
-        note: Couche texte native ; date d'effet non précisée par le décret (date de signature retenue).
+        note: Couche texte native ; date d'effet non précisée par le décret (date de publication au J.O. retenue).
 
   - periode: régime d'assurance maladie universelle (RAMU), depuis 2018-2022
+    id: cs-ramu-2018
     regime: non-salariés et régimes universels
     nature: >
       La loi n°2018-074 du 31 décembre 2018 institue le RAMU et renvoie taux et assiette à un décret
@@ -124,12 +135,14 @@ etapes:
         jo: J.O. de la République du Mali n°32 du 11 décembre 2020, p. 1288, 1293
         fascicule: mali-2020-32
       - titre: Décret n°2022-0018/PT-RM du 28 janvier 2022 fixant les modalités d'application de certaines dispositions de la loi n°2018-074
+        cle: mali2022dec0018
         article: art. 107, 121, 133
         jo: J.O. de la République du Mali n°03 du 28 janvier 2022, p. 83, 93-94, 96
         fascicule: mali-2022-03
 
   # ---------------------------------------------------------------- Fonction publique : pensions
   - periode: pensions des fonctionnaires (Caisse des retraites du Mali), jusqu'en 2018
+    id: cs-crm
     regime: agents publics
     nature: >
       Sous l'ordonnance n°79-7/CMLN du 18 janvier 1979 (régime des pensions des fonctionnaires), le
@@ -153,6 +166,7 @@ etapes:
         note: Hors corpus ; citée en visa du décret n°2017-1001/P-RM (J.O. n°52 du 29 décembre 2017, p. 2054).
 
   - periode: pensions des fonctionnaires, militaires et parlementaires (CMSS), depuis 2019
+    id: cs-cmss-2019
     regime: agents publics
     nature: >
       La loi n°2018-053 du 11 juillet 2018 portant Code des pensions pose une retenue salariale et un
@@ -177,6 +191,7 @@ etapes:
         jo: J.O. de la République du Mali n°39 du 26 octobre 2018, p. 1545-1546
         fascicule: mali-2018-39
       - titre: Décret n°2021-0768/PT-RM du 3 novembre 2021 fixant les modalités d'application du Code des pensions
+        cle: mali2021dec0768
         article: art. 7, 10 à 13 (retraite complémentaire, 1 % obligatoire)
         jo: J.O. de la République du Mali n°35 du 19 novembre 2021, p. 1404-1405
         fascicule: mali-2021-35
@@ -184,6 +199,7 @@ etapes:
 
   # ---------------------------------------------------------------- Fonction publique : AT/MP
   - periode: accidents du travail et maladies professionnelles des agents publics (CMSS), depuis 2017
+    id: cs-atmp-2017
     regime: agents publics
     nature: >
       La loi n°2017-020 du 12 juin 2017 crée une branche AT/MP pour les fonctionnaires de l'État et des
@@ -191,7 +207,9 @@ etapes:
       supportée par l'employeur » (art. 8), taux fixé par décret (art. 10). Le décret n°2017-1001/P-RM
       du 20 décembre 2017 fixe ce taux à 1,5 %, assis sur la rémunération brute mensuelle hors
       allocations familiales (art. 22-23).
-    date_effet: "2017-12-20"
+    # Date d'effet : publication au J.O. n°52 du 29 décembre 2017 (décret sans clause d'effet ;
+    # règle du dépôt). Signature : 20 décembre 2017.
+    date_effet: "2017-12-29"
     statut: verifie
     textes:
       - titre: Loi n°2017-020 du 12 juin 2017 instituant la branche de prévention et de réparation des AT/MP applicable aux fonctionnaires, militaires et parlementaires
@@ -200,13 +218,15 @@ etapes:
         jo: J.O. de la République du Mali n°26 du 30 juin 2017, p. 1018-1020
         fascicule: mali-2017-26
       - titre: Décret n°2017-1001/P-RM du 20 décembre 2017 fixant les modalités d'application de la loi n°2017-020
+        cle: mali2017dec1001
         article: art. 22-23
         jo: J.O. de la République du Mali n°52 du 29 décembre 2017, p. 2055
         fascicule: mali-2017-52
-        note: Date d'effet non précisée ; date de signature retenue.
+        note: Date d'effet non précisée ; date de publication au J.O. retenue.
 
   # ---------------------------------------------------------------- Contributions annexes
   - periode: cotisation patronale emploi (ANPE/ONEF), depuis 2020 (antérieurement 1961)
+    id: cs-emploi-2020
     regime: salariés du secteur privé
     nature: >
       L'ordonnance n°2020-015/PT-RM du 24 décembre 2020 crée, au profit de l'ANPE et de l'ONEF, une
@@ -215,15 +235,19 @@ etapes:
       1961 relative au financement de l'Office national de la main-d'œuvre, dont le taux n'est pas
       identifié ici.
     # TODO : ordonnance n°1/PG-RM du 7 février 1961 (ONMO) et son taux, à retrouver.
+    # Ordonnance : entrée en vigueur dès son adoption (Constitution de 1992, art. 74 ; voir
+    # docs/notes/delai-entree-en-vigueur-mali.md) ; publiée au J.O. n°35 du 28 décembre 2020.
     date_effet: "2020-12-24"
     statut: verifie
     textes:
       - titre: Ordonnance n°2020-015/PT-RM du 24 décembre 2020 relative à la cotisation à la charge des employeurs pour le financement de l'ANPE et de l'ONEF
+        cle: mali2020ord015
         article: art. 1er à 3 et 8
         jo: J.O. de la République du Mali n°35 du 28 décembre 2020, p. 1423-1424
         fascicule: mali-2020-35
 
   - periode: apprentis, depuis 2024
+    id: cs-apprentis-2024
     regime: salariés du secteur privé
     nature: >
       Les cotisations sociales légales dues sur les allocations versées aux apprentis sont forfaitaires :
@@ -233,6 +257,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Arrêté n°2024-4363/MTFPDS-SG du 27 décembre 2024 portant modification de l'arrêté n°96-1566/MEFPT-SG
+        cle: mali2024arr4363
         article: art. A.7-1 nouveau
         jo: J.O. de la République du Mali n°30 du 27 décembre 2024, p. 1228
         fascicule: mali-2024-30

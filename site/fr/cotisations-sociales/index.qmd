@@ -1,23 +1,179 @@
 # Présentation {.unnumbered}
 
+```{python}
+#| echo: false
+from ppg_core import dispositif
+from ppg_core.quarto import racine
+from IPython.display import Markdown
+CS = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
+PF = dispositif.charger(racine() / "dispositifs" / "prestations-familiales.yml")
+```
+
 Ce volume présente les **cotisations sociales** du Mali : ce que versent employeurs, salariés et
 agents publics au titre de l'assurance maladie obligatoire, des retraites, des accidents du travail
 et de la politique de l'emploi, pour les salariés du secteur privé, les non-salariés et les agents
-publics, de la fin des années 1990 à 2026. Il s'adresse à qui doit connaître, à une date donnée, le
-taux applicable et le texte qui le fonde : chaque taux est rattaché au texte qui le fixe, cité dans
-le *Journal officiel de la République du Mali* avec son numéro et sa page, et une période sans texte
-identifié est présentée comme telle.
+publics, de la fin des années 1990 à 2026, ainsi que les prestations familiales que servent les
+mêmes caisses. Il s'adresse à qui doit connaître, à une date donnée, le taux applicable et le texte
+qui le fonde : chaque taux est rattaché au texte qui le fixe, cité dans le *Journal officiel de la
+République du Mali* avec son numéro et sa page, et une période sans texte identifié est présentée
+comme telle.
+
+Trois institutions reçoivent ces cotisations. L'Institut national de prévoyance sociale (INPS) gère
+le régime général des salariés relevant du Code du travail et l'assurance volontaire des
+non-salariés. La Caisse des retraites du Mali, devenue Caisse malienne de sécurité sociale (CMSS),
+gère les pensions et, depuis 2017, les accidents du travail des agents publics. L'assurance maladie
+obligatoire, instituée en 2009, couvre depuis 2010 salariés, agents publics, pensionnés et assurés
+volontaires.
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (recettes de cotisations en part des recettes de
+l'État et du PIB) : aucune série des recettes de l'INPS, de la CMSS ou de l'assurance maladie, ni de
+cotisations sociales (D.61) dans les comptes nationaux en cache ; à construire quand une série existe. -->
+
+## Les textes du volume dans le temps {#sec-cotisations-sociales-frise}
+
+Les cotisations des quatre populations ne suivent pas le même calendrier. Les prestations
+familiales et l'assurance volontaire des non-salariés sont fixées au début des années 2000 ;
+l'assurance maladie obligatoire arrive en 2010 ; les agents publics reçoivent entre 2017 et 2021
+trois cotisations nouvelles ; une cotisation pour l'emploi et un forfait des apprentis complètent le
+régime des salariés en 2020 et 2024 (@fig-cs-frise).
+
+```{python}
+#| echo: false
+#| output: asis
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import frise, quarto, style
+# Frise : étapes datées des deux registres (dispositifs/cotisations-sociales.yml,
+# prestations-familiales.yml). Rien n'est calculé ; les libellés courts abrègent la `periode`.
+COULOIRS = [("prive", "Salariés du privé"), ("ns", "Non-salariés"),
+            ("agents", "Agents publics"), ("pf", "Prestations\nfamiliales")]
+COULOIR = {"salariés du secteur privé": "prive", "non-salariés et régimes universels": "ns",
+           "agents publics": "agents"}
+COURT = {
+    "cs-amo-2010": "assurance maladie obligatoire",
+    "cs-emploi-2020": "cotisation emploi 1 %",
+    "cs-apprentis-2024": "apprentis 2 %",
+    "cs-volontaire-2005": "assurance volontaire 19 %",
+    "cs-atmp-2017": "accidents du travail 1,5 %",
+    "cs-cmss-2019": "Code des pensions 4 % + 13 %",
+    "pf-depart-volontaire-1997": "partants volontaires",
+    "pf-2003": "1 000 F",
+    "pf-conditions-2005": "conditions (volontaires)",
+    "pf-2008": "1 500 F par enfant",
+    "pf-2015": "3 500 F et 4 000 F",
+}
+# position de l'étiquette (niveau au-dessus/au-dessous du couloir, alignement) : choisie à l'œil
+POSITION = {
+    "cs-amo-2010": (1, "l"), "cs-emploi-2020": (-1, "r"), "cs-apprentis-2024": (1, "r"),
+    "cs-volontaire-2005": (1, "l"),
+    "cs-atmp-2017": (1, "r"), "cs-cmss-2019": (-1, "l"),
+    "pf-depart-volontaire-1997": (1, "l"), "pf-2003": (-1, "l"), "pf-conditions-2005": (1, "l"),
+    "pf-2008": (-1, "l"), "pf-2015": (1, "l"),
+}
+PORTEE = {"rupture": "rupture", "etape": "étape", "ajustement": "ajustement", "nc": "non classée"}
+TAILLE = {"rupture": 120, "etape": 55, "ajustement": 30, "nc": 55}
+lignes = []
+for disp in (CS, PF):
+    for e in disp.etapes:
+        if not e.date_effet or e.id not in COURT:
+            continue
+        lignes.append({
+            "couloir": COULOIR.get(e.regime, "pf"), "id": e.id, "date": str(e.date_effet),
+            "portee": e.portee or "nc", "court": COURT[e.id], "publie": e.statut == "verifie"})
+ev = pd.DataFrame(lignes).sort_values("date")
+cles = sorted({t.cle for disp in (CS, PF) for e in disp.etapes if e.date_effet
+               for t in e.textes if t.cle})
+from ppg_core import figtools_riche as fr
+fr.register_provenance(
+    "cs-frise",
+    titre="Textes des cotisations sociales et des prestations familiales, 1997-2026",
+    sources=cles, unite="dates d'effet", perimetre="Mali",
+    caveats="Étapes datées des registres du volume ; textes sans date d'effet établie exclus.")
+
+fig, ax = plt.subplots(figsize=style.TAILLE_LARGE)
+y = {k: len(COULOIRS) - 1 - i for i, (k, _l) in enumerate(COULOIRS)}
+for k, _l in COULOIRS:
+    ax.axhline(y[k], color="0.85", lw=0.8, zorder=0)
+for _i, r in ev.iterrows():
+    x = frise.abscisse_date(r["date"])
+    c = style.couleur(list(y).index(r["couloir"]))
+    if r["portee"] == "rupture":
+        ax.axvline(x, color="0.6", lw=0.8, ls="--", zorder=0)
+    ax.scatter(x, y[r["couloir"]], s=TAILLE[r["portee"]], color=c if r["publie"] else "white",
+               edgecolor=c, lw=1.3, zorder=3)
+    niveau, aligne = POSITION[r["id"]]
+    ax.text(x + (0.25 if aligne == "l" else -0.25), y[r["couloir"]] + 0.25 * niveau,
+            f"{r['date'][:4]} : {r['court']}", fontsize=7, color="0.15",
+            ha="left" if aligne == "l" else "right", va="center")
+ax.set_yticks([y[k] for k, _l in COULOIRS], [lab for _k, lab in COULOIRS], fontsize=8)
+ax.set_ylim(-0.6, len(COULOIRS) - 0.4)
+ax.set_xlim(1996, 2027.5)
+ax.set_xticks(range(1996, 2028, 2))
+ax.tick_params(axis="x", labelsize=7)
+ax.tick_params(axis="y", length=0)
+ax.spines[["top", "right", "left"]].set_visible(False)
+fig.tight_layout()
+fig.denominateur_exempt = "frise de dates d'effet, aucun montant"
+tab = ev.assign(
+    couloir=ev["couloir"].map({k: lab.replace("\n", " ") for k, lab in COULOIRS}),
+    portee=ev["portee"].map(PORTEE),
+    publie=ev["publie"].map({True: "publié au J.O.", False: "connu par un autre document"}),
+)[["date", "couloir", "court", "portee", "publie"]].rename(columns={
+    "date": "Date d'effet", "couloir": "Population", "court": "Ce qui change",
+    "portee": "Portée", "publie": "Texte"})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="cs-frise",
+    series_ids=("cs-frise",),
+    generated="{{< meta date >}}",
+    caption="Textes des cotisations sociales et des prestations familiales, 1997-2026 (dates d'effet)",
+    sources_md=("- Étapes des cotisations et des prestations : textes cités dans les chapitres du "
+                "volume (@sec-cotisations_sociales-salaries_du_secteur_prive, "
+                "@sec-cotisations_sociales-non_salaries_et_regimes_universels, "
+                "@sec-cotisations_sociales-agents_publics, @sec-pf)."),
+    note_lecture=(
+        "Un point par texte, à sa date d'effet ; sa taille dit la portée (gros : rupture, petit : "
+        "ajustement, moyen : étape ou portée non classée) ; les ruptures portent un trait vertical. "
+        "Tous les textes tracés sont publiés au Journal officiel. N'y figurent pas, faute de date "
+        "d'effet établie : le Code de prévoyance sociale de 1999 et le régime général de l'INPS, le "
+        "régime de la Caisse des retraites du Mali (ordonnance de 1979), le régime d'assurance "
+        "maladie universelle (loi de 2018, décret de 2022) et la retraite complémentaire des agents "
+        "publics (décret de 2021)."),
+))
+```
+
+## Ce que ces repères ne permettent pas de dire {#sec-cotisations-sociales-lacunes}
+
+Trois pans du droit restent sans règle chiffrée. Les taux des branches du régime général de l'INPS
+— prestations familiales, accidents du travail, vieillesse-invalidité-décès — ne sont fixés par
+aucun texte identifié : le Code de prévoyance sociale de 1999 et son décret de taux ne sont pas
+publiés dans les numéros disponibles du *Journal officiel*. Le salarié du privé n'a donc, en l'état
+des textes identifiés, qu'un seul taux connu, celui de l'assurance maladie.
+<!-- RECHERCHE cotisations-inps-1999 : loi n°99-041 et décret de taux du régime général (voir
+docs/notes/depouillement-cotisations.md, Restes 1) -->
+Le régime d'assurance maladie universelle, institué en 2018, n'a reçu en 2022 qu'une assiette ; les
+derniers taux publiés restent ceux de l'assurance maladie obligatoire de 2010. Enfin, aucune
+revalorisation des allocations familiales n'est identifiée après 2015, sur des numéros du *Journal
+officiel* incomplets pour 2019-2026 : la continuité des montants de 2015 n'est pas établie. Aucune
+série de recettes de cotisations ni d'effectifs de cotisants n'est établie dans ces repères.
 
 ## Le plan du volume {#sec-cotisations-sociales-plan}
 
-- @sec-cotisations_sociales-salaries_du_secteur_prive — L'assurance maladie obligatoire, instituée par la loi du 26 juin 2009 et financée depuis 2010 par une cotisation sans plafond de 3,06 % pour le salarié et de 3,50 % pour l'employeur privé, qui intègre les 2 % de l'ancienne branche maladie de l'INPS ; la cotisation patronale de 1 % de la masse salariale qui finance l'ANPE et l'ONEF depuis l'ordonnance du 24 décembre 2020 ; la cotisation forfaitaire de 2 % sur les allocations des apprentis, depuis 2024.
-- @sec-cotisations_sociales-non_salaries_et_regimes_universels — L'assurance volontaire des non-salariés à l'INPS, ouverte par la loi du 28 décembre 1999 et organisée en 2004 : cinq classes de revenu forfaitaire et une cotisation de 19 % entièrement à la charge de l'assuré (8 % pour les prestations familiales, 2 % pour la maladie, 9 % pour la vieillesse, l'invalidité et le décès). Le régime d'assurance maladie universelle, institué en 2018, reçoit en 2022 son assiette mais aucun taux : les derniers taux publiés restent ceux de l'assurance maladie obligatoire de 2010.
-- @sec-cotisations_sociales-agents_publics — La cotisation de pension des fonctionnaires passe d'une contribution de 12 % (4 % de retenue, 8 % à la charge de l'employeur), attestée en 2004 et en 2013, à une retenue de 4 % et un abondement de l'État de 13 % au 1^er^ janvier 2019 (12 % et 16 % pour les parlementaires), complétés en 2021 d'une retraite complémentaire par capitalisation de 1 % à la charge de l'assuré. Depuis 2017, une cotisation patronale de 1,5 % finance la branche accidents du travail et maladies professionnelles des agents publics.
-- @sec-pf — Les allocations familiales : 1 000 FCFA par mois à l'INPS en avril 2003, avec la prime de premier établissement et les allocations prénatale et de maternité ; 1 500 FCFA par enfant en 2008, par un décret visant les fonctionnaires ; 3 500 FCFA par enfant et 4 000 FCFA par enfant vivant avec un handicap depuis le 1^er^ juillet 2015, pour le secteur public comme pour les allocataires de l'INPS. Le chapitre précise aussi les conditions d'attribution fixées en 2003 et 2004.
+- @sec-cotisations_sociales-salaries_du_secteur_prive — L'assurance maladie obligatoire, instituée par la loi du 26 juin 2009 et financée depuis le 26 novembre 2010 par une cotisation sans plafond de 3,06 % pour le salarié et de 3,50 % pour l'employeur privé, qui intègre les 2 % de l'ancienne branche maladie de l'INPS ; le chapitre la présente pour tous les publics qu'elle couvre. S'y ajoutent la cotisation patronale de 1 % de la masse salariale qui finance l'ANPE et l'ONEF depuis l'ordonnance du 24 décembre 2020, et la cotisation forfaitaire de 2 % sur les allocations des apprentis, depuis 2024.
+- @sec-cotisations_sociales-non_salaries_et_regimes_universels — L'assurance volontaire des non-salariés à l'INPS, ouverte par la loi du 28 décembre 1999 et organisée par un décret publié en 2005 : cinq classes de revenu forfaitaire et une cotisation de 19 % entièrement à la charge de l'assuré (8 % pour les prestations familiales, 2 % pour la maladie, 9 % pour la vieillesse, l'invalidité et le décès). Le régime d'assurance maladie universelle, institué en 2018, reçoit en 2022 son assiette mais aucun taux.
+- @sec-cotisations_sociales-agents_publics — La cotisation de pension des fonctionnaires passe d'une contribution de 12 % (4 % de retenue, 8 % à la charge de l'employeur), attestée en 2004 et en 2013, à une retenue de 4 % et un abondement de l'État de 13 % au 1^er^ janvier 2019 (12 % et 16 % pour les parlementaires), complétés en 2021 d'une retraite complémentaire par capitalisation de 1 % à la charge de l'assuré. Depuis décembre 2017, une cotisation patronale de 1,5 % finance la branche accidents du travail et maladies professionnelles des agents publics.
+- @sec-pf — Les allocations familiales : 1 000 FCFA par mois à l'INPS en avril 2003, avec la prime de premier établissement et les allocations prénatale et de maternité ; 1 500 FCFA par enfant en 2008, par un décret visant les fonctionnaires ; 3 500 FCFA par enfant et 4 000 FCFA par enfant vivant avec un handicap depuis le 1^er^ juillet 2015, pour le secteur public comme pour les allocataires de l'INPS. Le chapitre précise aussi les conditions d'attribution connues pour les assurés volontaires.
+
+::: {.callout-note title="Conventions de lecture"}
+Un taux ou un montant est daté par sa date d'effet : celle que fixe le texte, à défaut la date de sa
+publication au *Journal officiel* ; une ordonnance entre en vigueur dès son adoption. Les taux de
+cotisation s'expriment en pourcentage de leur assiette, qui diffère d'une cotisation à l'autre ; ils
+ne s'additionnent pas en un taux global. Les montants individuels (allocations) sont présentés en
+FCFA courants et en FCFA constants de la dernière année dont l'indice des prix est publié ; ces
+derniers sont des valeurs calculées, non observées. Les pensions ont leur domicile au volume
+consacré aux retraites, le salaire minimum au volume consacré au marché du travail.
+:::
 
 {{< include _gen/overview-families.md >}}
 

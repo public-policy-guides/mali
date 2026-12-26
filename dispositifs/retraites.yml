@@ -11,7 +11,8 @@ id: retraites
 titre: Pensions de retraite — régime général INPS et régime des fonctionnaires, militaires et parlementaires (CRM puis CMSS)
 etapes:
   # ---------------------------------------------------------------- Régime général INPS (salariés)
-  - periode: INPS, avant 2003 (Code de prévoyance sociale de 1999 et régime antérieur)
+  - id: retraites-inps-avant-2003
+    periode: INPS, avant 2003 (Code de prévoyance sociale de 1999 et régime antérieur)
     regime: salariés du secteur privé
     nature: >
       Le Code de prévoyance sociale (loi n°99-041 du 12 août 1999) n'est connu que par les visas
@@ -23,7 +24,8 @@ etapes:
       - titre: Loi n°99-041 du 12 août 1999 portant Code de prévoyance sociale en République du Mali
         note: Hors corpus (fascicule de publication inconnu ; voir le backlog des cotisations).
 
-  - periode: INPS, à partir de la loi n°03-036 (fin 2003)
+  - id: retraites-inps-2004
+    periode: INPS, à partir de la loi n°03-036 (publiée le 10 janvier 2004)
     regime: salariés du secteur privé
     nature: >
       La loi n°03-036 réécrit les articles 143 à 157 du Code de prévoyance sociale. Droit à pension :
@@ -34,15 +36,17 @@ etapes:
       l'assuré de 53 ans ayant au moins 6 ans d'assurance sans droit à pension (art. 147). Salaire de
       référence : 1/96 du total des rémunérations cotisées des huit dernières années (art. 156).
       Taux : 26 % de la rémunération mensuelle moyenne, majoré de 2 % par période de 12 mois
-      d'assurance « au-delà de 120 mois » lorsque le total dépasse 156 mois (texte imprimé tel quel :
-      incohérence 120/156 mois à signaler). Plancher : aucune pension calculée sur un salaire moyen
-      inférieur au « SMIG annuel multiplié par le coefficient 2 » (libellé imprimé, à interpréter).
+      d'assurance « au-delà de 120 mois » lorsque le total dépasse 156 mois (libellé du J.O., dont les
+      deux seuils ne se concilient pas). Plancher : aucune pension calculée sur un salaire moyen
+      inférieur au « SMIG annuel multiplié par le coefficient 2 » (libellé du J.O.).
       Réversion : 50 % au(x) conjoint(s), 10 % par orphelin (total ≤ 50 %) (art. 157). La loi ne
       comporte pas de clause d'effet ; elle est datée du 30 décembre 2003 en titre mais signée « le 30
-      octobre 2003 » (anomalie du J.O.). La loi n°03-037 du même jour fixe dans le Code du travail
+      octobre 2003 » (anomalie du J.O.). Faute de clause d'effet, elle s'applique à sa publication au
+      J.O., le 10 janvier 2004 (aucun texte malien ne fixe de délai général entre publication et entrée en vigueur) ;
+      l'art. 144 est rendu applicable au 1er janvier 2003 par la loi n°06-008 (art. 2). La loi n°03-037 du même jour fixe dans le Code du travail
       l'âge de la retraite à 58 ans (poursuite jusqu'à 60 ans d'accord parties ; liquidation possible
       dès 55 ans), avec effet au 1er janvier 2003.
-    date_effet: "2003-01-01"
+    date_effet: "2004-01-10"
     rupture: true
     statut: verifie
     textes:
@@ -59,7 +63,8 @@ etapes:
         fascicule: mali-2004-01
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
 
-  - periode: INPS, loi n°06-008 (anticipation ; effet rétroactif au 1er janvier 2003)
+  - id: retraites-inps-anticipation-2006
+    periode: INPS, loi n°06-008 (anticipation ; effet rétroactif au 1er janvier 2003)
     regime: salariés du secteur privé
     nature: >
       L'article 144 est réécrit : âge de liquidation 58 ans ; liquidation anticipée demandée entre 53 et
@@ -67,15 +72,20 @@ etapes:
       sans abattement. Effet au 1er janvier 2003 pour l'art. 144 ; paiement mensuel à terme échu des
       pensions (art. 158 nouveau) à compter du 1er janvier 2006.
     date_effet: "2003-01-01"
+    portee: ajustement
+    avant: liquidation anticipée dès 53 ans, avec abattement de 5 % par année d'anticipation jusqu'à 58 ans
+    apres: abattement de 5 % par année entre 53 et 55 ans ; liquidation anticipée sans abattement à 55 ans révolus
     statut: verifie
     textes:
       - titre: Loi n°06-008 du 23 janvier 2006 portant modification du Code de prévoyance sociale
+        cle: mali2006loi008
         article: art. 144 et 158 nouveaux ; art. 2 (dates d'effet)
         jo: J.O. de la République du Mali n°06 du 28 février 2006, p. 208
         fascicule: mali-2006-06
         url: https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf
 
-  - periode: Salariés du privé — âge de la retraite du Code du travail (2012 et 2019)
+  - id: retraites-code-travail-2012
+    periode: Salariés du privé — âge de la retraite du Code du travail (2012 et 2019)
     regime: salariés du secteur privé
     nature: >
       Loi n°2011-079 (effet au 1er janvier 2012) : 60 ans pour la catégorie A, 58 ans pour les
@@ -84,22 +94,29 @@ etapes:
       contractuels de l'État (60/58 ans), 65/62/58 ans pour les établissements publics (EPA, EPIC…) ;
       liquidation anticipée dès 57 ans (A) et 55 ans (autres) pour le privé et les contractuels, 59,
       56 et 55 ans pour les EPA/EPIC. Ces âges du Code du travail coexistent avec l'âge de liquidation
-      de 58 ans du Code de prévoyance sociale (art. 144) : articulation à préciser.
+      de 58 ans du Code de prévoyance sociale (art. 144) ; aucun texte identifié ne règle leur
+      articulation.
     date_effet: "2012-01-01"
+    portee: etape
+    avant: 58 ans pour tous les salariés (loi n°03-037)
+    apres: 60 ans pour la catégorie A, 58 ans pour les catégories B à E
     statut: verifie
     textes:
       - titre: Loi n°2011-079 du 29 décembre 2011 portant modification du Code du travail
+        cle: mali2011loi079
         article: art. L.60 nouveau ; art. 2 ; art. 3 (effet au 1er janvier 2012)
         jo: J.O. de la République du Mali n°52 du 30 décembre 2011, p. 2043
         fascicule: mali-2011-52
         url: https://sgg-mali.ml/JO/2011/mali-jo-2011-52.pdf
       - titre: Loi n°2019-025 du 5 juillet 2019 portant modification du Code du travail
+        cle: mali2019loi025
         article: art. L.60 nouveau et L.60 bis
         jo: J.O. de la République du Mali n°21 du 12 juillet 2019, p. 780-781
         fascicule: mali-2019-21
         url: https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf
 
-  - periode: INPS, revalorisation au 1er octobre 2005
+  - id: retraites-inps-revalorisation-2005
+    periode: INPS, revalorisation au 1er octobre 2005
     regime: salariés du secteur privé
     nature: >
       Revalorisation des pensions servies par l'INPS par tranches d'arrérages trimestriels : 13 % pour
@@ -107,16 +124,19 @@ etapes:
       350 001 à 750 000 F, 2,5 % de 750 001 à 1 250 000 F, 2,15 % au-delà ; rentes AT : 10 % (liquidées
       avant le 1er janvier 1996) et 5 % (après).
     date_effet: "2005-10-01"
+    portee: ajustement
     statut: verifie
     textes:
       - titre: Décret n°06-445/P-RM du 24 octobre 2006 portant revalorisation des pensions de retraite et des rentes d'accidents de travail servies par l'INPS
+        cle: mali2006dec445
         article: art. 1er
         jo: J.O. de la République du Mali n°33 du 30 novembre 2006, p. 1296-1297
         fascicule: mali-2006-33
         url: https://sgg-mali.ml/JO/2006/mali-jo-2006-33.pdf
         note: Le premier palier « Arrérages trimestriels de 44 397 F CFA » semble viser la pension minimale trimestrielle, sans que le décret le dise.
 
-  - periode: INPS, revalorisations de 2008, 2015 et 2019-2021
+  - id: retraites-inps-revalorisations-2008
+    periode: INPS, revalorisations de 2008, 2015 et 2019-2021
     regime: salariés du secteur privé
     nature: >
       +5 % au 1er janvier 2008 (y compris les travailleurs atteints par la limite d'âge au 31 décembre
@@ -125,26 +145,31 @@ etapes:
       rentes acquises avant le 31 décembre 2018). Aucun texte identifié ne prévoit d'indexation
       automatique : les revalorisations se font par décret.
     date_effet: "2008-01-01"
+    portee: ajustement
     statut: verifie
     textes:
       - titre: Décret n°08-197/P-RM du 31 mars 2008 portant revalorisation des pensions de retraite et des rentes d'accidents du travail servies par l'INPS
+        cle: mali2008dec197
         article: art. 1er
         jo: J.O. de la République du Mali n°21 du 23 mai 2008, p. 808
         fascicule: mali-2008-21
         url: https://sgg-mali.ml/JO/2008/mali-jo-2008-21.pdf
       - titre: Décret n°2015-0793/P-RM du 7 décembre 2015 portant revalorisation des pensions de retraite et des rentes d'accident du travail servies par l'INPS
+        cle: mali2015dec0793
         article: art. 1er
         jo: J.O. de la République du Mali n°55 du 25 décembre 2015, p. 2167
         fascicule: mali-2015-55
         url: https://sgg-mali.ml/JO/2015/mali-jo-2015-55.pdf
       - titre: Décret n°2019-0286/P-RM du 2 avril 2019 portant revalorisation des pensions de retraite et des rentes servies par l'INPS
+        cle: mali2019dec0286
         article: art. 1er
         jo: J.O. de la République du Mali n°13 du 23 avril 2019, p. 460-461
         fascicule: mali-2019-13
         url: https://sgg-mali.ml/JO/2019/mali-jo-2019-13.pdf
 
   # ---------------------------------------------------------------- Agents publics (CRM puis CMSS)
-  - periode: Fonctionnaires et militaires, régime CRM (ordonnances de 1971 et 1979) jusqu'en 2018
+  - id: retraites-crm-avant-2019
+    periode: Fonctionnaires et militaires, régime CRM (ordonnances de 1971 et 1979) jusqu'en 2018
     regime: agents publics
     nature: >
       Les textes de base (ordonnance n°79-7/CMLN du 18 janvier 1979, pensions des fonctionnaires ;
@@ -159,16 +184,19 @@ etapes:
       - titre: Ordonnance n°79-7/CMLN du 18 janvier 1979 fixant le régime des pensions des fonctionnaires
         note: Hors corpus (abrogée par la loi n°2018-053, art. 143).
       - titre: Loi n°02-053 du 16 décembre 2002 portant Statut général des fonctionnaires
+        cle: mali2002loi053
         article: art. 111 et 112
         jo: J.O. de la République du Mali n°36 du 31 décembre 2002, p. 1412
         fascicule: mali-2002-36
         url: https://sgg-mali.ml/JO/2002/mali-jo-2002-36.pdf
       - titre: Loi n°04-015 du 16 juillet 2004 portant modification de l'ordonnance n°79-7/CMLN (art. 51, paiement mensuel)
+        cle: mali2004loi015
         jo: J.O. de la République du Mali n°23 du 20 août 2004, p. 884
         fascicule: mali-2004-23
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-23.pdf
 
-  - periode: Fonctionnaires, militaires et parlementaires — Code des pensions CMSS (depuis le 1er janvier 2019)
+  - id: retraites-cmss-2019
+    periode: Fonctionnaires, militaires et parlementaires — Code des pensions CMSS (depuis le 1er janvier 2019)
     regime: agents publics
     nature: >
       Le Code des pensions (loi n°2018-053) confie les régimes à la CMSS et abroge les ordonnances
@@ -202,24 +230,30 @@ etapes:
         fascicule: mali-2018-39
         url: https://sgg-mali.ml/JO/2018/mali-jo-2018-39.pdf
 
-  - periode: Fonctionnaires — limite d'âge relevée (loi n°2019-024)
+  - id: retraites-limite-age-2019
+    periode: Fonctionnaires — limite d'âge relevée (loi n°2019-024)
     regime: agents publics
     nature: >
       Limite d'âge portée à 58, 61, 62 ou 65 ans selon la catégorie C, B1, B2 ou A (art. 111
       nouveau) ; retraite sur demande dès 55, 58, 59 ou 62 ans (art. 112 nouveau). La loi ne
       comporte pas de date d'effet propre (grille indiciaire annexée « pour compter du 1er janvier
-      2019 »).
-    date_effet: "2019-07-05"
-    rupture: true
+      2019 ») : elle s'applique donc à sa publication au J.O., le 12 juillet 2019 (convention du
+      dépôt). Relèvement d'un paramètre dans les mêmes catégories : ajustement.
+    date_effet: "2019-07-12"
+    portee: ajustement
+    avant: limite d'âge de 55, 58, 59 ou 62 ans (C, B1, B2, A) ; retraite sur demande à 52, 55, 56 ou 58 ans
+    apres: limite d'âge de 58, 61, 62 ou 65 ans ; retraite sur demande à 55, 58, 59 ou 62 ans
     statut: verifie
     textes:
       - titre: Loi n°2019-024 du 5 juillet 2019 portant modification de la loi n°02-053 portant Statut général des fonctionnaires
+        cle: mali2019loi024
         article: art. 1er (art. 111 et 112 nouveaux)
         jo: J.O. de la République du Mali n°21 du 12 juillet 2019, p. 778
         fascicule: mali-2019-21
         url: https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf
 
-  - periode: Retraite complémentaire par capitalisation des agents publics (CMSS)
+  - id: retraites-complementaire-2021
+    periode: Retraite complémentaire par capitalisation des agents publics (CMSS)
     regime: agents publics
     nature: >
       Régime institué par la loi n°2018-053 (art. 135-137), organisé par le décret n°2021-0768 :
@@ -227,15 +261,19 @@ etapes:
       sortie en rente viagère pour la part obligatoire, en capital possible pour la part facultative ;
       aucune condition de durée ; taux de rendement fixé chaque année par le conseil d'administration
       de la CMSS ; calcul et revalorisation de la rente renvoyés à un arrêté (non trouvé).
+    portee: etape
+    rupture_de: retraites-cmss-2019
     statut: verifie
     textes:
       - titre: Décret n°2021-0768/PT-RM du 3 novembre 2021 fixant les modalités d'application du Code des pensions des fonctionnaires, des militaires et des parlementaires
+        cle: mali2021dec0768
         article: art. 7-21
         jo: J.O. de la République du Mali n°35 du 19 novembre 2021, p. 1404-1405
         fascicule: mali-2021-35
         url: https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf
 
-  - periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; militaires (limites d'âge par grade)
+  - id: retraites-minimum-revalorisation
+    periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; militaires (limites d'âge par grade)
     regime: agents publics
     nature: >
       Aucun texte identifié ne fixe de pension minimale ni de revalorisation des pensions des agents

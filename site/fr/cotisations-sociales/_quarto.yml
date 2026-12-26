@@ -18,6 +18,8 @@ book:
   - _cotisations_sociales_non_salaries_et_regimes_universels.qmd
   - _cotisations_sociales_agents_publics.qmd
   - _prestations_familiales.qmd
+  appendices:
+  - _glossaire.qmd
 bibliography:
 - references.json
 csl: _socle_guide.csl

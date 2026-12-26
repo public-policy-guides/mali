@@ -46,7 +46,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti
-        cle: mali2004dec253
+        cle: mali2004smig
         article: art. 1er (taux horaire et mensuel), art. 2 (non-assujettissement à l'ITS), art. 3 (effet à la signature), art. 4 (abrogation du décret n°94-383)
         jo: J.O. de la République du Mali n°20 du 20 juillet 2004, p. 792-793 (montants p. 793)
         fascicule: mali-2004-20
@@ -58,11 +58,11 @@ etapes:
       1er janvier 2015, **taux horaire 201,92 FCFA, taux mensuel 35 000 FCFA**. Les salaires minima
       restent hors du champ de l'ITS (art. 2).
     date_effet: "2015-01-01"
-    rupture: true
+    portee: ajustement
     statut: verifie
     textes:
       - titre: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti
-        cle: mali2015dec0363
+        cle: mali2015smig
         article: art. 1er (montants au 1er janvier 2015 et au 1er janvier 2016), art. 2 (hors ITS), art. 3 (abrogation du décret n°04-253)
         jo: J.O. de la République du Mali n°25 du 29 mai 2015, p. 972-973 (montants p. 973)
         fascicule: mali-2015-25
@@ -75,11 +75,11 @@ etapes:
       d'apprentissage sur le SMIG (25 %, 50 % puis 100 % selon l'année) et fixe le salaire minimum de
       la catégorie I à 40 000 FCFA par mois (art. D.86-10 nouveau), égal au SMIG de 2016.
     date_effet: "2016-01-01"
-    rupture: true
+    portee: ajustement
     statut: verifie
     textes:
       - titre: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti
-        cle: mali2015dec0363
+        cle: mali2015smig
         article: art. 1er (palier du 1er janvier 2016)
         jo: J.O. de la République du Mali n°25 du 29 mai 2015, p. 973
         fascicule: mali-2015-25

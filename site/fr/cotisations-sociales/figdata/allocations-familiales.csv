@@ -1,0 +1,5 @@
+courbe,date_effet,montant_mensuel,texte,jo,statut
+enfant,2003-04-01,1000,"Décret n°03-110/P-RM du 20 mars 2003, art. 1er et 2 (allocation familiale servie par l'INPS ; « par enfant » non précisé)","J.O. n°10 du 10 avril 2003, p. 2166-2167",verifie
+enfant,2008-07-01,1500,"Décret n°08-530/P-RM du 18 septembre 2008, art. 1er (par mois et par enfant ; visas propres aux fonctionnaires)","J.O. n°44 du 31 octobre 2008, p. 1728-1729",verifie
+enfant,2015-07-01,3500,"Décret n°2015-0362/P-RM du 19 mai 2015, art. 1er et 2 (par mois et par enfant)","J.O. n°25 du 29 mai 2015, p. 972",verifie
+handicap,2015-07-01,4000,"Décret n°2015-0362/P-RM du 19 mai 2015, art. 1er et 2 (par mois et par enfant vivant avec un handicap)","J.O. n°25 du 29 mai 2015, p. 972",verifie

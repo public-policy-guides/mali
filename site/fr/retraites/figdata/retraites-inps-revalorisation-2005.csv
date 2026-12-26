@@ -1,0 +1,13 @@
+# Figure-data — généré le 2026-12-26
+# séries : retraites-inps-revalorisation-2005
+# sources (citation) : @mali2006dec445
+# fiches : 
+# méthode/hypothèses : Décret n°06-445/P-RM, art. 1er ; tranches d'arrérages trimestriels en FCFA courants.
+# note : Taux de revalorisation des pensions de l'INPS au 1er octobre 2005, selon le montant des arrérages trimestriels (%)
+"Arrérages trimestriels, de<br>(FCFA)",à<br>(FCFA),Taux de revalorisation<br>(%)
+44397,44397.0,13.0
+44398,150000.0,15.0
+150001,350000.0,6.0
+350001,750000.0,3.5
+750001,1250000.0,2.5
+1250001,,2.15

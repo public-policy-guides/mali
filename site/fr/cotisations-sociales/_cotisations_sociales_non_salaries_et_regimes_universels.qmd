@@ -9,15 +9,138 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "non-salariés et régimes universels"
 ```
 
-Ce chapitre traite du régime des **non-salariés et régimes universels**. La loi n°99-047 du 28 décembre 1999 institue l'assurance volontaire à certains régimes de prévoyance sociale [@mali1999loi047] ; la loi n°2018-074 du 31 décembre 2018 institue le régime d'assurance maladie universelle [@mali2018loi074].
+Ce chapitre présente les cotisations de ceux que le salariat n'atteint pas : commerçants, artisans,
+industriels, membres des professions libérales et travailleurs indépendants. Le régime général de
+l'[Institut national de prévoyance sociale](#g-inps) (INPS) est construit pour les salariés relevant du Code
+du travail, dont l'employeur précompte et verse les cotisations. Pour les autres, l'État ouvre deux
+voies successives : une **[assurance volontaire](#g-assurance-volontaire)** auprès de l'INPS, instituée en 1999, à laquelle le
+non-salarié adhère s'il le souhaite et dont il paie seul la cotisation ; puis, en 2018, un **[régime
+d'assurance maladie universelle](#g-ramu)** (RAMU), destiné à couvrir contre la maladie l'ensemble de la
+population.
 
-## L'état du droit
+Le texte fondateur du premier dispositif est la loi n°99-047 du 28 décembre 1999 instituant
+l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS [@mali1999loi047] ; celui
+du second, la loi n°2018-074 du 31 décembre 2018 portant institution du régime d'assurance maladie
+universelle [@mali2018loi074]. Le premier a un barème complet, le second n'a pas de taux publié :
+le chapitre est construit autour de l'assurance volontaire, et présente le RAMU comme dispositif
+secondaire (@sec-cs-ns-ramu).
+
+::: {.callout-note title="Comment les dates sont lues dans ce chapitre"}
+Une cotisation est datée par sa **date d'effet** : celle que fixe le texte quand il comporte une
+clause d'entrée en vigueur, à défaut la date de sa publication au *Journal officiel* ; la date de
+signature reste dans le titre du texte. Le décret n°04-567/P-RM du 8 décembre 2004, qui fixe les
+classes et les taux de l'assurance volontaire, n'a pas de clause d'effet : il s'applique à compter
+de sa publication, le [31 mars 2005]{.insecable} [@mali2004dec567]. Le titre courant des pages où
+il est imprimé porte par erreur « 20 Janvier 2002 ». La loi de 2018 sur l'assurance maladie
+universelle est publiée le [11 décembre 2020]{.insecable}, près de deux ans après sa date
+[@mali2018loi074].
+:::
+
+## Vue d'ensemble {#sec-cs-ns-vue}
+
+Deux ruptures, d'objet voisin mais sans lien de texte entre elles, organisent l'histoire des
+cotisations des non-salariés (@tbl-cs-ns-ruptures).
+
+: Les deux ruptures des cotisations des non-salariés, 1999-2022 {#tbl-cs-ns-ruptures}
+
+| Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| Loi n°99-047 du 28 décembre 1999 (J.O. n°04 du 10 février 2000), appliquée le [31 mars 2005](#r-cs-volontaire-2005) par le décret n°04-567 | « instituant l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS » | régime INPS réservé aux salariés → adhésion volontaire des non-salariés aux prestations familiales, à la maladie et à la vieillesse-invalidité-décès | une cotisation de 19 % d'un revenu forfaitaire, à la charge de l'assuré |
+| Loi n°2018-074 du 31 décembre 2018 (J.O. n°32 du 11 décembre 2020), décret n°2022-0018 du 28 janvier 2022 ([texte](#r-cs-ramu-2018)) | « portant institution du régime d'assurance maladie universelle » | AMO des salariés, des fonctionnaires et des volontaires de l'INPS → régime d'assurance maladie à vocation universelle | une assiette et une règle de partage, sans taux |
+
+Note de lecture : la deuxième colonne cite l'intitulé du texte ; aucun exposé des motifs n'est
+identifié.
+
+Trois traits résument le régime.
+
+- **L'adhésion est volontaire et la charge entière.** Le non-salarié choisit d'adhérer et paie seul
+  la totalité de la cotisation [@mali2004dec567, art. 10].
+- **L'assiette est forfaitaire.** L'assuré ne cotise pas sur son revenu réel, mais sur le revenu
+  forfaitaire de l'une des cinq classes de revenu trimestriel [@mali2004dec567, art. 9].
+- **Le RAMU n'a pas de taux publié.** Les derniers taux d'assurance maladie publiés restent ceux du
+  décret de 2010, dont 6,56 % pour les assurés volontaires de l'INPS [@mali2010dec578, art. 3-7].
+
+Le nombre d'assurés volontaires et le produit de leurs cotisations ne sont pas documentés dans ces
+repères.
+
+Le chapitre présente la naissance de l'assurance volontaire (@sec-cs-ns-mise-en-place), le calcul
+de la cotisation (@sec-cs-ns-calcul), l'état du droit au 1^er^ décembre 2026
+(@sec-cs-ns-etat-du-droit), puis le régime d'assurance maladie universelle (@sec-cs-ns-ramu).
+
+## La mise en place : l'assurance volontaire de 1999 {#sec-cs-ns-mise-en-place}
+
+Avant 1999, le régime de l'INPS est celui des salariés relevant du Code du travail ; aucun texte
+identifié n'ouvre ses branches aux travailleurs qui n'ont pas d'employeur. La loi n°99-047 du
+28 décembre 1999 leur en ouvre trois. Elle permet aux membres des professions libérales,
+artisanales, commerciales et industrielles, et aux travailleurs indépendants, de s'assurer
+volontairement aux régimes des prestations familiales, de la protection contre la maladie et de
+l'assurance vieillesse-invalidité-décès [@mali1999loi047, art. 1er-2]. La loi ne fixe ni l'assiette
+ni le taux : elle renvoie à un décret la définition des classes de revenus et des taux
+[@mali1999loi047, art. 4].
+
+Ce décret, n°04-567/P-RM, est signé le 8 décembre 2004, cinq ans après la loi, et publié le
+[31 mars 2005](#r-cs-volontaire-2005). Il fixe cinq classes de revenu trimestriel forfaitaire et
+trois taux, entièrement à la charge de l'assuré [@mali2004dec567, art. 9-10]. Il précise aussi,
+pour les assurés volontaires, les conditions d'attribution des prestations familiales, présentées au
+chapitre de ces prestations (@sec-pf).
+
+## Comment se calcule la cotisation volontaire {#sec-cs-ns-calcul}
+
+::: {.callout-note title="Cotisation trimestrielle d'un assuré volontaire de l'INPS, depuis 2005"}
+$$C = (t_{PF} + t_{M} + t_{V}) \times F_k$$
+
+où $F_k$ est le revenu forfaitaire trimestriel de la classe $k$ choisie ($k$ = 1 à 5), $t_{PF}$ le
+taux des prestations familiales, $t_M$ celui de la protection contre la maladie et $t_V$ celui de
+l'assurance vieillesse-invalidité-décès. Au [31 mars 2005]{.insecable}, $t_{PF}$ = 8 %,
+$t_M$ = 2 % et $t_V$ = 9 %, soit 19 % au total ; $F_1$ = 125 000 FCFA et la classe 4 s'arrête à
+1 000 000 FCFA par trimestre [@mali2004dec567, art. 9-10]. Depuis le [26 novembre 2010]{.insecable},
+l'assuré volontaire cotise aussi 6,56 % à l'assurance maladie obligatoire
+(@sec-cs-prive-amo).
+:::
+
+Pour un assuré de la première classe, la cotisation trimestrielle vaut 19 % × 125 000 =
+23 750 FCFA, dont 10 000 FCFA pour les prestations familiales, 2 500 FCFA pour la maladie et
+11 250 FCFA pour la vieillesse (valeurs calculées). Les revenus forfaitaires des classes 2 et 3,
+ainsi que la borne de la classe 4, ne sont pas reportés ici ; la classe 5 est imprimée
+« Plus de 1.500.000 F CFA » alors que la classe 4 s'arrête à 1 000 000 FCFA, de sorte que le texte
+publié ne dit pas quelle classe couvre les revenus compris entre ces deux montants.
+<!-- RECHERCHE cs-volontaire-classes : revenus forfaitaires des classes 2 à 4 du décret n°04-567,
+art. 9 (J.O. n°09 du 31 mars 2005, p. 329), à reporter au registre pour la figure par classe -->
+
+L'institution de l'AMO en 2010 pose une question que les textes ne règlent pas. Le décret de 2010
+soumet les assurés volontaires à une cotisation maladie de 6,56 % [@mali2010dec578, art. 3-7] ;
+aucun texte identifié ne dit si elle remplace la cotisation de 2 % pour la protection contre la
+maladie de 2004, ni sur quelle assiette elle porte pour un assuré cotisant sur un forfait.
+
+## L'état du droit au 1^er^ décembre 2026 {#sec-cs-ns-etat-du-droit}
+
+Au 1^er^ décembre 2026, l'assuré volontaire de l'INPS cotise 19 % du revenu forfaitaire de sa
+classe, et 6,56 % au titre de l'assurance maladie. Aucun texte identifié ne fixe de taux propre au
+régime d'assurance maladie universelle.
 
 ```{python}
 #| output: asis
 Markdown(dispositif.etat_du_droit_md(disp, "2026-12-01", regime=REGIME) + "\n\n"
-         + dispositif.registre_md(disp, "Les cotisations — les non-salariés et les régimes universels : les textes, date par date", regime=REGIME, ancres="all"))
+         + dispositif.registre_md(disp, "Les cotisations des non-salariés et l'assurance maladie universelle : les textes, date par date, 1999-2022", regime=REGIME, ancres="all"))
 ```
+
+## Le régime d'assurance maladie universelle {#sec-cs-ns-ramu}
+
+La loi n°2018-074 du 31 décembre 2018 institue un régime d'assurance maladie universelle et renvoie
+son assiette et ses taux à un décret [@mali2018loi074, art. 40-41]. Elle est publiée au *Journal
+officiel* le 11 décembre 2020. Son décret d'application, n°2022-0018/PT-RM du 28 janvier 2022,
+reprend les règles de l'assurance maladie obligatoire : l'assiette est l'ensemble des
+rémunérations, avec le SMIG pour plancher [@mali2022dec0018, art. 107] ; la cotisation se compose de
+deux parts, la part ouvrière ne pouvant excéder la moitié du taux [@mali2022dec0018, art. 121]. Il
+abroge le décret n°09-552 de 2009, qui portait ces mêmes règles pour l'AMO [@mali2022dec0018,
+art. 133].
+
+Ce décret ne fixe aucun taux, et aucun décret de taux du régime n'est identifié. Le décret
+n°10-578 de 2010, qui fixe les taux de l'AMO, n'est pas abrogé nommément : ses taux restent, en
+l'état des textes identifiés, les derniers taux d'assurance maladie publiés. Le régime universel
+n'a donc, en l'état des textes identifiés, aucun taux qui lui soit propre.
+<!-- RECHERCHE ramu-taux : décret de taux du RAMU postérieur au décret n°2022-0018 (numéros du
+J.O. 2020-2026 manquants ; voir docs/notes/depouillement-cotisations.md, Restes 3) -->
 
 ## Base législative {.unnumbered}
 
