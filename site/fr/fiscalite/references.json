@@ -756,6 +756,38 @@
           ]
         ]
       }
+    },
+    {
+      "id": "maliDgi2016bulletin2015",
+      "type": "report",
+      "title": "Bulletin fiscal annuel 2015",
+      "author": [
+        {
+          "literal": "Direction générale des impôts du Mali, Cellule de politiques fiscales"
+        }
+      ],
+      "publisher": "Ministère de l'Économie et des Finances",
+      "publisher-place": "Bamako",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            5
+          ]
+        ]
+      },
+      "number-of-pages": "16",
+      "URL": "http://www.dgi.gouv.ml/documentation/Bulletin%20Fiscal%20Annuel%202015.pdf",
+      "note": "Consulté par l'archive web (web.archive.org, capture du 18 septembre 2017), le site de la DGI ne le diffusant plus.",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            26
+          ]
+        ]
+      }
     }
   ]
 }

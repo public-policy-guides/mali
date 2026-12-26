@@ -85,9 +85,10 @@ Trois traits résument le régime.
 - **Le produit de la patente est local.** Depuis 1997, il est réparti entre les collectivités
   territoriales selon des clés fixées par la loi, revues en 2000, 2011 et 2026.
 
-Le poids de ces deux impôts dans les recettes publiques n'est pas chiffré : aucune série de
-rendement de la patente ni de l'impôt synthétique n'est identifiée dans les comptes publics ou les
-budgets locaux (@sec-patente-rendement).
+Le poids de ces deux impôts dans les recettes publiques est mal connu : aucune série de rendement
+de la patente n'est identifiée, et l'impôt synthétique n'est chiffré que pour 2011-2015, où il
+rapporte entre 1,2 et 1,9 milliard de francs par an, moins d'un demi-point des recettes de la
+Direction générale des impôts (@sec-patente-rendement).
 <!-- RECHERCHE patente-rendement : rendement de la patente et de l'impôt synthétique (voir
 docs/notes/depouillement-patente-synthetique.md, § 5) -->
 
@@ -794,12 +795,21 @@ art. 11 ; @mali2026ord022]. C'est un impôt distinct, qui n'est pas présenté d
 
 ### Le rendement {#sec-patente-rendement-montants}
 
-Le produit de la patente et celui de l'impôt synthétique ne sont pas chiffrés : aucune série n'est
-identifiée dans le tableau des opérations financières de l'État, dans les lois de règlement ni dans
-les comptes des collectivités. Seuls des montants ponctuels figurent dans les rapports du
-Vérificateur général, qui relèvent des irrégularités sans constituer une série. Le poids de ces
-impôts dans les recettes de l'État, du produit intérieur brut ou des budgets locaux n'est donc pas
-établi.
+Le produit de la patente n'est pas chiffré : aucune série n'est identifiée dans le tableau des
+opérations financières de l'État, dans les lois de règlement ni dans les comptes des collectivités.
+Seuls des montants ponctuels figurent dans les rapports du Vérificateur général, qui relèvent des
+irrégularités sans constituer une série. Le poids de la patente dans les recettes de l'État, du
+produit intérieur brut ou des budgets locaux n'est donc pas établi.
+
+L'impôt synthétique est chiffré pour cinq années par le bulletin fiscal annuel de la Direction
+générale des impôts, qui le compte parmi ses recettes du budget national : 1,33 milliard de francs
+en 2011, 1,22 en 2012 et en 2013, 1,88 en 2014 et 1,44 en 2015, sur des recettes de la direction
+qui passent de 426 à 631 milliards [@maliDgi2016bulletin2015, tableau 8, p. 16]. En 2015, il est le
+moins productif des impôts qu'elle perçoit, avec 0,23 % de ses recettes
+[@maliDgi2016bulletin2015, tableau 5, p. 14]. La hausse de 2014 coïncide avec l'année du plafond de
+50 millions (@sec-patente-synthetique-2014) ; le bulletin ne l'explique pas et, faute de date d'effet
+établie pour la réforme, elle ne lui est pas attribuée ici. Aucune série n'est identifiée avant 2011
+ni après 2015.
 <!-- RECHERCHE patente-rendement : rendement de la patente et de l'impôt synthétique (voir
 docs/notes/depouillement-patente-synthetique.md, § 5) -->
 <!-- TODO (données) : série du rendement (part des recettes de l'État, puis du PIB par segments de
