@@ -163,6 +163,72 @@
     - 'Recoupement (verify-all, cross-checks) : contrôle ml.pib_nominal à 1 % près à partir de 2014 (rupture : jusqu''en 2013 segment ancienne base 1997, inférieur d''environ 16 %) ; écart maximal constaté 0,81 % (2014), 26/12/2026.'
     - 'Défaut de la source (constaté le 26/12/2026 dans le fichier DBnomics A_3, millésime 2025-03-19) : les valeurs 1985-1987 (551,4 ; 586,9 ; 590,3) répètent exactement celles de 1982-1984. Ne rien tirer de cette série sur 1982-1988 ; avant 1985, EDEN peut aussi être décalé d''un ou deux ans (constat ivoirien) : comparaison aux croissances WDI non concluante.'
 
+- id: ml.pib_nominal_undata_scn68_s10
+  titre: PIB nominal, SCN 1968 (UNdata, série 10)
+  unite: milliards FCFA
+  perimetre: Mali
+  frequence: A
+  base: "SCN 1968, année de base non indiquée (série UNdata 10)"
+  famille: pib_nominal_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Mali, série 10
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-pib-nominal-undata-scn68-s10.csv. 1970-1980.'
+    - 'UNdata rediffuse les comptes transmis par le Mali à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base. Écrite par scripts/undata_pib.py (contrôles : data/controles/ml-pib-undata-controles.csv).'
+    - 'La somme des emplois est inférieure au PIB de 10 à 13 % sur 1972-1980 (écart non expliqué par la source). Les années 1970-1973 reprennent les valeurs qu''EDEN attribue à 1967-1970 (décalage d''EDEN, constat core-uemoa du 26/12/2026).'
+
+- id: ml.pib_nominal_undata_scn68_s20
+  titre: PIB nominal, SCN 1968, base 1987 (UNdata, série 20)
+  unite: milliards FCFA
+  perimetre: Mali
+  frequence: A
+  base: "SCN 1968, base 1987 (série UNdata 20)"
+  famille: pib_nominal_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Mali, série 20
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-pib-nominal-undata-scn68-s20.csv. 1981-2014. Année de base lue dans la colonne « Base Year » de la table 1.2.'
+    - 'UNdata rediffuse les comptes transmis par le Mali à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base. Écrite par scripts/undata_pib.py (contrôles : data/controles/ml-pib-undata-controles.csv).'
+    - 'Chevauche la série 100 sur 1990-2014 : rapport série 100 / série 20 de 1,065 à 1,227.'
+
+- id: ml.pib_nominal_undata_scn93
+  titre: PIB nominal, SCN 1993, base 1997 (UNdata, série 100)
+  unite: milliards FCFA
+  perimetre: Mali
+  frequence: A
+  base: "SCN 1993, base 1997 (série UNdata 100)"
+  famille: pib_nominal_long
+  sources:
+    - nom: UNdata, National Accounts Official Country Data, table 1.1 (groupe 101), Mali, série 100
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-pib-nominal-undata-scn93.csv. 1990-2023.'
+    - 'UNdata rediffuse les comptes transmis par le Mali à la Division de statistique des Nations unies. Série brute, dans sa base, jamais raccordée : n''en tirer ni croissance ni ratio à travers un changement de base. Écrite par scripts/undata_pib.py (contrôles : data/controles/ml-pib-undata-controles.csv).'
+    - 'Égale à l''ancienne base d''EDEN (ml.pib_nominal_eden_long) sur 1990-2013 à 0,1 % près, sauf 1993 et 1995 (−0,8 % et −0,6 %). Chevauche la base 2015 de l''INSTAT sur 1990-2023 : rapport base 2015 / série 100 de 1,171 à 1,200. Sur 2019-2023, les emplois publiés ne correspondent pas au PIB de la série (défaut de la source). La série 1000 de la même table (SCN 2008, 2004-2025) est la base 2015 de l''INSTAT (ml.pib_nominal) à l''arrondi.'
+
+- id: ml.pib_nominal_normalisation
+  titre: PIB nominal de normalisation (base officielle la plus récente pour chaque année)
+  unite: milliards FCFA
+  perimetre: Mali
+  frequence: A
+  base: "par période (colonne base) : 2015 sur 1980-2025, SCN 1968 (série UNdata 10) sur 1970-1979"
+  famille: pib_nominal_normalisation
+  sources:
+    - nom: INSTAT, comptes nationaux SCN 2008 base 2015, 1980-2023 (classeur du 2026-01-21)
+      url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx
+      consulte_le: 2026-12-04
+    - nom: UNdata, National Accounts Official Country Data, table 1.1, Mali (série 10)
+      url: https://data.un.org/Data.aspx?d=SNA&f=group_code%3a101%3bcountry_code%3a466
+      consulte_le: 2026-12-22
+  caveats:
+    - 'Snapshot data/seriescache/ml-pib-nominal-normalisation.csv, écrit par scripts/undata_pib.py. Dénominateur des ratios au PIB (règle Q87 a du 26/12/2026) : chaque année prend la base officielle la plus récente qui la couvre, sans coefficient de raccord. La base 2015 de l''INSTAT, rétropolée jusqu''en 1980, couvre tout à partir de 1980 ; les séries 100 et 20 n''y entrent donc pas.'
+    - 'Rupture 1979-1980 : en 1980, la base 2015 dépasse la série 10 de 90 % (571,4 contre 300,6). Aucun ratio ni aucune croissance ne se compare d''un côté à l''autre de la rupture.'
+
 - id: ml.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
   unite: milliards FCFA

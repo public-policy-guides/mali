@@ -279,12 +279,12 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "ea849798e996100d39de249be20a921e4dbb5e2a",
-   "empreinte_cellules": "84cd2393350e4f4aab5d835f2ed798cc1d07dcca",
-   "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
-   "figures": 4,
-   "mots_prose": 2431,
-   "n_cellules": 482,
+   "empreinte": "71c39ca2ceda3180aec8742d592baf52debbfee2",
+   "empreinte_cellules": "1afa04df40f4b86c0e6b4a8d8209935cf00a2a6e",
+   "empreinte_titres": "ebdb22f0e09e8f3706a5a7f8bd67a3b32e9b6d66",
+   "figures": 5,
+   "mots_prose": 3133,
+   "n_cellules": 767,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
@@ -292,7 +292,8 @@
     "A.2 Rendement des recettes fiscales rapporté au PIB",
     "A.3 Recettes totales de l'État rapportées au PIB",
     "A.4 Les bases successives",
-    "A.5 Vision longue période : trois séries non raccordées",
+    "A.5 Le PIB sur longue période : toutes les bases ensemble",
+    "A.6 Vision longue période : trois séries non raccordées",
     "Limites des séries",
     "Base documentaire"
    ]
