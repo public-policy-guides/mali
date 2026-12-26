@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "non-salariés et régimes universels"
 ```
 
-Ce chapitre traite du régime des **non-salariés et régimes universels**.
+Ce chapitre traite du régime des **non-salariés et régimes universels**. La loi n°99-047 du 28 décembre 1999 institue l'assurance volontaire à certains régimes de prévoyance sociale [@mali1999loi047] ; la loi n°2018-074 du 31 décembre 2018 institue le régime d'assurance maladie universelle [@mali2018loi074].
 
 ## L'état du droit
 

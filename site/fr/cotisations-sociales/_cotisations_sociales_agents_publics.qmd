@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics**.
+Ce chapitre traite du régime des **agents publics**. Leurs cotisations de retraite relèvent, depuis le 1^er^ janvier 2019, du Code des pensions des fonctionnaires, des militaires et des parlementaires [@mali2018loi053] ; la loi n°2017-020 du 12 juin 2017 institue pour les fonctionnaires, les militaires et les parlementaires une branche de prévention et de réparation des accidents du travail et des maladies professionnelles [@mali2017loi020].
 
 ## L'état du droit
 

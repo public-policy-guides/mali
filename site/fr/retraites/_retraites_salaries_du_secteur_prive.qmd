@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**.
+Ce chapitre traite du régime des **salariés du secteur privé**, géré par l'Institut national de prévoyance sociale (INPS). Les conditions d'ouverture et le calcul de la pension relèvent du Code de prévoyance sociale, dont la loi n°03-036 du 30 décembre 2003 réécrit les articles 143 à 157 [@mali2003loi036] ; l'âge de la retraite est fixé dans le Code du travail par la loi n°03-037 du même jour [@mali2003loi037].
 
 ## L'état du droit
 

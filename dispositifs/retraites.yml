@@ -47,11 +47,13 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale
+        cle: mali2003loi036
         article: art. 143, 144, 145, 147, 148, 150, 154, 156 et 157 nouveaux
         jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 3-4
         fascicule: mali-2004-01
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
       - titre: Loi n°03-037 du 30 décembre 2003 portant modification du Code du travail
+        cle: mali2003loi037
         article: art. L.60 nouveau ; art. 2 (effet au 1er janvier 2003)
         jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 4
         fascicule: mali-2004-01
@@ -188,11 +190,13 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, des militaires et des parlementaires
+        cle: mali2018loi053
         article: art. 1er-2, 13-22, 30-33, 73-74, 103-104, 138-143
         jo: J.O. de la République du Mali n°32 du 14 septembre 2018, p. 1275-1287
         fascicule: mali-2018-32
         url: https://sgg-mali.ml/JO/2018/mali-jo-2018-32.pdf
       - titre: Décret n°2018-0707/P-RM du 4 septembre 2018 fixant les paramètres techniques du Code des pensions
+        cle: mali2018dec0707
         article: art. 4, 5, 6 et 9 (effet au 1er janvier 2019)
         jo: J.O. de la République du Mali n°39 du 26 octobre 2018, p. 1545-1546
         fascicule: mali-2018-39

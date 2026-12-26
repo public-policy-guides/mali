@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "prestations-familiales.yml")
 ```
 
-Les **prestations familiales** — allocations familiales, prestations de maternité — sont servies par les caisses de sécurité sociale et financées par les cotisations patronales.
+Les **prestations familiales** — allocations familiales, prestations de maternité — sont servies par les caisses de sécurité sociale et financées par les cotisations patronales. Le taux des allocations familiales est fixé par décret : décret n°08-530/P-RM du 18 septembre 2008 [@mali2008dec530], puis décret n°2015-0362/P-RM du 19 mai 2015 [@mali2015dec0362].
 
 ## L'état du droit
 

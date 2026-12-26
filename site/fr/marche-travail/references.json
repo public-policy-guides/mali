@@ -456,6 +456,44 @@
           ]
         ]
       }
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2004dec253",
+      "title": "Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            7,
+            5
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°20 du 20 juillet 2004",
+      "page": "792-793",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-20.pdf",
+      "title-short": "Décret n° 04-253/P-RM du 5 juillet 2004"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2015dec0363",
+      "title": "Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            5,
+            19
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°25 du 29 mai 2015",
+      "page": "972-973",
+      "URL": "https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf",
+      "title-short": "Décret n° 2015-0363/P-RM du 19 mai 2015"
     }
   ]
 }
