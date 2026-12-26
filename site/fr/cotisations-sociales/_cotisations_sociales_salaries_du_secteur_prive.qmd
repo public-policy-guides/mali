@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre traite du régime des **salariés du secteur privé**.
+Ce chapitre traite du régime des **salariés du secteur privé**. Depuis le 26 octobre 2010, ils cotisent à l'assurance maladie obligatoire, instituée par la loi n°09-015 du 26 juin 2009 [@mali2009loi015], aux taux fixés par le décret n°10-578/P-RM du 26 octobre 2010 [@mali2010dec578].
 
 ## L'état du droit
 

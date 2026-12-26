@@ -8,7 +8,7 @@ from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
 ```
 
-Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers.
+Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers : le décret n°04-253/P-RM du 5 juillet 2004 fixe un montant unique [@mali2004dec253] ; le décret n°2015-0363/P-RM du 19 mai 2015 le porte à 35 000 FCFA au 1^er^ janvier 2015, puis à 40 000 FCFA au 1^er^ janvier 2016 [@mali2015dec0363].
 
 ## Le montant dans le temps
 

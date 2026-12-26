@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "retraites.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre traite du régime des **agents publics**.
+Ce chapitre traite du régime des **agents publics** : fonctionnaires, militaires et parlementaires. Depuis le 1^er^ janvier 2019, il relève du Code des pensions institué par la loi n°2018-053 du 11 juillet 2018 [@mali2018loi053], dont le décret n°2018-0707/P-RM du 4 septembre 2018 fixe les paramètres techniques [@mali2018dec0707].
 
 ## L'état du droit
 

@@ -456,6 +456,82 @@
           ]
         ]
       }
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2003loi036",
+      "title": "Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            12,
+            30
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°1 du 10 janvier 2004",
+      "page": "3-4",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf",
+      "title-short": "Loi n° 03-036 du 30 décembre 2003"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2003loi037",
+      "title": "Loi n°03-037 du 30 décembre 2003 portant modification du Code du travail",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            12,
+            30
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°1 du 10 janvier 2004",
+      "page": "4",
+      "URL": "https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf",
+      "title-short": "Loi n° 03-037 du 30 décembre 2003"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2018loi053",
+      "title": "Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, des militaires et des parlementaires",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            7,
+            11
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°32 du 14 septembre 2018",
+      "page": "1275-1287",
+      "URL": "https://sgg-mali.ml/JO/2018/mali-jo-2018-32.pdf",
+      "title-short": "Loi n° 2018-053 du 11 juillet 2018"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2018dec0707",
+      "title": "Décret n°2018-0707/P-RM du 4 septembre 2018 fixant les paramètres techniques du Code des pensions",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            4
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°39 du 26 octobre 2018",
+      "page": "1545-1546",
+      "URL": "https://sgg-mali.ml/JO/2018/mali-jo-2018-39.pdf",
+      "title-short": "Décret n° 2018-0707/P-RM du 4 septembre 2018"
     }
   ]
 }

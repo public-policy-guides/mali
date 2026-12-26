@@ -84,6 +84,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale
+        cle: mali2003loi036
         article: art. 145, 148, 154 et suivants (nouveaux)
         jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 3-4
         fascicule: mali-2004-01
@@ -110,6 +111,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Décret n°08-530/P-RM du 18 septembre 2008 portant fixation du taux des allocations familiales
+        cle: mali2008dec530
         article: art. 1er
         jo: J.O. de la République du Mali n°44 du 31 octobre 2008, p. 1728-1729
         fascicule: mali-2008-44
@@ -131,6 +133,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Décret n°2015-0362/P-RM du 19 mai 2015 fixant le taux des allocations familiales
+        cle: mali2015dec0362
         article: art. 1er et 2
         jo: J.O. de la République du Mali n°25 du 29 mai 2015, p. 972
         fascicule: mali-2015-25

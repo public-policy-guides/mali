@@ -33,7 +33,3 @@ langue = "fr"
 quarto_version = "1.6.39"
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
-
-[recette]
-# Transition (core #197, Q76 a) : volumes sans aucune clé [@…], tolérés par uncited-volumes. À résorber (backlog).
-uncited_volumes_allowed = ["site/fr/cotisations-sociales", "site/fr/marche-travail", "site/fr/retraites"]

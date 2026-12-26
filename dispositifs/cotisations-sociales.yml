@@ -32,6 +32,7 @@ etapes:
           décret n°04-567/P-RM (J.O. n°09 du 31 mars 2005, p. 328). Taux par branche, partage et plafond
           à reconstituer sur le Code et son décret de taux.
       - titre: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale
+        cle: mali2003loi036
         article: art. unique (art. 143 à 157 nouveaux — pensions ; aucun taux de cotisation)
         jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 3-4
         fascicule: mali-2004-01
@@ -40,6 +41,7 @@ etapes:
         jo: J.O. de la République du Mali n°06 du 28 février 2006, p. 208
         fascicule: mali-2006-06
       - titre: Décret n°10-578/P-RM du 26 octobre 2010 fixant le taux de cotisations du régime de l'AMO
+        cle: mali2010dec578
         article: art. 5, al. 2 (« les 2 % versés par les employeurs au titre de la branche protection contre la maladie servie par l'INPS avant l'instauration de l'AMO »)
         jo: J.O. de la République du Mali n°48 du 26 novembre 2010, p. 1894
         fascicule: mali-2010-48
@@ -59,6 +61,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS
+        cle: mali1999loi047
         article: art. 1er, 2 et 4
         jo: J.O. de la République du Mali n°04 du 10 février 2000, p. 129
         fascicule: mali-2000-04
@@ -88,6 +91,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°09-015 du 26 juin 2009 portant institution du régime d'assurance maladie obligatoire
+        cle: mali2009loi015
         article: art. 44 (assiette) et 47 (précompte, employeur débiteur)
         jo: J.O. de la République du Mali n°30 du 24 juillet 2009, p. 1164, 1168-1169
         fascicule: mali-2009-30
@@ -96,6 +100,7 @@ etapes:
         jo: J.O. de la République du Mali n°47 du 20 novembre 2009, p. 1858, 1867
         fascicule: mali-2009-47
       - titre: Décret n°10-578/P-RM du 26 octobre 2010 fixant le taux de cotisations du régime de l'AMO
+        cle: mali2010dec578
         article: art. 3 à 7
         jo: J.O. de la République du Mali n°48 du 26 novembre 2010, p. 1894
         fascicule: mali-2010-48
@@ -114,6 +119,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°2018-074 du 31 décembre 2018 portant institution du régime d'assurance maladie universelle
+        cle: mali2018loi074
         article: art. 40-41
         jo: J.O. de la République du Mali n°32 du 11 décembre 2020, p. 1288, 1293
         fascicule: mali-2020-32
@@ -161,10 +167,12 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, des militaires et des parlementaires
+        cle: mali2018loi053
         article: art. 5 (abondement), 6 et 41 (retenue, taux par décret)
         jo: J.O. de la République du Mali n°32 du 14 septembre 2018, p. 1275-1276, 1279
         fascicule: mali-2018-32
       - titre: Décret n°2018-0707/P-RM du 4 septembre 2018 fixant les paramètres techniques du Code des pensions
+        cle: mali2018dec0707
         article: art. 2, 3, 7 et 9 (effet au 1er janvier 2019)
         jo: J.O. de la République du Mali n°39 du 26 octobre 2018, p. 1545-1546
         fascicule: mali-2018-39
@@ -187,6 +195,7 @@ etapes:
     statut: verifie
     textes:
       - titre: Loi n°2017-020 du 12 juin 2017 instituant la branche de prévention et de réparation des AT/MP applicable aux fonctionnaires, militaires et parlementaires
+        cle: mali2017loi020
         article: art. 8 à 10
         jo: J.O. de la République du Mali n°26 du 30 juin 2017, p. 1018-1020
         fascicule: mali-2017-26
