@@ -150,6 +150,9 @@
   frequence: A
   base: "segments EDEN (voir la colonne base du cache)"
   famille: pib_nominal_long
+  controle_de: ml.pib_nominal
+  tolerance: 1.0
+  rupture: 2014
   sources:
     - nom: BCEAO EDEN via DBnomics (tableau A_3, série DDDSR1015A0BP, millésime 2025-03-19)
       url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_3_PIB_ET_SES_EMPLOIS_EN_VALEUR_NOMINALE.csv
@@ -157,6 +160,7 @@
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : jusqu''en 2013 ancienne base 1997 (SCN 93), non rebasée ; 2014-2024 base 2015 (saut 2013-2014 : 6 541 → 8 366). La série principale ml.pib_nominal (INSTAT, base 2015 dès 1980) est à préférer.'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
+    - 'Recoupement (verify-all, cross-checks) : contrôle ml.pib_nominal à 1 % près à partir de 2014 (rupture : jusqu''en 2013 segment ancienne base 1997, inférieur d''environ 16 %) ; écart maximal constaté 0,81 % (2014), 26/12/2026.'
 
 - id: ml.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
@@ -165,12 +169,15 @@
   frequence: A
   base: "raccord Banque mondiale"
   famille: pib_nominal_long
+  controle_de: ml.pib_nominal
+  tolerance: 3.5
   sources:
     - nom: Banque mondiale, WDI NY.GDP.MKTP.CN (mise à jour 2026-11-11)
       url: https://api.worldbank.org/v2/country/MLI/indicator/NY.GDP.MKTP.CN?format=json&per_page=100
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-wdi.csv. 1967-2025. 1980-2023 = INSTAT base 2015 (ml.pib_nominal) à l''unité ; avant 1980, raccord Banque mondiale ; 2024-2025 : estimations, à ne pas prendre (≠ somme des trimestres INSTAT).'
+    - 'Recoupement (verify-all, cross-checks) : contrôle ml.pib_nominal, tolérance 3,5 % imposée par 2024-2025 (WDI : estimations ; ml.pib_nominal : somme des trimestres INSTAT ; écarts +2,16 % et −3,47 %) ; 1980-2023 identiques, 26/12/2026.'
 
 - id: ml.pib_nominal_weo
   titre: PIB nominal, série longue FMI (WEO avril 2026)
@@ -179,12 +186,15 @@
   frequence: A
   base: "FMI WEO avril 2026"
   famille: pib_nominal_long
+  controle_de: ml.pib_nominal
+  tolerance: 2.5
   sources:
     - nom: FMI, World Economic Outlook avril 2026 (NGDP), API SDMX
       url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Proche de l''INSTAT base 2015 mais pas identique (2010 : 6 149 contre 6 289).'
+    - 'Recoupement (verify-all, cross-checks) : contrôle ml.pib_nominal à 2,5 % près ; écart maximal constaté 2,22 % (2010), 26/12/2026.'
 
 - id: ml.cn_instat_agregats
   titre: Comptes nationaux INSTAT — valeur ajoutée par branche, PIB et emplois du PIB (base 2015, SCN 2008)
