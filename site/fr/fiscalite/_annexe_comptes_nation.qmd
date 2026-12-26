@@ -218,8 +218,16 @@ une croissance ou un ratio d'un segment à l'autre.
 # Figure commune aux dépôts UEMOA (ppg_core_uemoa.figures, factorisée le 2026-12-05).
 from ppg_core_uemoa.figures import nominal_gdp_long
 
-Markdown(nominal_gdp_long("ml", "du Mali"))
+Markdown(nominal_gdp_long(
+    "ml", "du Mali", eden_from=1990,
+    eden_cut_reason=("avant 1990, la série EDEN n'est pas cohérente (années décalées, "
+                     "bloc 1982-1984 dupliqué)")))
 ```
+
+La série de la BCEAO n'est tracée qu'à partir de 1990 : avant, ses valeurs de 1985 à 1987 (551,4 ;
+586,9 et 590,3 milliards) reprennent exactement celles de 1982 à 1984 (édition de mars 2025). Sur
+ces années, la série de la Banque mondiale, qui reprend à l'identique celle de l'INSTAT à partir de
+1980, est à préférer.
 
 ## Limites des séries {.unnumbered}
 
