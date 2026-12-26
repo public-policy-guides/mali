@@ -161,6 +161,7 @@
     - 'Snapshot data/seriescache/ml-pib-nominal-eden-long.csv. 1960-2024. Segments (colonne base) : jusqu''en 2013 ancienne base 1997 (SCN 93), non rebasée ; 2014-2024 base 2015 (saut 2013-2014 : 6 541 → 8 366). La série principale ml.pib_nominal (INSTAT, base 2015 dès 1980) est à préférer.'
     - 'Comporte des ruptures de base : n''en tirer ni croissance ni ratio à travers un changement de segment.'
     - 'Recoupement (verify-all, cross-checks) : contrôle ml.pib_nominal à 1 % près à partir de 2014 (rupture : jusqu''en 2013 segment ancienne base 1997, inférieur d''environ 16 %) ; écart maximal constaté 0,81 % (2014), 26/12/2026.'
+    - 'Défaut de la source (constaté le 26/12/2026 dans le fichier DBnomics A_3, millésime 2025-03-19) : les valeurs 1985-1987 (551,4 ; 586,9 ; 590,3) répètent exactement celles de 1982-1984. Ne rien tirer de cette série sur 1982-1988 ; avant 1985, EDEN peut aussi être décalé d''un ou deux ans (constat ivoirien) : comparaison aux croissances WDI non concluante.'
 
 - id: ml.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
