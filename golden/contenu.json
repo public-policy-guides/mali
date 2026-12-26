@@ -182,7 +182,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "754f41c6779108b4aabbbf3bb02b184b66f826ec",
    "figures": 0,
-   "mots_prose": 2543,
+   "mots_prose": 2544,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -283,7 +283,7 @@
    "empreinte_cellules": "5f75d6371f1898f8814b3703600ab97302d58583",
    "empreinte_titres": "bd23064c096f23a2d99a48bc5a0244d843c1dabb",
    "figures": 4,
-   "mots_prose": 2203,
+   "mots_prose": 2291,
    "n_cellules": 517,
    "titres": [
     "Table des matières",
@@ -532,8 +532,8 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "c9b342495f3f4e6e6ef3d2fee93c289728938c33",
-   "empreinte_cellules": "e9a64fb5a1d60ec4c58127fc897c9f51856f7587",
+   "empreinte": "2b4b91d626453e7ed7c4b97c069f8218b69077f9",
+   "empreinte_cellules": "69b5bbf3fd1abbfdfece658847e7b8c3e95cf786",
    "empreinte_titres": "9f3b69abbdee0a66139bbb9d88dcb714404a03d6",
    "figures": 1,
    "mots_prose": 586,
