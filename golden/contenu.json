@@ -51,7 +51,7 @@
    "empreinte_cellules": "ba881eb7015ae55020678e2358f8c83052cd7ba0",
    "empreinte_titres": "dca5525c7ad950bad2498ad71b25817b18f17c55",
    "figures": 4,
-   "mots_prose": 6066,
+   "mots_prose": 6055,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -240,7 +240,7 @@
    "empreinte_cellules": "5d3e9e6431c45068324152c9e5544ec27283b5ed",
    "empreinte_titres": "7d7017af19987446646fb94c9138eacf7d6d4807",
    "figures": 0,
-   "mots_prose": 2570,
+   "mots_prose": 2559,
    "n_cellules": 135,
    "titres": [
     "Table des matières",
@@ -262,7 +262,7 @@
    "empreinte_cellules": "1ee35ade196da030a08a28798b2c482d28dc5e9b",
    "empreinte_titres": "ede1a89bf294145e7d83b5f3b28db496cd519af1",
    "figures": 0,
-   "mots_prose": 1512,
+   "mots_prose": 1501,
    "n_cellules": 57,
    "titres": [
     "Table des matières",
@@ -280,7 +280,7 @@
    "empreinte_cellules": "87927afd13dc1a214a3102b108de5a6b7bbc752e",
    "empreinte_titres": "119cebbd9ae0a4033a7a443f433f9399ba79a358",
    "figures": 0,
-   "mots_prose": 2413,
+   "mots_prose": 2402,
    "n_cellules": 52,
    "titres": [
     "Table des matières",
@@ -385,7 +385,7 @@
    "empreinte_cellules": "f4733bdf0752fad614bf8359057dc19b251d4c5f",
    "empreinte_titres": "a4cbefaba41208f7410f945d990cd7c917d39fdc",
    "figures": 1,
-   "mots_prose": 2734,
+   "mots_prose": 2723,
    "n_cellules": 246,
    "titres": [
     "Table des matières",
@@ -565,7 +565,7 @@
    "empreinte_cellules": "a5bbf5030b15b24ecedb18f130419ee6b74c135d",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
    "figures": 5,
-   "mots_prose": 5472,
+   "mots_prose": 5461,
    "n_cellules": 695,
    "titres": [
     "Table des matières",
@@ -658,7 +658,7 @@
    "empreinte_cellules": "b863c7c4ceaf12c4b24de34cf044cc10ae46bb2a",
    "empreinte_titres": "37f33c2cf2af1e8aedc5f6b2d82c6e4193b5cb0b",
    "figures": 0,
-   "mots_prose": 467,
+   "mots_prose": 456,
    "n_cellules": 75,
    "titres": [
     "Table des matières",
@@ -913,7 +913,7 @@
    "empreinte_cellules": "50e6d020326c5b5a82e7ea5f4efe7568b142d518",
    "empreinte_titres": "b74750aa4f9009aead1e01542e224f8c0d201d0f",
    "figures": 2,
-   "mots_prose": 4020,
+   "mots_prose": 4009,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -938,7 +938,7 @@
    "empreinte_cellules": "db3a4e4df06bc3cd60b678d40f21d388cb10566d",
    "empreinte_titres": "7033f43807fea6c378a7b6c0b2bcc6a9e55507ea",
    "figures": 3,
-   "mots_prose": 4764,
+   "mots_prose": 4753,
    "n_cellules": 472,
    "titres": [
     "Table des matières",
@@ -976,8 +976,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "f066dd9b3c472b0f0d0b29005769ea6e344f7ab0",
-   "empreinte_cellules": "dc6b872acd121cb4d36bfdf68b717034a9d7a2ab",
+   "empreinte": "226b76006ee020c2a6879871b5392b5660d3f64d",
+   "empreinte_cellules": "f690400477c52f68b4c97dc89bccb8bf25db1a0c",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
