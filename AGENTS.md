@@ -15,3 +15,5 @@ questions à l'auteur, délégation, mémoire, données, mode autonome) et dans 
 - **Agents** : génériques du socle + propres au dépôt (`.pi/agents/herites/`), câblés par `socle.toml`
   (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors `herites/`,
   `.claude/agents/`, `opencode.json`).
+- **Publication d'openfisca-mali** sur PyPI : prévenir directement `deploy` par intercom (avec réveil), en plus de roadmap
+  (règle du 27/12) ; deploy monte la version sans attendre le relock du lundi.
