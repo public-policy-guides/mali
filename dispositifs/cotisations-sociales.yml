@@ -104,16 +104,19 @@ etapes:
         article: art. 44 (assiette) et 47 (précompte, employeur débiteur)
         jo: J.O. de la République du Mali n°30 du 24 juillet 2009, p. 1164, 1168-1169
         fascicule: mali-2009-30
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-30.pdf
       - titre: Décret n°09-552/P-RM du 12 octobre 2009 fixant les modalités d'application de la loi portant institution du régime d'AMO
         cle: mali2009dec552
         article: art. 106 (plancher SMIG), 110 (part ouvrière ≤ 50 %), 111 (taux par décret)
         jo: J.O. de la République du Mali n°47 du 20 novembre 2009, p. 1858, 1867
         fascicule: mali-2009-47
+        url: https://sgg-mali.ml/JO/2009/mali-jo-2009-47.pdf
       - titre: Décret n°10-578/P-RM du 26 octobre 2010 fixant le taux de cotisations du régime de l'AMO
         cle: mali2010dec578
         article: art. 3 à 7
         jo: J.O. de la République du Mali n°48 du 26 novembre 2010, p. 1894
         fascicule: mali-2010-48
+        url: https://sgg-mali.ml/JO/2010/mali-jo-2010-48.pdf
         note: Couche texte native ; date d'effet non précisée par le décret (date de publication au J.O. retenue).
 
   - periode: régime d'assurance maladie universelle (RAMU), depuis 2018-2022
@@ -217,11 +220,13 @@ etapes:
         article: art. 8 à 10
         jo: J.O. de la République du Mali n°26 du 30 juin 2017, p. 1018-1020
         fascicule: mali-2017-26
+        url: https://sgg-mali.ml/JO/2017/mali-jo-2017-26.pdf
       - titre: Décret n°2017-1001/P-RM du 20 décembre 2017 fixant les modalités d'application de la loi n°2017-020
         cle: mali2017dec1001
         article: art. 22-23
         jo: J.O. de la République du Mali n°52 du 29 décembre 2017, p. 2055
         fascicule: mali-2017-52
+        url: https://sgg-mali.ml/JO/2017/mali-jo-2017-52.pdf
         note: Date d'effet non précisée ; date de publication au J.O. retenue.
 
   # ---------------------------------------------------------------- Contributions annexes
@@ -245,6 +250,7 @@ etapes:
         article: art. 1er à 3 et 8
         jo: J.O. de la République du Mali n°35 du 28 décembre 2020, p. 1423-1424
         fascicule: mali-2020-35
+        url: https://sgg-mali.ml/JO/2020/mali-jo-2020-35.pdf
 
   - periode: apprentis, depuis 2024
     id: cs-apprentis-2024
@@ -261,3 +267,4 @@ etapes:
         article: art. A.7-1 nouveau
         jo: J.O. de la République du Mali n°30 du 27 décembre 2024, p. 1228
         fascicule: mali-2024-30
+        url: https://sgg-mali.ml/JO/2024/mali-jo-2024-30.pdf
