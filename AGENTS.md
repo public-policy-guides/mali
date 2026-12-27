@@ -1,24 +1,17 @@
 # Consignes pour les agents — repères socio-fiscaux (Mali)
 
-Renvois seulement : le contenu vit dans le README, les notes et le socle.
+Renvois et particularités du pays seulement. Les règles communes vivent dans `~/.pi/agent/AGENTS.md` (suivi, backlog,
+questions à l'auteur, délégation, mémoire, données, mode autonome) et dans les conventions du socle
+(`../core/docs/conventions/`, dont `rendre-compte.md`, `sources-citations-datation.md`, `socle-et-surcharges.md`).
 
-- **Démarrer une session** : `uv run --project ../../socle-socio-fiscal ppg-session start .`
-  (git du dépôt et de ses voisins, relais récents, taille de session ; réglages : `[session]` de
-  `socle.toml`).
-- **Backlog** : `docs/notes/backlog-2025-11-30.md`. Tout report y va, jamais seulement dans la conversation.
+- **Démarrer une session** : `uv run ppg-session start .` (réglages : `[session]` de `socle.toml`).
+- **Backlog** : `docs/notes/backlog-2025-11-30.md`.
 - **Présentation, installation, usage** : `README.md`.
-- Sources et corpus de la sous-région : `${POLICY_GUIDES_SOURCES}/west-africa` (registre, notes) ; droit
-  communautaire : `../core-uemoa` (dépôt `public-policy-guides/core-uemoa`, paquet `ppg_core_uemoa`).
+- **Sources de la sous-région** : `${POLICY_GUIDES_SOURCES}/west-africa` (registre, notes) ; corpus du *Journal officiel*
+  du Mali : `~/data/policy-guides-sources/official-gazettes/mali/corpus_cache.db` ; droit communautaire et comptes
+  nationaux UEMOA : `../core-uemoa` (paquet `ppg_core_uemoa`).
+- **Données d'enquêtes** (EHCVM, EMOP, ELIM) : notes d'analyse des lots dans le dépôt privé
+  `roadmap/docs/notes/donnees/mali/` (décision 3 b), jamais dans ce dépôt public.
 - **Agents** : génériques du socle + propres au dépôt (`.pi/agents/herites/`), câblés par `socle.toml`
-  (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors
-  `herites/`, `.claude/agents/`, `opencode.json`). Convention :
-  `../../socle-socio-fiscal/docs/conventions/socle-et-surcharges.md`.
-
-## Invariants
-
-- Toujours `uv run` pour Python.
-- Aucune affirmation sans source vérifiée.
-- Ne pas committer sans relecture humaine, sauf consigne explicite.
-- **Question à l'auteur** : l'inscrire aussitôt dans la file de décisions de roadmap
-  (`cd ../roadmap && uv run python decisions.py ajouter < bloc.yml`, puis `publier.py decisions.yml -m …`), pour qu'elle
-  apparaisse au tableau de bord ; un simple message intercom ne suffit pas. Le relais renvoie au numéro Q.
+  (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors `herites/`,
+  `.claude/agents/`, `opencode.json`).
