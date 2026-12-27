@@ -1,8 +1,9 @@
 ---
 name: juriste
-description: "Retrouve et lit au J.O. du Mali le texte qui prouve une disposition fiscale ou sociale datée. Méthode du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web.\n"
+description: "Retrouve et lit au Journal officiel du Mali le texte qui prouve une disposition fiscale ou sociale datée. Méthode du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

@@ -3,6 +3,7 @@ name: analyste-openfisca
 description: "Lit le modèle openfisca-mali (variables, paramètres, état) quand un chapitre ou un écart s'y rapporte. Méthode du socle plus les chemins du paquet malien et son statut vis-à-vis du dépôt-pays.\n"
 model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 

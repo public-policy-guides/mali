@@ -3,6 +3,7 @@ name: documentaliste
 description: "Cherche et date les sources maliennes (registres, corpus du J.O., notes) avant toute rédaction. Méthode du socle plus les registres, corpus et notes maliens à lire avant toute recherche.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 
