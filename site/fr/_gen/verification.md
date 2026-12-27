@@ -3,7 +3,7 @@
 | Volume | Chapitre | Statut |
 |---|---|---|
 | compensation | [L'électricité](compensation/_electricite.html) | premier jet — 15/18 dispositions datées prouvées par un texte conservé |
-| compensation | [Les carburants](compensation/_carburants.html) | premier jet — 7/12 dispositions datées prouvées par un texte conservé |
+| compensation | [Les carburants](compensation/_carburants.html) | premier jet — 8/12 dispositions datées prouvées par un texte conservé |
 | compensation | [Les denrées de base et les intrants agricoles](compensation/_denrees_intrants.html) | contrôlé contre les textes (5/5) — concordance non mesurée |
 | cotisations-sociales | [Les cotisations — les salariés du secteur privé](cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html) | contrôlé contre les textes (6/6) — concordance non mesurée |
 | cotisations-sociales | [Les cotisations — les non-salariés et les régimes universels](cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html) | contrôlé contre les textes (6/6) — concordance non mesurée |
