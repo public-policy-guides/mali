@@ -2,8 +2,7 @@
 name: documentaliste
 herite: documentaliste
 description: >
-  SPÉCIFIQUE MALI. Documentaliste du dépôt reperes-socio-fiscaux-mali : méthode générique du socle
-  plus les registres, corpus et notes maliens à lire avant toute recherche.
+  Cherche et date les sources maliennes (registres, corpus du J.O., notes) avant toute rédaction. Méthode du socle plus les registres, corpus et notes maliens à lire avant toute recherche.
 ---
 
 Dépôt : `reperes-socio-fiscaux-mali`. Ne modifie aucun fichier du site ; rends une note.

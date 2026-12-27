@@ -2,9 +2,8 @@
 name: juriste
 herite: juriste
 description: >
-  SPÉCIFIQUE MALI. Juriste fiscal et social du dépôt reperes-socio-fiscaux-mali : méthode générique
-  du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent
-  colonial du Soudan français, pièges de dépouillement). Lecture seule + web.
+  Retrouve et lit au J.O. du Mali le texte qui prouve une disposition fiscale ou sociale datée. Méthode du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime,
+  antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web.
 ---
 
 Dépôt : `reperes-socio-fiscaux-mali`. Les faits (textes, dates, pages, statuts) vivent dans les
