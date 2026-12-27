@@ -717,16 +717,16 @@ d'incidence distributive de la subvention à EDM-SA n'est identifiée ; les trav
 Mali traitent de la viabilité financière de l'opérateur.
 
 **Ce que dit la théorie.** Deux résultats, chacun sous ses hypothèses. Le premier est un
-indicateur de ciblage, noté $\Phi$ : la part de la subvention reçue par les ménages pauvres divisée
+[indicateur de ciblage](#g-indicateur-de-ciblage), noté $\Phi$ : la part de la subvention reçue par les ménages pauvres divisée
 par la part de ces ménages dans la population ; au-dessus de 1, la subvention est progressive, en
 dessous, régressive. Komives et al. décomposent $\Phi$ en facteurs d'accès (raccordement des
 pauvres au réseau), de ciblage, de taux de subvention et de quantités consommées, en mesurant
 l'incidence moyenne des avantages, sans réaction des comportements
 [@komives-foster-halpern-wodon-2005-utility-subsidies, pp. 56-57]. Ils en concluent que réduire la
-taille de la première tranche dite « lifeline » « would have very limited effect on the targeting
+taille de la première tranche dite « [lifeline](#g-tranche-lifeline) » « would have very limited effect on the targeting
 performance of consumption subsidies » [@komives-foster-halpern-wodon-2005-utility-subsidies, p. 6]. Le
 second porte sur l'opérateur : lorsqu'il dépend de transferts publics négociés au budget, ses
-dirigeants « experience a soft budget constraint that undermines incentives to manage resources
+dirigeants « experience a [soft budget constraint](#g-contrainte-budgetaire-molle) that undermines incentives to manage resources
 efficiently », et une partie de la subvention peut se perdre en surcoûts au lieu de baisser les
 prix ; les auteurs citent le cas du service de l'eau d'Hyderabad, en Inde, où environ 40 % du
 transfert est absorbé en 2001 par des surcoûts de main-d'œuvre
@@ -747,7 +747,7 @@ progressifs) pour 37 subventions à la consommation d'électricité, 0,84 pour 1
 alimentaires et 1,53 (plage 0,40-3,47, 82 % de cas progressifs) pour 28 transferts monétaires
 [@komives-foster-halpern-wodon-2005-utility-subsidies, p. 139]. Pour 39 pays d'Afrique
 subsaharienne, en 2013-2014, Trimble et al. estiment à partir des états financiers des opérateurs
-un déficit quasi budgétaire (le coût caché d'un opérateur public, né de la sous-tarification, des
+un [déficit quasi budgétaire](#g-deficit-quasi-budgetaire) (le coût caché d'un opérateur public, né de la sous-tarification, des
 pertes et du défaut de recouvrement) de 1,5 % du PIB en moyenne, et plus de 5 % dans
 plusieurs pays ; seuls les Seychelles et l'Ouganda ont alors un secteur viable
 [@trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits]. Les pertes techniques et

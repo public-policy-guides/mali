@@ -674,9 +674,9 @@ règlement) pour une série longue. -->
 
 Cette section résume ce que la littérature économique dit de la modération des prix des
 carburants. Trois questions s'y posent : à qui profite une subvention ou une baisse de taxe sur les
-carburants, compte tenu de ses effets indirects sur le transport et les autres prix ; que coûte, en
+carburants, compte tenu de ses [effets indirects](#g-effets-indirects) sur le transport et les autres prix ; que coûte, en
 recettes et en volatilité, une modération discrétionnaire comparée à une indexation automatique des
-prix avec lissage ; et ce que l'on sait des épisodes de réforme. Les études maliennes, toutes
+prix avec [lissage](#g-lissage-des-prix) ; et ce que l'on sait des épisodes de réforme. Les études maliennes, toutes
 conduites par des économistes du Fonds monétaire international, s'arrêtent à 2012.
 
 **Ce que dit la théorie.** Deux résultats, chacun sous ses hypothèses. Le premier porte sur le
@@ -692,8 +692,8 @@ qu'un lissage par formule évite de laisser les prix fixes longtemps, au prix de
 croissants, et qu'une transmission complète des cours à moyen terme est nécessaire aux objectifs
 budgétaires [@coady-arze-del-granado-et-al-2012-automatic-pricing, p. 7].
 
-**Ce que mesure l'empirique.** Une synthèse d'études d'incidence de 32 pays en développement,
-publiées jusqu'en 2014, qui additionnent effets directs et indirects, trouve que le quintile le plus
+**Ce que mesure l'empirique.** Une synthèse d'études d'[incidence distributive](#g-incidence-distributive) de 32 pays en développement,
+publiées jusqu'en 2014, qui additionnent effets directs et indirects, trouve que le [quintile](#g-quintile) le plus
 riche reçoit en moyenne plus de six fois le montant de subvention du quintile le plus pauvre ; le
 rapport va de 12 pour le gaz de pétrole liquéfié à 27 pour l'essence ; pour l'essence, plus de
 83 % des avantages reviennent aux 40 % les plus riches. Transférer un dollar aux 40 % les plus pauvres coûte

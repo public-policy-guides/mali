@@ -128,6 +128,14 @@ Contrat du 21 novembre 2000, approuvé par le décret n°00-580/P-RM, par lequel
 
 *Voir aussi :* [Commission de régulation de l'électricité et de l'eau](#g-cree), [Subvention d'exploitation](#g-subvention-exploitation).
 
+## Contrainte budgétaire molle {#g-contrainte-budgetaire-molle}
+
+Situation d'un opérateur dont les transferts publics, négociés au budget, affaiblissent l'incitation à gérer ses ressources efficacement ; une partie de la subvention peut alors se perdre en surcoûts.
+
+*Synonymes :* soft budget constraint.
+
+*Voir aussi :* [Déficit quasi budgétaire](#g-deficit-quasi-budgetaire).
+
 ## Contribution des patentes {#g-patente}
 
 Impôt annuel et personnel dû par toute personne exerçant au Mali un commerce, une industrie ou une profession, composé d'un droit fixe tiré d'un tarif et d'un droit proportionnel à la valeur locative des locaux. Son produit revient aux collectivités territoriales.
@@ -141,6 +149,14 @@ Impôt annuel et personnel dû par toute personne exerçant au Mali un commerce,
 Prélèvement proportionnel à la rémunération, versé par l'employeur et, pour une part, par le salarié, qui ouvre des droits à des prestations : allocations familiales, soins, pensions, réparation des accidents du travail.
 
 *Voir aussi :* [Assiette de cotisation](#g-assiette), [Institut national de prévoyance sociale](#g-inps), [Assurance maladie obligatoire](#g-assurance-maladie-obligatoire).
+
+## Déficit quasi budgétaire {#g-deficit-quasi-budgetaire}
+
+Coût caché d'un opérateur public, estimé à partir de ses comptes : il provient de la sous-tarification, des pertes techniques, du défaut de recouvrement et des effectifs excédentaires, et n'est pas la subvention versée par l'État.
+
+*Synonymes :* déficit quasi fiscal.
+
+*Voir aussi :* [Contrainte budgétaire molle](#g-contrainte-budgetaire-molle).
 
 ## Droit fixe {#g-droit-fixe}
 
@@ -162,11 +178,27 @@ Propriété du forfait de l'impôt synthétique : son paiement libère l'exploit
 
 *Voir aussi :* [Impôt synthétique](#g-impot-synthetique).
 
+## Effets indirects (d'un prix de l'énergie) {#g-effets-indirects}
+
+Répercussion d'une variation du prix d'un carburant sur les prix des autres biens et services, notamment le transport, qui s'ajoute à l'effet direct sur la dépense de carburant des ménages.
+
+*Synonymes :* effets de second tour.
+
+*Voir aussi :* [Incidence distributive](#g-incidence-distributive).
+
 ## Émoluments de base {#g-emoluments-de-base}
 
 Rémunération du militaire sur laquelle sa pension est calculée, à raison de 2 % par annuité.
 
 *Voir aussi :* [Minimum vital](#g-minimum-vital).
+
+## Éviction et attraction (de la demande commerciale) {#g-eviction-attraction}
+
+Effet d'une subvention aux engrais sur la demande commerciale : il y a éviction quand un kilogramme subventionné accroît de moins d'un kilogramme la demande totale d'engrais, attraction quand il l'accroît de plus d'un kilogramme.
+
+*Synonymes :* éviction, attraction, crowding out, crowding in.
+
+*Voir aussi :* [Rapport valeur/coût](#g-rapport-valeur-cout), [Taux de réponse (des engrais)](#g-taux-de-reponse-engrais).
 
 ## Fait générateur {#g-fait-generateur}
 
@@ -202,6 +234,22 @@ Régime forfaitaire des exploitants individuels dont le chiffre d'affaires annue
 
 *Voir aussi :* [Effet libératoire](#g-effet-liberatoire), [Vignette (impôt synthétique)](#g-vignette), [Réel simplifié](#g-reel-simplifie), [Contribution des patentes](#g-patente).
 
+## Incidence distributive {#g-incidence-distributive}
+
+Répartition des avantages d'une subvention ou des coûts d'une hausse de prix entre les groupes de ménages, classés par exemple par quintile de revenu ou de dépense.
+
+*Synonymes :* incidence.
+
+*Voir aussi :* [Quintile](#g-quintile), [Effets indirects (d'un prix de l'énergie)](#g-effets-indirects).
+
+## Indicateur de ciblage (Φ) {#g-indicateur-de-ciblage}
+
+Part de la subvention reçue par les ménages pauvres divisée par la part de ces ménages dans la population : au-dessus de 1, la subvention est progressive ; en dessous, régressive.
+
+*Synonymes :* Φ.
+
+*Voir aussi :* [Tarif social de l'électricité](#g-tarif-social), [Tranche « lifeline » (tranche sociale)](#g-tranche-lifeline).
+
 ## Institut national de prévoyance sociale (INPS) {#g-inps}
 
 Organisme qui gère le régime général de prévoyance sociale des salariés relevant du Code du travail : pensions, prestations familiales, accidents du travail. Il sert aussi les assurés volontaires.
@@ -225,6 +273,14 @@ Droit annuel dû par ceux qui vendent des boissons alcooliques ou fermentées. E
 Opération par laquelle la pension est calculée et mise en paiement. L'âge de liquidation est l'âge à partir duquel l'assuré peut y prétendre.
 
 *Voir aussi :* [Salaire de référence](#g-salaire-de-reference), [Pension d'ancienneté](#g-pension-anciennete).
+
+## Lissage des prix {#g-lissage-des-prix}
+
+Modération des variations des prix de détail des carburants face à celles des cours internationaux, par la taxe ou la subvention, de façon discrétionnaire ou selon une formule ; la volatilité passe alors des ménages aux recettes publiques.
+
+*Synonymes :* lissage des prix à la pompe.
+
+*Voir aussi :* [Taxe intérieure sur les produits pétroliers](#g-tipp).
 
 ## Livraison en droiture {#g-droiture}
 
@@ -307,6 +363,20 @@ Prix maximal auquel un bien ou un service peut être vendu. Pour l'électricité
 *Synonymes :* prix indicatif plafond, prix plafonds.
 
 *Voir aussi :* [Subvention d'exploitation](#g-subvention-exploitation).
+
+## Quintile {#g-quintile}
+
+Chacune des cinq parts égales en lesquelles on divise la population classée par niveau de revenu ou de dépense ; le premier quintile est le plus pauvre, le dernier le plus riche.
+
+*Voir aussi :* [Incidence distributive](#g-incidence-distributive).
+
+## Rapport valeur/coût {#g-rapport-valeur-cout}
+
+Mesure de la rentabilité d'un engrais pour le producteur : valeur de la production additionnelle divisée par le prix de l'engrais, au kilogramme ; l'engrais est rentable au-delà de 1.
+
+*Synonymes :* rapport valeur-coût.
+
+*Voir aussi :* [Taux de réponse (des engrais)](#g-taux-de-reponse-engrais), [Éviction et attraction (de la demande commerciale)](#g-eviction-attraction).
 
 ## Réduction pour charge de famille {#g-quotient-familial}
 
@@ -424,6 +494,14 @@ Grille de prix du kilowattheure à tranches de consommation, appliquée en basse
 
 *Voir aussi :* [Basse tension et moyenne tension](#g-basse-moyenne-tension), [Subvention croisée](#g-subvention-croisee).
 
+## Taux de réponse (des engrais) {#g-taux-de-reponse-engrais}
+
+Rendement additionnel obtenu par kilogramme d'engrais (ou d'azote) appliqué ; il est plus faible sur les parcelles des paysans qu'en station d'essai.
+
+*Synonymes :* réponse du rendement à l'engrais.
+
+*Voir aussi :* [Rapport valeur/coût](#g-rapport-valeur-cout).
+
 ## Taux réduit (TVA) {#g-taux-reduit}
 
 Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % depuis la loi de finances pour 2012, sur une liste limitative (étendue en 2022) : matériel informatique, équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
@@ -449,6 +527,14 @@ Taxe spécifique sur les produits pétroliers mis à la consommation, instituée
 Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in fine par le consommateur. Au Mali : taux normal de 18 % depuis 1999, taux réduit de 5 % depuis 2012 sur une liste limitative de biens et services (article 229 du Code général des impôts).
 
 *Voir aussi :* [Taux réduit (TVA)](#g-taux-reduit).
+
+## Tranche « lifeline » (tranche sociale) {#g-tranche-lifeline}
+
+Première tranche, la moins chère, d'un tarif par tranches, destinée aux petits consommateurs ; les études comparées jugent limité l'effet de sa taille sur le ciblage de la subvention.
+
+*Synonymes :* tranche sociale, lifeline.
+
+*Voir aussi :* [Tarif social de l'électricité](#g-tarif-social), [Indicateur de ciblage (Φ)](#g-indicateur-de-ciblage).
 
 ## Valeur locative {#g-valeur-locative}
 
