@@ -84,6 +84,25 @@ etapes:
         fascicule: mali-2006-06
         url: https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf
 
+  - id: retraites-code-travail-2003
+    periode: Salariés du privé — âge de la retraite du Code du travail (loi n°03-037, effet au 1er janvier 2003)
+    regime: salariés du secteur privé
+    nature: >
+      La loi n°03-037 fixe dans le Code du travail l'âge de la retraite à 58 ans (art. L.60 nouveau ;
+      poursuite jusqu'à 60 ans d'accord parties ; liquidation possible dès 55 ans), avec effet au 1er
+      janvier 2003 (art. 2). Publiée le même jour que la loi n°03-036 (étape retraites-inps-2004), dont
+      elle est distinguée ici parce que sa date d'effet est antérieure à la publication.
+    date_effet: "2003-01-01"
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Loi n°03-037 du 30 décembre 2003 portant modification du Code du travail
+        cle: mali2003loi037
+        article: art. L.60 nouveau ; art. 2 (effet au 1er janvier 2003)
+        jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 4
+        fascicule: mali-2004-01
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
+
   - id: retraites-code-travail-2012
     periode: Salariés du privé — âge de la retraite du Code du travail (2012 et 2019)
     regime: salariés du secteur privé
@@ -363,9 +382,7 @@ parametres:
       # La loi 2019-025 (J.O. 21 du 12-07-2019, p. 780-781) reprend les mêmes âges pour le privé : pas de nouvelle valeur.
       "2012-01-01": {A: 60, B_E: 58}
     etapes:
-      # Rattachement forcé : la loi 03-037 (effet 01-01-2003) est citée par l'étape retraites-inps-2004,
-      # qui ne commence que le 10-01-2004 ; seule l'étape commencée le 01-01-2003 est acceptée.
-      "2003-01-01": retraites-inps-anticipation-2006
+      "2003-01-01": retraites-code-travail-2003
       "2012-01-01": retraites-code-travail-2012#1
 
   - id: limite_age_fonctionnaires
