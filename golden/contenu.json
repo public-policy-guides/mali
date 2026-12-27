@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 33,
+ "n_pages": 34,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
@@ -21,7 +21,7 @@
    "empreinte_cellules": "3d96e283e98c7e6cd839e983f783eaa9ae7b2981",
    "empreinte_titres": "05703d5a9ffc74d1c4558f84fa2ae3de79041a5b",
    "figures": 3,
-   "mots_prose": 8400,
+   "mots_prose": 8425,
    "n_cellules": 477,
    "titres": [
     "Table des matières",
@@ -51,7 +51,7 @@
    "empreinte_cellules": "ba881eb7015ae55020678e2358f8c83052cd7ba0",
    "empreinte_titres": "dca5525c7ad950bad2498ad71b25817b18f17c55",
    "figures": 4,
-   "mots_prose": 6041,
+   "mots_prose": 6066,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -78,7 +78,7 @@
    "empreinte_cellules": "f2f5bccb1da934ee4af3d0b583f1d683435efe74",
    "empreinte_titres": "685ece0e50ec1c3dfd5a4d8b864c1ac9c7479e8c",
    "figures": 5,
-   "mots_prose": 9220,
+   "mots_prose": 9245,
    "n_cellules": 402,
    "titres": [
     "Table des matières",
@@ -240,7 +240,7 @@
    "empreinte_cellules": "5d3e9e6431c45068324152c9e5544ec27283b5ed",
    "empreinte_titres": "7d7017af19987446646fb94c9138eacf7d6d4807",
    "figures": 0,
-   "mots_prose": 2485,
+   "mots_prose": 2570,
    "n_cellules": 135,
    "titres": [
     "Table des matières",
@@ -262,7 +262,7 @@
    "empreinte_cellules": "1ee35ade196da030a08a28798b2c482d28dc5e9b",
    "empreinte_titres": "ede1a89bf294145e7d83b5f3b28db496cd519af1",
    "figures": 0,
-   "mots_prose": 1487,
+   "mots_prose": 1512,
    "n_cellules": 57,
    "titres": [
     "Table des matières",
@@ -280,7 +280,7 @@
    "empreinte_cellules": "87927afd13dc1a214a3102b108de5a6b7bbc752e",
    "empreinte_titres": "119cebbd9ae0a4033a7a443f433f9399ba79a358",
    "figures": 0,
-   "mots_prose": 2350,
+   "mots_prose": 2413,
    "n_cellules": 52,
    "titres": [
     "Table des matières",
@@ -385,7 +385,7 @@
    "empreinte_cellules": "f4733bdf0752fad614bf8359057dc19b251d4c5f",
    "empreinte_titres": "a4cbefaba41208f7410f945d990cd7c917d39fdc",
    "figures": 1,
-   "mots_prose": 2709,
+   "mots_prose": 2734,
    "n_cellules": 246,
    "titres": [
     "Table des matières",
@@ -423,7 +423,7 @@
    "empreinte_cellules": "1afa04df40f4b86c0e6b4a8d8209935cf00a2a6e",
    "empreinte_titres": "ebdb22f0e09e8f3706a5a7f8bd67a3b32e9b6d66",
    "figures": 5,
-   "mots_prose": 3133,
+   "mots_prose": 3158,
    "n_cellules": 767,
    "titres": [
     "Table des matières",
@@ -443,7 +443,7 @@
    "empreinte_cellules": "818d7e284bbb0bdb50a3c47c80e14e0b11a785f4",
    "empreinte_titres": "01ce0a511e9de6bf2430e581bc1cbed3653b0b21",
    "figures": 0,
-   "mots_prose": 262,
+   "mots_prose": 287,
    "n_cellules": 414,
    "titres": [
     "Annexe B — Annexe — Les lois de finances, 1997-2026"
@@ -454,7 +454,7 @@
    "empreinte_cellules": "38fabe7f3c49af1758a84f4a5b98118c70342875",
    "empreinte_titres": "1beb3e2e1358f4c42d8edd5f68c6d543c3026ff6",
    "figures": 0,
-   "mots_prose": 890,
+   "mots_prose": 915,
    "n_cellules": 274,
    "titres": [
     "Table des matières",
@@ -468,7 +468,7 @@
    "empreinte_cellules": "45dd853789587e3b7fdc81a83be1da1521706f72",
    "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
    "figures": 0,
-   "mots_prose": 497,
+   "mots_prose": 522,
    "n_cellules": 113,
    "titres": [
     "Table des matières",
@@ -565,7 +565,7 @@
    "empreinte_cellules": "a5bbf5030b15b24ecedb18f130419ee6b74c135d",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
    "figures": 5,
-   "mots_prose": 5447,
+   "mots_prose": 5472,
    "n_cellules": 695,
    "titres": [
     "Table des matières",
@@ -595,7 +595,7 @@
    "empreinte_cellules": "a9f8817a6bf3243bf1ac1d8376e668977248e6a9",
    "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
    "figures": 0,
-   "mots_prose": 731,
+   "mots_prose": 756,
    "n_cellules": 60,
    "titres": [
     "Table des matières",
@@ -609,7 +609,7 @@
    "empreinte_cellules": "c7c3c0f20f4477f4ad7fbf545d910768bd7597e0",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2646,
+   "mots_prose": 2671,
    "n_cellules": 141,
    "titres": [
     "Table des matières",
@@ -629,7 +629,7 @@
    "empreinte_cellules": "5cabf9a1b3d24c4927f38b9a5e0769e5a898a5a6",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 3,
-   "mots_prose": 7904,
+   "mots_prose": 8102,
    "n_cellules": 553,
    "titres": [
     "Table des matières",
@@ -658,7 +658,7 @@
    "empreinte_cellules": "b863c7c4ceaf12c4b24de34cf044cc10ae46bb2a",
    "empreinte_titres": "37f33c2cf2af1e8aedc5f6b2d82c6e4193b5cb0b",
    "figures": 0,
-   "mots_prose": 442,
+   "mots_prose": 467,
    "n_cellules": 75,
    "titres": [
     "Table des matières",
@@ -688,7 +688,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
    "figures": 0,
-   "mots_prose": 292,
+   "mots_prose": 297,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Mali",
@@ -786,7 +786,7 @@
    "empreinte_cellules": "cf38c27602238c6261e6b580aaa44ba640e67b29",
    "empreinte_titres": "0d8890ad4fa989661609469e2ffb1d3bf997382d",
    "figures": 1,
-   "mots_prose": 3174,
+   "mots_prose": 3199,
    "n_cellules": 169,
    "titres": [
     "Table des matières",
@@ -814,7 +814,7 @@
    "empreinte_cellules": "737ff46603026f47c4e8660232862b25c3ef5d08",
    "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
    "figures": 0,
-   "mots_prose": 211,
+   "mots_prose": 450,
    "n_cellules": 14,
    "titres": [
     "Table des matières",
@@ -913,7 +913,7 @@
    "empreinte_cellules": "50e6d020326c5b5a82e7ea5f4efe7568b142d518",
    "empreinte_titres": "b74750aa4f9009aead1e01542e224f8c0d201d0f",
    "figures": 2,
-   "mots_prose": 3995,
+   "mots_prose": 4020,
    "n_cellules": 433,
    "titres": [
     "Table des matières",
@@ -938,7 +938,7 @@
    "empreinte_cellules": "db3a4e4df06bc3cd60b678d40f21d388cb10566d",
    "empreinte_titres": "7033f43807fea6c378a7b6c0b2bcc6a9e55507ea",
    "figures": 3,
-   "mots_prose": 4739,
+   "mots_prose": 4764,
    "n_cellules": 472,
    "titres": [
     "Table des matières",
@@ -973,6 +973,17 @@
     "Les dispositifs et leurs textes",
     "Le plan du volume",
     "Les sujets limitrophes"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "f066dd9b3c472b0f0d0b29005769ea6e344f7ab0",
+   "empreinte_cellules": "dc6b872acd121cb4d36bfdf68b717034a9d7a2ab",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 60,
+   "titres": [
+    "Comment ce guide est vérifié"
    ]
   },
   "index.html": {

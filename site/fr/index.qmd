@@ -53,5 +53,6 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 ::: {.pages-generales}
 
 - [Contribuer](contribute.html)
+- [Comment ce guide est vérifié](verification.html)
 
 :::
