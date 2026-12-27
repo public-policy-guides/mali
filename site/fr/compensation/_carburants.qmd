@@ -112,8 +112,8 @@ relèvent du volume « Fiscalité ».
 ### Avant la taxe : l'ONAP et les valeurs mercuriales, 1992-2000 {#sec-carburants-avant}
 
 Le marché des produits pétroliers a, depuis 1992, un opérateur public : l'**Office national des
-produits pétroliers** (ONAP), créé par la loi n°92-009 du 27 août 1992, que la loi n°2022-053
-abroge trente ans plus tard [@mali2022loi053, art. 6] ([27 août 1992](#r-onap-1992)). Les missions
+produits pétroliers** (ONAP), créé par la loi n°92-009 du 27 août 1992, modifiée en 2006, dont la loi n°2022-053
+abroge trente ans plus tard « toutes dispositions antérieures contraires » [@mali2022loi053, art. 6] ([27 août 1992](#r-onap-1992)). Les missions
 et les ressources que la loi de 1992 confiait à l'office ne sont pas établies par un texte
 identifié ici.
 <!-- RECHERCHE carburants-onap-1992 : missions et ressources de l'ONAP dans la loi n°92-009 (voir
@@ -513,8 +513,10 @@ publication d'une structure des prix. Ce dispositif secondaire ne coûte pas de 
 lui-même ; il organise la formation du prix sur laquelle la taxe agit.
 
 **Les structures indicatives des prix, 2001-2003.** De 2001 à la fin de 2003, des arrêtés publiés
-au Journal officiel donnent la « structure indicative des prix des carburants », à commencer par
-l'arrêté n°01-0659 du 6 avril 2001 ([6 avril 2001](#r-structures-2001)). Ces structures
+au Journal officiel fixent les « valeurs mercuriales » à l'importation des hydrocarbures, qui
+servent au calcul des droits et taxes d'entrée *ad valorem*, et donnent en annexe la « structure
+indicative des prix des carburants » : ainsi l'arrêté n°01-0659 du 6 avril 2001
+([6 avril 2001](#r-structures-2001)). Ces structures
 détaillent les prix fournisseurs, les frais d'approche, les droits de porte, la taxe intérieure,
 la TVA, les marges « consensuelles » et les prix indicatifs de vente. Les dernières publiées au
 Journal officiel portent sur octobre et novembre 2003 ; aucune structure de prix des carburants

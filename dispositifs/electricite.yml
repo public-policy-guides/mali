@@ -95,7 +95,7 @@ etapes:
         note: Le contrat de concession lui-même n'est pas lu ; l'intitulé exact des ordonnances est à vérifier sur le recueil.
 
   - id: compensation-2001
-    periode: 2001 — premier accord de compensation
+    periode: 2001 — accord de compensation
     nature: >
       En 2001, l'indexation aurait dû faire monter les tarifs de 26,5 % ; la hausse appliquée est de
       5 %, « le solde ayant fait l'objet d'un accord pour la compensation de EDM-S.A par l'État ».
@@ -106,7 +106,7 @@ etapes:
     fin: "2001-12-31"
     portee: etape
     rupture_de: cadre-2000
-    statut: a_reconstituer
+    statut: verifie   # considérant de la directive 04-0003 lu le 2026-12-27 (accord et protocole du 20 avril 2001)
     avant: hausse tarifaire due au titre de l'indexation, 26,5 %
     apres: hausse appliquée de 5 %, le solde compensé par l'État
     textes:
@@ -265,19 +265,21 @@ etapes:
   - id: exoneration-hydrocarbures-2009
     periode: 2009 — exonération des achats d'hydrocarbures d'EDM-SA
     nature: >
-      La directive de 2009 fait état de l'exonération des achats d'hydrocarbures d'EDM-SA (art. 2).
-      Une directive du régulateur ne pouvant créer une exonération fiscale, le texte qui la porte
+      La directive de 2009 prévoit qu'« il sera octroyé à EDM-SA l'exonération sur les achats
+      d'hydrocarbures dans les mêmes conditions que celles ayant présidé à la fixation des tarifs
+      d'électricité de l'année 2004 » (art. 2), à compter du 1er juillet 2009 (art. 3) ; la directive
+      de 2004 ne mentionne pas les hydrocarbures. Une directive du régulateur ne pouvant créer une exonération fiscale, le texte qui la porte
       juridiquement n'est pas identifié ici. L'annexe « État Q » du projet de loi de finances 2026
       chiffre les exonérations fiscales sur produits pétroliers d'EDM-SA de 2016 à 2020 (colonnes à
       contrôler).
     # TODO (documentaliste) : texte fiscal portant l'exonération (loi de finances, convention, décret).
     date_effet: "2009-07-01"
     portee: ajustement
-    statut: a_reconstituer
-    apres: achats d'hydrocarbures d'EDM-SA exonérés (base juridique non identifiée)
+    statut: verifie   # octroi établi par la directive (art. 2-3, lus le 2026-12-27) ; base fiscale non identifiée
+    apres: achats d'hydrocarbures d'EDM-SA exonérés selon la directive (base fiscale non identifiée)
     textes:
       - titre: Directive n°09-001/C-CREE du 26 mai 2009
-        article: art. 2
+        article: art. 2 et 3
         jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 922
         fascicule: mali-2009-23
         url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
@@ -310,16 +312,24 @@ etapes:
   - id: indexation-2013
     periode: 2 septembre 2013 — avenant n°1 au contrat de concession
     nature: >
-      Le décret n°2013-703/P-RM approuve l'avenant n°1 au contrat de concession, qui introduit une
-      formule d'indexation annuelle des tarifs. La formule n'est pas relevée ici.
+      Le décret n°2013-703/P-RM du 2 septembre 2013 approuve l'avenant n°1 au contrat de concession
+      (art. 1er). Selon la directive n°14-001/C-CREE, cet avenant « indique que les tarifs réglementés
+      sont ajustables automatiquement chaque année sur la base d'une formule d'indexation précisée ».
+      L'indexation existait déjà dans le contrat de 2000 ; le texte de l'avenant n'est pas publié et
+      la formule n'est pas relevée ici.
     date_effet: "2013-09-02"   # date du décret, faute de clause d'effet relevée
     portee: etape
     rupture_de: cadre-2000
-    statut: annonce
-    apres: formule d'indexation annuelle prévue par l'avenant n°1
+    statut: verifie   # décret et considérants de la directive 14-001 lus le 2026-12-27
+    apres: ajustement annuel automatique des tarifs selon une formule précisée par l'avenant n°1
     textes:
+      - titre: Décret n°2013-703/P-RM du 2 septembre 2013 portant approbation de l'avenant n°1 au contrat de concession du service public de l'électricité, signé le 21 novembre 2000
+        article: art. 1er
+        jo: J.O. de la République du Mali n°40 du 4 octobre 2013, p. 1575-1576
+        fascicule: mali-2013-40
+        url: https://sgg-mali.ml/JO/2013/mali-jo-2013-40.pdf
       - titre: Directive n°14-001/C-CREE du 20 juin 2014 (visa du décret n°2013-703/P-RM du 2 septembre 2013 approuvant l'avenant n°1)
-        article: visas
+        article: visas et considérants
         jo: J.O. de la République du Mali n°27 du 4 juillet 2014, p. 1060
         fascicule: mali-2014-27
         url: https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf

@@ -2,8 +2,8 @@
 
 | Volume | Chapitre | Statut |
 |---|---|---|
-| compensation | [L'électricité](compensation/_electricite.html) | premier jet — 15/18 dispositions datées prouvées par un texte conservé |
-| compensation | [Les carburants](compensation/_carburants.html) | premier jet — 8/12 dispositions datées prouvées par un texte conservé |
+| compensation | [L'électricité](compensation/_electricite.html) | contrôlé contre les textes (18/18) — concordance non mesurée |
+| compensation | [Les carburants](compensation/_carburants.html) | premier jet — 10/12 dispositions datées prouvées par un texte conservé |
 | compensation | [Les denrées de base et les intrants agricoles](compensation/_denrees_intrants.html) | contrôlé contre les textes (5/5) — concordance non mesurée |
 | cotisations-sociales | [Les cotisations — les salariés du secteur privé](cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html) | contrôlé contre les textes (6/6) — concordance non mesurée |
 | cotisations-sociales | [Les cotisations — les non-salariés et les régimes universels](cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html) | contrôlé contre les textes (6/6) — concordance non mesurée |
@@ -15,9 +15,9 @@
 | fiscalite | [Les droits d'enregistrement](fiscalite/_droits_enregistrement.html) | premier jet — 8/9 dispositions datées prouvées par un texte conservé |
 | fiscalite | [La taxe foncière](fiscalite/_taxe_fonciere.html) | contrôlé contre les textes (4/4) |
 | fiscalite | [La contribution des patentes et l'impôt synthétique](fiscalite/_patente_synthetique.html) | premier jet — 11/13 dispositions datées prouvées par un texte conservé |
-| fiscalite | [Les droits d'accises](fiscalite/_droits_accises.html) | premier jet — 12/14 dispositions datées prouvées par un texte conservé |
-| fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet — 0/2 dispositions datées prouvées par un texte conservé |
+| fiscalite | [Les droits d'accises](fiscalite/_droits_accises.html) | contrôlé contre les textes (14/14) |
+| fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | contrôlé contre les textes (2/2) — concordance non mesurée |
 | fiscalite | [Annexe — Les lois de finances, 1997-2026](fiscalite/_annexe_lois_finances.html) | premier jet |
-| marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | premier jet — 3/4 dispositions datées prouvées par un texte conservé |
+| marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | contrôlé contre les textes (4/4) — concordance non mesurée |
 | retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | contrôlé contre les textes (10/10) — concordance non mesurée |
 | retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | contrôlé contre les textes (10/10) — concordance non mesurée |
