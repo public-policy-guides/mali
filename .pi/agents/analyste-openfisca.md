@@ -3,6 +3,7 @@ name: analyste-openfisca
 description: "SPÉCIFIQUE MALI. Analyste du modèle openfisca-mali pour reperes-socio-fiscaux-mali : méthode générique du socle plus les chemins du paquet malien et son statut vis-à-vis du dépôt-pays.\n"
 model: claude-haiku-4-5
 tools: [read, grep, find, ls, bash]
+exclude_extensions: datcrazy-handoff
 ---
 
 <!-- ppg-agents : assemblage de ../core/.pi/agents/analyste-openfisca.md (générique) et de .pi/agents/herites/analyste-openfisca.md (propre) : éditer la source, puis relancer ppg-agents -->
