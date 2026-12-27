@@ -157,6 +157,28 @@
       "URL": "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf"
     },
     {
+      "id": "instat2022emop2021",
+      "type": "report",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "Consommation, pauvreté, bien-être des ménages 2021 : rapport d'analyse, passages 1-4 (janvier-décembre 2021), Enquête modulaire et permanente auprès des ménages (EMOP)",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            4
+          ]
+        ]
+      },
+      "publisher": "Institut national de la statistique du Mali",
+      "page": "20",
+      "URL": "https://instat-mali.org/laravel-filemanager/files/shares/eq/ranuel21_eq.pdf",
+      "title-short": "INSTAT, EMOP 2021"
+    },
+    {
       "id": "imf2016mali",
       "type": "report",
       "author": [

@@ -273,6 +273,8 @@ etapes:
       chiffre les exonérations fiscales sur produits pétroliers d'EDM-SA de 2016 à 2020 (colonnes à
       contrôler).
     # TODO (documentaliste) : texte fiscal portant l'exonération (loi de finances, convention, décret).
+    # 27/12 (juriste) : indécidable au corpus J.O. Même clause dans mali-2004-107, 2011-104 (spéciaux) et la directive
+    # de 2013 (mali-2013-102) ; l'audit mali-2024-123 cite « l'arrêté d'exonération d'EDM-SA » sans numéro ni date (piste hors J.O.).
     date_effet: "2009-07-01"
     portee: ajustement
     statut: verifie   # octroi établi par la directive (art. 2-3, lus le 2026-12-27) ; base fiscale non identifiée

@@ -727,7 +727,7 @@ l'incidence moyenne des avantages, sans réaction des comportements
 taille de la première tranche dite « [lifeline](#g-tranche-lifeline) » « would have very limited effect on the targeting
 performance of consumption subsidies » [@komives-foster-halpern-wodon-2005-utility-subsidies, p. 6]. Le
 second porte sur l'opérateur : lorsqu'il dépend de transferts publics négociés au budget, ses
-dirigeants « experience a [soft budget constraint](#g-contrainte-budgetaire-molle) that undermines incentives to manage resources
+dirigeants sont soumis à une [contrainte budgétaire molle](#g-contrainte-budgetaire-molle) : ils « experience a soft budget constraint that undermines incentives to manage resources
 efficiently », et une partie de la subvention peut se perdre en surcoûts au lieu de baisser les
 prix ; les auteurs citent le cas du service de l'eau d'Hyderabad, en Inde, où environ 40 % du
 transfert est absorbé en 2001 par des surcoûts de main-d'œuvre

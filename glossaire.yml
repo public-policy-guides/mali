@@ -979,14 +979,15 @@ entries:
 
   - id: quintile
     acronyme: null
-    statut: provisoire
-    references: []
+    statut: valide
+    source_definition: {ref: instat2022emop2021, locator: "p. 20, §6 « Quintiles »"}
+    references: [instat2022emop2021]
     voir_aussi: [incidence-distributive]
     fr:
       terme: Quintile
       definition: >
-        Chacune des cinq parts égales en lesquelles on divise la population classée par niveau de
-        revenu ou de dépense ; le premier quintile est le plus pauvre, le dernier le plus riche.
+        Chacune des cinq parts égales en lesquelles on divise les ménages classés par dépense (ou
+        revenu) par tête ; le premier quintile regroupe les moins nantis, le dernier les plus nantis.
       synonymes: []
 
   - id: deficit-quasi-budgetaire
