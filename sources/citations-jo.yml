@@ -2537,3 +2537,73 @@ citations:
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-28.pdf
   sha256: 5d8e16258fc4e7d54036f7243338692b388344bbfd432df6662b0f1183a27c08
   verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°6 du 28 février 2003, p. 2039-2040
+  texte_cite: Arrêté n°00-2780/MEF-SG du 9 octobre 2000 fixant les valeurs mercuriales à l'importation
+    des hydrocarbures, et note de l'ONAP « Incidence des prix fournisseurs »
+  fascicule: mali-2003-06
+  cle: mali2000arr2780
+  fichiers:
+  - dispositifs/carburants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: retrouve
+  constat_page_pdf: 4
+  constat_le: '2026-12-27'
+  page_constatee: 4
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2003/mali-jo-2003-06.pdf
+  sha256: 80aab8934d34d8f9660176b7d07a10dccfdf280fde108b0d59120e7bd3581593
+  verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°43 du 23 octobre 2009, p. 1689-1690
+  texte_cite: Arrêté n°08-2280/MEIC-SG du 11 août 2008 fixant les taux de la TIPP au titre des importations
+    de la Mauritanie
+  url: https://sgg-mali.ml/JO/2009/mali-jo-2009-43.pdf
+  fascicule: mali-2009-43
+  cle: mali2008arr2280
+  fichiers:
+  - dispositifs/carburants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: retrouve
+  constat_page_pdf: 2
+  constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-43.pdf
+  sha256: 8c2199b8c7ab84f5b5d6b34e8d0fe64ab7ec0b690ba40601e60edfafaf42b38a
+  verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°8 du 12 mars 2021, p. 311-312
+  texte_cite: Arrêté n°2021-0641/MEF-SG du 5 mars 2021 portant exonération de la TVA applicable aux importations
+    et aux achats locaux de graines de coton des unités industrielles de production d'huile alimentaire
+  url: https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf
+  fascicule: mali-2021-08
+  cle: mali2021arr0641
+  fichiers:
+  - dispositifs/denrees-intrants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: retrouve
+  constat_page_pdf: 4
+  constat_le: '2026-12-27'
+  page_constatee: 4
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2021/mali-jo-2021-08.pdf
+  sha256: 8494e81015e1d2370001389ed7f542159bd7d4eb99ebe2e9c571e1474db8728a
+  verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 923-924
+  texte_cite: Grille des tarifs d'électricité publiée en 2009 (« la TVA au taux de 18 % est facturée en
+    sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
+  fascicule: mali-2009-23
+  fichiers:
+  - dispositifs/tva.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: sans_reference
+  constat_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°37 du 5 novembre 2019, p. 1455
+  texte_cite: Grille des tarifs d'électricité publiée en 2019 (« la TVA au taux de 18% est facturée en
+    sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
+  fascicule: mali-2019-37
+  fichiers:
+  - dispositifs/tva.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: sans_reference
+  constat_le: '2026-12-27'
