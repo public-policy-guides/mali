@@ -1798,6 +1798,96 @@
       "collection-title": "Policy Research Working Paper 7531",
       "publisher": "World Bank",
       "URL": "https://documents1.worldbank.org/curated/en/424341467992781075/pdf/WPS7531.pdf"
+    },
+    {
+      "id": "komives-foster-halpern-wodon-2005-utility-subsidies",
+      "type": "book",
+      "title": "Water, Electricity, and the Poor: Who Benefits from Utility Subsidies?",
+      "author": [
+        {
+          "family": "Komives",
+          "given": "Kristin"
+        },
+        {
+          "family": "Foster",
+          "given": "Vivien"
+        },
+        {
+          "family": "Halpern",
+          "given": "Jonathan"
+        },
+        {
+          "family": "Wodon",
+          "given": "Quentin"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2005
+          ]
+        ]
+      },
+      "publisher": "World Bank",
+      "publisher-place": "Washington, DC",
+      "collection-title": "Directions in Development",
+      "ISBN": "0821363425",
+      "URL": "https://documents1.worldbank.org/curated/en/606521468136796984/pdf/343340REPLACEM10082136342501PUBLIC1.pdf"
+    },
+    {
+      "id": "trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits",
+      "type": "report",
+      "title": "Financial Viability of Electricity Sectors in Sub-Saharan Africa: Quasi-Fiscal Deficits and Hidden Costs",
+      "author": [
+        {
+          "family": "Trimble",
+          "given": "Chris"
+        },
+        {
+          "family": "Kojima",
+          "given": "Masami"
+        },
+        {
+          "family": "Perez Arroyo",
+          "given": "Ines"
+        },
+        {
+          "family": "Mohammadzadeh",
+          "given": "Farah"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            8
+          ]
+        ]
+      },
+      "genre": "Policy Research Working Paper 7788",
+      "publisher": "World Bank",
+      "URL": "https://documents1.worldbank.org/curated/en/182071470748085038/pdf/WPS7788.pdf"
+    },
+    {
+      "id": "worldbank-2026-mali-electricity-sector-improvement-pid",
+      "type": "report",
+      "title": "Mali Electricity Sector Improvement Program - Phase 1 (P516046), Project Information Document, concept stage, Report No. PIDDC01635",
+      "author": [
+        {
+          "literal": "World Bank"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            31
+          ]
+        ]
+      },
+      "publisher": "World Bank",
+      "URL": "https://documents1.worldbank.org/curated/en/099033126185015176/pdf/P516046-2d915b14-22a2-466b-a182-095a82a65b43.pdf"
     }
   ]
 }
