@@ -1614,6 +1614,190 @@
       },
       "publisher": "FAO, Initiative on Soaring Food Prices",
       "URL": "https://openknowledge.fao.org/server/api/core/bitstreams/8659fbfa-96be-499b-967a-6dc4ffba0898/content"
+    },
+    {
+      "id": "coady-flamini-sears-2015-fuel-subsidy",
+      "type": "report",
+      "title": "The Unequal Benefits of Fuel Subsidies Revisited: Evidence for Developing Countries",
+      "author": [
+        {
+          "family": "Coady",
+          "given": "David"
+        },
+        {
+          "family": "Flamini",
+          "given": "Valentina"
+        },
+        {
+          "family": "Sears",
+          "given": "Louis"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            11
+          ]
+        ]
+      },
+      "collection-title": "IMF Working Paper WP/15/250",
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/external/pubs/ft/wp/2015/wp15250.pdf"
+    },
+    {
+      "id": "coady-arze-del-granado-et-al-2012-automatic-pricing",
+      "type": "report",
+      "title": "Automatic Fuel Pricing Mechanisms with Price Smoothing: Design, Implementation, and Fiscal Implications",
+      "author": [
+        {
+          "family": "Coady",
+          "given": "David"
+        },
+        {
+          "family": "Arze del Granado",
+          "given": "Javier"
+        },
+        {
+          "family": "Eyraud",
+          "given": "Luc"
+        },
+        {
+          "family": "Jin",
+          "given": "Hui"
+        },
+        {
+          "family": "Thakoor",
+          "given": "Vimal"
+        },
+        {
+          "family": "Tuladhar",
+          "given": "Anita"
+        },
+        {
+          "family": "Nemeth",
+          "given": "Lilla"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            12
+          ]
+        ]
+      },
+      "collection-title": "IMF Technical Notes and Manuals TNM/12/03",
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/external/pubs/ft/tnm/2012/tnm1203.pdf"
+    },
+    {
+      "id": "kpodar-2006-oil-prices-mali",
+      "type": "report",
+      "title": "Distributional Effects of Oil Price Changes on Household Expenditures: Evidence from Mali",
+      "author": [
+        {
+          "family": "Kpodar",
+          "given": "Kangni"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            3
+          ]
+        ]
+      },
+      "collection-title": "IMF Working Paper WP/06/91",
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/external/pubs/ft/wp/2006/wp0691.pdf"
+    },
+    {
+      "id": "coady-el-said-gillingham-kpodar-medas-newhouse-2006-fuel-subsidies",
+      "type": "report",
+      "title": "The Magnitude and Distribution of Fuel Subsidies: Evidence from Bolivia, Ghana, Jordan, Mali, and Sri Lanka",
+      "author": [
+        {
+          "family": "Coady",
+          "given": "David"
+        },
+        {
+          "family": "El-Said",
+          "given": "Moataz"
+        },
+        {
+          "family": "Gillingham",
+          "given": "Robert"
+        },
+        {
+          "family": "Kpodar",
+          "given": "Kangni"
+        },
+        {
+          "family": "Medas",
+          "given": "Paulo"
+        },
+        {
+          "family": "Newhouse",
+          "given": "David"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            11
+          ]
+        ]
+      },
+      "collection-title": "IMF Working Paper WP/06/247",
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/external/pubs/ft/wp/2006/wp06247.pdf"
+    },
+    {
+      "id": "imf-cr-14-31-2014",
+      "type": "report",
+      "title": "Mali: Technical Assistance Report — Automatic Fuel Pricing Mechanism",
+      "collection-title": "IMF Country Report",
+      "number": "14/31",
+      "author": [
+        {
+          "literal": "Fonds monétaire international"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            2
+          ]
+        ]
+      },
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/external/pubs/ft/scr/2014/cr1431.pdf"
+    },
+    {
+      "id": "kojima-2016-fossil-fuel-subsidy",
+      "type": "report",
+      "title": "Fossil Fuel Subsidy and Pricing Policies: Recent Developing Country Experience",
+      "author": [
+        {
+          "family": "Kojima",
+          "given": "Masami"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            1
+          ]
+        ]
+      },
+      "collection-title": "Policy Research Working Paper 7531",
+      "publisher": "World Bank",
+      "URL": "https://documents1.worldbank.org/curated/en/424341467992781075/pdf/WPS7531.pdf"
     }
   ]
 }
