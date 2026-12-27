@@ -906,12 +906,12 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "62c7e63d714ee922adb0f906af8f30cb66ef1368",
-   "empreinte_cellules": "baf5c6f8334dcff1ed7744198d74c48cb24814a9",
+   "empreinte": "e569e47db9353b4d4c1dc646ab5cc842e5412af2",
+   "empreinte_cellules": "50e6d020326c5b5a82e7ea5f4efe7568b142d518",
    "empreinte_titres": "b74750aa4f9009aead1e01542e224f8c0d201d0f",
-   "figures": 1,
-   "mots_prose": 3718,
-   "n_cellules": 262,
+   "figures": 2,
+   "mots_prose": 3995,
+   "n_cellules": 433,
    "titres": [
     "Table des matières",
     "2 Les retraites — les agents publics",
@@ -931,12 +931,12 @@
    ]
   },
   "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
-   "empreinte": "e96733a2bb5a0e7359cb951b5861fe5f61bfb691",
-   "empreinte_cellules": "fa67cf8d644868d3acd03caa7ff2efb97bcb4430",
+   "empreinte": "9d7b6a37eecb3051df3d5323386882c0b76f7b76",
+   "empreinte_cellules": "db3a4e4df06bc3cd60b678d40f21d388cb10566d",
    "empreinte_titres": "7033f43807fea6c378a7b6c0b2bcc6a9e55507ea",
-   "figures": 1,
-   "mots_prose": 3846,
-   "n_cellules": 168,
+   "figures": 3,
+   "mots_prose": 4739,
+   "n_cellules": 472,
    "titres": [
     "Table des matières",
     "1 Les retraites — les salariés du secteur privé",

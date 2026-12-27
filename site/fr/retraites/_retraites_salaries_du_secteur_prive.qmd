@@ -274,7 +274,74 @@ Source : [@mali2003loi037, art. L.60, p. 4 ; @mali2011loi079, art. L.60, p. 2043
 que le texte ne prévoit pas pour cette ligne, ou qui n'est pas relevée ; la correspondance entre les
 trois âges des établissements publics et leurs catégories suit l'ordre du texte.
 
-<!-- TODO (modéliste) : figure F-P2, escalier des âges 2003-2026 (liquidation CPS et L.60), après saisie des âges en paramètres du registre (docs/notes/plan-retraites.md, § 3.4) -->
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/retraites-ages-prive-donnees.csv (âges de l'art. 144 du Code de prévoyance
+# sociale et de l'art. L.60 du Code du travail). La cellule ne calcule rien : elle trace les âges.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+df = pd.read_csv("figdata/retraites-ages-prive-donnees.csv")
+fr.register_provenance(
+    "retraites-ages-prive",
+    titre="Âges de liquidation de la pension et de la retraite des salariés du privé, 2003-2026",
+    sources=["mali2003loi036", "mali2006loi008", "mali2003loi037", "mali2011loi079"], unite="ans",
+    perimetre="Mali, salariés du secteur privé",
+    caveats="Code de prévoyance sociale, art. 144 ; Code du travail, art. L.60 ; âges en vigueur chaque année.")
+fig, ax = plt.subplots(figsize=style.TAILLE_COMPACTE)
+style.appliquer(ax)
+g = pd.concat([df, df.tail(1).assign(annee=df["annee"].max() + 1)])  # prolonge le dernier palier
+ax.step(g["annee"], g["retraite_cat_b_e"], where="post", color=style.couleur(2), lw=5,
+        label="Âge de la retraite, catégories B à E (Code du travail)")
+ax.step(g["annee"], g["retraite_cat_a"], where="post", color=style.couleur(1), lw=3.5,
+        label="Âge de la retraite, catégorie A (Code du travail)")
+ax.step(g["annee"], g["liquidation_cps"], where="post", color=style.couleur(0), lw=1.8,
+        label="Âge de liquidation de la pension (Code de prévoyance sociale)")
+ax.step(g["annee"], g["sans_abattement"], where="post", color=style.couleur(0), lw=1.5, ls="--",
+        label="Liquidation anticipée sans abattement, dès")
+ax.step(g["annee"], g["anticipation_min"], where="post", color=style.couleur(0), lw=1.5, ls=":",
+        label="Liquidation anticipée avec abattement, dès")
+for x, lab in [(2006, "loi n°06-008\n(publiée en 2006,\neffet au 1er janvier 2003)"),
+               (2012, "loi n°2011-079"), (2019, "loi n°2019-025")]:
+    ax.axvline(x, color=style.GRIS_REPERE, lw=0.8, ls=":", zorder=0)
+    ax.text(x + 0.2, 51.2, lab, fontsize=6.5, ha="left", va="bottom", color=style.GRIS_TEXTE)
+ax.set_xlim(2003, 2027)
+ax.set_ylim(50, 64)
+ax.set_xticks([2003, 2006, 2010, 2012, 2015, 2019, 2022, 2026])
+ax.set_xlabel("Année")
+ax.set_ylabel("Âge (ans)")
+ax.legend(frameon=False, fontsize=6.5, loc="upper left")
+fig.tight_layout()
+fig.denominateur_exempt = "âges légaux, aucun montant"
+tab = df.rename(columns={
+    "annee": "Année",
+    "liquidation_cps": "Âge de liquidation<br>(ans)",
+    "sans_abattement": "Liquidation anticipée sans abattement, dès<br>(ans)",
+    "anticipation_min": "Liquidation anticipée avec abattement, dès<br>(ans)",
+    "retraite_cat_a": "Âge de la retraite, catégorie A<br>(ans)",
+    "retraite_cat_b_e": "Âge de la retraite, catégories B à E<br>(ans)"})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="retraites-ages-prive",
+    series_ids=("retraites-ages-prive",),
+    generated="{{< meta date >}}",
+    caption=("Âge de liquidation de la pension et âge de la retraite des salariés du secteur privé, "
+             "2003-2026 (ans)"),
+    sources_md=("- Loi n°03-036 du 30 décembre 2003 et loi n°06-008 du 23 janvier 2006, art. 144 du Code de "
+                "prévoyance sociale [@mali2003loi036, pp. 3-4 ; @mali2006loi008, p. 208].\n"
+                "- Loi n°03-037 du 30 décembre 2003 et loi n°2011-079 du 29 décembre 2011, art. L.60 du "
+                "Code du travail [@mali2003loi037, p. 4 ; @mali2011loi079, p. 2043]."),
+    note_lecture=(
+        "Les âges de liquidation (traits bleus) viennent du Code de prévoyance sociale, ceux de la "
+        "retraite du Code du travail (traits de couleur). À partir de 2012, l'âge de la retraite de la "
+        "catégorie A (60 ans) dépasse l'âge de liquidation (58 ans) : aucun texte identifié ne règle "
+        "l'articulation des deux. L'article 144, publié en 2006, s'applique depuis le 1er janvier 2003. "
+        "La loi n°2019-025 reprend les mêmes âges pour le secteur privé : elle ne change pas les "
+        "courbes. Les âges d'avant 2003 ne sont pas établis. Les âges des établissements publics "
+        "(EPA, EPIC) ne sont pas représentés."),
+))
+```
 
 ## La revalorisation des pensions servies {#sec-rsp-revalorisation}
 
@@ -377,9 +444,70 @@ qu'aucune revalorisation n'a eu lieu.
 
 Les intervalles entre ces hausses sont inégaux : deux ans et trois mois entre 2005 et 2008, sept ans
 entre 2008 et 2015, près de quatre ans entre 2015 et 2019, puis trois hausses annuelles. Ce que vaut
-une pension de 2005 à la suite de ces décrets, en monnaie courante et en monnaie constante, reste à
-établir sur un cas type.
-<!-- TODO (modéliste) : figure F-P3, pension d'un retraité en service au 30 septembre 2005 (indice 100), monnaie courante et constante, 2005-2024, pour trois tranches de 2005 (docs/notes/plan-retraites.md, § 3.4) -->
+une pension de 2005 à la suite de ces décrets, en monnaie courante et en monnaie constante, se
+calcule sur un cas type (@fig-retraites-pension-2005).
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/retraites-pension-2005-donnees.csv (taux des décrets n°06-445, n°08-197,
+# n°2015-0793 et n°2019-0286 ; indice des prix de la BCEAO). Valeurs calculées sur un cas type ;
+# la cellule ne calcule rien.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+fr.charger_catalogue(racine() / "catalog.yml")
+df = pd.read_csv("figdata/retraites-pension-2005-donnees.csv")
+fr.register_provenance(
+    "retraites-pension-2005",
+    titre="Pension d'un retraité en service au 30 septembre 2005 (indice 100), 2005-2024",
+    sources=["mali2006dec445", "mali2008dec197", "mali2015dec0793", "mali2019dec0286"],
+    unite="indice, pension au 30 septembre 2005 = 100", perimetre="Mali, pensions de l'INPS",
+    caveats="Valeurs calculées sur un cas type, non observées ; décrets de revalorisation et indice harmonisé des prix.")
+fig, ax = plt.subplots(figsize=style.TAILLE_COMPACTE)
+style.appliquer(ax)
+noms = ["15 %", "6 %", "2,15 %"]
+for i, n in enumerate(noms):
+    d = df[df["tranche"] == n]
+    d = pd.concat([d, d.tail(1).assign(annee=d["annee"].max() + 1)])  # prolonge le dernier palier
+    ax.step(d["annee"], d["courante"], where="post", color=style.couleur(i), lw=2,
+            label=f"Monnaie courante, tranche revalorisée de {n}")
+    ax.step(d["annee"], d["constante"], where="post", color=style.couleur(i), lw=1.5, ls="--",
+            label=f"Monnaie constante de 2005, tranche de {n}")
+ax.axhline(100, color=style.GRIS_REPERE, lw=0.8, ls=":", zorder=0)
+ax.set_xlim(2005, 2025)
+ax.set_ylim(75, 160)
+ax.set_xticks([2005, 2008, 2010, 2015, 2019, 2021, 2024])
+ax.set_xlabel("Année (niveau au 31 décembre)")
+ax.set_ylabel("Indice (pension au 30 septembre 2005 = 100)")
+ax.legend(frameon=False, fontsize=6, ncol=1, loc="upper left")
+fig.tight_layout()
+fig.denominateur_exempt = "indice d'une pension individuelle, valeurs calculées"
+tab = df.pivot(index="annee", columns="tranche")
+tab = pd.DataFrame({"Année": tab.index,
+    **{f"Monnaie courante,<br>tranche de {n}": tab[("courante", n)].values for n in noms},
+    **{f"Monnaie constante de 2005,<br>tranche de {n}": tab[("constante", n)].values for n in noms}})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="retraites-pension-2005",
+    series_ids=("retraites-pension-2005", "ml-ipc"),
+    generated="{{< meta date >}}",
+    caption=("Pension d'un retraité en service au 30 septembre 2005, en monnaie courante et en "
+             "monnaie constante, 2005-2024 (indice, pension au 30 septembre 2005 = 100)"),
+    sources_md=("- Décret n°06-445/P-RM du 24 octobre 2006, art. 1er [@mali2006dec445, pp. 1296-1297].\n"
+                "- Décrets n°08-197 du 31 mars 2008, n°2015-0793 du 7 décembre 2015 et n°2019-0286 du "
+                "2 avril 2019, art. 1er [@mali2008dec197, p. 808 ; @mali2015dec0793, p. 2167 ; "
+                "@mali2019dec0286, pp. 460-461]."),
+    note_lecture=(
+        "Valeurs calculées sur un cas type, non observées : aucune pension réelle n'est suivie. Une "
+        "pension servie au 30 septembre 2005 vaut 100 ; elle reçoit la revalorisation de 2005 de sa "
+        "tranche d'arrérages trimestriels (15 %, 6 % ou 2,15 %), puis chaque hausse uniforme de 5 % des "
+        "décrets de 2008, 2015 et 2019 (trois hausses, en 2019, 2020 et 2021), en supposant la pension "
+        "dans le champ de chaque décret. Le niveau est celui au 31 décembre. La monnaie constante "
+        "divise par l'indice harmonisé des prix à la consommation (BCEAO), moyenne annuelle, rapporté à "
+        "2005. Seuls les décrets identifiés sont comptés : l'absence de texte retrouvé pour une "
+        "période n'établit pas l'absence de revalorisation."),
+))
+```
 
 ## Ce que coûtent les pensions {#sec-rsp-cout}
 

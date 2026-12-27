@@ -84,6 +84,25 @@ etapes:
         fascicule: mali-2006-06
         url: https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf
 
+  - id: retraites-code-travail-2003
+    periode: Salariés du privé — âge de la retraite du Code du travail (loi n°03-037, effet au 1er janvier 2003)
+    regime: salariés du secteur privé
+    nature: >
+      La loi n°03-037 fixe dans le Code du travail l'âge de la retraite à 58 ans (art. L.60 nouveau ;
+      poursuite jusqu'à 60 ans d'accord parties ; liquidation possible dès 55 ans), avec effet au 1er
+      janvier 2003 (art. 2). Publiée le même jour que la loi n°03-036 (étape retraites-inps-2004), dont
+      elle est distinguée ici parce que sa date d'effet est antérieure à la publication.
+    date_effet: "2003-01-01"
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Loi n°03-037 du 30 décembre 2003 portant modification du Code du travail
+        cle: mali2003loi037
+        article: art. L.60 nouveau ; art. 2 (effet au 1er janvier 2003)
+        jo: J.O. de la République du Mali n°01 du 10 janvier 2004, p. 4
+        fascicule: mali-2004-01
+        url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
+
   - id: retraites-code-travail-2012
     periode: Salariés du privé — âge de la retraite du Code du travail (2012 et 2019)
     regime: salariés du secteur privé
@@ -307,3 +326,126 @@ etapes:
     # TODO : pension minimale et revalorisations CRM/CMSS ; limites d'âge des militaires par grade (statut général des militaires).
     statut: a_reconstituer
     textes: []
+
+# ------------------------------------------------------------------ Paramètres chiffrés
+# Valeurs lues dans les textes cités par les étapes (docs/notes/depouillement-retraites-accises.md).
+# Non saisis, faute de valeur claire : le seuil d'assurance de l'art. 156 (120 ou 156 mois, libellé
+# du J.O. contradictoire) ; l'âge de liquidation avant 2003 (Code de 1999 non lu) ; les limites
+# d'âge des militaires ; le premier palier de 13 % de 2005 (montant unique de 44 397 F, sens non
+# établi par le décret).
+parametres:
+  - id: age_liquidation_cps
+    libelle: Âge de liquidation de la pension de l'INPS (art. 144 du Code de prévoyance sociale)
+    champ: salariés du secteur privé affiliés à l'INPS
+    unite: ans
+    regime: salariés du secteur privé
+    valeurs:
+      # loi 03-036, art. 144 nouveau (58 ans), rendu applicable au 1er janvier 2003 par la loi 06-008, art. 2
+      # (J.O. 06 du 28-02-2006, p. 208). Datation : effet rétroactif fixé par le texte.
+      "2003-01-01": 58
+    etapes:
+      "2003-01-01": retraites-inps-anticipation-2006
+
+  - id: age_liquidation_anticipee_min
+    libelle: Âge minimal de la liquidation anticipée de la pension de l'INPS (art. 144)
+    champ: salariés du secteur privé ; abattement de 5 % par année d'anticipation
+    unite: ans
+    regime: salariés du secteur privé
+    valeurs:
+      # loi 06-008, art. 144 nouveau : liquidation anticipée demandée dès 53 ans (J.O. 06 du 28-02-2006, p. 208)
+      "2003-01-01": 53
+    etapes:
+      "2003-01-01": retraites-inps-anticipation-2006
+
+  - id: age_liquidation_sans_abattement
+    libelle: Âge de la liquidation anticipée sans abattement de la pension de l'INPS (art. 144)
+    champ: salariés du secteur privé ; à 55 ans révolus
+    unite: ans
+    regime: salariés du secteur privé
+    valeurs:
+      # loi 06-008, art. 144 nouveau, effet au 1er janvier 2003 (art. 2) (J.O. 06 du 28-02-2006, p. 208)
+      "2003-01-01": 55
+    etapes:
+      "2003-01-01": retraites-inps-anticipation-2006
+
+  - id: age_retraite_code_travail
+    type: ensemble
+    libelle: Âge de la retraite du salarié (art. L.60 du Code du travail)
+    champ: salariés du secteur privé ; âge de la retraite par catégorie professionnelle
+    unite: ans
+    regime: salariés du secteur privé
+    libelles: {A: catégorie A, B_E: catégories B à E}
+    valeurs:
+      # loi 03-037, art. L.60 nouveau : 58 ans, effet au 1er janvier 2003 (art. 2) (J.O. 01 du 10-01-2004, p. 4)
+      "2003-01-01": {A: 58, B_E: 58}
+      # loi 2011-079, art. L.60 nouveau : 60 ans (A), 58 ans (B à E), effet au 1er janvier 2012 (art. 3) (J.O. 52 du 30-12-2011, p. 2043)
+      # La loi 2019-025 (J.O. 21 du 12-07-2019, p. 780-781) reprend les mêmes âges pour le privé : pas de nouvelle valeur.
+      "2012-01-01": {A: 60, B_E: 58}
+    etapes:
+      "2003-01-01": retraites-code-travail-2003
+      "2012-01-01": retraites-code-travail-2012#1
+
+  - id: limite_age_fonctionnaires
+    type: ensemble
+    libelle: Limite d'âge des fonctionnaires (art. 111 du Statut général)
+    champ: fonctionnaires ; par catégorie
+    unite: ans
+    regime: agents publics
+    libelles: {C: catégorie C, B1: catégorie B1, B2: catégorie B2, A: catégorie A}
+    valeurs:
+      # loi 02-053, art. 111 (J.O. 36 du 31-12-2002, p. 1412). Datation : publication au J.O. (aucune clause d'effet relevée).
+      "2002-12-31": {C: 55, B1: 58, B2: 59, A: 62}
+      # loi 2019-024, art. 111 nouveau (J.O. 21 du 12-07-2019, p. 778) ; datation : publication au J.O. (convention de l'étape)
+      "2019-07-12": {C: 58, B1: 61, B2: 62, A: 65}
+    etapes:
+      "2002-12-31": retraites-crm-avant-2019#2
+      "2019-07-12": retraites-limite-age-2019
+
+  - id: age_retraite_demande_fonctionnaires
+    type: ensemble
+    libelle: Âge de la retraite sur demande des fonctionnaires (art. 112 du Statut général)
+    champ: fonctionnaires ; par catégorie
+    unite: ans
+    regime: agents publics
+    libelles: {C: catégorie C, B1: catégorie B1, B2: catégorie B2, A: catégorie A}
+    valeurs:
+      # loi 02-053, art. 112 (J.O. 36 du 31-12-2002, p. 1412)
+      "2002-12-31": {C: 52, B1: 55, B2: 56, A: 58}
+      # loi 2019-024, art. 112 nouveau (J.O. 21 du 12-07-2019, p. 778)
+      "2019-07-12": {C: 55, B1: 58, B2: 59, A: 62}
+    etapes:
+      "2002-12-31": retraites-crm-avant-2019#2
+      "2019-07-12": retraites-limite-age-2019
+
+  - id: revalorisation_2005
+    type: bareme
+    libelle: Revalorisation des pensions de l'INPS au 1er octobre 2005, par tranche d'arrérages trimestriels
+    champ: arrérages trimestriels en FCFA ; seuil = début de la tranche, bornes incluses ; la tranche de 44 397 F (13 %) n'est pas saisie (sens du palier non établi)
+    unite: FCFA
+    regime: salariés du secteur privé
+    valeurs:
+      # décret 06-445, art. 1er (J.O. 33 du 30-11-2006, p. 1296-1297)
+      "2005-10-01": [[44398, 0.15], [150001, 0.06], [350001, 0.035], [750001, 0.025], [1250001, 0.0215]]
+    etapes:
+      "2005-10-01": retraites-inps-revalorisation-2005
+
+  - id: revalorisation_uniforme
+    libelle: Hausse uniforme des pensions de l'INPS par décret, 2008-2021
+    champ: pensions en service, dans le champ propre à chaque décret
+    unite: "%"
+    regime: salariés du secteur privé
+    valeurs:
+      # décret 08-197, art. 1er (J.O. 21 du 23-05-2008, p. 808)
+      "2008-01-01": 0.05
+      # décret 2015-0793, art. 1er (J.O. 55 du 25-12-2015, p. 2167) : pensions en service et droits consolidés au 31-12-2014
+      "2015-04-01": 0.05
+      # décret 2019-0286, art. 1er (J.O. 13 du 23-04-2019, p. 460-461) : pensions et rentes acquises avant le 31-12-2018 ; trois hausses
+      "2019-01-01": 0.05
+      "2020-01-01": 0.05
+      "2021-01-01": 0.05
+    etapes:
+      "2008-01-01": retraites-inps-revalorisations-2008#1
+      "2015-04-01": retraites-inps-revalorisations-2008#2
+      "2019-01-01": retraites-inps-revalorisations-2008#3
+      "2020-01-01": retraites-inps-revalorisations-2008#3
+      "2021-01-01": retraites-inps-revalorisations-2008#3
