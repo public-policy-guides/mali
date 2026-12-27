@@ -19,3 +19,6 @@ Renvois seulement : le contenu vit dans le README, les notes et le socle.
 - Toujours `uv run` pour Python.
 - Aucune affirmation sans source vérifiée.
 - Ne pas committer sans relecture humaine, sauf consigne explicite.
+- **Question à l'auteur** : l'inscrire aussitôt dans la file de décisions de roadmap
+  (`cd ../roadmap && uv run python decisions.py ajouter < bloc.yml`, puis `publier.py decisions.yml -m …`), pour qu'elle
+  apparaisse au tableau de bord ; un simple message intercom ne suffit pas. Le relais renvoie au numéro Q.
