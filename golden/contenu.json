@@ -74,11 +74,11 @@
    ]
   },
   "fr/compensation/_electricite.html": {
-   "empreinte": "6c65c09ae18d137c70ba34e42dbde1523bd50f6f",
+   "empreinte": "62992fad0a82a3e5dec58c06848098721394d028",
    "empreinte_cellules": "f2f5bccb1da934ee4af3d0b583f1d683435efe74",
-   "empreinte_titres": "04d78e4e280ac067aefabe3338686b87b68d1610",
+   "empreinte_titres": "685ece0e50ec1c3dfd5a4d8b864c1ac9c7479e8c",
    "figures": 5,
-   "mots_prose": 8112,
+   "mots_prose": 9220,
    "n_cellules": 402,
    "titres": [
     "Table des matières",
@@ -103,6 +103,7 @@
     "1.9 Longue période",
     "1.9.1 La subvention et les résultats d'EDM-SA selon l'annexe « État Q », 2015-2024",
     "1.9.2 La subvention selon la ligne 36 des indicateurs de l'annexe « État Q », 2010-2014",
+    "1.10 Ce qu'en dit l'économie",
     "Base législative"
    ]
   },

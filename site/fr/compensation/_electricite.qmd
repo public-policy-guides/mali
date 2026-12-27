@@ -706,6 +706,88 @@ concordent pas avec ceux de la directive de 2013 pour 2012 et 2013, et la série
 <!-- TODO (documentaliste) : rapporter le segment 2010-2014 à la dépense de l'État et au PIB une fois
 le raccord éclairci ; état Q complet de chaque loi de finances 2021-2024 (dépouillement, Reports 5). -->
 
+## Ce qu'en dit l'économie {#sec-electricite-economie}
+
+Cette section résume ce que la littérature économique dit des subventions à l'électricité. Trois
+questions s'y posent : à qui profite une subvention distribuée par les tarifs, compte tenu de
+l'accès au réseau et des quantités consommées ; un [tarif social](#g-tarif-social) par tranches
+transfère-t-il mieux ou moins bien qu'un autre transfert ; et que recouvre le déficit d'un
+opérateur public, entre sous-tarification, pertes et défaut de recouvrement. Aucune étude
+d'incidence distributive de la subvention à EDM-SA n'est identifiée ; les travaux portant sur le
+Mali traitent de la viabilité financière de l'opérateur.
+
+**Ce que dit la théorie.** Deux résultats, chacun sous ses hypothèses. Le premier est un
+indicateur de ciblage, noté $\Phi$ : la part de la subvention reçue par les ménages pauvres divisée
+par la part de ces ménages dans la population ; au-dessus de 1, la subvention est progressive, en
+dessous, régressive. Komives et al. décomposent $\Phi$ en facteurs d'accès (raccordement des
+pauvres au réseau), de ciblage, de taux de subvention et de quantités consommées, en mesurant
+l'incidence moyenne des avantages, sans réaction des comportements
+[@komives-foster-halpern-wodon-2005-utility-subsidies, pp. 56-57]. Ils en concluent que réduire la
+taille de la première tranche dite « lifeline » « would have very limited effect on the targeting
+performance of consumption subsidies » [@komives-foster-halpern-wodon-2005-utility-subsidies, p. 6]. Le
+second porte sur l'opérateur : lorsqu'il dépend de transferts publics négociés au budget, ses
+dirigeants « experience a soft budget constraint that undermines incentives to manage resources
+efficiently », et une partie de la subvention peut se perdre en surcoûts au lieu de baisser les
+prix ; les auteurs citent le cas du service de l'eau d'Hyderabad, en Inde, où environ 40 % du
+transfert est absorbé en 2001 par des surcoûts de main-d'œuvre
+[@komives-foster-halpern-wodon-2005-utility-subsidies, p. 15].
+
+**Ce que mesure l'empirique.** Dans les cas d'électricité réunis par Komives et al. (Guatemala,
+Honduras, Pérou, Cap-Vert, São Tomé-et-Príncipe, simulations pour la Hongrie et le Rwanda, États
+indiens), mesurés sur les 40 % les plus pauvres à partir d'enquêtes auprès des ménages, $\Phi$ va
+de 0,20 au Guatemala à 0,98 en Hongrie, et de 0,43 à 1,00 selon l'État en Inde ; pour l'ensemble des
+cas, eau comprise, « not a single case achieves a progressive, or even neutral, subsidy
+distribution » [@komives-foster-halpern-wodon-2005-utility-subsidies, pp. 71-73]. Dans les trois cas
+africains, les tarifs par tranches excluent plus de 70 % des pauvres, de 75,6 % au Cap-Vert à
+87,2 % au Rwanda, faute de raccordement [@komives-foster-halpern-wodon-2005-utility-subsidies,
+pp. 71-72], et le quintile le plus riche consomme de 2,99 à 3,8 fois plus que le plus pauvre
+[@komives-foster-halpern-wodon-2005-utility-subsidies, p. 81]. D'après une compilation reprise par
+Komives et al., $\Phi$ vaut en moyenne 0,76 (médiane 0,66, plage 0,20-1,50, 22 % de cas
+progressifs) pour 37 subventions à la consommation d'électricité, 0,84 pour 15 subventions
+alimentaires et 1,53 (plage 0,40-3,47, 82 % de cas progressifs) pour 28 transferts monétaires
+[@komives-foster-halpern-wodon-2005-utility-subsidies, p. 139]. Pour 39 pays d'Afrique
+subsaharienne, en 2013-2014, Trimble et al. estiment à partir des états financiers des opérateurs
+un déficit quasi budgétaire (le coût caché d'un opérateur public, né de la sous-tarification, des
+pertes et du défaut de recouvrement) de 1,5 % du PIB en moyenne, et plus de 5 % dans
+plusieurs pays ; seuls les Seychelles et l'Ouganda ont alors un secteur viable
+[@trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits]. Les pertes techniques et
+le défaut de recouvrement font environ la moitié de ces coûts cachés, la sous-tarification 40 %
+[@trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits, p. 68].
+
+Au Mali, les mêmes auteurs estiment pour 2014 le déficit quasi budgétaire d'EDM-SA à 155 millions
+de dollars courants, soit 1,3 % du PIB et 62 % de ses recettes, et à 72 millions (0,6 % du PIB, 29 %
+des recettes) avec des pertes ramenées à 10 %, un recouvrement complet et des effectifs de
+référence ; sur 1,29 point de PIB de coûts cachés, la sous-tarification compte pour 0,60, les
+pertes de transport et de distribution pour 0,46, les effectifs pour 0,19 et le recouvrement pour
+0,04 [@trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits, tableaux 7 à 9, pp. 36, 39 et 43]. Ce
+déficit n'est pas la subvention versée par l'État (@sec-electricite-calcul,
+@sec-electricite-longue-ligne36). En mars 2026, un document de projet de la Banque mondiale, au
+stade du concept, estime à partir de données d'EDM-SA le coût du service à 0,357 dollar par kWh pour
+un tarif moyen pondéré de 0,18 dollar, soit un déficit d'environ 0,18 dollar par kWh facturé, des
+pertes techniques et non techniques de 21 % et un recouvrement de 93 % ; il juge les subventions
+« not fully compensated » et chiffre la dette bancaire à court terme d'EDM-SA à 235,2 milliards de
+F CFA au 31 décembre 2025 [@worldbank-2026-mali-electricity-sector-improvement-pid, p. 3]. Ces
+estimations, non auditées, ne se raccordent pas à l'annexe « État Q », qui donne 17,9 % de pertes
+de distribution en 2024 et rapporte un coût moyen de production, non un coût du service
+(@sec-electricite-calcul).
+
+**Ce que le praticien retient.** Établi : dans les pays étudiés, les subventions passant par des
+tarifs par tranches sont régressives ou, au mieux, proches de la neutralité, d'abord parce que les
+pauvres non raccordés n'en reçoivent rien, et leur ciblage est inférieur à celui des transferts
+monétaires ; dans 39 pays d'Afrique subsaharienne en 2013-2014, les pertes et le défaut de
+recouvrement pèsent davantage que la sous-tarification dans les déficits des opérateurs, ce que
+l'estimation de 2014 pour EDM-SA ne reproduit pas, la sous-tarification y étant la première
+composante. Débattu : un ciblage par liste de bénéficiaires, que la littérature juge plus
+performant mais plus difficile à mettre en œuvre qu'un ciblage par la quantité, et l'effet des
+tarifs sur le raccordement des ménages, que Komives et al. disent peu étudié. Ce que les données
+maliennes ne tranchent pas : l'incidence de la subvention par décile de revenu, au-delà de la
+répartition par catégorie d'abonnés (@sec-electricite-repartition) ; la part des ménages raccordés
+parmi les plus pauvres ; l'effet du plafond de 100 kWh de 2014 sur la consommation
+(@sec-electricite-plafond-2014). Les estimations de 2014 et de 2026 ne remplacent pas une étude
+d'incidence malienne.
+
+Littérature arrêtée en décembre 2026
+
 ## Base législative {.unnumbered}
 
 ```{python}
