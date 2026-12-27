@@ -13,6 +13,7 @@ citations:
   - site/fr/fiscalite/_impot_revenu.qmd (l. 80, 96)
   - site/fr/fiscalite/references.json (id mali2016loi010)
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2016/mali-jo-2016-19.pdf
+  sha256: d8adf8ecbb9c6b17d309d045368e8be4cb427daa99e86b3ff985a2a8d570b3ea
   statut: verifie
   note: 'Aucun exemplaire local (cherché dans ~/projets, dont sources-afrique-ouest/corpus/mali/ qui ne
     contient que 1997-01 et 2024-01). Vérification de la couche texte impossible sans téléchargement.
@@ -27,6 +28,7 @@ citations:
   - dispositifs/droits-douane.yml (l. 33-36)
   - site/fr/fiscalite/references.json (id mali2022douanes)
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2022/mali-jo-2022-09-sp.pdf
+  sha256: 5ee448cf48f14372f60d5dc4a6917c0f5adc10ad1793b3c2e76e7e11f1c916fa
   statut: verifie
   note: Aucun exemplaire local trouvé.
   page_constatee: 1
@@ -38,6 +40,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-02.pdf
+  sha256: aa1105fa9f25321f8bc3736c8274aac1f1d1ddcecf5753fc8e9bab2c1de85b9a
   statut: a_telecharger
   verifie_le: '2026-02-05'
 - jo: Journal officiel de la République du Mali, n°15 du 15 août 1997
@@ -47,6 +50,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-15.pdf
+  sha256: e0cbe6b941674d349e3c17e0a42dc7c1893954cc76e3b7d151e99d7e7f284fe6
   statut: verifie
   note: 'Deux arrêtés : n°97-0937/MFC-SG du 6 juin 1997 (PSARK), art. 10, p. 631
     (id mali1997arr0937) ; n°97-0939/MFC-SG du 9 juin 1997 (PAIB, cellule et BGP), art. 5,
@@ -62,6 +66,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2007/mali-jo-2007-05.pdf
+  sha256: 5755b8d101d942699601cd394b347adf450cecc5087b335c419407ac056fceec
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -73,6 +78,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2008/mali-jo-2008-09.pdf
+  sha256: f85809818cf6fa03ffbb5d257a07bd54f50b8a8010355dc13105779ca681058e
   statut: verifie
   verifie_le: '2026-12-02'
   note: Corrige la référence antérieure « loi n°2008-002 » — le numéro exact est 08-002.
@@ -84,6 +90,7 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml (étape veille 2016-2026)
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2018/mali-jo-2018-07.pdf
+  sha256: b1b85867ec0a532ff9d364d984efcfa2d0c1411a2b8b85e56ea0dd7b5c000d9b
   statut: a_telecharger
   verifie_le: '2026-02-05'
 - jo: Journal officiel de la République du Mali, n°13 du 15 juillet 1997
@@ -95,6 +102,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1997/mali-jo-1997-13.pdf
+  sha256: 7bcc4562e73acb949270a04b846e852321c615990f4ecc1788cb0a2a79320110
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -106,6 +114,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-01.pdf
+  sha256: b43f09eb99070924443df073efc8009a0f93748c4e2ed5feb9227ba7ad53af2a
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -118,6 +127,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-34.pdf
+  sha256: 3d6001c4066ccdd576f6eb53f6e0202712410f90a9970e10cbd43f0c14f3109c
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -129,6 +139,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-04.pdf
+  sha256: 0612a877745eaa0a875205d0f0d538ba46f93859630b78b3cdf4eb169b1e4c37
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 3
@@ -140,6 +151,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2002/mali-jo-2002-28.pdf
+  sha256: f93f15dfe5ee8d187268bc18a4bf600830cf9d70650d8f0c9786a458992c291e
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -151,6 +163,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2004/mali-jo-2004-05.pdf
+  sha256: 9cf41d2c68dec30f4a8c854493bfba7a5e7a8639011df8d08c31ef67910561da
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -162,6 +175,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2005/mali-jo-2005-30.pdf
+  sha256: 963953a3df3ce52c546a73efe5fd9b5967c6e888b6be73cd4abf516f04318094
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -173,6 +187,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2005/mali-jo-2005-30.pdf
+  sha256: 963953a3df3ce52c546a73efe5fd9b5967c6e888b6be73cd4abf516f04318094
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -184,6 +199,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-43.pdf
+  sha256: 8c2199b8c7ab84f5b5d6b34e8d0fe64ab7ec0b690ba40601e60edfafaf42b38a
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -195,6 +211,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-44.pdf
+  sha256: fe9a6eba6732f5e2f737a7432d9faf1efe42fc808c627a9963b9892c08ab5c96
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -206,6 +223,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-23.pdf
+  sha256: 723c9f1af1cac0a6ff0a95a89509266ed33bcc56140582e44cbb1c0278b3c9f7
   statut: absent_corpus
   verifie_le: '2026-12-02'
 - jo: Journal officiel de la République du Mali, n°51 du 19 décembre 2014
@@ -216,6 +234,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2014/mali-jo-2014-51.pdf
+  sha256: 0264a1fd9ad15fbc1e751df36667dfb0cf5c12e1e0f2717e3c08c26570c57214
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -228,6 +247,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2018/mali-jo-2018-07.pdf
+  sha256: b1b85867ec0a532ff9d364d984efcfa2d0c1411a2b8b85e56ea0dd7b5c000d9b
   statut: verifie
   verifie_le: '2026-12-02'
   note: Précédent de la contribution spéciale de solidarité de 2025 (même taux).
@@ -240,6 +260,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-02.pdf
+  sha256: 2c686dae7e1b2e8328801550c9bce2159589678e0bdc966f25cee34b22f282b1
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -251,6 +272,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-37.pdf
+  sha256: 6143fee0c992b1e6644fde14e7c90e224547f7d705a4cf75938ad38820b344f4
   statut: absent_corpus
   verifie_le: '2026-12-02'
 - jo: Journal officiel de la République du Mali, n°08 du 27 mars 2020
@@ -261,6 +283,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2020/mali-jo-2020-08.pdf
+  sha256: c9da2f430e73739574b84defc5a9f9013e19d1e352b5c030bde9f5d73cea96ce
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 1
@@ -272,6 +295,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2021/mali-jo-2021-03.pdf
+  sha256: 8f12869211c67da406b62fc673fdc7946ded5c8ef0711d185e4b08aecf533465
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 2
@@ -283,6 +307,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2021/mali-jo-2021-08.pdf
+  sha256: 8494e81015e1d2370001389ed7f542159bd7d4eb99ebe2e9c571e1474db8728a
   statut: verifie
   verifie_le: '2026-12-02'
   page_constatee: 4
@@ -294,6 +319,7 @@ citations:
   fichiers:
   - dispositifs/tva.yml
   fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/1998/mali-jo-1998-02.pdf
+  sha256: 7e6eeeaf749759f36cbc0da6cdae13780ba4d6d6a1bbae7fb77be89e1583969e
   statut: scan_sans_texte
   verifie_le: '2026-12-02'
   note: 'Scan sans couche texte : lu sur l''OCR local ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/ocr/mali-1998-02.txt (pages 22
