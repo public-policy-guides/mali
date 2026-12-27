@@ -17,11 +17,11 @@
    ]
   },
   "fr/compensation/_carburants.html": {
-   "empreinte": "ab26847adfb1564a723df6b296353562ea6b0a48",
+   "empreinte": "1aa3457ab089f0b62a3afcf780c7d357fd5606ef",
    "empreinte_cellules": "3d96e283e98c7e6cd839e983f783eaa9ae7b2981",
-   "empreinte_titres": "6162a1cbf77053a99bf163968da1bd510c1d7dea",
+   "empreinte_titres": "05703d5a9ffc74d1c4558f84fa2ae3de79041a5b",
    "figures": 3,
-   "mots_prose": 7313,
+   "mots_prose": 8400,
    "n_cellules": 477,
    "titres": [
     "Table des matières",
@@ -42,6 +42,7 @@
     "2.8 Longue période",
     "2.8.1 Recettes de TIPP selon les lois de finances (TOFE), 2022-2027",
     "2.8.2 Taxes sur les produits pétroliers selon le DPBEP 2022-2024, 2018-2020",
+    "2.9 Ce qu'en dit l'économie",
     "Base législative"
    ]
   },
