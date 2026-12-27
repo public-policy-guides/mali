@@ -1,6 +1,6 @@
 ---
 name: juriste
-description: "Retrouve et lit au J.O. du Mali le texte qui prouve une disposition fiscale ou sociale datée. Méthode du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web."
+description: "Retrouve et lit au Journal officiel du Mali le texte qui prouve une disposition fiscale ou sociale datée. Méthode du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web."
 tools: Read, Grep, Glob, WebSearch, WebFetch, Bash
 model: sonnet
 ---

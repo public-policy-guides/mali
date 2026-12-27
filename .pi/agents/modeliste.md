@@ -3,6 +3,7 @@ name: modeliste
 description: "Prépare les corrections d'openfisca-mali (code, tests, CHANGELOG) tirées du dépouillement malien. Méthode du socle plus les sources du dépouillement malien, les lints de la CI, les remotes et la forme du CHANGELOG.\n"
 model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
 exclude_extensions: datcrazy-handoff
 ---
 
