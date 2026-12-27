@@ -9,7 +9,7 @@ Engendré par ppg-generate depuis le dispositif : ne pas éditer.
 | Période | Valeur | Texte |
 |---|---|---|
 | à compter du 1er avril 1999 (loi n°99-012) — taux unique de 18 % | 18 % | [Loi n°99-012 du 1er avril 1999 portant modification du Code général des impôts, art. 517 du CGI (taux) ; art. 2 de la loi (abrogation de la loi n°90-115) ; art. 3 (effet à la promulgation)](https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf) (J.O. de la République du Mali n°11 du 20 mai 1999, p. 413 et 423) |
-| à partir de 2007 (CGI de 2006) | 18 % | Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement) (J.O. de la République du Mali n°05 du 20 février 2007, p. 179-180 (publication par extrait)) |
+| à partir de 2007 (CGI de 2006) | 18 % | Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement) (J.O. de la République du Mali n°05 du 20 février 2007, p. 179 (publication par extrait)) |
 
 **Taux réduit**
 

@@ -281,7 +281,7 @@ etapes:
       Journal officiel, et les taux fixés en 2025 ne sont donc pas connus ici.
     # TODO : annexe du décret n°2025-0732 (taux ISCP 2025) à retrouver.
     date_effet: "2025-03-21"   # règle 3 (ordonnance du 17 mars 2025)
-    statut: a_reconstituer
+    statut: verifie   # ordonnance (p. 339-340) et décret (p. 1310) lus le 2026-12-27 ; taux de l'annexe non publiés
     textes:
       - titre: Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 portant Code général des impôts
         article: art. 1er (art. 240 nouveau)
@@ -306,7 +306,7 @@ etapes:
       donnée ici.
     # TODO : série des taux de la TIPP 2003-2020 (arrêtés successifs, annexes souvent non publiées) à reconstituer.
     date_effet: "2001-08-10"   # règle 1 : l'arrêté prend effet à sa date de signature (art. 4)
-    statut: a_reconstituer
+    statut: verifie   # premier barème (arrêté 01-1958) et arrêté 2020-2177 lus le 2026-12-27 ; série 2003-2020 non donnée
     textes:
       - titre: Arrêté n°01-1958/MEF-SG du 10 août 2001 portant fixation des taux de la taxe intérieure sur les produits pétroliers (TIPP)
         article: art. 1er-2 et annexe (tableaux 1 et 2)

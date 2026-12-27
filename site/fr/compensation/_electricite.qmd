@@ -278,10 +278,11 @@ Rapportée au résultat avant subvention, elle en couvre 76 % en 2015, 63 % en 2
 Le montant de la subvention n'est fixé par aucune formule identifiée. L'ordonnance de 2000 dit
 comment se fixent les tarifs (des plafonds fondés sur les coûts budgétisés) et le contrat dit que
 la part non répercutée peut être compensée, mais aucun texte identifié ne dit comment cette part se
-calcule. En 2013, l'État et EDM-SA ajoutent au contrat de concession, par un avenant n°1 approuvé
-par le décret n°2013-703/P-RM du 2 septembre 2013, une formule d'indexation annuelle des tarifs
-[@cree2014dir001, p. 1060] ([2 septembre 2013](#r-indexation-2013)) ; cette formule n'est pas
-relevée ici.
+calcule. En 2013, le décret n°2013-703/P-RM du 2 septembre 2013 approuve un avenant n°1 au contrat de
+concession ; selon la CREE, cet avenant rend les tarifs réglementés « ajustables automatiquement
+chaque année sur la base d'une formule d'indexation précisée » [@cree2014dir001, p. 1060]
+([2 septembre 2013](#r-indexation-2013)). L'indexation figurait déjà dans le contrat de 2000 ;
+l'avenant n'est pas publié et sa formule n'est pas relevée ici.
 <!-- RECHERCHE electricite-indexation-2013 : formule d'indexation de l'avenant n°1 (décret
 n°2013-703/P-RM du 2 septembre 2013) (voir docs/notes/depouillement-compensation.md, § 1.1) -->
 
@@ -368,8 +369,8 @@ La directive n°09-001/C-CREE du 26 mai 2009 relève, à compter du 1^er^ juille
 supérieures des deux tarifs [@cree2009dir001, art. 3] ([1^er^ juillet 2009](#r-tarifs-2009)). Au
 tarif social, les deux premières tranches restent à 59 et 91 F ; la troisième passe de 91 à 94 F,
 la quatrième de 105 à 108 F. Au tarif normal, les deux tranches passent de 101 à 106 F et de 118 à
-124 F. Dans le même texte, la CREE fait état de l'exonération des achats d'hydrocarbures d'EDM-SA
-(art. 2), traitée en @sec-electricite-exoneration.
+124 F. Dans le même texte, la CREE prévoit d'octroyer à EDM-SA l'exonération des achats
+d'hydrocarbures (art. 2), traitée en @sec-electricite-exoneration.
 
 **Entre 2009 et 2013**, aucune grille nouvelle n'est identifiée. En 2011, un numéro spécial du
 Journal officiel republie les textes du cadre de 2000 et les directives de 2004 et de 2009 ; il ne

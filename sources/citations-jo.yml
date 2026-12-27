@@ -1913,10 +1913,14 @@ citations:
   url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/compnat99-13_pub.pdf
   fichiers:
   - dispositifs/pib.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Publication INSTAT hors J.O., lue sur l''exemplaire local le 2026-12-27 : « La nouvelle série a pour année de base l’année 1997 » (p. PDF 7) ; SCN 93 et module ERETES (avant-propos, p. PDF 2) ; daté d''août 2015 (p. PDF 1).'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 7
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/compnat99-13_pub.pdf
+  sha256: ddb4c0716eea4b8dd53253a8c9ab4c239283d465b31904e72ce7d2651a0d06d9
+  verifie_le: '2026-12-27'
 - texte_cite: FMI — Rapport pays n°16/149 Mali (nouvelle série de comptes nationaux 1999-2013)
   url: https://www.imf.org/external/french/pubs/ft/scr/2016/cr16149f.pdf
   fichiers:
@@ -1930,27 +1934,37 @@ citations:
   url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf
   fichiers:
   - dispositifs/pib.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Publication INSTAT hors J.O., lue sur l''exemplaire local le 2026-12-27 : Titre « Révision des comptes nationaux du Mali suivant le nouveau système des Nations unies de comptabilité nationale (SCN 2008) », « note d''analyse », janvier 2021 (p. PDF 1).'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/note-analyse-comptnat2015-2016_pub.pdf
+  sha256: b6a6b1d150a92d826d1ef5e4dafeb430e357dbc42f9a3bee0f105255016075c2
+  verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Comptes nationaux (SCN 2008, base 2015)
   url: https://www.instat-mali.org/fr/publications/comptes-nationaux
   fichiers:
   - dispositifs/pib.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Page web INSTAT hors J.O., capturée le 2026-12-04 (exemplaire local) et lue le 2026-12-27 : « Comptes Nationaux année de base 2015 et 1ère année courante 2016 (SCN 2008) ».'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/page-comptes-nationaux.html
+  sha256: a3fb8702ae7ff808fb0d048d1dbe90de820c805ad283dfde43702c4ae51cd3bf
+  verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Comptes nationaux 2023 selon le SCN 2008, base 2015, série rétropolée 1980-2023
     (classeur, 2026-01-21)
   url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx
   fichiers:
   - dispositifs/pib.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Publication INSTAT hors J.O., lue sur l''exemplaire local le 2026-12-27 : Classeur : feuille « PIB Courant » de 1980 à 2023, feuille « PIB_Chaine » « base 100 = 2015 ».'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/comptes-nationaux-scn2008_pub.xlsx
+  sha256: 5782a76e8f2a240e8df6032324c119531b7e6bbe71e9af1a26a1185dc7edd1cb
+  verifie_le: '2026-12-27'
 - jo: J.O. de la République du Mali n°23 du 15 décembre 1998, p. 1013
   texte_cite: Loi n°98-044 du 3 août 1998 portant attribution d'allocations familiales à des fonctionnaires
     et aux agents des forces armées et de sécurité admis au programme de départ volontaire à la retraite
@@ -2591,19 +2605,63 @@ citations:
   texte_cite: Grille des tarifs d'électricité publiée en 2009 (« la TVA au taux de 18 % est facturée en
     sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
   fascicule: mali-2009-23
+  cherche: TVA au taux de 18 % est facturée en sus sauf sur les 100 premiers kWh
   fichiers:
   - dispositifs/tva.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
-  constat: sans_reference
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27 ; phrase « cherche » constatée à l''identique dans la couche texte (p. PDF 39), promue à la main le 2026-12-27.'
+  constat: retrouve
   constat_le: '2026-12-27'
+  constat_page_pdf: 39
+  page_constatee: 39
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2009/mali-jo-2009-23.pdf
+  sha256: 723c9f1af1cac0a6ff0a95a89509266ed33bcc56140582e44cbb1c0278b3c9f7
+  verifie_le: '2026-12-27'
 - jo: J.O. de la République du Mali n°37 du 5 novembre 2019, p. 1455
   texte_cite: Grille des tarifs d'électricité publiée en 2019 (« la TVA au taux de 18% est facturée en
     sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
   fascicule: mali-2019-37
+  cherche: TVA au taux de 18% est facturée en sus sauf sur les 100 premiers kWh
   fichiers:
   - dispositifs/tva.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
-  constat: sans_reference
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27 ; phrase « cherche » constatée à l''identique dans la couche texte (p. PDF 35), promue à la main le 2026-12-27.'
+  constat: retrouve
   constat_le: '2026-12-27'
+  constat_page_pdf: 35
+  page_constatee: 35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2019/mali-jo-2019-37.pdf
+  sha256: 6143fee0c992b1e6644fde14e7c90e224547f7d705a4cf75938ad38820b344f4
+  verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°24 du 31 août 2006, p. 948
+  texte_cite: Loi n°06-030 du 5 juillet 2006 portant ratification de l'ordonnance n°06-009/P-RM du 9 mars
+    2006 portant modification de la loi n°92-009 du 27 août 1992 portant création de l'ONAP
+  url: https://sgg-mali.ml/JO/2006/mali-jo-2006-24.pdf
+  fascicule: mali-2006-24
+  fichiers:
+  - dispositifs/carburants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: retrouve
+  constat_page_pdf: 2
+  constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2006/mali-jo-2006-24.pdf
+  sha256: 2baf17c99a2855e4662e9dc6a5db7d6b719fee874cd5338e774851fb9708c0ce
+  verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°40 du 4 octobre 2013, p. 1575-1576
+  texte_cite: Décret n°2013-703/P-RM du 2 septembre 2013 portant approbation de l'avenant n°1 au contrat
+    de concession du service public de l'électricité, signé le 21 novembre 2000
+  url: https://sgg-mali.ml/JO/2013/mali-jo-2013-40.pdf
+  fascicule: mali-2013-40
+  fichiers:
+  - dispositifs/electricite.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  constat: retrouve
+  constat_page_pdf: 2
+  constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali/2013/mali-jo-2013-40.pdf
+  sha256: f26664b2e9c40db495019e1723a5d253820bdb83775ca490a4ab6c29b2366473
+  verifie_le: '2026-12-27'

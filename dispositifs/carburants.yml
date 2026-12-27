@@ -21,18 +21,24 @@ etapes:
     periode: 27 août 1992
     regime: opérateur public et structure des prix
     nature: >
-      L'État crée l'Office national des produits pétroliers (ONAP), opérateur public du secteur.
-      Ses missions et ses ressources ne sont pas établies par un texte identifié ici ; la loi de
-      1992 est abrogée en 2022.
-    date_effet: "1992-08-27"
-    statut: a_reconstituer
+      La loi n°92-009 du 27 août 1992 crée l'Office national des produits pétroliers (ONAP),
+      opérateur public du secteur ; elle est modifiée en 2006 (ordonnance n°06-009, ratifiée par la loi
+      n°06-030). Ses missions et ses ressources ne sont pas établies ici, le texte de 1992 n'étant pas
+      publié dans les numéros numérisés ; la loi n°2022-053 abroge « toutes dispositions antérieures
+      contraires, notamment celles » de la loi de 1992 (art. 6).
+    date_effet: "1992-08-27"   # date de la loi, faute de clause d'effet lue
+    statut: verifie   # existence, date et objet (loi 2022-053 art. 6 ; loi 06-030), lus le 2026-12-27
     textes:
       - titre: Loi n°92-009 du 27 août 1992 portant création de l'Office national des produits pétroliers (citée par la loi n°2022-053, art. 6)
         article: art. 6 de la loi n°2022-053 (abrogation)
         cle: mali2022loi053
         jo: J.O. de la République du Mali n°39 du 23 décembre 2022, p. 1551
         fascicule: mali-2022-39
-        note: Intitulé exact de la loi de 1992 à vérifier ; texte de 1992 hors matériau.
+        note: Intitulé lu à l'art. 6 (« loi n°92-009 du 27 août 1992, modifiée, portant création de l'Office national des Produits pétroliers ») ; texte de 1992 hors corpus.
+      - titre: Loi n°06-030 du 5 juillet 2006 portant ratification de l'ordonnance n°06-009/P-RM du 9 mars 2006 portant modification de la loi n°92-009 du 27 août 1992 portant création de l'ONAP
+        jo: J.O. de la République du Mali n°24 du 31 août 2006, p. 948
+        fascicule: mali-2006-24
+        url: https://sgg-mali.ml/JO/2006/mali-jo-2006-24.pdf
 
   - id: mercuriales-2000
     periode: 9 octobre 2000
@@ -56,13 +62,18 @@ etapes:
     periode: 6 avril 2001 - novembre 2003
     regime: opérateur public et structure des prix
     nature: >
-      Des arrêtés publient la structure indicative des prix des carburants : prix fournisseurs,
-      frais d'approche, droits de porte, taxe intérieure, TVA, marges « consensuelles » et prix
-      indicatifs à la vente.
+      Des arrêtés successifs fixent les « valeurs mercuriales servant au calcul des droits et taxes
+      d'entrée ad valorem » des hydrocarbures (valeurs CAF frontière, axes Dakar, Abidjan, Lomé et
+      Cotonou), puis, à partir de septembre 2001, leurs valeurs en douane. Ils publient en annexe la
+      structure indicative des prix des carburants : prix fournisseurs, frais d'approche, droits de
+      porte, taxe intérieure, TVA, marges « consensuelles » et prix indicatifs à la vente.
+      L'arrêté n°01-0659 du 6 avril 2001 (effet à la signature, art. 5) abroge celui du 9 mars 2001 ;
+      la série commence en octobre 2000 (étape précédente) et se poursuit jusqu'à l'arrêté n°03-2426
+      du 10 novembre 2003.
     date_effet: "2001-04-06"
-    statut: a_reconstituer
+    statut: verifie   # arrêté 01-0659 lu le 2026-12-27 (art. 1, 2, 4, 5 et annexes) ; autres arrêtés : titres seuls
     textes:
-      - titre: Arrêté n°01-0659 du 6 avril 2001 (structure indicative des prix des carburants) et arrêtés suivants
+      - titre: Arrêté n°01-0659/MEF-SG du 6 avril 2001 portant fixation des valeurs mercuriales à l'importation des hydrocarbures (structure indicative des prix en annexe) et arrêtés suivants
         jo: J.O. de la République du Mali n°1 de 2002 (p. 22) ; n°7, 13, 15 et 22 de 2002 ; n°2, 27 et 32 de 2003 ; n°7 de 2005 ; n°6 et 10 de 2006
         fascicule: mali-2002-01
         note: >-

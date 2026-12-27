@@ -17,11 +17,11 @@
    ]
   },
   "fr/compensation/_carburants.html": {
-   "empreinte": "1aa3457ab089f0b62a3afcf780c7d357fd5606ef",
-   "empreinte_cellules": "3d96e283e98c7e6cd839e983f783eaa9ae7b2981",
+   "empreinte": "97cd82fe8341372034ae2b604b222114a879889c",
+   "empreinte_cellules": "5c4651202a2ffd1df88dfba27fad621631af975b",
    "empreinte_titres": "05703d5a9ffc74d1c4558f84fa2ae3de79041a5b",
    "figures": 3,
-   "mots_prose": 8427,
+   "mots_prose": 8511,
    "n_cellules": 477,
    "titres": [
     "Table des matières",
@@ -74,11 +74,11 @@
    ]
   },
   "fr/compensation/_electricite.html": {
-   "empreinte": "62992fad0a82a3e5dec58c06848098721394d028",
-   "empreinte_cellules": "f2f5bccb1da934ee4af3d0b583f1d683435efe74",
+   "empreinte": "418718d3fc71513b3e6dc05eb6584fdd1e28d28b",
+   "empreinte_cellules": "489c5c767864ca3d62fa8a1b122b124ab73243a5",
    "empreinte_titres": "685ece0e50ec1c3dfd5a4d8b864c1ac9c7479e8c",
    "figures": 5,
-   "mots_prose": 9246,
+   "mots_prose": 9303,
    "n_cellules": 402,
    "titres": [
     "Table des matières",
@@ -202,8 +202,8 @@
    ]
   },
   "fr/compensation/index.html": {
-   "empreinte": "be104c88c74a6354f7a20147bc19c98df574b1e1",
-   "empreinte_cellules": "f9f723ff9673100c1400f74ebbc530dbc25cf37e",
+   "empreinte": "de60654c70e5e0f26df43526511beebc5add5406",
+   "empreinte_cellules": "60c68d7854aa9d0e2242d013fc16a2fd0c41fbf7",
    "empreinte_titres": "7014d34e6039dafcce6cf26ae20d5df5bdc6656f",
    "figures": 0,
    "mots_prose": 515,
@@ -218,18 +218,17 @@
    ]
   },
   "fr/contribute.html": {
-   "empreinte": "6805231ac6714002f4fcb325efc7f7a0b9e43fe8",
+   "empreinte": "89ede971afe77fa4c00fb3cc85b8957f455adf38",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "754f41c6779108b4aabbbf3bb02b184b66f826ec",
+   "empreinte_titres": "476f1900bf0a3c255186e491d88ea3c86e12d055",
    "figures": 0,
-   "mots_prose": 2544,
+   "mots_prose": 2198,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
     "Comment contribuer",
     "Les textes recherchés",
     "Salaire minimum interprofessionnel garanti (SMIG)",
-    "Tarifs réglementés de l'électricité et compensation de l'État à EDM-SA",
     "Fiscalité modulable des produits pétroliers (TIPP) et modération des prix des carburants",
     "Administration des prix des denrées de base, allègements fiscaux à l'importation et subvention des engrais",
     "Impôt sur les traitements et salaires (ITS)",
@@ -445,7 +444,7 @@
    "empreinte_cellules": "1afa04df40f4b86c0e6b4a8d8209935cf00a2a6e",
    "empreinte_titres": "ebdb22f0e09e8f3706a5a7f8bd67a3b32e9b6d66",
    "figures": 5,
-   "mots_prose": 3158,
+   "mots_prose": 3147,
    "n_cellules": 767,
    "titres": [
     "Table des matières",
@@ -476,7 +475,7 @@
    "empreinte_cellules": "38fabe7f3c49af1758a84f4a5b98118c70342875",
    "empreinte_titres": "1beb3e2e1358f4c42d8edd5f68c6d543c3026ff6",
    "figures": 0,
-   "mots_prose": 915,
+   "mots_prose": 904,
    "n_cellules": 274,
    "titres": [
     "Table des matières",
@@ -486,8 +485,8 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "405641192112c6fe33be043cba90cfaf3354e0d2",
-   "empreinte_cellules": "45dd853789587e3b7fdc81a83be1da1521706f72",
+   "empreinte": "871592fb8bac72fda6f3aa2eca6c8fcf7444f406",
+   "empreinte_cellules": "fa8f58ed0817df17124be6f733914ab7405cf8aa",
    "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
    "figures": 0,
    "mots_prose": 522,
@@ -624,8 +623,8 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "c42c46082fa857ad46f82593e996f8ad6b2d4e24",
-   "empreinte_cellules": "a9f8817a6bf3243bf1ac1d8376e668977248e6a9",
+   "empreinte": "093b532752320eb2aafe8d9dd42d1bf9c57d85a3",
+   "empreinte_cellules": "fbcbcd81fa434b8c094c89405c3f4126bcc60b89",
    "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
    "figures": 0,
    "mots_prose": 756,
@@ -638,8 +637,8 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "65cfcb7178749c17551ac9dc394fb2a3de38dd93",
-   "empreinte_cellules": "c7c3c0f20f4477f4ad7fbf545d910768bd7597e0",
+   "empreinte": "d5a3d1b58b4bf9561280e4c5d4d24e74e3fd0a4d",
+   "empreinte_cellules": "6491b8b115e1e5957fbe44a404fcedf86bd14b39",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
    "mots_prose": 2671,
@@ -826,11 +825,11 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "63a2b1e3ed0ee02753bb676ba291440da277915c",
-   "empreinte_cellules": "cf38c27602238c6261e6b580aaa44ba640e67b29",
+   "empreinte": "418df7b352f47abdfc8419c4058fccb9a6359f83",
+   "empreinte_cellules": "cf4d184a090c00af4beb30a47cabc55250f8fd02",
    "empreinte_titres": "0d8890ad4fa989661609469e2ffb1d3bf997382d",
    "figures": 1,
-   "mots_prose": 3199,
+   "mots_prose": 3221,
    "n_cellules": 169,
    "titres": [
     "Table des matières",
@@ -854,8 +853,8 @@
    ]
   },
   "fr/marche-travail/index.html": {
-   "empreinte": "cd679781730aee953bca2e9bf83986813bbfdb9b",
-   "empreinte_cellules": "737ff46603026f47c4e8660232862b25c3ef5d08",
+   "empreinte": "9f55b98168a7b37f63f283e3c00962d20e72a747",
+   "empreinte_cellules": "42cb2ba6200cf6f3a6d9a302aeeac8f6d2b24ebc",
    "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
    "figures": 0,
    "mots_prose": 450,
@@ -1031,8 +1030,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "33a9f5367ea08545af09dcfe5618c7fe640619c7",
-   "empreinte_cellules": "08a70dd2cc480bd144ab607b1b0c0f418c0f73df",
+   "empreinte": "4ae9994c5a7d633a5621effa87c1aac68161d467",
+   "empreinte_cellules": "3ce57b4866edd6c2945af1efdcd8a3b5beba82d7",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
