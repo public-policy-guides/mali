@@ -1,5 +1,5 @@
 # Dispositif « retraites » du Mali — régime général INPS (salariés) et régime des agents publics
-# (Caisse des retraites du Mali, CRM, puis Caisse malienne de sécurité sociale, CMSS, depuis 2019).
+# (Caisse des retraites du Mali, CRM, puis Caisse malienne de sécurité sociale, CMSS, depuis 2010 ; Code des pensions en 2019).
 # Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
 # Lignée reconstituée HORS LIGNE sur le corpus JO local (2026-12-03) : voir
 # docs/notes/depouillement-retraites-accises.md. Pages = pages imprimées du J.O.
@@ -195,6 +195,30 @@ etapes:
         fascicule: mali-2004-23
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-23.pdf
 
+  - id: retraites-cmss-2010
+    periode: Agents publics — la CMSS remplace la CRM comme gestionnaire des pensions (loi n°10-029)
+    regime: agents publics
+    nature: >
+      La loi n°10-029 crée la Caisse malienne de sécurité sociale, chargée de « la gestion des régimes
+      de pensions des fonctionnaires, des militaires, des Députés » (art. 2), et abroge la loi n°93-013
+      du 11 février 1993 portant création de la Caisse des retraites du Mali (art. 7). Les règles de
+      calcul des pensions (ordonnances de 1971 et 1979) ne changent pas : seul le gestionnaire change.
+      Sans clause d'effet, la loi s'applique à sa publication au J.O., le 6 août 2010 (convention du
+      dépôt). Décision de l'auteur Q132 a (27/12/2026) : le registre suit aussi les organismes gestionnaires.
+    date_effet: "2010-08-06"
+    portee: etape
+    rupture_de: retraites-crm-avant-2019
+    avant: pensions des agents publics gérées par la Caisse des retraites du Mali (loi n°93-013)
+    apres: pensions gérées par la Caisse malienne de sécurité sociale
+    statut: verifie
+    textes:
+      - titre: Loi n°10-029 du 12 juillet 2010 portant création de la Caisse malienne de sécurité sociale
+        cle: mali2010loi029
+        article: art. 1er, 2 et 7
+        jo: J.O. de la République du Mali n°32 du 6 août 2010, p. 1262
+        fascicule: mali-2010-32
+        url: https://sgg-mali.ml/JO/2010/mali-jo-2010-32.pdf
+
   - id: retraites-cmss-2019
     periode: Fonctionnaires, militaires et parlementaires — Code des pensions CMSS (depuis le 1er janvier 2019)
     regime: agents publics
@@ -261,6 +285,7 @@ etapes:
       sortie en rente viagère pour la part obligatoire, en capital possible pour la part facultative ;
       aucune condition de durée ; taux de rendement fixé chaque année par le conseil d'administration
       de la CMSS ; calcul et revalorisation de la rente renvoyés à un arrêté (non trouvé).
+    date_effet: "2021-11-19"
     portee: etape
     rupture_de: retraites-cmss-2019
     statut: verifie
@@ -268,7 +293,7 @@ etapes:
       - titre: Décret n°2021-0768/PT-RM du 3 novembre 2021 fixant les modalités d'application du Code des pensions des fonctionnaires, des militaires et des parlementaires
         cle: mali2021dec0768
         article: art. 7-21
-        jo: J.O. de la République du Mali n°35 du 19 novembre 2021, p. 1404-1405
+        jo: J.O. de la République du Mali n°35 du 19 novembre 2021, p. 1404-1406
         fascicule: mali-2021-35
         url: https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf
 

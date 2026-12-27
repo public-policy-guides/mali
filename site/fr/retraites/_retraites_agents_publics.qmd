@@ -48,11 +48,12 @@ acquiert 8 % de sa rémunération par annuité, dans la limite de 80 % de l'inde
 [@mali2018loi053, art. 103-104]. Le régime antérieur à 2019 n'étant pas reproduit ici, le chapitre
 s'organise autour du Code de 2018 et des étapes qui le suivent (@tbl-rap-etapes).
 
-: Le texte fondateur et les principales étapes des pensions des agents publics, 2019-2021 {#tbl-rap-etapes}
+: Le texte fondateur et les principales étapes des pensions des agents publics, 2010-2021 {#tbl-rap-etapes}
 
 | Date et texte | Ce que la loi cherche, dans ses mots | Avant → après | Ce qui y naît |
 |---|---|---|---|
 | avant 2019 : ordonnances n°33/CMLN du 30 septembre 1971 (militaires) et n°79-7/CMLN du 18 janvier 1979 (fonctionnaires), régime de la Caisse des retraites du Mali ([registre](#r-retraites-crm-avant-2019)) | « fixant le régime des pensions des fonctionnaires » (ordonnance de 1979) | — | régime antérieur, dont les règles de calcul ne sont pas reproduites ici |
+| [6 août 2010]{.insecable}, loi n°10-029 ([registre](#r-retraites-cmss-2010)) | « portant création de la Caisse malienne de sécurité sociale » | gestion des pensions par la CRM → par la CMSS ; règles de calcul inchangées | le gestionnaire des pensions des agents publics |
 | [1^er^ janvier 2019]{.insecable}, loi n°2018-053 et décret n°2018-0707 ([registre](#r-retraites-cmss-2019)) | « portant Code des pensions des fonctionnaires, des militaires et des parlementaires » | ordonnances de 1971 et de 1979, loi n°95-071 → un code unique géré par la CMSS ; 2 % par annuité, cinq dernières années, quarante annuités au plus | le Code des pensions ; la retraite complémentaire par capitalisation, dans son principe |
 | [12 juillet 2019]{.insecable}, loi n°2019-024 ([registre](#r-retraites-limite-age-2019)) | « portant modification de la loi n°02-053 [...] portant Statut général des fonctionnaires » | limite d'âge de 55 à 62 ans → de 58 à 65 ans selon la catégorie | — |
 | [19 novembre 2021]{.insecable}, décret n°2021-0768 ([registre](#r-retraites-complementaire-2021)) | « fixant les modalités d'application du Code des pensions » | principe posé en 2018 → part obligatoire de 1 % de la rémunération brute, rente viagère | l'organisation de la retraite complémentaire |
@@ -101,7 +102,7 @@ par règle, à ce qui le précède. Le gestionnaire, en revanche, change avant l
 du 12 juillet 2010, publiée au *Journal officiel* du 6 août 2010, crée la Caisse malienne de
 sécurité sociale (CMSS), chargée de « la gestion des régimes de pensions des fonctionnaires, des
 militaires, des Députés », et abroge la loi n°93-013 du 11 février 1993 qui avait créé la CRM
-[@mali2010loi029, art. 1, 2 et 7]. La CMSS sert donc, dès 2010, les pensions calculées selon les
+[@mali2010loi029, art. 1, 2 et 7] ([2010](#r-retraites-cmss-2010)). La CMSS sert donc, dès 2010, les pensions calculées selon les
 ordonnances de 1971 et de 1979, avant que le Code de 2018 n'en change les règles.
 <!-- RECHERCHE retraites-crm-ordonnances : texte des ordonnances n°79-7/CMLN (1979) et n°33/CMLN (1971), antérieures au corpus du J.O. (1997-2026), et loi n°95-071 (voir docs/notes/plan-retraites.md, § 8, L-T2 et L-T3) -->
 
