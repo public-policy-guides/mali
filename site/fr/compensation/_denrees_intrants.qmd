@@ -501,11 +501,11 @@ l'effet des subventions aux engrais en Afrique subsaharienne : l'usage d'engrais
 le ciblage des bénéficiaires et le recul éventuel du commerce privé d'engrais.
 
 **Ce que dit la théorie.** Trois résultats, chacun sous ses hypothèses. La rentabilité d'un engrais
-pour le producteur se mesure par le **rapport valeur/coût** : la valeur de la production
-additionnelle (le taux de réponse du rendement, multiplié par le prix du grain au kilogramme),
+pour le producteur se mesure par le **[rapport valeur/coût](#g-rapport-valeur-cout)** : la valeur de la production
+additionnelle (le [taux de réponse](#g-taux-de-reponse-engrais) du rendement, multiplié par le prix du grain au kilogramme),
 divisée par le prix de l'engrais au kilogramme ; l'engrais est rentable au-delà de 1, à condition
 de mesurer le taux de réponse sur les parcelles des paysans et non en station d'essai
-[@jayne-mason-burke-ariga-2018-input-subsidy, p. 4]. Une subvention **évince** la demande
+[@jayne-mason-burke-ariga-2018-input-subsidy, p. 4]. Une subvention **[évince](#g-eviction-attraction)** la demande
 commerciale quand un kilogramme d'engrais subventionné accroît de moins d'un kilogramme la demande
 totale d'engrais, et l'**attire** quand il l'accroît de plus d'un kilogramme
 [@jayne-mason-burke-ariga-2018-input-subsidy, p. 8]. Enfin, des analystes de la FAO estiment que

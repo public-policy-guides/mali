@@ -901,3 +901,140 @@ entries:
       definition: >
         Seuil de référence du Code des pensions : la part des émoluments du militaire au-delà de dix fois ce montant ne compte que pour moitié. Son montant n'est pas fixé par les textes identifiés.
       synonymes: []
+
+  # --- Volume « La compensation » : notions de la section « Ce qu'en dit l'économie » (GUI-59) ---
+  - id: eviction-attraction
+    acronyme: null
+    statut: provisoire
+    references: [jayne-mason-burke-ariga-2018-input-subsidy]
+    voir_aussi: [rapport-valeur-cout, taux-de-reponse-engrais]
+    fr:
+      terme: Éviction et attraction (de la demande commerciale)
+      definition: >
+        Effet d'une subvention aux engrais sur la demande commerciale : il y a éviction quand un
+        kilogramme subventionné accroît de moins d'un kilogramme la demande totale d'engrais, attraction
+        quand il l'accroît de plus d'un kilogramme.
+      synonymes: [éviction, attraction, crowding out, crowding in]
+
+  - id: rapport-valeur-cout
+    acronyme: null
+    statut: provisoire
+    references: [jayne-mason-burke-ariga-2018-input-subsidy]
+    voir_aussi: [taux-de-reponse-engrais, eviction-attraction]
+    fr:
+      terme: Rapport valeur/coût
+      definition: >
+        Mesure de la rentabilité d'un engrais pour le producteur : valeur de la production additionnelle
+        divisée par le prix de l'engrais, au kilogramme ; l'engrais est rentable au-delà de 1.
+      synonymes: [rapport valeur-coût]
+
+  - id: taux-de-reponse-engrais
+    acronyme: null
+    statut: provisoire
+    references: [jayne-mason-burke-ariga-2018-input-subsidy]
+    voir_aussi: [rapport-valeur-cout]
+    fr:
+      terme: Taux de réponse (des engrais)
+      definition: >
+        Rendement additionnel obtenu par kilogramme d'engrais (ou d'azote) appliqué ; il est plus faible
+        sur les parcelles des paysans qu'en station d'essai.
+      synonymes: [réponse du rendement à l'engrais]
+
+  - id: lissage-des-prix
+    acronyme: null
+    statut: provisoire
+    references: [coady-arze-del-granado-et-al-2012-automatic-pricing]
+    voir_aussi: [tipp]
+    fr:
+      terme: Lissage des prix
+      definition: >
+        Modération des variations des prix de détail des carburants face à celles des cours
+        internationaux, par la taxe ou la subvention, de façon discrétionnaire ou selon une formule ;
+        la volatilité passe alors des ménages aux recettes publiques.
+      synonymes: [lissage des prix à la pompe]
+
+  - id: incidence-distributive
+    acronyme: null
+    statut: provisoire
+    references: [coady-flamini-sears-2015-fuel-subsidy]
+    voir_aussi: [quintile, effets-indirects]
+    fr:
+      terme: Incidence distributive
+      definition: >
+        Répartition des avantages d'une subvention ou des coûts d'une hausse de prix entre les groupes
+        de ménages, classés par exemple par quintile de revenu ou de dépense.
+      synonymes: [incidence]
+
+  - id: effets-indirects
+    acronyme: null
+    statut: provisoire
+    references: [coady-flamini-sears-2015-fuel-subsidy]
+    voir_aussi: [incidence-distributive]
+    fr:
+      terme: Effets indirects (d'un prix de l'énergie)
+      definition: >
+        Répercussion d'une variation du prix d'un carburant sur les prix des autres biens et services,
+        notamment le transport, qui s'ajoute à l'effet direct sur la dépense de carburant des ménages.
+      synonymes: [effets de second tour]
+
+  - id: quintile
+    acronyme: null
+    statut: provisoire
+    references: []
+    voir_aussi: [incidence-distributive]
+    fr:
+      terme: Quintile
+      definition: >
+        Chacune des cinq parts égales en lesquelles on divise la population classée par niveau de
+        revenu ou de dépense ; le premier quintile est le plus pauvre, le dernier le plus riche.
+      synonymes: []
+
+  - id: deficit-quasi-budgetaire
+    acronyme: null
+    statut: provisoire
+    references: [trimble-kojima-perez-arroyo-mohammadzadeh-2016-quasi-fiscal-deficits]
+    voir_aussi: [contrainte-budgetaire-molle]
+    fr:
+      terme: Déficit quasi budgétaire
+      definition: >
+        Coût caché d'un opérateur public, estimé à partir de ses comptes : il provient de la
+        sous-tarification, des pertes techniques, du défaut de recouvrement et des effectifs excédentaires,
+        et n'est pas la subvention versée par l'État.
+      synonymes: [déficit quasi fiscal]
+
+  - id: indicateur-de-ciblage
+    acronyme: null
+    statut: provisoire
+    references: [komives-foster-halpern-wodon-2005-utility-subsidies]
+    voir_aussi: [tarif-social, tranche-lifeline]
+    fr:
+      terme: Indicateur de ciblage (Φ)
+      definition: >
+        Part de la subvention reçue par les ménages pauvres divisée par la part de ces ménages dans la
+        population : au-dessus de 1, la subvention est progressive ; en dessous, régressive.
+      synonymes: [Φ]
+
+  - id: tranche-lifeline
+    acronyme: null
+    statut: provisoire
+    references: [komives-foster-halpern-wodon-2005-utility-subsidies]
+    voir_aussi: [tarif-social, indicateur-de-ciblage]
+    fr:
+      terme: Tranche « lifeline » (tranche sociale)
+      definition: >
+        Première tranche, la moins chère, d'un tarif par tranches, destinée aux petits consommateurs ;
+        les études comparées jugent limité l'effet de sa taille sur le ciblage de la subvention.
+      synonymes: [tranche sociale, lifeline]
+
+  - id: contrainte-budgetaire-molle
+    acronyme: null
+    statut: provisoire
+    references: [komives-foster-halpern-wodon-2005-utility-subsidies]
+    voir_aussi: [deficit-quasi-budgetaire]
+    fr:
+      terme: Contrainte budgétaire molle
+      definition: >
+        Situation d'un opérateur dont les transferts publics, négociés au budget, affaiblissent
+        l'incitation à gérer ses ressources efficacement ; une partie de la subvention peut alors se
+        perdre en surcoûts.
+      synonymes: [soft budget constraint]
