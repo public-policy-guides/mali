@@ -1551,56 +1551,80 @@ citations:
   url: https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : art. 7 (catégories 0 à 3 : 0, 5, 10 et 20 %) et art. 8 (redevance statistique de 1 %) p. PDF 2 ; art. 14 (« applicable à compter du 1er juillet 1998, sauf en ses articles 7 et 8 qui entreront en vigueur le 1er janvier 2000 ») et date du 28 novembre 1997 p. PDF 3 ; copie du site du commerce du Sénégal (certificat TLS incomplet).'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/droit-derive/reglement-02-97-CM-UEMOA-tec.pdf
+  sha256: f0fec01b7eb05e472d47e92050517fc1e0478b70b2b939f59959eea80155c5bc
+  verifie_le: '2026-12-27'
 - texte_cite: Acte additionnel n°07/99 du 8 décembre 1999 portant relèvement du prélèvement communautaire
     de solidarité (PCS)
   url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : art. 1er (PCS « porté à 1 % », de 0,5 %) et art. 2 (« entre en vigueur à compter du 1er janvier 2000 »), signé le 8 décembre 1999 ; copie DGE Côte d''Ivoire.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/droit-derive/acte-additionnel-07-99-pcs.pdf
+  sha256: cd271bdf6e13c37e89aa4de7f81aa96b19eb146a9a224dc74a8017e7c659f09a
+  verifie_le: '2026-12-27'
 - texte_cite: Tarif extérieur commun de la CEDEAO (Décision A/DEC.17/01/06 du 12 janvier 2006 modifiée
     par l'Acte additionnel A/SA.1/06/09 du 22 juin 2009)
   url: https://www.wto.org/french/tratop_f/tpr_f/s362-05_f.pdf
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : OMC WT/TPR/S/362, annexe 5 – Mali, p. 347 (p. PDF 26), § 3.16 (TEC CEDEAO à cinq taux, dont la bande de 35 %, « depuis le 1er janvier 2015 ») et § 3.17 (RS 1 %, PC CEDEAO 0,5 %, PCS 1 %). Les numéros A/DEC.17/01/06 et A/SA.1/06/09 n''y figurent pas : source secondaire de l''application au Mali.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 26
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/droit-derive/omc-wt-tpr-s362-05-mali.pdf
+  sha256: 42cbf6830bfe0c5838ca7013149e6e7ce66ced0600e035b944ad8ae955faf001
+  verifie_le: '2026-12-27'
 - texte_cite: Acte additionnel n°03/2017/CCEG/UEMOA du 10 avril 2017 portant réduction du prélèvement
     communautaire de solidarité (PCS)
   url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : scan sans couche texte, lu par OCR (tesseract) le 2026-12-27 : art. 1er (PCS « fixé à 0,8 % … pour compter du 1er juillet 2017 », objectif 0,5 % au 1er janvier 2019) p. PDF 2 ; date du 10 avril 2017 ; copie DGE Côte d''Ivoire.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/droit-derive/acte-additionnel-03-2017-CCEG-UEMOA-pcs.pdf
+  sha256: 4e3d35886ccf68d942307c615ecb115f8bb8ed8ae7d2bbaa3ea4aff95361e343
+  verifie_le: '2026-12-27'
 - texte_cite: Acte additionnel n°01/2018/CCEG/UEMOA fixant le taux du prélèvement communautaire de solidarité
     (PCS)
   url: https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : art. 1er (PCS « maintenu à 0,8 % … pour compter du 1er janvier 2019, pour une période d''un an ») p. PDF 2 ; signé à Lomé en 2018 ; copie DGE Côte d''Ivoire.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/droit-derive/acte-additionnel-01-2018-CCEG-UEMOA-pcs.pdf
+  sha256: 3f352083459193b601af52357f73ae6e4f40d02afcdacc9798193f9e04bae383
+  verifie_le: '2026-12-27'
 - jo: Bulletin officiel de l'UEMOA n°105 (2019)
   texte_cite: Acte additionnel n°01/2019/CCEG/UEMOA du 12 juillet 2019 fixant le taux du prélèvement communautaire
     de solidarité (PCS)
   url: https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf
   fichiers:
   - dispositifs/droits-douane.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : Bulletin officiel de l''UEMOA n°105 : acte additionnel n°01/2019/CCEG/UEMOA, art. 1er (PCS « maintenu à 0,80 % … pour compter du 1er janvier 2020 ») p. PDF 5 ; date du 12 juillet 2019 rappelée en visa d''un texte du même bulletin.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 5
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/uemoa/bulletins-officiels/bulletin-officiel-ndeg-105.pdf
+  sha256: ecfb039741c101724ea7ceb597fe57fc01cb9f26daf4afe8b228839fcc0f66cc
+  verifie_le: '2026-12-27'
 - jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 391-392
   texte_cite: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
   url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
@@ -1925,10 +1949,14 @@ citations:
   url: https://www.imf.org/external/french/pubs/ft/scr/2016/cr16149f.pdf
   fichiers:
   - dispositifs/pib.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-27
+  statut: verifie
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : encadré 1 « Nouvelle base des comptes nationaux » (p. PDF 9) : nouvelle série INSTAT 1999-2013, PIB nominal révisé d''environ 20 %, proche du SCN 1993. ATTENTION : le FMI écrit que l''année de base « est passée de 1987 à 1999 », l''INSTAT (compnat99-13, p. PDF 7) dit 1997 ; l''INSTAT fait foi.'
   constat: a_telecharger
   constat_le: '2026-12-27'
+  page_constatee: 9
+  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/fmi-cr16149f.pdf
+  sha256: f4b382b9ee812c3f8044134409bc89d100f8416b07793ff39d8f7c6ea631e37c
+  verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Révision des comptes nationaux suivant le SCN 2008, année de base 2015 (janvier
     2021)
   url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf
