@@ -27,6 +27,7 @@ etapes:
         url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/compnat99-13_pub.pdf
       - titre: FMI — Rapport pays n°16/149 Mali (nouvelle série de comptes nationaux 1999-2013)
         url: https://www.imf.org/external/french/pubs/ft/scr/2016/cr16149f.pdf
+        note: Encadré 1 (p. PDF 9). Le FMI y écrit que l'année de base « est passée de 1987 à 1999 » ; l'INSTAT, qui fait foi, dit 1997.
 
   - periode: base 2015 (SCN 2008)
     nature: >
