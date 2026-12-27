@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["openpyxl", "beautifulsoup4"]
+# dependencies = ["openpyxl", "ppg-core @ git+ssh://git@github.com/public-policy-guides/core.git@main"]
 # ///
 """Comptes nationaux du Mali : agrégats INSTAT (base 2015, SCN 2008) et tables UNdata/UNSD (SNA).
 
@@ -21,12 +21,12 @@ Aucune valeur n'est calculée dans les séries ; les contrôles seuls recalculen
 Unité UNdata : la colonne dit « 1000 CFA franc » mais les valeurs sont en FCFA (2023 : P.3 = 12 983 831 000 000
 = INSTAT 12 983,831 Md) ; divisées par 1e9 → milliards FCFA.
 """
-import argparse, csv, glob, os, re
+import argparse, csv, os, re
 from collections import defaultdict
 from pathlib import Path
 
 import openpyxl
-from bs4 import BeautifulSoup
+from ppg_core.undata_sna import parse_number, parse_page
 
 RACINE = Path(__file__).resolve().parent.parent
 CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "west-africa/corpus/mali"
@@ -92,20 +92,20 @@ def lire_instat(sources):
     return out, val, sorted(set(annees.values()))
 
 
+def pages_undata(sources, groupe):
+    """(fichier, ligne) des pages UNdata capturées, lues par le lecteur du socle (`ppg_core.undata_sna.parse_page`,
+    en-têtes reconnus par leur libellé, table 5.2 comprise)."""
+    for f in sorted((sources / "undata").glob(f"undata-sna-ml-g{groupe}-p*.html")):
+        for r in parse_page(f.read_text(encoding="utf-8")):
+            if r["country"] == "Mali":
+                yield f, r
+
+
 def lire_undata(sources, groupe):
-    out = []
-    for f in sorted(glob.glob(str(sources / f"undata/undata-sna-ml-g{groupe}-p*.html"))):
-        s = BeautifulSoup(open(f, encoding="utf-8"), "html.parser")
-        n = 0
-        for i, r in enumerate(s.find_all("tr")):
-            c = [x.get_text(strip=True) for x in r.find_all("td")]
-            if len(c) < 12 or c[0] != "Mali":
-                continue
-            n += 1
-            out.append(dict(table=c[1], sous_groupe=" / ".join(x for x in c[2:-9] if x), item=c[-9], code=c[-8],
-                            periode=int(c[-7]), sna=c[-4], valeur=int(c[-2].replace(",", "")) / 1e9,
-                            source=f"UNdata, SNA, Mali, table {c[1]}, {os.path.basename(f)}, ligne {n}"))
-    return out
+    return [dict(table=r["table"], sous_groupe=r["sub_group"], item=r["item"], code=r["code"], periode=int(r["year"]),
+                 sna=r["sna"], valeur=parse_number(r["value"]) / 1e9,
+                 source=f"UNdata, SNA, Mali, table {r['table']}, {f.name}, ligne {r['line']}")
+            for f, r in pages_undata(sources, groupe)]
 
 
 def ecrire(nom, lignes):
@@ -183,29 +183,18 @@ def main():
             test("undata", "1.3 B.8g = B.6g − P.3", y, u(k, "B.8g", "") - (u(k, "B.6g", "") - u(k, "P.3/P.4", "")), 3 * tol, "B.8g")
             test("undata", "1.3 B.9 = B.8g + D.9 net − P.5", y, u(k, "B.9", "") - (u(k, "B.8g", "") + u(k, "D.9", "Plus: Capital transfers - from and to") - u(k, "P.5", "")), 4 * tol, "B.9")
             test("undata", "1.3 D.1 net = reçu − versé", y, u(k, "D.1", "Plus: Compensation of employees - from and to") - u(k, "D.1", "Plus: Compensation of employees - from the") + u(k, "D.1", "Less: Compensation"), 3 * tol, "D.1")
-            test("undata", "1.3 transferts courants net = reçu − versé", y, u(k, "D5+D61+D62", "Plus: Current transfers - from and to") - u(k, "D.5-D.7", "Plus:  Current transfers - from") + u(k, "D.5-D.7", "Less:  Current transfers"), 3 * tol, "D5+D61+D62")
+            test("undata", "1.3 transferts courants net = reçu − versé", y, u(k, "D5+D61+D62", "Plus: Current transfers - from and to") - u(k, "D.5-D.7", "Plus: Current transfers - from") + u(k, "D.5-D.7", "Less: Current transfers"), 3 * tol, "D5+D61+D62")
             test("undata", "1.3 B.1*g (UNdata) = PIB INSTAT", y, pib - v[(48, y)] if y <= 2023 else 0, 0.0006, "L48")
     for (tab, sna, y), d in sorted(t.items()):  # 1.1 contre INSTAT (2008, 2015-2023)
         if tab == "1.1" and sna == "2008" and y <= 2023 and y >= 2015:
             for code, debut, r in (("P.3", "Final consumption", 51), ("P.5", "Gross capital", 55), ("P.51", "Gross fixed", 56), ("P.6", "Exports of goods and services", 62)):
                 test("undata", f"1.1 {code} (UNdata) = INSTAT L{r}", y, u((tab, sna, y), code, debut) - v[(r, y)], 0.0006, f"L{r}")
     # ---- UNdata 5.2
-    va = []
-    for r in lire_undata(a.sources, "502"):
-        va.append(r)
+    rows = [dict(periode=int(r["year"]), secteur=SECT[r["sub_item"]], branche_cita=r["code"], branche=r["item"],
+                 code="B.1g" if r["code"] == "B.1g" else "", valeur=parse_number(r["value"]) / 1e9,
+                 source=f"UNdata, SNA, Mali, table 5.2, {f.name}, ligne {r['line']}")
+            for f, r in pages_undata(a.sources, "502")]
     sect = defaultdict(dict)
-    rows = []
-    for f in sorted(glob.glob(str(a.sources / "undata/undata-sna-ml-g502-p*.html"))):
-        s = BeautifulSoup(open(f, encoding="utf-8"), "html.parser")
-        n = 0
-        for tr in s.find_all("tr"):
-            c = [x.get_text(strip=True) for x in tr.find_all("td")]
-            if len(c) < 12 or c[0] != "Mali":
-                continue
-            n += 1
-            rows.append(dict(periode=int(c[-7]), secteur=SECT[c[2]], branche_cita=c[-8], branche=c[-9],
-                             code="B.1g" if c[-8] == "B.1g" else "", valeur=int(c[-2].replace(",", "")) / 1e9,
-                             source=f"UNdata, SNA, Mali, table 5.2, {os.path.basename(f)}, ligne {n}"))
     for r in rows:
         sect[(r["periode"], r["secteur"])][r["branche_cita"]] = r["valeur"]
     ecrire("ml-cn-undata-va-secteurs.csv", [dict(periode=r["periode"], valeur=repr(round(r["valeur"], 6)), base="SNA 2008",
