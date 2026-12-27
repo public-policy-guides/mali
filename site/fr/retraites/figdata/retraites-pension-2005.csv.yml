@@ -1,0 +1,5 @@
+series: [retraites-pension-2005, ml-ipc]
+sources: [mali2006dec445, mali2008dec197, mali2015dec0793, mali2019dec0286]
+fiches: []
+caveats: ["Valeurs calculées sur un cas type, non observées ; décrets de revalorisation et indice harmonisé des prix."]
+generated: 2026-12-27

@@ -316,7 +316,60 @@ publication de la loi n°2019-024 ([12 juillet 2019]{.insecable}).
 n°2021-0768 organise la retraite complémentaire dont le Code avait posé le principe
 (@sec-rap-complementaire).
 
-<!-- TODO (modéliste) : figure F-A2, escalier des limites d'âge et âges sur demande par catégorie, 2002-2019, après saisie en paramètres du registre (docs/notes/plan-retraites.md, § 4.4) -->
+```{python}
+#| echo: false
+#| output: asis
+# Données : figdata/retraites-ages-fonctionnaires-donnees.csv (limites d'âge et âges sur demande,
+# loi n°02-053 et loi n°2019-024). La cellule ne calcule rien : elle trace chaque âge en escalier.
+import pandas as pd
+import matplotlib.pyplot as plt
+from ppg_core import quarto, style
+from ppg_core import figtools_riche as fr
+df = pd.read_csv("figdata/retraites-ages-fonctionnaires-donnees.csv")
+fr.register_provenance(
+    "retraites-ages-fonctionnaires",
+    titre="Limites d'âge et âges de la retraite sur demande des fonctionnaires, 2002-2019",
+    sources=["mali2002loi053", "mali2019loi024"], unite="ans", perimetre="Mali, fonctionnaires",
+    caveats="Loi n°02-053, art. 111 et 112 ; loi n°2019-024, art. 1er ; âges au 31 décembre de chaque année.")
+fig, axes = plt.subplots(1, 2, figsize=style.TAILLE_LARGE, sharey=True)
+g = pd.concat([df, df.tail(1).assign(annee=df["annee"].max() + 1)])  # prolonge le dernier palier
+cats = [("A", "catégorie A"), ("B2", "catégorie B2"), ("B1", "catégorie B1"), ("C", "catégorie C")]
+for ax, pre, titre in [(axes[0], "limite", "Limite d'âge"), (axes[1], "demande", "Retraite sur demande")]:
+    style.appliquer(ax)
+    for i, (c, lab) in enumerate(cats):
+        ax.step(g["annee"], g[f"{pre}_{c}"], where="post", color=style.couleur(i), lw=2, label=lab)
+    ax.axvline(2019.5, color=style.GRIS_REPERE, lw=0.8, ls=":", zorder=0)
+    ax.text(2019.3, 50.4, "loi n°2019-024", fontsize=7, ha="right", va="bottom", color=style.GRIS_TEXTE)
+    ax.set_title(titre, fontsize=10)
+    ax.set_xlim(2002, 2020)
+    ax.set_xticks([2002, 2007, 2012, 2017, 2019])
+    ax.set_xlabel("Année (âge en vigueur au 31 décembre)", fontsize=8)
+axes[0].set_ylim(50, 66)
+axes[0].set_ylabel("Âge (ans)")
+axes[0].legend(frameon=False, fontsize="small", loc="upper left")
+fig.tight_layout()
+fig.denominateur_exempt = "âges légaux, aucun montant"
+tab = pd.DataFrame({
+    "Année": df["annee"],
+    **{f"Limite d'âge,<br>catégorie {c}": df[f"limite_{c}"] for c in ("A", "B2", "B1", "C")},
+    **{f"Retraite sur demande,<br>catégorie {c}": df[f"demande_{c}"] for c in ("A", "B2", "B1", "C")}})
+Markdown(quarto.figure_tabs(
+    fig, tab, slug="retraites-ages-fonctionnaires",
+    series_ids=("retraites-ages-fonctionnaires",),
+    generated="{{< meta date >}}",
+    caption=("Limites d'âge et âges de la retraite sur demande des fonctionnaires selon la "
+             "catégorie, 2002-2019 (ans)"),
+    sources_md=("- Loi n°02-053 du 16 décembre 2002, art. 111 et 112 [@mali2002loi053, p. 1412].\n"
+                "- Loi n°2019-024 du 5 juillet 2019, art. 1er [@mali2019loi024, p. 778]."),
+    note_lecture=(
+        "Chaque âge est constant entre deux textes : deux seuls textes en fixent la valeur dans ces "
+        "repères, l'escalier n'a donc qu'une marche, en 2019. Le Statut général est daté de sa "
+        "publication, le 31 décembre 2002, et la loi de 2019 de la sienne, le 12 juillet 2019, faute "
+        "de clause d'effet relevée ; l'âge lu pour une année est celui en vigueur au 31 décembre. "
+        "Traits pleins : limite d'âge ; traits tirés : âge de la retraite sur demande. Les limites "
+        "d'âge des militaires, fixées par leur statut, ne sont pas représentées."),
+))
+```
 
 ```{python}
 #| output: asis
