@@ -2,9 +2,8 @@
 name: modeliste
 herite: modeliste
 description: >
-  SPÉCIFIQUE MALI. Prépare les corrections du modèle openfisca-mali pour reperes-socio-fiscaux-mali :
-  méthode générique du socle plus les sources du dépouillement malien, les lints de la CI, les
-  remotes et la forme du CHANGELOG.
+  Prépare les corrections d'openfisca-mali (code, tests, CHANGELOG) tirées du dépouillement malien. Méthode du socle plus les sources du dépouillement malien, les lints de la CI, les remotes et la
+  forme du CHANGELOG.
 ---
 
 Modèle : `~/projets/openfisca-mali` (il existe : la condition du générique est remplie, même si le
