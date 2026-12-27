@@ -46,11 +46,11 @@
    ]
   },
   "fr/compensation/_denrees_intrants.html": {
-   "empreinte": "5132735cd8f4efc15733004d745ab0639ab009cf",
+   "empreinte": "1db32261040f81b9ffaea24837f5735406c4d81e",
    "empreinte_cellules": "ba881eb7015ae55020678e2358f8c83052cd7ba0",
-   "empreinte_titres": "dabd1806faba3b1131b44cdfa527e90af0c32f73",
+   "empreinte_titres": "dca5525c7ad950bad2498ad71b25817b18f17c55",
    "figures": 4,
-   "mots_prose": 4978,
+   "mots_prose": 6041,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -68,6 +68,7 @@
     "3.3.3 La situation récente et des montants discordants",
     "3.3.4 La prise en charge des crédits d'intrants cotonniers",
     "3.4 Longue période",
+    "3.5 Ce qu'en dit l'économie",
     "Base législative"
    ]
   },

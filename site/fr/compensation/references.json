@@ -1524,6 +1524,96 @@
       "page": "197-198",
       "URL": "https://sgg-mali.ml/JO/2020/mali-jo-2020-05.pdf",
       "title-short": "Arrêté n° 2020-0209/MEF-SG du 7 février 2020"
+    },
+    {
+      "id": "jayne-mason-burke-ariga-2018-input-subsidy",
+      "type": "article-journal",
+      "title": "Review: Taking stock of Africa's second-generation agricultural input subsidy programs",
+      "author": [
+        {
+          "family": "Jayne",
+          "given": "Thomas S."
+        },
+        {
+          "family": "Mason",
+          "given": "Nicole M."
+        },
+        {
+          "family": "Burke",
+          "given": "William J."
+        },
+        {
+          "family": "Ariga",
+          "given": "Joshua"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "container-title": "Food Policy",
+      "volume": "75",
+      "page": "1-14",
+      "DOI": "10.1016/j.foodpol.2018.01.003",
+      "URL": "https://doi.org/10.1016/j.foodpol.2018.01.003"
+    },
+    {
+      "id": "druilhe-barreiro-hurle-2012-fertilizer-subsidies",
+      "type": "report",
+      "title": "Fertilizer subsidies in sub-Saharan Africa",
+      "author": [
+        {
+          "family": "Druilhe",
+          "given": "Zoé"
+        },
+        {
+          "family": "Barreiro-Hurlé",
+          "given": "Jesús"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            7
+          ]
+        ]
+      },
+      "publisher": "FAO, Agricultural Development Economics Division",
+      "collection-title": "ESA Working Paper",
+      "number": "12-04",
+      "URL": "https://www.fao.org/4/ap077e/ap077e.pdf"
+    },
+    {
+      "id": "demeke-pangrazio-maetz-2009-country-responses",
+      "type": "report",
+      "title": "Country responses to the food security crisis: nature and preliminary implications of the policies pursued",
+      "author": [
+        {
+          "family": "Demeke",
+          "given": "Mulat"
+        },
+        {
+          "family": "Pangrazio",
+          "given": "Guendalina"
+        },
+        {
+          "family": "Maetz",
+          "given": "Materne"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2009
+          ]
+        ]
+      },
+      "publisher": "FAO, Initiative on Soaring Food Prices",
+      "URL": "https://openknowledge.fao.org/server/api/core/bitstreams/8659fbfa-96be-499b-967a-6dc4ffba0898/content"
     }
   ]
 }

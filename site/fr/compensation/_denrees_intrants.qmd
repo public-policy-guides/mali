@@ -492,6 +492,82 @@ Après la campagne 2017-2018, la série s'interrompt : aucun montant annuel de l
 <!-- TODO (documentaliste) : prolonger la série 2018-2025 (lois de finances, exécution DGB) ; nature
 du dénominateur « budget de l'État » de l'étude (Koné et al. 2019, p. 10) à préciser. -->
 
+## Ce qu'en dit l'économie {#sec-denrees-economie}
+
+Cette section résume ce que la littérature économique dit des deux politiques du chapitre. Pour les
+denrées de base, la question est de savoir ce que les exonérations et les [prix plafonds](#g-prix-plafond)
+font aux prix payés par le consommateur, et qui en profite. Pour les intrants, elle porte sur
+l'effet des subventions aux engrais en Afrique subsaharienne : l'usage d'engrais, les rendements,
+le ciblage des bénéficiaires et le recul éventuel du commerce privé d'engrais.
+
+**Ce que dit la théorie.** Trois résultats, chacun sous ses hypothèses. La rentabilité d'un engrais
+pour le producteur se mesure par le **rapport valeur/coût** : la valeur de la production
+additionnelle (le taux de réponse du rendement, multiplié par le prix du grain au kilogramme),
+divisée par le prix de l'engrais au kilogramme ; l'engrais est rentable au-delà de 1, à condition
+de mesurer le taux de réponse sur les parcelles des paysans et non en station d'essai
+[@jayne-mason-burke-ariga-2018-input-subsidy, p. 4]. Une subvention **évince** la demande
+commerciale quand un kilogramme d'engrais subventionné accroît de moins d'un kilogramme la demande
+totale d'engrais, et l'**attire** quand il l'accroît de plus d'un kilogramme
+[@jayne-mason-burke-ariga-2018-input-subsidy, p. 8]. Enfin, des analystes de la FAO estiment que
+les contrôles de prix « could be popular with the public but are likely to reduce private storage
+or marketing activities and reduce incentives for producers »
+[@demeke-pangrazio-maetz-2009-country-responses, p. 11] ; c'est une appréciation, non un modèle
+formel, et aucune analyse théorique de la transmission d'une exonération de [TVA](#g-tva) au prix de
+détail n'est mobilisée ici.
+
+**Ce que mesure l'empirique.** Sur les parcelles paysannes d'Afrique subsaharienne, le rendement du
+maïs augmente de 5 à 26 kg par kilogramme d'azote, la plupart des estimations étant inférieures à 15,
+contre 18 à 40 kg dans les essais agronomiques, selon l'inventaire d'études par enquête de Jayne,
+Mason, Burke et Ariga, aux pays et périodes variables [@jayne-mason-burke-ariga-2018-input-subsidy,
+p. 4]. Pour les programmes de subvention des années 2000-2010, 100 kg d'engrais subventionné
+réduisent la demande commerciale de 13 kg en Zambie à 50 kg au Kenya (18 kg au Malawi, 35 kg au
+Nigeria), selon des estimations économétriques sur données d'enquêtes ; seuls deux cas d'attraction
+sont relevés, dans l'État de Kano au Nigeria et dans des zones zambiennes où le commerce privé est
+faible [@jayne-mason-burke-ariga-2018-input-subsidy, p. 8]. Dans la plupart des programmes, les
+bénéficiaires réels ressemblent peu à ceux que désignent les critères officiels : en Tanzanie, en
+2009, l'allocation ne fait pas mieux que le hasard, et au Malawi le ciblage par les communautés
+manque 46 % des ménages pauvres [@jayne-mason-burke-ariga-2018-input-subsidy, p. 6]. Au total, sur
+quelque 80 études portant sur sept pays, les programmes élèvent vite la production nationale et le
+rendement des bénéficiaires, mais moins qu'attendu, du fait de l'éviction et de la faible réponse des
+rendements [@jayne-mason-burke-ariga-2018-input-subsidy, p. 1]. Pour les denrées, 23 pays, dont le
+Mali, suspendent ou réduisent en 2008 la TVA et d'autres taxes sur les produits alimentaires ; selon
+les analystes de la FAO, ces mesures « may have softened the price shocks but have not solved the
+problem » [@demeke-pangrazio-maetz-2009-country-responses, p. 9], sans mesure chiffrée de la part
+de la baisse transmise au consommateur.
+
+Au Mali, l'analyse porte sur la subvention des engrais. Pour la campagne 2008-2009 de l'« Initiative
+riz » (@sec-denrees-engrais-origine), la FAO rapporte une dépense de 11,5 milliards de FCFA, plus de
+25 % au-dessus de la prévision, pour une subvention de 22 % sur l'urée et de 43 % sur le DAP, le sac
+de 50 kg étant cédé à 12 500 FCFA, et la suspension par certains bailleurs de leur contribution en
+2010-2011 pour manque de transparence [@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 31] ;
+ce montant diffère des 11,64 milliards retenus par Koné et al. pour la même campagne, sur une source
+et une définition différentes (@sec-denrees-engrais-etat). Selon la FAO, d'après des études
+antérieures, l'usage d'engrais augmente de 20 % au Mali sous l'Initiative riz, et la production de
+riz « significantly, although production data is contested », surtout par l'extension des surfaces
+de bas-fonds du sud ; la baisse attendue des prix à la production n'a pas lieu et les consommateurs
+urbains n'en tirent pas de bénéfice [@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 38]. Selon
+la même source, d'après des études antérieures, la subvention « largely benefited a few importing
+companies that had close ties to government » au Sénégal et au Mali
+[@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 43]. Koné, Thériault, Kergna et Smale
+relèvent que « le manque de ciblage des bénéficiaires rend difficile une distribution équitable »,
+décrivent de faux cautionnements techniques impliquant producteurs, fournisseurs et agents, et
+l'expérimentation d'un bon électronique en 2016-2017 et en 2018-2019 [@kone2019engrais, p. 18] ; en
+2018-2019, 10 % seulement des surfaces de mil et de sorgho sont éligibles, contre la totalité des
+surfaces de riz irrigué et de maïs hybride [@kone2019engrais, p. 20]. Le [prix de cession](#g-prix-de-cession)
+actuel est décrit à la @sec-denrees-engrais-cession.
+
+**Ce que le praticien retient.** Établi : l'éviction partielle du commerce privé d'engrais et le
+faible ciblage des bénéficiaires, mesurés dans plusieurs pays d'Afrique subsaharienne ; au Mali, les
+difficultés de ciblage et les fraudes décrites par Koné et al. Débattu : l'ampleur des effets sur la
+production, les données maliennes de riz étant contestées et la hausse tirée par les surfaces ; la
+rentabilité de l'engrais, qui dépend du taux de réponse sur les parcelles paysannes. Ce que les
+données maliennes ne tranchent pas : la transmission aux prix de détail de la suspension de TVA de
+2002 et des prix plafonds de 2021-2022 (@sec-denrees-2002, @sec-denrees-2021-2022) ; leur incidence
+par décile de revenu ; le rapport coût-bénéfice de la subvention ; l'ampleur de l'éviction au Mali ;
+les effets de la prise en charge des crédits d'intrants cotonniers (@sec-denrees-engrais-coton).
+
+Littérature arrêtée en décembre 2026
+
 ## Base législative {.unnumbered}
 
 ```{python}
