@@ -15,7 +15,7 @@ anciennes séries **brutes** (chacune dans sa base, sans raccord) dans `data/ser
 (`ml-pib-nominal-normalisation`, règle Q87 a du 26/12/2026 : base officielle la plus récente couvrant l'année,
 sans coefficient).
 
-Le calcul est celui du module commun `ppg_core_uemoa.undata_pib` (0.8.0, issu de ce script et de celui du Sénégal) ;
+Le calcul est celui du module commun `ppg_core.undata_pib` (repris du paquet régional 0.8.0 ; issu de ce script et de celui du Sénégal) ;
 ce fichier n'en garde que les paramètres du Mali.
 
 Pages lues dans le corpus régional (lecture seule) :
@@ -30,8 +30,8 @@ import argparse
 import os
 from pathlib import Path
 
-from ppg_core_uemoa.undata_pib import TOLERANCE as T
-from ppg_core_uemoa.undata_pib import Egalite, Pays, run
+from ppg_core.undata_pib import TOLERANCE as T
+from ppg_core.undata_pib import Egalite, Pays, run
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
