@@ -208,7 +208,7 @@ de 2006 a modifié l'anticipation ; l'âge de la retraite est celui du Code du t
 rédaction de 2019. Aucun texte postérieur modifiant ces règles n'est identifié. Le tableau suivant
 en donne la teneur, texte par texte. Ni pension minimale chiffrée ni règle d'indexation des pensions
 n'y figure : aucun texte identifié n'en fixe. Le nombre d'assurés et de pensionnés couverts n'est
-pas connu ici.
+pas connu ici. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
 <!-- RECHERCHE retraites-inps-etat : textes postérieurs à 2006 sur la pension de l'INPS et effectifs couverts (voir docs/notes/plan-retraites.md, § 8, L-T4 et L-D2) -->
 
 ```{python}

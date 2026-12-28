@@ -383,7 +383,7 @@ paramètres, les limites d'âge des fonctionnaires sont celles de 2019 et la ret
 est organisée par le décret de 2021. Aucun texte postérieur modifiant ces règles n'est identifié.
 Aucune pension minimale générale ni règle de revalorisation des pensions servies n'est fixée. Les
 limites d'âge des militaires par grade, fixées par leur statut général, ne sont pas reproduites ici.
-Le nombre d'agents et de pensionnés couverts n'est pas connu.
+Le nombre d'agents et de pensionnés couverts n'est pas connu. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
 <!-- RECHERCHE retraites-militaires-ages : limites d'âge des militaires par grade et montant du minimum vital (voir docs/notes/plan-retraites.md, § 8, L-T5, L-P5, L-P6) -->
 
 ```{python}
