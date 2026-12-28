@@ -1,7 +1,7 @@
 # Dépouillement — contribution des patentes et licences, impôt synthétique (Mali)
 
 Date : 2026-12-24. Recherche juridique seulement (pas de code, pas de saisie dans `dispositifs/`).
-Corpus : index FTS5 `official-gazettes/mali/corpus_cache.db` (table `textes_fts`, lecture seule, scripts
+Corpus : index FTS5 `mali/corpus/official-gazettes/corpus_cache.db` (table `textes_fts`, lecture seule, scripts
 dans `/tmp`), lectures ciblées des fascicules ; copie consolidée du CGI sur le site de la DGI ; corpus
 `west-africa` pour le contexte colonial. Couverture du corpus : voir `corpus-jo.md` (rien avant 1997 ni,
 pour le texte, de CGI 2006 publié au J.O. dans les fascicules indexés).
@@ -121,7 +121,7 @@ Méthode : PDF du corpus local, `pdftoppm -r 150` puis lecture de l'image ; FTS 
 
 ## Fiches RECHERCHE
 
-Traces rejouables des ancres `<!-- RECHERCHE <id> -->` du chapitre `site/fr/fiscalite/_patente_synthetique.qmd` (convention : `core/docs/conventions/rediger-un-chapitre.md`, règle 4). Passe du 25/12/2026. **Couverture commune** : index FTS5 `official-gazettes/mali/corpus_cache.db` (table `textes_fts`, lecture seule), 3 000 fascicules (1997-2026, `fascicules`), 1 526 textes indexés de `mali-1997-01` à `mali-2026-26`. Rien avant 1997. Requêtes lancées avec `sqlite3 file:<db>?mode=ro "select fascicule, snippet(textes_fts,1,'[',']','…',12) from textes_fts where textes_fts match '<q>' order by fascicule limit 20"`. Aucune trouvaille nouvelle sur le texte cherché ; une piste nouvelle pour `patente-cgi-2006` (voir ci-dessous).
+Traces rejouables des ancres `<!-- RECHERCHE <id> -->` du chapitre `site/fr/fiscalite/_patente_synthetique.qmd` (convention : `core/docs/conventions/rediger-un-chapitre.md`, règle 4). Passe du 25/12/2026. **Couverture commune** : index FTS5 `mali/corpus/official-gazettes/corpus_cache.db` (table `textes_fts`, lecture seule), 3 000 fascicules (1997-2026, `fascicules`), 1 526 textes indexés de `mali-1997-01` à `mali-2026-26`. Rien avant 1997. Requêtes lancées avec `sqlite3 file:<db>?mode=ro "select fascicule, snippet(textes_fts,1,'[',']','…',12) from textes_fts where textes_fts match '<q>' order by fascicule limit 20"`. Aucune trouvaille nouvelle sur le texte cherché ; une piste nouvelle pour `patente-cgi-2006` (voir ci-dessous).
 
 ### patente-rendement
 - **Question** : recettes annuelles de la patente et de l'impôt synthétique (série, part des recettes).

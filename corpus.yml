@@ -12,7 +12,7 @@ couverture:
   annee_fin: 2026
 cadence_max_par_an: 60
 delai_s: 3
-destination: ${POLICY_GUIDES_SOURCES}/official-gazettes/mali
+destination: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes
 speciaux:
   schema_url: https://sgg-mali.ml/JO/{annee}/mali-jo-{annee}-{numero:02d}-sp.pdf
   decalage: 100

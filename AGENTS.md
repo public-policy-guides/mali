@@ -8,7 +8,7 @@ questions à l'auteur, délégation, mémoire, données, mode autonome) et dans 
 - **Backlog** : `docs/notes/backlog-2025-11-30.md`.
 - **Présentation, installation, usage** : `README.md`.
 - **Sources de la sous-région** : `${POLICY_GUIDES_SOURCES}/west-africa` (registre, notes) ; corpus du *Journal officiel*
-  du Mali : `~/data/policy-guides-sources/official-gazettes/mali/corpus_cache.db` ; droit communautaire et comptes
+  du Mali : `~/data/policy-guides-sources/mali/corpus/official-gazettes/corpus_cache.db` ; droit communautaire et comptes
   nationaux UEMOA : `../core` (module `ppg_core.regions.uemoa`, agents de zone `../core/regions/uemoa`).
 - **Données d'enquêtes** (EHCVM, EMOP, ELIM) : notes d'analyse des lots dans le dépôt privé
   `roadmap/docs/notes/donnees/mali/` (décision 3 b), jamais dans ce dépôt public.
