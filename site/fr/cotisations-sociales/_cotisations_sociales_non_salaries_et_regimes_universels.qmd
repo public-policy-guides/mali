@@ -148,7 +148,7 @@ art. 133].
 Ce décret ne fixe aucun taux, et aucun décret de taux du régime n'est identifié. Le décret
 n°10-578 de 2010, qui fixe les taux de l'AMO, n'est pas abrogé nommément : ses taux restent, en
 l'état des textes identifiés, les derniers taux d'assurance maladie publiés. Le régime universel
-n'a donc, en l'état des textes identifiés, aucun taux qui lui soit propre.
+n'a donc, en l'état des textes identifiés, aucun taux qui lui soit propre. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
 <!-- RECHERCHE ramu-taux : décret de taux du RAMU postérieur au décret n°2022-0018 (numéros du
 J.O. 2020-2026 manquants ; voir docs/notes/depouillement-cotisations.md, Restes 3) -->
 

@@ -246,7 +246,7 @@ Au 1^er^ décembre 2026, le fonctionnaire ou le militaire supporte une retenue d
 une cotisation de retraite complémentaire de 1 % ; l'État verse pour lui un abondement de 13 % et
 une cotisation de 1,5 % pour les accidents du travail. La cotisation d'assurance maladie s'y ajoute
 (@sec-cs-prive-amo). Aucun texte postérieur au décret de 2021 n'est identifié. Le nombre d'agents
-cotisants n'est pas documenté dans ces repères.
+cotisants n'est pas documenté dans ces repères. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
 <!-- RECHERCHE cs-agents-apres-2021 : textes postérieurs à 2021 sur les taux CMSS (numéros du
 J.O. 2020-2026 manquants ; voir docs/notes/depouillement-cotisations.md) -->
 
