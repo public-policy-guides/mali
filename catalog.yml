@@ -257,7 +257,7 @@
   tolerance: 2.5
   sources:
     - nom: FMI, World Economic Outlook avril 2026 (NGDP), API SDMX
-      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/
+      url: https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/1.0.0/MLI.NGDP.A
       consulte_le: 2026-12-04
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-weo.csv. 1980-2024 (prévisions exclues). Proche de l''INSTAT base 2015 mais pas identique (2010 : 6 149 contre 6 289).'
