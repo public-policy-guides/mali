@@ -149,6 +149,14 @@ Ce décret ne fixe aucun taux, et aucun décret de taux du régime n'est identif
 n°10-578 de 2010, qui fixe les taux de l'AMO, n'est pas abrogé nommément : ses taux restent, en
 l'état des textes identifiés, les derniers taux d'assurance maladie publiés. Le régime universel
 n'a donc, en l'état des textes identifiés, aucun taux qui lui soit propre. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
+
+Le décret n°2025-0199/PT-RM du 17 mars 2025, publié au *Journal officiel* du 28 mars 2025, règle
+l'autre versant du régime : il fixe les taux auxquels la Caisse nationale d'assurance maladie prend en
+charge les soins en tiers payant, sans rien dire des cotisations. Ces taux sont de 80 % pour les
+médicaments en dénomination commune internationale et pour les soins d'hospitalisation, de 70 % pour
+les actes et médicaments en ambulatoire, de 50 % pour les actes soumis à accord préalable et de 100 %
+pour les bénéficiaires des gratuités, les indigents et les admis de droit [@mali2025dec0199, art. 13].
+Il abroge le décret n°10-580 de 2010 sur la tarification préférentielle [@mali2025dec0199, art. 16].
 <!-- RECHERCHE ramu-taux : décret de taux du RAMU postérieur au décret n°2022-0018 (numéros du
 J.O. 2020-2026 manquants ; voir docs/notes/depouillement-cotisations.md, Restes 3) -->
 
