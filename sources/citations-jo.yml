@@ -1548,11 +1548,11 @@ citations:
   verifie_le: '2026-12-27'
 - texte_cite: Règlement n°02/97/CM/UEMOA du 28 novembre 1997 portant adoption du tarif extérieur commun
     de l'UEMOA
-  url: https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l'UEMOA.PDF
+  url: https://web.archive.org/web/20261228105135/https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l%27UEMOA.PDF
   fichiers:
   - dispositifs/droits-douane.yml
   statut: verifie
-  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : art. 7 (catégories 0 à 3 : 0, 5, 10 et 20 %) et art. 8 (redevance statistique de 1 %) p. PDF 2 ; art. 14 (« applicable à compter du 1er juillet 1998, sauf en ses articles 7 et 8 qui entreront en vigueur le 1er janvier 2000 ») et date du 28 novembre 1997 p. PDF 3 ; copie du site du commerce du Sénégal (certificat TLS incomplet).'
+  note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Copie collectée par ppg-collect (Q189 a) et lue le 2026-12-27 : art. 7 (catégories 0 à 3 : 0, 5, 10 et 20 %) et art. 8 (redevance statistique de 1 %) p. PDF 2 ; art. 14 (« applicable à compter du 1er juillet 1998, sauf en ses articles 7 et 8 qui entreront en vigueur le 1er janvier 2000 ») et date du 28 novembre 1997 p. PDF 3 ; copie du site du commerce du Sénégal (certificat TLS incomplet) ; lien remplacé le 2026-12-28 par la capture Wayback demandée ce jour (Q268 a), empreinte identique à la copie locale ; adresse d''origine : https://senegalcommerce.sec.gouv.sn/Documents/ELEVAGE/R%C3%A8glements/Adoption%20du%20Tarif%20Ext%C3%A9rieur%20Commun%20de%20l''UEMOA.PDF.'
   constat: a_telecharger
   constat_le: '2026-12-27'
   page_constatee: 2
