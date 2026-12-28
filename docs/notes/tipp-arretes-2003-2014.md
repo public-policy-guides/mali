@@ -1,6 +1,6 @@
 # Arrêtés de taux de la TIPP publiés au J.O. (2001-2013) — relevé des tableaux
 
-Passe documentaire du 25/12/2026 (lecture seule). Corpus : `official-gazettes/mali` (FTS `corpus_cache.db`, PDF `<année>/mali-jo-<année>-<nn>.pdf`).
+Passe documentaire du 25/12/2026 (lecture seule). Corpus : `mali/corpus/official-gazettes` (FTS `corpus_cache.db`, PDF `<année>/mali-jo-<année>-<nn>.pdf`).
 Chapitre visé : `site/fr/compensation/_carburants.qmd`. Contexte : `docs/notes/depouillement-compensation.md` § 2.1.
 
 ## 0. Lecture rapide

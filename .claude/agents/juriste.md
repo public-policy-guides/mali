@@ -178,7 +178,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
 1. **Ce dépôt** : `dispositifs/*.yml` (lignées datées : ITS, cotisations, douanes…),
    `sources/citations-jo.yml`, `sources/registre.yml`, `docs/notes/depouillement-*.md` (requêtes,
    fascicules déjà lus avec page : ne relis pas ce qu'une note établit).
-2. **Corpus JO local** `${POLICY_GUIDES_SOURCES}/official-gazettes/mali/` (PDF par année) et son index plein texte
+2. **Corpus JO local** `${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/` (PDF par année) et son index plein texte
    `corpus_cache.db` ; manifeste `corpus.yml` (schéma d'URL de `sgg-mali.ml`, numéros spéciaux hors
    schéma). Couverture et trous (années scannées sans texte, années absentes) :
    `docs/notes/corpus-jo.md` et `depouillement-its.md`. Pas de téléchargement sans accord humain.
