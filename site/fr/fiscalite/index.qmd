@@ -43,7 +43,7 @@ les mutations de 1999 à 2025, taxe foncière de 2011 et répartition de son pro
 chacun renvoyé au texte qui le fixe. Ce qui manque : la reprise de ces valeurs dans le code de
 2006 et, en amont, la rédaction initiale du Code de 1970 (articles sur l'impôt sur les bénéfices
 et le minimum forfaitaire, livre de l'enregistrement et du timbre, taxe sur les biens de
-mainmorte), qui reste à reconstituer. Les chronologies de ces chapitres signalent ces lacunes
+mainmorte), dont le texte n'est pas identifié ici. Les chronologies de ces chapitres signalent ces lacunes
 date par date.
 
 {{< include _gen/overview-families.md >}}
