@@ -22,3 +22,26 @@ textes le permettent, l'époque coloniale comprise ; ce qui n'est pas établi pa
 Les barèmes sont tracés directement à partir du texte légal qui les fixe, aux années entières. Les
 séries chiffrées, lorsqu'elles existent, sont **tenues à part**, figées et rattachées à leur source ;
 une série n'est jamais prolongée par une autre source sans que la rupture soit dite.
+
+## Ce qui n'est pas établi
+
+Une règle n'est présentée comme en vigueur que si le texte qui la fixe a été lu. Quand une règle
+n'est connue que par une source secondaire — une copie consolidée du Code général des impôts, un
+rapport, la presse —, ou quand on sait qu'elle a existé sans en avoir le texte, elle est donnée
+comme telle : la chronologie la marque *Non établi* ou la décrit comme annoncée, et elle ne fonde
+aucun barème chiffré. Les manques connus sont recensés, dispositif par dispositif, dans la page
+[Contribuer](contribute.html), avec ce qui permettrait de les combler.
+
+## Portée et mise à jour
+
+L'état du droit décrit est celui du 1^er^ décembre 2026. Les textes sont lus dans le *Journal
+officiel* publié en ligne depuis 1997 ; une partie des numéros de 2019 à 2026 n'est pas en ligne,
+si bien qu'un texte récent peut avoir échappé à la lecture. Les textes antérieurs à 1997 ne sont
+connus que lorsqu'un texte plus récent ou une autre source les cite. Le guide est mis à jour au fil
+des lectures.
+
+## Citer ce guide
+
+Ben Jelloul, Mahdi, *Guide des politiques publiques — Mali*, Public Policy Guides, 2026,
+<https://public-policy-guides.github.io/mali/fr/>, licence CC BY-SA 4.0. Pour un chiffre ou une
+règle, citer de préférence le texte officiel auquel renvoie la page.

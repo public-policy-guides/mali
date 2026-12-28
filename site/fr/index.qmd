@@ -7,7 +7,7 @@ format:
 ---
 
 ::: {.objet-precis}
-Ce guide documente, dispositif par dispositif, la fiscalité du Mali : son histoire, les textes qui la régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
+Ce guide documente, dispositif par dispositif, la fiscalité, les cotisations sociales, les retraites, le salaire minimum et les subventions aux prix du Mali : leur histoire, les textes qui les régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
 :::
 
 ## Les parties
@@ -52,6 +52,7 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
 ::: {.pages-generales}
 
+- [Comment ce guide est constitué](comment-constitue.html)
 - [Contribuer](contribute.html)
 - [Comment ce guide est vérifié](verification.html)
 
