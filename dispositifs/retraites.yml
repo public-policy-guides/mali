@@ -326,12 +326,12 @@ etapes:
       du rang 47 ans (49 ans si recrutés avant le 17 septembre 1992). L'ordonnance n°2016-020 (art. 44,
       annexes A à C) reprend les mêmes âges et élargit les catégories (généraux : deuxième section à
       62 ans, départ à 67 ans). Pas de clause d'effet propre aux limites d'âge : date de publication.
-      Tableaux lus dans la couche texte du PDF (non relus sur l'image). L'ordonnance n°2015-025 du
-      6 août 2015, qui modifiait ces annexes, n'est pas lue.
+      L'ordonnance n°2015-025 du 6 août 2015, qui modifiait ces annexes, n'est pas reproduite ici.
     date_effet: "2002-12-31"   # règle 3 (loi du 16 décembre 2002)
     portee: etape
     rupture_de: retraites-crm-avant-2019
     statut: verifie
+    # Tableaux de 2002 et 2016 lus sur le texte extrait du PDF, non relus sur l'image ; ord. 2015-025 non lue.
     textes:
       - titre: Loi n°02-055 du 16 décembre 2002 portant statut général des militaires
         cle: mali2002loi055
