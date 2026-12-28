@@ -44,7 +44,7 @@ import openpyxl
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-DEFAUT = SOURCES / "west-africa" / "corpus" / "mali" / "instat-cn"
+DEFAUT = SOURCES / "mali" / "corpus" / "national-sources" / "instat-cn"
 CLASSEUR = "comptes-nationaux-scn2008_pub.xlsx"
 TRIMESTRIEL = "tab-pib-2t2026_pub.xlsx"
 FEUILLE_TRIM = "PIB_Trim_CHainé_Millards_Fcfa"

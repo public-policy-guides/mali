@@ -18,7 +18,7 @@ sans coefficient).
 Le calcul est celui du module commun `ppg_core.undata_pib` (repris du paquet régional 0.8.0 ; issu de ce script et de celui du Sénégal) ;
 ce fichier n'en garde que les paramètres du Mali.
 
-Pages lues dans le corpus régional (lecture seule) :
+Pages lues dans le corpus national (lecture seule) :
 `${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/undata/undata-sna-g101-c466-pNN.html`.
 
     uv run python scripts/undata_pib.py [--dossier CHEMIN]
@@ -37,7 +37,7 @@ RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 CONTROLES = RACINE / "data" / "controles"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()
-DEFAUT = SOURCES / "west-africa" / "corpus" / "mali" / "undata"
+DEFAUT = SOURCES / "mali" / "corpus" / "national-sources" / "undata"
 
 ML = Pays(
     466, "ml", {"10": "SCN 1968", "20": "SCN 1968", "100": "SCN 1993", "1000": "SCN 2008"},
