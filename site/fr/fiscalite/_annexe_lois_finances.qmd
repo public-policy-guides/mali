@@ -52,4 +52,72 @@ lois de règlement (2010, 2011, 2012, 2014), comme pour celles de 2020 à 2022, 
 atteste seulement l'inscription du projet de loi à l'ordre du jour d'une session extraordinaire.
 :::
 
+## Ce que le Journal officiel publie, et ce qu'il tait {#sec-lf-publication}
+
+La loi de finances pour 1997 est la seule loi initiale de la période dont le Journal officiel
+imprime le texte entier : elle « porte adoption du budget d'État pour l'année 1997 », fixe les
+produits à son article 2 et le plafond des crédits à son article 3 (JO n°01 du 15 janvier 1997,
+p. 20-23). De 1998 à 2008, puis de 2011 à 2018, aucune loi initiale n'est retrouvée dans les
+numéros disponibles : chacune n'est connue que par les visas des décrets et arrêtés pris pour
+l'exécuter, qui en donnent le numéro et la date. Il en va de même des lois
+rectificatives de 1998 à 2002, intitulées « portant modification » de la loi initiale.
+
+Quand le texte paraît, c'est souvent **par extrait**. La loi rectificative de 2008 ne reproduit
+que les articles modifiés (JO n°05 du 30 janvier 2009) ; celle de 2009 ne donne que le budget
+général, sans total des ressources ni plafond des crédits (JO n°03 du 15 janvier 2010) ; la loi
+initiale de 2010 saute de l'article 4, qui annonce les ressources, à l'article 14 (même numéro) ;
+la loi initiale de 2023 omet les articles d'équilibre 4 à 40 (JO n°39 du 23 décembre 2022). Les
+montants du tableau sont donc lacunaires par construction : ils ne figurent que là où le texte
+publié les donne en clair. À partir de la loi pour 2019, rédigée selon la loi organique de 2013,
+l'article 16 récapitule les recettes et les dépenses budgétaires de tous les budgets, et la
+publication redevient régulière (lois pour 2021, 2022, 2024, 2025 et 2026).
+
+## Lois de finances prises par ordonnance {#sec-lf-ordonnances}
+
+Trois textes budgétaires de la période ne sont pas des lois votées mais des **ordonnances**,
+ratifiées après coup. Le budget de 2014 est arrêté par l'ordonnance n°2013-021/P-RM du
+3 décembre 2013, ratifiée par la loi n°2014-020 du 3 juillet 2014 (JO n°32 du 8 août 2014, p. 5).
+Après le changement de régime d'août 2020, la loi de finances de 2020 est rectifiée par
+l'ordonnance n°2020-001/P-CNSP du 4 septembre 2020, publiée par extrait — les recettes rectifiées
+seules, sans le plafond des dépenses (JO n°22 du 7 septembre 2020) — et ratifiée par la loi
+n°2021-007 du 8 mars 2021. Le budget de 2021 est à son tour arrêté par l'ordonnance
+n°2020-013/PT-RM du 21 décembre 2020 (JO n°35 du 28 décembre 2020, art. 16, p. 8).
+
+## Les lois de règlement, votées par lots et en retard {#sec-lf-reglement}
+
+La loi de règlement arrête les recettes recouvrées et les dépenses ordonnancées d'un exercice ;
+elle est la seule source du tableau sur l'exécution. Au Mali, elle vient tard et par lots. Les
+huit lois de règlement des exercices 1997 à 2004 (lois n°07-003 à 07-010) sont toutes datées du
+29 janvier 2007 et publiées dans un même numéro (JO n°07 du 10 mars 2007) : le règlement de 1997
+arrive près de dix ans après la clôture de l'exercice. Suivent celles de 2005 et 2006 (27 juillet
+2009), de 2007 (31 décembre 2010), de 2009 (15 janvier 2013), de 2016 et 2017 (toutes deux du
+28 juillet 2022), de 2018 (22 décembre 2022), de 2019 (16 novembre 2023) et de 2023 (17 juin
+2026). Pour les exercices 2010, 2011, 2012 et 2014, comme pour 2020, 2021 et 2022, le Journal
+officiel n'atteste que l'inscription du projet de loi à l'ordre du jour d'une session
+extraordinaire, et aucune loi adoptée n'est retrouvée, alors que l'exercice 2023 est déjà réglé
+(JO n°14 du 26 juin 2026).
+
+## Ordres de grandeur {#sec-lf-grandeurs}
+
+En trente ans, le budget voté a été multiplié par huit environ en francs courants : la loi pour
+1997 évaluait les produits à 379,6 milliards de FCFA et plafonnait les crédits à
+400,3 milliards ; celle pour 2026 prévoit 3 057,8 milliards de recettes et 3 578,2 milliards de
+dépenses, soit un déficit prévu de 520,4 milliards. Ces comparaisons ne valent qu'en ordre de
+grandeur : les prix ont monté, et le périmètre des recettes a changé avec la loi organique de
+2013 (voir l'encadré plus haut). Une loi rectificative ne change pas toujours les totaux : celle
+de juillet 2024 réaffecte des crédits en laissant le plafond (3 070,7 milliards) et le total
+des recettes (2 387,9 milliards) au niveau de la loi initiale (JO n°15 du 12 juillet 2024,
+p. 4).
+
+## Coquilles et dates divergentes {#sec-lf-coquilles}
+
+La lecture des numéros relève des erreurs d'impression que le tableau corrige sans les reproduire : la
+loi de règlement de 1997 imprime « budget d'État 1977 » à son article 3 ; la loi de règlement de
+2005 vise la loi initiale sous le numéro 04-057, qui est celui d'une loi de ratification du
+25 novembre 2004 ; des visas écrivent « 08-774 » pour la loi n°08-051 et « 2021-051 » pour la loi
+n°2022-051. Deux dates restent incertaines : la loi initiale de 2011 est datée du 30 décembre
+2010 par un visa (JO n°04 du 28 janvier 2011), mais du 17 décembre 2010 par des arrêtés de
+virement ; et les numéros du Journal officiel qui publient les lois pour 2019 et pour 2026 portent
+une date antérieure à celle de la loi elle-même.
+
 <!-- TODO (juriste) : textes de 5 LFR (2014, 2017, 2019, 2021, 2025) et 11 lois de règlement (2008, 2010-2015, 2020-2022, 2024) absents des numéros disponibles du JO ; chercher auprès de l'Assemblée nationale et de la direction générale du budget. -->

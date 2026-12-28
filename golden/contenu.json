@@ -460,14 +460,20 @@
    ]
   },
   "fr/fiscalite/_annexe_lois_finances.html": {
-   "empreinte": "350406831722ffaebc78e2fd4593d508a5903d39",
+   "empreinte": "611a8e5727081cc86b73bbcb13632a3eb8cafb86",
    "empreinte_cellules": "818d7e284bbb0bdb50a3c47c80e14e0b11a785f4",
-   "empreinte_titres": "01ce0a511e9de6bf2430e581bc1cbed3653b0b21",
+   "empreinte_titres": "dffd13b9c52955e8392f44f0374a0e47041b7a3c",
    "figures": 0,
-   "mots_prose": 287,
+   "mots_prose": 1132,
    "n_cellules": 414,
    "titres": [
-    "Annexe B — Annexe — Les lois de finances, 1997-2026"
+    "Table des matières",
+    "Annexe B — Annexe — Les lois de finances, 1997-2026",
+    "B.1 Ce que le Journal officiel publie, et ce qu'il tait",
+    "B.2 Lois de finances prises par ordonnance",
+    "B.3 Les lois de règlement, votées par lots et en retard",
+    "B.4 Ordres de grandeur",
+    "B.5 Coquilles et dates divergentes"
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
