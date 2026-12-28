@@ -36,15 +36,15 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
 - [Fiscalité](./fiscalite/)
 
-  L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.
+  L'impôt sur les traitements et salaires, de l'héritage colonial à aujourd'hui ; la taxe sur la valeur ajoutée et les droits de douane sous le tarif extérieur commun de la CEDEAO ; l'impôt sur les sociétés, les droits d'enregistrement, la taxe foncière, la patente et l'impôt synthétique des petits exploitants, les droits d'accises ; leur rendement dans le TOFE et, en annexe, les lois de finances, les comptes nationaux et la pression fiscale rapportée au PIB.
 
 - [Les cotisations sociales](./cotisations-sociales/)
 
-  Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte au Journal officiel, avec les taux qu'aucun texte identifié ne fixe encore.
+  Les taux de cotisation par régime — salariés du secteur privé, non-salariés et assurance maladie universelle, agents publics (CRM puis CMSS) — et les prestations familiales, chacun rattaché à son texte au Journal officiel, avec les taux qu'aucun texte identifié ne fixe encore.
 
 - [Les retraites](./retraites/)
 
-  Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
+  Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés, les fonctionnaires, les militaires et les parlementaires.
 
 :::
 

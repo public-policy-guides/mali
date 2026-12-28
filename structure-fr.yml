@@ -74,10 +74,11 @@ parties:
   volumes:
   - slug: fiscalite
     titre: Fiscalité
-    resume: 'L''impôt sur les traitements et salaires — barème progressif et réduction pour charge de
-      famille, de l''héritage colonial à aujourd''hui — et les impôts indirects — taxe sur la valeur
-      ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement
-      dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.'
+    resume: 'L''impôt sur les traitements et salaires, de l''héritage colonial à aujourd''hui ; la taxe
+      sur la valeur ajoutée et les droits de douane sous le tarif extérieur commun de la CEDEAO ; l''impôt
+      sur les sociétés, les droits d''enregistrement, la taxe foncière, la patente et l''impôt synthétique
+      des petits exploitants, les droits d''accises ; leur rendement dans le TOFE et, en annexe, les
+      lois de finances, les comptes nationaux et la pression fiscale rapportée au PIB.'
     chapitres:
     - index.qmd
     - _impot_revenu.qmd
@@ -97,9 +98,9 @@ parties:
     - {topic: "Le salaire minimum (SMIG), seuil de nombreux barèmes", volume: marche-travail}
   - slug: cotisations-sociales
     titre: Les cotisations sociales
-    resume: 'Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites
-      des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte
-      au Journal officiel, avec les taux qu''aucun texte identifié ne fixe encore.'
+    resume: 'Les taux de cotisation par régime — salariés du secteur privé, non-salariés et assurance
+      maladie universelle, agents publics (CRM puis CMSS) — et les prestations familiales, chacun rattaché
+      à son texte au Journal officiel, avec les taux qu''aucun texte identifié ne fixe encore.'
     chapitres:
     - index.qmd
     - _cotisations_sociales_salaries_du_secteur_prive.qmd
@@ -114,7 +115,7 @@ parties:
     - {topic: L'impôt sur les traitements et salaires, volume: fiscalite, chapter: _impot_revenu.qmd}
   - slug: retraites
     titre: Les retraites
-    resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
+    resume: 'Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés, les fonctionnaires, les militaires et les parlementaires.'
     chapitres:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
