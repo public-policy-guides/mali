@@ -9,6 +9,9 @@
 # l'étape de 2005 ne le décrit ici que comme frontière du régime.
 # Plafond de 50 M F et taux de 3 % (L.F. 2014 et 2015) : connus par la seule copie consolidée de la
 # DGI, non datés au J.O. : ligne signalée, sans date ni portée, non saisie en paramètre (Q6).
+# Le modèle openfisca-mali les code depuis la version 3.3.0 (PR #99, Q254 b), à des dates posées par
+# hypothèse (plafond de 50 M F et exonération de la 1re année au 1er janvier 2014, taux de 3 % au
+# 1er janvier 2015) : ces dates restent celles du modèle, pas des étapes datées de ce dispositif.
 # Les clés `fascicule` et `note` sont des compléments de traçabilité, ignorés par le modèle.
 
 id: impot-synthetique
@@ -177,8 +180,11 @@ etapes:
         url: https://finances.ml/sites/default/files/Loi_des_finances_2017/fichiers/docs/ETAT_O.pdf
 
 # Paramètres chiffrés d'après les textes des étapes (ils font foi). Plafond de 50 M F et taux de 3 % :
-# non saisis (statut annonce, non datés). Tarifs forfaitaires : non saisis (grilles reproduites au
-# chapitre et dans site/fr/fiscalite/figdata/patente-synthetique-commercants.csv).
+# non saisis ici (statut annonce, non datés au J.O.) ; saisis dans openfisca-mali 3.3.0
+# (`impot_synthetique_plafond_ca`, `impot_synthetique_taux`) aux dates d'hypothèse 2014 et 2015.
+# Tarifs forfaitaires : non saisis ici (grilles reproduites au chapitre et dans
+# site/fr/fiscalite/figdata/patente-synthetique-commercants.csv) ; grilles 1999, 2008 et 2010
+# saisies dans le modèle (`impot_synthetique_*`).
 parametres:
   - id: plafond_ca
     libelle: Plafond de chiffre d'affaires annuel hors taxes de l'impôt synthétique
