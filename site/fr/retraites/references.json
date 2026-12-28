@@ -782,6 +782,82 @@
       "page": "1262",
       "URL": "https://sgg-mali.ml/JO/2010/mali-jo-2010-32.pdf",
       "title-short": "Loi n° 10-029 du 12 juillet 2010"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2002loi055",
+      "title": "Loi n°02-055 du 16 décembre 2002 portant statut général des militaires",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            12,
+            16
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°36 du 31 décembre 2002",
+      "page": "1426-1437",
+      "URL": "https://sgg-mali.ml/JO/2002/mali-jo-2002-36.pdf",
+      "title-short": "Loi n° 02-055 du 16 décembre 2002"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2016ord020",
+      "title": "Ordonnance n°2016-020/P-RM du 18 août 2016 portant statut général des militaires",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            8,
+            18
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°41 du 7 octobre 2016",
+      "page": "1602-1616",
+      "URL": "https://sgg-mali.ml/JO/2016/mali-jo-2016-41.pdf",
+      "title-short": "Ordonnance n° 2016-020/P-RM du 18 août 2016"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2022ord013",
+      "title": "Ordonnance n°2022-013/PT-RM du 1er avril 2022 modifiant l'ordonnance n°2016-020/P-RM du 18 août 2016 portant statut général des militaires",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            1
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°11 du 29 avril 2022",
+      "page": "410-417",
+      "URL": "https://sgg-mali.ml/JO/2022/mali-jo-2022-11.pdf",
+      "title-short": "Ordonnance n° 2022-013/PT-RM du 1er avril 2022"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2023ord015",
+      "title": "Ordonnance n°2023-015/PT-RM du 21 mars 2023 portant statut général des militaires",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            21
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°7 du 24 mars 2023",
+      "page": "246-267",
+      "URL": "https://sgg-mali.ml/JO/2023/mali-jo-2023-07.pdf",
+      "title-short": "Ordonnance n° 2023-015/PT-RM du 21 mars 2023"
     }
   ]
 }
