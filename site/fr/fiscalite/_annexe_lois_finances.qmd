@@ -111,7 +111,7 @@ p. 4).
 
 ## Coquilles et dates divergentes {#sec-lf-coquilles}
 
-Le dépouillement relève des erreurs d'impression que le tableau corrige sans les reproduire : la
+La lecture des numéros relève des erreurs d'impression que le tableau corrige sans les reproduire : la
 loi de règlement de 1997 imprime « budget d'État 1977 » à son article 3 ; la loi de règlement de
 2005 vise la loi initiale sous le numéro 04-057, qui est celui d'une loi de ratification du
 25 novembre 2004 ; des visas écrivent « 08-774 » pour la loi n°08-051 et « 2021-051 » pour la loi
