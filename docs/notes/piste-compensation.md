@@ -7,7 +7,7 @@ n'a aucune variable de subvention. Inventaire des sources déjà locales (aucune
 ## Ce qui existe (vérifié dans les fichiers locaux)
 
 1. **Électricité (EDM-SA) : la pièce maîtresse.** PLF 2026, annexe « État Q : subventions à Énergie du Mali »
-   (`west-africa/corpus/mali/plf-2026-mali.pdf`, p. 795-799) :
+   (`mali/corpus/national-sources/plf-2026-mali.pdf`, p. 795-799) :
    - série 2015-2024 : production (GWh), **subvention annuelle** (Md FCFA : 42,0 ; 33,7 ; 34,0 ; 42,0 ; 75,0 ;
      30,0 ; 63,3 ; 45,0 ; 35,0 ; 60,0), résultat d'EDM avant et après subvention (−122 à −255 Md avant),
      coût moyen de production (102 à 168 F/kWh) contre prix moyen de vente (94 à 104 F/kWh) ;

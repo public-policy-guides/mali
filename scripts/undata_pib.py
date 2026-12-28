@@ -19,7 +19,7 @@ Le calcul est celui du module commun `ppg_core.undata_pib` (repris du paquet ré
 ce fichier n'en garde que les paramètres du Mali.
 
 Pages lues dans le corpus régional (lecture seule) :
-`${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/undata/undata-sna-g101-c466-pNN.html`.
+`${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/undata/undata-sna-g101-c466-pNN.html`.
 
     uv run python scripts/undata_pib.py [--dossier CHEMIN]
 """

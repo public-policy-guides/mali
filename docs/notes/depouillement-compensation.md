@@ -270,7 +270,7 @@ interrogés pour ces sujets (les J.O. 2023-2026 ne sont pas tous au corpus : à 
 3. Texte réglementaire des mesures 2021-2022 (réduction de 50 % de la base taxable ; suspension TVA graines de coton) et
    de l'arrêté 2023 sur les prix plafonds (ramadan) ; l'arrêté de fixation du prix du gaz butane (fin mai 2022).
 4. Texte instituant la subvention des engrais (décision du Conseil des ministres 2008, circulaires du ministère de
-   l'Agriculture) : pistes — FAOLEX/NATLEX (`corpus/mali/faolex`, `natlex`), site du ministère, Inter-réseaux
+   l'Agriculture) : pistes — FAOLEX/NATLEX (`corpus/national-sources/faolex`, `natlex`), site du ministère, Inter-réseaux
    « Analyse des initiatives riz au Mali », Politique africaine 2010/3 p. 87.
 5. LFR et lois de finances 2021-2024 : état Q complet par année, tableau « subventions » (état W ?) ; arbitrer les trois
    valeurs 2022 (25, 30, 45 Md).

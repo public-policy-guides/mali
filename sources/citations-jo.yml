@@ -1942,7 +1942,7 @@ citations:
   constat: a_telecharger
   constat_le: '2026-12-27'
   page_constatee: 7
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/compnat99-13_pub.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/instat-cn/compnat99-13_pub.pdf
   sha256: ddb4c0716eea4b8dd53253a8c9ab4c239283d465b31904e72ce7d2651a0d06d9
   verifie_le: '2026-12-27'
 - texte_cite: FMI — Rapport pays n°16/149 Mali (nouvelle série de comptes nationaux 1999-2013)
@@ -1954,7 +1954,7 @@ citations:
   constat: a_telecharger
   constat_le: '2026-12-27'
   page_constatee: 9
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/fmi-cr16149f.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/fmi-cr16149f.pdf
   sha256: f4b382b9ee812c3f8044134409bc89d100f8416b07793ff39d8f7c6ea631e37c
   verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Révision des comptes nationaux suivant le SCN 2008, année de base 2015 (janvier
@@ -1967,7 +1967,7 @@ citations:
   constat: a_telecharger
   constat_le: '2026-12-27'
   page_constatee: 1
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/note-analyse-comptnat2015-2016_pub.pdf
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/instat-cn/note-analyse-comptnat2015-2016_pub.pdf
   sha256: b6a6b1d150a92d826d1ef5e4dafeb430e357dbc42f9a3bee0f105255016075c2
   verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Comptes nationaux (SCN 2008, base 2015)
@@ -1978,7 +1978,7 @@ citations:
   note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Page web INSTAT hors J.O., capturée le 2026-12-04 (exemplaire local) et lue le 2026-12-27 : « Comptes Nationaux année de base 2015 et 1ère année courante 2016 (SCN 2008) ».'
   constat: a_telecharger
   constat_le: '2026-12-27'
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/page-comptes-nationaux.html
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/instat-cn/page-comptes-nationaux.html
   sha256: a3fb8702ae7ff808fb0d048d1dbe90de820c805ad283dfde43702c4ae51cd3bf
   verifie_le: '2026-12-27'
 - texte_cite: INSTAT — Comptes nationaux 2023 selon le SCN 2008, base 2015, série rétropolée 1980-2023
@@ -1990,7 +1990,7 @@ citations:
   note: 'Semée par ppg-verification --seed-citations le 2026-12-27. Publication INSTAT hors J.O., lue sur l''exemplaire local le 2026-12-27 : Classeur : feuille « PIB Courant » de 1980 à 2023, feuille « PIB_Chaine » « base 100 = 2015 ».'
   constat: a_telecharger
   constat_le: '2026-12-27'
-  fichier_local: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/comptes-nationaux-scn2008_pub.xlsx
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/instat-cn/comptes-nationaux-scn2008_pub.xlsx
   sha256: 5782a76e8f2a240e8df6032324c119531b7e6bbe71e9af1a26a1185dc7edd1cb
   verifie_le: '2026-12-27'
 - jo: J.O. de la République du Mali n°23 du 15 décembre 1998, p. 1013

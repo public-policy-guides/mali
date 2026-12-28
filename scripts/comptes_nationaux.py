@@ -6,7 +6,7 @@
 
     uv run scripts/comptes_nationaux.py [--sources CHEMIN]
 
-Lit les bruts du dépôt de données (`${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/`) :
+Lit les bruts du dépôt de données (`${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/`) :
 - instat-cn/comptes-nationaux-scn2008_pub.xlsx, feuille « PIB Courant » (cellule A1 : 2026-01-21) ;
 - undata/undata-sna-ml-g{101,103,502}-pNN.html (UNdata, tables 1.1, 1.3, 5.2 ; capturées le 2026-12-22).
 
@@ -29,7 +29,7 @@ import openpyxl
 from ppg_core.undata_sna import parse_number, parse_page
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "west-africa/corpus/mali"
+CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "mali/corpus/national-sources"
 SORTIE = RACINE / "data/seriescache"
 CONTROLES = RACINE / "data/controles/ml-cn-controles.csv"
 XLSX = "comptes-nationaux-scn2008_pub.xlsx"
