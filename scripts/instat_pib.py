@@ -27,7 +27,7 @@ Cette série remplace la capture EDEN 2018-2022 (identique à ± 0,01 Md sur ces
 n'a repris la base 2015 qu'à partir de 2014, sans rétropolation.
 
 Le classeur est lu dans un dossier local (par défaut
-`${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/instat-cn/`, téléchargé le 2026-12-04 avec son empreinte
+`${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/instat-cn/`, téléchargé le 2026-12-04 avec son empreinte
 SHA-256) ; source : https://www.instat-mali.org/fr/publications/comptes-nationaux
 
     uv run scripts/instat_pib.py [--dossier CHEMIN]

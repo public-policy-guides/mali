@@ -127,7 +127,7 @@ Traces rejouables des ancres `<!-- RECHERCHE <id> -->` du chapitre `site/fr/fisc
 - **Question** : recettes annuelles de la patente et de l'impôt synthétique (série, part des recettes).
 - **Déjà cherché** : § 5 (aucune ligne TOFE ; rapports du Vérificateur général : irrégularités ponctuelles seulement).
 - **Requêtes** : non rejouées en FTS (le J.O. ne publie pas de TOFE) ; pas de source chiffrée hors J.O. consultée à cette passe.
-- **Couverture** : J.O. 1997-2026 ; corpus `west-africa/corpus/mali` (rapports d'exécution budgétaire 2020-2024 de la Cour suprême et de la DGB) **non dépouillé** pour ces lignes.
+- **Couverture** : J.O. 1997-2026 ; corpus `mali/corpus/national-sources` (rapports d'exécution budgétaire 2020-2024 de la Cour suprême et de la DGB) **non dépouillé** pour ces lignes.
 - **Résultat** : non trouvé au corpus local.
 - **Prochaine piste** : lire les rapports d'exécution (`cour-supreme-rapport-execution-lf-20xx.pdf`, `dgb-execution-budget-*`) pour une ligne « patentes » ou « impôt synthétique » ; TOFE (DBnomics/BCEAO) ; annexe « dépenses fiscales » de la LF 2019 ; budgets communaux.
 

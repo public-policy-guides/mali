@@ -12,7 +12,7 @@ Contrôles :
     2024 = 2 185,2, à 0,2 Md près des valeurs lues ici ;
   - les lignes EDEN 2018-2022 du cache sont conservées telles quelles.
 
-Le PDF est lu dans `${POLICY_GUIDES_SOURCES}/west-africa/corpus/mali/` (pdftotext, poppler).
+Le PDF est lu dans `${POLICY_GUIDES_SOURCES}/mali/corpus/national-sources/` (pdftotext, poppler).
 
     uv run scripts/dpbep_recettes.py [--dossier CHEMIN]
 """
