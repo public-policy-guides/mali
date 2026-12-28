@@ -710,11 +710,11 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "bd7cf6ce597eeb0dd79508d683068eebbd55971a",
+   "empreinte": "9b673e1429cc3af074d1fc75ce090f4577e15980",
    "empreinte_cellules": "6a90dcf466745ff91359dc18eec83950543062b1",
-   "empreinte_titres": "06c5ea4c0653e6e4531ee09c7bbd45b1b794a854",
+   "empreinte_titres": "76a68d5a74c4441a1305af7470d5ecc7f2872568",
    "figures": 1,
-   "mots_prose": 1475,
+   "mots_prose": 1646,
    "n_cellules": 91,
    "titres": [
     "Table des matières",
@@ -722,6 +722,7 @@
     "Présentation",
     "Les dispositifs et leurs textes",
     "Le plan du volume",
+    "Trois fiches courtes",
     "Les sujets limitrophes"
    ]
   },
