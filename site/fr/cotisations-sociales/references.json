@@ -729,6 +729,25 @@
     {
       "type": "legislation",
       "jurisdiction": "Mali",
+      "id": "mali2025dec0199",
+      "title": "Décret n°2025-0199/PT-RM du 17 mars 2025 fixant les principes de la tarification préférentielle et les taux de couverture des prestations de soins de santé couvertes par le régime d'assurance maladie universelle",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            17
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°10 du 28 mars 2025",
+      "page": "396-398",
+      "URL": "https://sgg-mali.ml/JO/2025/mali-jo-2025-10.pdf",
+      "title-short": "Décret n° 2025-0199/PT-RM du 17 mars 2025"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
       "id": "mali2017dec1001",
       "title": "Décret n°2017-1001/P-RM du 20 décembre 2017 fixant les modalités d'application de la loi n°2017-020",
       "issued": {
