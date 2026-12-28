@@ -471,16 +471,17 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "09e4154943a5c2c8a2b387c2cb5ddba785c4a171",
+   "empreinte": "5919e5b595c357a29c98908b6cec315083c65a80",
    "empreinte_cellules": "38fabe7f3c49af1758a84f4a5b98118c70342875",
-   "empreinte_titres": "1beb3e2e1358f4c42d8edd5f68c6d543c3026ff6",
+   "empreinte_titres": "80e5afb12291c0b1e3e658ce75ed6f7b15c31cef",
    "figures": 0,
-   "mots_prose": 904,
+   "mots_prose": 1656,
    "n_cellules": 274,
    "titres": [
     "Table des matières",
     "7 Les droits d'accises",
-    "7.1 Les derniers taux publiés",
+    "7.1 De la loi au décret : l'histoire de l'impôt spécial",
+    "7.2 Les derniers taux publiés",
     "Base législative"
    ]
   },
