@@ -146,17 +146,18 @@ fr.figure_tabs(
 
 ### Les prélèvements communautaires
 
-Au droit de douane s'ajoutent la **redevance statistique** (1 %) et les prélèvements communautaires (prélèvement
-communautaire de solidarité de l'UEMOA, prélèvement communautaire de la CEDEAO). Depuis 2025, le
-Mali, le Niger et le Burkina Faso appliquent un **prélèvement confédéral de solidarité de l'AES**
-(PC-AES) de 0,5 % sur les importations de pays tiers, présenté comme remplaçant le prélèvement
-communautaire de la CEDEAO au même taux.
+Au droit de douane s'ajoutent, sur la valeur en douane des importations hors zone, la **redevance
+statistique** de 1 % (règlement n°02/97 de l'UEMOA, en vigueur au 1er janvier 2000) et le **prélèvement
+communautaire de solidarité** de l'UEMOA, porté à 1 % par l'acte additionnel n°07/99 puis ramené à 0,8 %
+au 1er juillet 2017 (acte additionnel n°03/2017) ; l'objectif de 0,5 % au 1er janvier 2019 n'a pas été
+appliqué et le taux de 0,8 % est maintenu sans terme depuis 2020. S'y ajoutait le **prélèvement
+communautaire de la CEDEAO** de 0,5 %. Depuis 2025, le Mali, le Niger et le Burkina Faso appliquent un
+**prélèvement confédéral de solidarité de l'AES** (PC-AES) de 0,5 % sur les importations de pays tiers,
+présenté comme remplaçant le prélèvement de la CEDEAO au même taux et sur la même base.
 
-::: {.callout-note title="À confirmer"}
-Les quotités précises des prélèvements communautaires (redevance statistique, prélèvement
-communautaire de solidarité de l'UEMOA, prélèvement communautaire de la CEDEAO) et leur articulation
-avec le prélèvement confédéral de l'AES restent **à confirmer** sur les textes douaniers et les lois
-de finances maliennes.
+::: {.callout-note title="Ce qui reste à établir"}
+Le texte qui institue le prélèvement confédéral de l'AES et sa date d'application au Mali n'ont pas
+été lus : l'étape est tenue pour « annoncée » et le prélèvement n'est pas chiffré dans les paramètres.
 :::
 
 ### Continuités et ruptures
