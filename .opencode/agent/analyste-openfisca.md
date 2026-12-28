@@ -1,5 +1,5 @@
 ---
-description: "SPÉCIFIQUE MALI. Analyste du modèle openfisca-mali pour reperes-socio-fiscaux-mali : méthode générique du socle plus les chemins du paquet malien et son statut vis-à-vis du dépôt-pays."
+description: "Lit le modèle openfisca-mali (variables, paramètres, état) quand un chapitre ou un écart s'y rapporte. Méthode du socle plus les chemins du paquet malien et son statut vis-à-vis du dépôt-pays."
 mode: subagent
 model: anthropic/claude-haiku-4-5
 tools:
