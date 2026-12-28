@@ -905,76 +905,88 @@ entries:
   # --- Volume « La compensation » : notions de la section « Ce qu'en dit l'économie » (GUI-59) ---
   - id: eviction-attraction
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: jayne-mason-burke-ariga-2018-input-subsidy, locator: "p. 8"}
     references: [jayne-mason-burke-ariga-2018-input-subsidy]
     voir_aussi: [rapport-valeur-cout, taux-de-reponse-engrais]
     fr:
       terme: Éviction et attraction (de la demande commerciale)
       definition: >
         Effet d'une subvention aux engrais sur la demande commerciale : il y a éviction quand un
-        kilogramme subventionné accroît de moins d'un kilogramme la demande totale d'engrais, attraction
-        quand il l'accroît de plus d'un kilogramme.
+        kilogramme subventionné reçu par un ménage accroît de moins d'un kilogramme la demande totale
+        d'engrais (ou de semences), attraction quand il l'accroît de plus d'un kilogramme.
       synonymes: [éviction, attraction, crowding out, crowding in]
 
   - id: rapport-valeur-cout
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: jayne-mason-burke-ariga-2018-input-subsidy, locator: "p. 4"}
     references: [jayne-mason-burke-ariga-2018-input-subsidy]
     voir_aussi: [taux-de-reponse-engrais, eviction-attraction]
     fr:
       terme: Rapport valeur/coût
       definition: >
-        Mesure de la rentabilité d'un engrais pour le producteur : valeur de la production additionnelle
-        divisée par le prix de l'engrais, au kilogramme ; l'engrais est rentable au-delà de 1.
+        Mesure de la rentabilité d'un intrant pour le producteur : valeur de la production additionnelle
+        (réponse moyenne multipliée par le prix du maïs au kilogramme) rapportée au coût d'une unité
+        d'intrant (prix de l'engrais au kilogramme). Un rapport de 1 correspond au seuil d'équilibre ;
+        on retient d'ordinaire 2 comme repère d'une adoption sûrement rentable.
       synonymes: [rapport valeur-coût]
 
   - id: taux-de-reponse-engrais
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: jayne-mason-burke-ariga-2018-input-subsidy, locator: "p. 4"}
     references: [jayne-mason-burke-ariga-2018-input-subsidy]
     voir_aussi: [rapport-valeur-cout]
     fr:
       terme: Taux de réponse (des engrais)
       definition: >
-        Rendement additionnel obtenu par kilogramme d'engrais (ou d'azote) appliqué ; il est plus faible
-        sur les parcelles des paysans qu'en station d'essai.
+        Production additionnelle obtenue par kilogramme d'azote appliqué (« efficacité agronomique »),
+        par exemple en kilogrammes de maïs par kilogramme d'azote ; les essais en station la
+        surestiment souvent par rapport à ce qu'obtiennent les petits exploitants sur leurs parcelles.
       synonymes: [réponse du rendement à l'engrais]
 
   - id: lissage-des-prix
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: coady-arze-del-granado-et-al-2012-automatic-pricing, locator: "p. 5"}
     references: [coady-arze-del-granado-et-al-2012-automatic-pricing]
     voir_aussi: [tipp]
     fr:
       terme: Lissage des prix
       definition: >
-        Modération des variations des prix de détail des carburants face à celles des cours
-        internationaux, par la taxe ou la subvention, de façon discrétionnaire ou selon une formule ;
-        la volatilité passe alors des ménages aux recettes publiques.
+        Mécanisme (bandes de prix, moyennes mobiles) qui retarde la répercussion intégrale, sur les prix
+        de détail des carburants, des fortes variations des cours internationaux ; les écarts passent
+        par les taxes spécifiques ou des subventions explicites, de sorte que la volatilité des prix
+        diminue au prix d'une volatilité budgétaire accrue.
       synonymes: [lissage des prix à la pompe]
 
   - id: incidence-distributive
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: coady-flamini-sears-2015-fuel-subsidy, locator: "p. 8"}
     references: [coady-flamini-sears-2015-fuel-subsidy]
     voir_aussi: [quintile, effets-indirects]
     fr:
       terme: Incidence distributive
       definition: >
-        Répartition des avantages d'une subvention ou des coûts d'une hausse de prix entre les groupes
-        de ménages, classés par exemple par quintile de revenu ou de dépense.
+        Répartition entre les ménages, classés en quintiles de consommation par tête, de l'effet d'une
+        hausse du prix d'un carburant (progressive si la perte relative croît avec la consommation) ou
+        de la part des avantages d'une subvention qui revient aux ménages les plus pauvres.
       synonymes: [incidence]
 
   - id: effets-indirects
     acronyme: null
-    statut: provisoire
+    statut: valide
+    source_definition: {ref: coady-flamini-sears-2015-fuel-subsidy, locator: "p. 6"}
     references: [coady-flamini-sears-2015-fuel-subsidy]
     voir_aussi: [incidence-distributive]
     fr:
       terme: Effets indirects (d'un prix de l'énergie)
       definition: >
-        Répercussion d'une variation du prix d'un carburant sur les prix des autres biens et services,
-        notamment le transport, qui s'ajoute à l'effet direct sur la dépense de carburant des ménages.
+        Effet d'une hausse du prix d'un carburant sur les prix des autres biens et services que
+        consomment les ménages, par la hausse des coûts de production ; il s'ajoute à l'effet direct
+        sur les carburants consommés pour la cuisson, le chauffage, l'éclairage et le transport personnel.
       synonymes: [effets de second tour]
 
   - id: quintile
