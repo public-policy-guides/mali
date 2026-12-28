@@ -27,7 +27,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache" / "ml-recettes-fiscales.csv"
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
-DEFAUT = SOURCES / "west-africa" / "corpus" / "mali"
+DEFAUT = SOURCES / "mali" / "corpus" / "national-sources"
 PLF_2027, PAGE_2027 = "plf-2027-mali.pdf", 289
 PLF_2026, PAGE_2026 = "plf-2026-mali.pdf", 301
 SOURCE = ("TOFE du DPBEP 2027-2029 (PLF 2027, tableau 6, p. 289 du PDF ; réalisé, DGTCP mars 2026 ; "
