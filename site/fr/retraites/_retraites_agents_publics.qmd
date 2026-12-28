@@ -382,9 +382,10 @@ Au 1^er^ décembre 2026, les pensions des agents publics obéissent au Code de 2
 paramètres, les limites d'âge des fonctionnaires sont celles de 2019 et la retraite complémentaire
 est organisée par le décret de 2021. Aucun texte postérieur modifiant ces règles n'est identifié.
 Aucune pension minimale générale ni règle de revalorisation des pensions servies n'est fixée. Les
-limites d'âge des militaires par grade, fixées par leur statut général, ne sont pas reproduites ici.
+limites d'âge des militaires, fixées par grade par leur statut général, sont présentées avec leur
+régime (@sec-rap-militaires).
 Le nombre d'agents et de pensionnés couverts n'est pas connu. Une partie des numéros du *Journal officiel* de 2019 à 2026 n'est pas en ligne : l'absence de texte postérieur identifié ne prouve pas qu'il n'en existe pas.
-<!-- RECHERCHE retraites-militaires-ages : limites d'âge des militaires par grade et montant du minimum vital (voir docs/notes/plan-retraites.md, § 8, L-T5, L-P5, L-P6) -->
+<!-- RECHERCHE retraites-militaires-ages : montant du minimum vital (limites d'âge versées le 28/12 ; ordonnance 2015-025 non lue) (voir docs/notes/plan-retraites.md, § 8, L-T5, L-P5, L-P6) -->
 
 ```{python}
 #| output: asis
@@ -401,6 +402,37 @@ sorte que le seuil ne peut être chiffré. Le militaire acquiert une pension d'a
 vingt-cinq ans de service, deux ans plus tôt que le fonctionnaire [@mali2018dec0707, art. 4-6].
 Avant 2019, ses pensions relevaient de l'ordonnance n°33/CMLN de 1971, dont les règles ne sont pas
 reproduites ici ; la loi n°04-016 en avait modifié l'article 74 pour instaurer le paiement mensuel.
+
+L'âge auquel le militaire quitte le service ne relève pas du Code des pensions mais de son statut
+général, qui fixe une limite d'âge par grade. Le statut de 2002 et celui de 2016, qui en reprend les
+âges, les fixent par grade et par arme ou service : de 59 à 62 ans pour les officiers selon le grade
+et le corps, de 50 à 57 ans pour les sous-officiers, 47 ans pour les militaires du rang (49 ans pour
+ceux recrutés avant le 17 septembre 1992) [@mali2002loi055, art. 38 et annexes A à C ;
+@mali2016ord020, art. 44 et annexes A à C]. L'ordonnance n°2022-013 remplace ces annexes par un
+tableau unique par grade, avec deux âges : celui de la retraite anticipée, égal aux anciennes
+limites des armes pour les généraux et les sous-officiers, inférieur d'un an pour les officiers
+supérieurs et de deux pour les subalternes, et celui de la retraite obligatoire, plus élevé de trois ans [@mali2022ord013, art. 1er et
+annexe, p. 417]. Le statut de 2023 reprend ce tableau à l'identique et l'étend aux policiers et aux
+sapeurs-pompiers, devenus militaires en 2022 ; ceux qui étaient en service avant cette
+militarisation gardent les limites de leur ancien statut [@mali2023ord015, art. 123, 153 et annexe
+2, p. 266]. Le militaire peut en outre demander sa retraite dans les trois dernières années avant la
+limite d'âge de son grade [@mali2023ord015, art. 134].
+
+| Grade | Retraite anticipée | Retraite obligatoire |
+|---|---|---|
+| Officiers généraux | 62 ans | 65 ans |
+| Officiers supérieurs | 59 ans | 62 ans |
+| Officiers subalternes | 57 ans | 60 ans |
+| Adjudants-chefs majors | 55 ans | 58 ans |
+| Adjudants-chefs et adjudants | 53 ans | 56 ans |
+| Sous-officiers subalternes | 50 ans | 53 ans |
+| Militaires du rang | 47 ans | 50 ans |
+
+: Limites d'âge des militaires par grade depuis 2022 [@mali2022ord013, annexe ; @mali2023ord015, annexe 2] {#tbl-rap-militaires-ages}
+
+Aucun de ces textes ne porte de clause d'effet propre aux limites d'âge ; chacun vaut ici à sa
+publication. L'ordonnance n°2015-025 du 6 août 2015 avait modifié les annexes du statut de 2002 ; son contenu
+n'est pas connu ici, et les âges ont pu changer une première fois entre 2015 et 2016.
 
 ## Les parlementaires {#sec-rap-parlementaires}
 
