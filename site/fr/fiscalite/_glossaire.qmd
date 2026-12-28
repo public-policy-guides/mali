@@ -38,7 +38,7 @@ Année de service prise en compte dans le calcul de la pension ; un semestre vau
 
 ## Assiette de cotisation {#g-assiette}
 
-Base de rémunération sur laquelle un taux de cotisation est appliqué. Elle diffère selon la cotisation : rémunération brute, hors certains éléments, ou rémunération plancher.
+Base sur laquelle s'applique le taux de cotisation. Elle diffère selon la branche : rémunération brute mensuelle hors allocations familiales pour les accidents du travail (décret n°2017-1001, art. 23) ; ensemble des rémunérations, y compris indemnités et primes, pension ou revenu forfaitaire pour l'assurance maladie (loi n°09-015, art. 44).
 
 *Voir aussi :* [Cotisation sociale](#g-cotisation-sociale).
 
@@ -72,13 +72,13 @@ Deux niveaux de raccordement au réseau, à grilles tarifaires distinctes : la b
 
 ## Caisse des retraites du Mali (CRM) {#g-crm}
 
-Caisse qui servait jusqu'en 2018 les pensions des agents publics, sous le régime des ordonnances de 1971 et de 1979. Elle est devenue la Caisse malienne de sécurité sociale ; la date du changement n'est pas établie.
+Caisse des pensions des agents publics, créée par la loi n°93-013 du 11 février 1993, que la loi n°10-029 du 12 juillet 2010 abroge en créant la Caisse malienne de sécurité sociale, qui reçoit son patrimoine. Le Code des pensions de 2018 abroge les ordonnances de 1971 et de 1979 qui fixaient le régime des pensions (art. 143).
 
 *Voir aussi :* [Caisse malienne de sécurité sociale](#g-cmss).
 
 ## Caisse malienne de sécurité sociale (CMSS) {#g-cmss}
 
-Caisse qui gère depuis le 1er janvier 2019, en vertu du Code des pensions de 2018, les pensions des fonctionnaires, des militaires et des parlementaires. Elle succède à la Caisse des retraites du Mali ; la date du changement de nom n'est pas établie.
+Établissement public national à caractère administratif créé par la loi n°10-029 du 12 juillet 2010, chargé de la gestion des régimes de pensions des fonctionnaires, des militaires et des députés. Elle reçoit le patrimoine de la Caisse des retraites du Mali, dont la loi de création est abrogée ; le Code des pensions de 2018 lui confie la gestion des régimes des fonctionnaires, des militaires et des parlementaires (art. 2).
 
 *Voir aussi :* [Caisse des retraites du Mali](#g-crm), [Institut national de prévoyance sociale](#g-inps).
 
@@ -114,7 +114,7 @@ Autorité de régulation instituée par l'ordonnance n°00-021/P-RM du 15 mars 2
 
 ## Compteur prépayé {#g-compteur-prepaye}
 
-Compteur dont l'abonné paie l'énergie d'avance ; la grille tarifaire du 1er juillet 2014 lui consacre un « tarif basse tension – prépaiement » (directive n°14-001/C-CREE, tableau E1). En 2024, 77,9 % des clients d'EDM-SA en sont équipés.
+Compteur à prépaiement, sur lequel l'abonné règle l'énergie d'avance ; la grille tarifaire du 1er juillet 2014 lui consacre un « tarif basse tension – prépaiement » (directive n°14-001/C-CREE, tableau E1).
 
 *Synonymes :* prépayé.
 
@@ -130,7 +130,7 @@ Contrat du 21 novembre 2000, approuvé par le décret n°00-580/P-RM, par lequel
 
 ## Contrainte budgétaire molle {#g-contrainte-budgetaire-molle}
 
-Situation d'un opérateur dont les transferts publics, négociés au budget, affaiblissent l'incitation à gérer ses ressources efficacement ; une partie de la subvention peut alors se perdre en surcoûts.
+Situation d'un opérateur qui s'appuie sur des transferts de l'État : ses dirigeants, forts de leur pouvoir dans la négociation budgétaire, voient leurs surcoûts couverts par des transferts plus importants, ce qui affaiblit l'incitation à gérer efficacement.
 
 *Synonymes :* soft budget constraint.
 
@@ -146,15 +146,15 @@ Impôt annuel et personnel dû par toute personne exerçant au Mali un commerce,
 
 ## Cotisation sociale {#g-cotisation-sociale}
 
-Prélèvement proportionnel à la rémunération, versé par l'employeur et, pour une part, par le salarié, qui ouvre des droits à des prestations : allocations familiales, soins, pensions, réparation des accidents du travail.
+Prélèvement assis sur les rémunérations, dont l'employeur est débiteur pour la totalité et qu'il retient à la source sur la part du salarié ; il finance les prestations d'un régime : allocations familiales, soins, pensions, réparation des accidents du travail.
 
 *Voir aussi :* [Assiette de cotisation](#g-assiette), [Institut national de prévoyance sociale](#g-inps), [Assurance maladie obligatoire](#g-assurance-maladie-obligatoire).
 
 ## Déficit quasi budgétaire {#g-deficit-quasi-budgetaire}
 
-Coût caché d'un opérateur public, estimé à partir de ses comptes : il provient de la sous-tarification, des pertes techniques, du défaut de recouvrement et des effectifs excédentaires, et n'est pas la subvention versée par l'État.
+Subvention implicite d'un opérateur public : écart entre les recettes facturées et encaissées aux prix réglementés et celles qui couvriraient ses coûts d'exploitation et l'amortissement. Il se décompose en sous-tarification, pertes de réseau, défaut de recouvrement et effectifs excédentaires.
 
-*Synonymes :* déficit quasi fiscal.
+*Synonymes :* déficit quasi fiscal, coût caché.
 
 *Voir aussi :* [Contrainte budgétaire molle](#g-contrainte-budgetaire-molle).
 
@@ -188,7 +188,7 @@ Répercussion d'une variation du prix d'un carburant sur les prix des autres bie
 
 ## Émoluments de base {#g-emoluments-de-base}
 
-Rémunération du militaire sur laquelle sa pension est calculée, à raison de 2 % par annuité.
+Rémunération du militaire sur laquelle sa pension est calculée : moyenne des rémunérations brutes des cinq dernières années soumises à retenue (art. 73). La pension d'ancienneté ou proportionnelle est fixée à 2 % de ces émoluments par annuité liquidable (art. 74).
 
 *Voir aussi :* [Minimum vital](#g-minimum-vital).
 
@@ -244,7 +244,7 @@ Répartition des avantages d'une subvention ou des coûts d'une hausse de prix e
 
 ## Indicateur de ciblage (Φ) {#g-indicateur-de-ciblage}
 
-Part de la subvention reçue par les ménages pauvres divisée par la part de ces ménages dans la population : au-dessus de 1, la subvention est progressive ; en dessous, régressive.
+Part des avantages de la subvention reçue par les pauvres divisée par la part des pauvres dans la population : 1 correspond à une répartition neutre, au-dessus de 1 la subvention est progressive, en dessous elle est régressive.
 
 *Synonymes :* Φ.
 
@@ -270,7 +270,7 @@ Droit annuel dû par ceux qui vendent des boissons alcooliques ou fermentées. E
 
 ## Liquidation de la pension {#g-liquidation}
 
-Opération par laquelle la pension est calculée et mise en paiement. L'âge de liquidation est l'âge à partir duquel l'assuré peut y prétendre.
+Opération par laquelle les droits à pension de l'assuré sont arrêtés, à sa demande. L'âge de liquidation est l'âge fixé par la loi à partir duquel la pension peut être demandée ; une liquidation anticipée entraîne un abattement (loi n°03-036, art. 144).
 
 *Voir aussi :* [Salaire de référence](#g-salaire-de-reference), [Pension d'ancienneté](#g-pension-anciennete).
 
@@ -292,7 +292,7 @@ Produit pétrolier livré directement de son origine, sans passer par un dépôt
 
 ## Minimum vital {#g-minimum-vital}
 
-Seuil de référence du Code des pensions : la part des émoluments du militaire au-delà de dix fois ce montant ne compte que pour moitié. Son montant n'est pas fixé par les textes identifiés.
+Seuil de référence du Code des pensions : lorsque les émoluments du militaire excèdent dix fois le minimum vital, la portion qui dépasse cette limite n'est comptée que pour moitié. Son montant n'est pas fixé par les textes identifiés.
 
 *Voir aussi :* [Émoluments de base](#g-emoluments-de-base).
 
@@ -344,7 +344,7 @@ Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le p
 
 ## Prestations de maternité {#g-prestations-maternite}
 
-Prestations liées à la grossesse et à la naissance : prime de premier établissement, allocation prénatale et allocation de maternité.
+Prestations familiales de l'INPS comprenant la prime de premier établissement, l'allocation prénatale et l'allocation de maternité, dont le montant est fixé par décret.
 
 *Voir aussi :* [Allocations familiales](#g-allocations-familiales).
 
@@ -416,7 +416,7 @@ Retraite complémentaire dont les cotisations sont placées et portent un rendem
 
 ## Revalorisation {#g-revalorisation}
 
-Relèvement par décret du montant d'une prestation, d'une pension ou d'un salaire minimum.
+Relèvement par décret du montant de pensions, de rentes ou de prestations déjà servies, à un taux et à une date fixés.
 
 *Voir aussi :* [Salaire minimum interprofessionnel garanti](#g-smig).
 
@@ -530,7 +530,7 @@ Impôt général sur la consommation, assis sur la valeur ajoutée à chaque sta
 
 ## Tranche « lifeline » (tranche sociale) {#g-tranche-lifeline}
 
-Première tranche, la moins chère, d'un tarif par tranches, destinée aux petits consommateurs ; les études comparées jugent limité l'effet de sa taille sur le ciblage de la subvention.
+Première tranche d'un tarif par tranches croissantes, qui donne accès à une quantité limitée d'eau ou d'électricité à un prix subventionné ; réduire sa taille aurait, selon cette étude, très peu d'effet sur le ciblage de la subvention.
 
 *Synonymes :* tranche sociale, lifeline.
 
