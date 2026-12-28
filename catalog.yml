@@ -228,6 +228,7 @@
   caveats:
     - 'Snapshot data/seriescache/ml-pib-nominal-normalisation.csv, écrit par scripts/undata_pib.py. Dénominateur des ratios au PIB (règle Q87 a du 26/12/2026) : chaque année prend la base officielle la plus récente qui la couvre, sans coefficient de raccord. La base 2015 de l''INSTAT, rétropolée jusqu''en 1980, couvre tout à partir de 1980 ; les séries 100 et 20 n''y entrent donc pas.'
     - 'Rupture 1979-1980 : en 1980, la base 2015 dépasse la série 10 de 90 % (571,4 contre 300,6). Aucun ratio ni aucune croissance ne se compare d''un côté à l''autre de la rupture.'
+    - 'Série longue de réserve (28/12/2026) : aucune page ne la lit encore. Identique à ml.pib_nominal sur 1980-2025 (vérifié le 27/12), elle ne remplacera ce dénominateur qu''au premier ratio au PIB qui remonte avant 1980 (backlog, règle Q87 a).'
 
 - id: ml.pib_nominal_wdi
   titre: PIB nominal, série longue Banque mondiale (WDI)
