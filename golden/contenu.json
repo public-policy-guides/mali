@@ -970,12 +970,12 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "fd9470b79a9aa764d089a6b65205de56d5024741",
-   "empreinte_cellules": "1476ad3a8a5aec6b0ae3f6b223d6107f70233f2e",
+   "empreinte": "4dc9f2d4a32ac49a2205d6b53017a28ffdb1a036",
+   "empreinte_cellules": "294e19da95afe770895ea295dca5db823eb04d10",
    "empreinte_titres": "b74750aa4f9009aead1e01542e224f8c0d201d0f",
    "figures": 2,
-   "mots_prose": 4374,
-   "n_cellules": 457,
+   "mots_prose": 4493,
+   "n_cellules": 471,
    "titres": [
     "Table des matières",
     "2 Les retraites — les agents publics",
@@ -1021,8 +1021,8 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "c203a9f85d3c1905808ad26d6c54ae1f7c8d0012",
-   "empreinte_cellules": "490d4e5d82de72654bcfd94266a582e1e11a421e",
+   "empreinte": "1108af38cfde354cfd1db449ba61c07c4d212686",
+   "empreinte_cellules": "b4e205506ca9ea4a690319097f32a131ca38812e",
    "empreinte_titres": "e344ec6f143f0db95a058d4c51699cf8418daef9",
    "figures": 0,
    "mots_prose": 644,
@@ -1037,8 +1037,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "4ae9994c5a7d633a5621effa87c1aac68161d467",
-   "empreinte_cellules": "3ce57b4866edd6c2945af1efdcd8a3b5beba82d7",
+   "empreinte": "3612b0239ced61bb820d35f3ec4f9e1b1eb9eac4",
+   "empreinte_cellules": "a7a64282a02f87f196e8e96ea467c53c9d0790d0",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

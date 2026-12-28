@@ -316,14 +316,76 @@ etapes:
         fascicule: mali-2021-35
         url: https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf
 
+  - id: retraites-militaires-ages-2002
+    periode: Militaires — limites d'âge par grade et par arme (statuts de 2002 et 2016)
+    regime: agents publics
+    nature: >
+      Le statut général des militaires fixe l'âge d'admission obligatoire à la retraite par grade et
+      par arme ou service (art. 38, annexes A à C) : officiers généraux 62 ans ; officiers supérieurs
+      60 à 62 ans et subalternes 59 à 61 ans selon le corps ; sous-officiers 50 à 57 ans ; militaires
+      du rang 47 ans (49 ans si recrutés avant le 17 septembre 1992). L'ordonnance n°2016-020 (art. 44,
+      annexes A à C) reprend les mêmes âges et élargit les catégories (généraux : deuxième section à
+      62 ans, départ à 67 ans). Pas de clause d'effet propre aux limites d'âge : date de publication.
+      L'ordonnance n°2015-025 du 6 août 2015, qui modifiait ces annexes, n'est pas reproduite ici.
+    date_effet: "2002-12-31"   # règle 3 (loi du 16 décembre 2002)
+    portee: etape
+    rupture_de: retraites-crm-avant-2019
+    statut: verifie
+    # Tableaux de 2002 et 2016 lus sur le texte extrait du PDF, non relus sur l'image ; ord. 2015-025 non lue.
+    textes:
+      - titre: Loi n°02-055 du 16 décembre 2002 portant statut général des militaires
+        cle: mali2002loi055
+        article: art. 38 et annexes A à C
+        jo: J.O. de la République du Mali n°36 du 31 décembre 2002, p. 1430 et 1436-1437
+        fascicule: mali-2002-36
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-36.pdf
+      - titre: Ordonnance n°2016-020/P-RM du 18 août 2016 portant statut général des militaires
+        cle: mali2016ord020
+        article: art. 44 et annexes A à C
+        jo: J.O. de la République du Mali n°41 du 7 octobre 2016, p. 1607 et 1614-1616
+        fascicule: mali-2016-41
+        url: https://sgg-mali.ml/JO/2016/mali-jo-2016-41.pdf
+
+  - id: retraites-militaires-ages-2022
+    periode: Militaires — limites d'âge par grade, retraite anticipée et obligatoire (depuis 2022)
+    regime: agents publics
+    nature: >
+      L'ordonnance n°2022-013 remplace les annexes par un tableau unique par grade, à deux âges
+      (retraite anticipée / obligatoire) : officiers généraux 62/65 ; supérieurs 59/62 ; subalternes
+      57/60 ; adjudants-chefs majors 55/58 ; adjudants-chefs et adjudants 53/56 ; sous-officiers
+      subalternes 50/53 ; militaires du rang 47/50. Le statut de 2023 (ordonnance n°2023-015, art.
+      123 et annexe 2) reprend ce tableau à l'identique et l'étend à la Police nationale et à la
+      Protection civile (art. 153 : personnels en service avant la loi n°2022-037 restés sous leur
+      statut) ; retraite sur demande dans les trois dernières années avant la limite (art. 134).
+      Pas de clause d'effet : date de publication. Tableaux relus sur l'image (2022 p. 417, 2023 p. 266).
+    date_effet: "2022-04-29"   # règle 3 (ordonnance du 1er avril 2022)
+    portee: ajustement
+    avant: âge unique par grade et par arme (47 à 62 ans)
+    apres: deux âges par grade, retraite obligatoire de 50 à 65 ans
+    statut: verifie
+    textes:
+      - titre: Ordonnance n°2022-013/PT-RM du 1er avril 2022 modifiant l'ordonnance n°2016-020/P-RM portant statut général des militaires
+        cle: mali2022ord013
+        article: art. 1er et annexe
+        jo: J.O. de la République du Mali n°11 du 29 avril 2022, p. 410-417
+        fascicule: mali-2022-11
+        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-11.pdf
+      - titre: Ordonnance n°2023-015/PT-RM du 21 mars 2023 portant statut général des militaires
+        cle: mali2023ord015
+        article: art. 123, 133-134, 153 et annexe 2
+        jo: J.O. de la République du Mali n°7 du 24 mars 2023, p. 260-266
+        fascicule: mali-2023-07
+        url: https://sgg-mali.ml/JO/2023/mali-jo-2023-07.pdf
+
   - id: retraites-minimum-revalorisation
-    periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; militaires (limites d'âge par grade)
+    periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; minimum vital des militaires
     regime: agents publics
     nature: >
       Aucun texte identifié ne fixe de pension minimale ni de revalorisation des pensions des agents
-      publics (CRM ou CMSS) ; les limites d'âge des militaires par grade (statut général des
-      militaires) ne sont pas identifiées ici.
-    # TODO : pension minimale et revalorisations CRM/CMSS ; limites d'âge des militaires par grade (statut général des militaires).
+      publics (CRM ou CMSS). Le « minimum vital » auquel renvoie le Code des pensions pour les
+      militaires (loi n°2018-053, art. 73, 77, 81 : « tel qu'il est défini par les textes en
+      vigueur ») n'a pas de montant identifié.
+    # TODO : pension minimale et revalorisations CRM/CMSS ; montant du minimum vital.
     statut: a_reconstituer
     textes: []
 
@@ -331,7 +393,7 @@ etapes:
 # Valeurs lues dans les textes cités par les étapes (docs/notes/depouillement-retraites-accises.md).
 # Non saisis, faute de valeur claire : le seuil d'assurance de l'art. 156 (120 ou 156 mois, libellé
 # du J.O. contradictoire) ; l'âge de liquidation avant 2003 (Code de 1999 non lu) ; les limites
-# d'âge des militaires ; le premier palier de 13 % de 2005 (montant unique de 44 397 F, sens non
+# d'âge des militaires (grille par grade et par arme, dans les étapes) ; le premier palier de 13 % de 2005 (montant unique de 44 397 F, sens non
 # établi par le décret).
 parametres:
   - id: age_liquidation_cps
