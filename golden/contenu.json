@@ -3,17 +3,20 @@
  "n_pages": 34,
  "pages": {
   "fr/comment-constitue.html": {
-   "empreinte": "847f8c2c50858ca7037ca4d5fa7df3de8cbfaf07",
+   "empreinte": "c4a628290266f9d5413b01ec998d1b06d9422dfb",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4db15f884e805888b11235ab3c408e0909764413",
+   "empreinte_titres": "561cbfb97efad1d67c74dd294026d522502caf94",
    "figures": 0,
-   "mots_prose": 212,
+   "mots_prose": 422,
    "n_cellules": 0,
    "titres": [
     "Comment ce guide est constitué",
     "Les sources",
     "La datation : continuités et ruptures",
-    "Les barèmes et les séries chiffrées"
+    "Les barèmes et les séries chiffrées",
+    "Ce qui n'est pas établi",
+    "Portée et mise à jour",
+    "Citer ce guide"
    ]
   },
   "fr/compensation/_carburants.html": {
