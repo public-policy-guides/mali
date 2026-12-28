@@ -11,8 +11,9 @@ pivots:
     millesime: "2026-09-30"
     series: [ml-pib-nominal]
   depenses-tofe-bceao-ml:
-    # Ligne D1 du TOFE (EDEN A_2, DDDFP1023A0AP) via DBnomics ; cache identique au millésime (1967-2024).
-    millesime: "2025-03-19"
+    # Ligne D1 du TOFE (EDEN A_2, DDDFP1023A0AP) via DBnomics. Monté le 2026-12-28 sur l'export EDEN direct du
+    # 2026-11-27 (millésime partiel, 2018-2022, identique au cache à 0,00 %) ; 1967-2017 et 2023-2024 = miroir 2025-03-19.
+    millesime: "2026-11-27"
     series: [ml-tofe-depenses]
   ihpc-bceao-ml:
     # IHPC annuel, base 2014 (EDEN A_5, DDDSR3017A0BP) via DBnomics ; cache identique au millésime.
