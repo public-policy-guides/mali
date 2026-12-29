@@ -35,12 +35,16 @@ site:
 parties:
 - titre: III. Les revenus du travail et de l'activité
   compte: revenus_primaires
-  resume: Les salaires et les rémunérations publiques, le revenu des entreprises individuelles,
-    les subventions sur les produits et les revenus de la propriété.
+  resume: 'Ce qui forme les revenus avant impôts et transferts. Le guide en couvre deux pièces : le salaire
+    minimum, plancher des salaires, et les subventions sur les produits — électricité, carburants, denrées
+    de base et intrants agricoles ; les rémunérations publiques, le revenu des entreprises individuelles
+    et les revenus de la propriété n''y sont pas encore traités.'
   volumes:
   - slug: marche-travail
     titre: Le marché du travail
-    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
+    resume: 'Le salaire minimum interprofessionnel garanti, de ses deux minima d''avant 2004 au taux
+      unique et à ses revalorisations, avec leurs textes ; et son rôle de référence pour d''autres règles
+      (impôt sur les traitements et salaires, assiette de l''assurance maladie, pension minimale).'
     chapitres:
     - index.qmd
     - _salaire_minimum.qmd
@@ -115,7 +119,9 @@ parties:
     - {topic: L'impôt sur les traitements et salaires, volume: fiscalite, chapter: _impot_revenu.qmd}
   - slug: retraites
     titre: Les retraites
-    resume: 'Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés, les fonctionnaires, les militaires et les parlementaires.'
+    resume: 'Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés
+      du secteur privé (INPS), les fonctionnaires (Caisse des retraites du Mali puis CMSS), les militaires
+      et les parlementaires.'
     chapitres:
     - index.qmd
     - _retraites_salaries_du_secteur_prive.qmd
