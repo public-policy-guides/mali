@@ -837,14 +837,24 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "418df7b352f47abdfc8419c4058fccb9a6359f83",
-   "empreinte_cellules": "cf4d184a090c00af4beb30a47cabc55250f8fd02",
-   "empreinte_titres": "0d8890ad4fa989661609469e2ffb1d3bf997382d",
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 9,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "624c5bf59e72280dca07ef1c395e7371bbeacb15",
+   "empreinte_cellules": "f9b7030dc737cc9a2bbee8b39dd1894c49612f71",
+   "empreinte_titres": "a43db1b2c5596dde09afaf38dd5cdc1c520cf989",
    "figures": 1,
-   "mots_prose": 3221,
-   "n_cellules": 169,
+   "mots_prose": 3210,
+   "n_cellules": 175,
    "titres": [
     "Table des matières",
+    "Le marché du travail",
     "1 Le salaire minimum",
     "1.1 Vue d'ensemble",
     "1.2 Avant 2004 : deux minima distincts",
@@ -861,23 +871,8 @@
     "1.6.4 L'allocation d'apprentissage et la grille des salaires",
     "1.7 Le montant dans le temps, 2004-2026",
     "1.8 Annexe : les textes du salaire minimum",
-    "Base législative"
-   ]
-  },
-  "fr/marche-travail/index.html": {
-   "empreinte": "9f55b98168a7b37f63f283e3c00962d20e72a747",
-   "empreinte_cellules": "42cb2ba6200cf6f3a6d9a302aeeac8f6d2b24ebc",
-   "empreinte_titres": "05af8673125b230d31cd3179ece6edd878edb340",
-   "figures": 0,
-   "mots_prose": 450,
-   "n_cellules": 14,
-   "titres": [
-    "Table des matières",
-    "Le marché du travail",
-    "Présentation",
-    "Les dispositifs et leurs textes",
-    "Le plan du volume",
-    "Les sujets limitrophes"
+    "Base législative",
+    "1.9 Les sujets limitrophes"
    ]
   },
   "fr/retraites/_glossaire.html": {
