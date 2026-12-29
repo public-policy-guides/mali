@@ -3,11 +3,11 @@
  "n_pages": 34,
  "pages": {
   "fr/comment-constitue.html": {
-   "empreinte": "c4a628290266f9d5413b01ec998d1b06d9422dfb",
+   "empreinte": "d983e836765e79231cf037648bb97699c33ea164",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "561cbfb97efad1d67c74dd294026d522502caf94",
+   "empreinte_titres": "5b9d6fb6654c50f9c80a26e14f3f854079d10f90",
    "figures": 0,
-   "mots_prose": 422,
+   "mots_prose": 473,
    "n_cellules": 0,
    "titres": [
     "Comment ce guide est constitué",
@@ -16,6 +16,7 @@
     "Les barèmes et les séries chiffrées",
     "Ce qui n'est pas établi",
     "Portée et mise à jour",
+    "Rédaction et intelligence artificielle",
     "Citer ce guide"
    ]
   },
@@ -81,7 +82,7 @@
    "empreinte_cellules": "489c5c767864ca3d62fa8a1b122b124ab73243a5",
    "empreinte_titres": "685ece0e50ec1c3dfd5a4d8b864c1ac9c7479e8c",
    "figures": 5,
-   "mots_prose": 9303,
+   "mots_prose": 9312,
    "n_cellules": 402,
    "titres": [
     "Table des matières",
@@ -115,7 +116,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3587718728e35349747102de2e02d229bc8341",
    "figures": 0,
-   "mots_prose": 3624,
+   "mots_prose": 3878,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -225,7 +226,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "476f1900bf0a3c255186e491d88ea3c86e12d055",
    "figures": 0,
-   "mots_prose": 2198,
+   "mots_prose": 2180,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -253,7 +254,7 @@
    "empreinte_cellules": "5d3e9e6431c45068324152c9e5544ec27283b5ed",
    "empreinte_titres": "7d7017af19987446646fb94c9138eacf7d6d4807",
    "figures": 0,
-   "mots_prose": 2559,
+   "mots_prose": 2587,
    "n_cellules": 135,
    "titres": [
     "Table des matières",
@@ -275,7 +276,7 @@
    "empreinte_cellules": "1ee35ade196da030a08a28798b2c482d28dc5e9b",
    "empreinte_titres": "ede1a89bf294145e7d83b5f3b28db496cd519af1",
    "figures": 0,
-   "mots_prose": 1501,
+   "mots_prose": 1662,
    "n_cellules": 57,
    "titres": [
     "Table des matières",
@@ -315,7 +316,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3587718728e35349747102de2e02d229bc8341",
    "figures": 0,
-   "mots_prose": 3622,
+   "mots_prose": 3876,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -513,7 +514,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3587718728e35349747102de2e02d229bc8341",
    "figures": 0,
-   "mots_prose": 3620,
+   "mots_prose": 3874,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -651,7 +652,7 @@
    "empreinte_cellules": "6491b8b115e1e5957fbe44a404fcedf86bd14b39",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2671,
+   "mots_prose": 2739,
    "n_cellules": 141,
    "titres": [
     "Table des matières",
@@ -714,7 +715,7 @@
    "empreinte_cellules": "6a90dcf466745ff91359dc18eec83950543062b1",
    "empreinte_titres": "76a68d5a74c4441a1305af7470d5ecc7f2872568",
    "figures": 1,
-   "mots_prose": 1646,
+   "mots_prose": 1668,
    "n_cellules": 91,
    "titres": [
     "Table des matières",
@@ -731,7 +732,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "8409d347934b70ed2887a4c20db174730b28101c",
    "figures": 0,
-   "mots_prose": 297,
+   "mots_prose": 411,
    "n_cellules": 0,
    "titres": [
     "Guide des politiques publiques — Mali",
@@ -746,7 +747,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3587718728e35349747102de2e02d229bc8341",
    "figures": 0,
-   "mots_prose": 3626,
+   "mots_prose": 3880,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -884,7 +885,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "da3587718728e35349747102de2e02d229bc8341",
    "figures": 0,
-   "mots_prose": 3621,
+   "mots_prose": 3875,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -1003,7 +1004,7 @@
    "empreinte_cellules": "db3a4e4df06bc3cd60b678d40f21d388cb10566d",
    "empreinte_titres": "7033f43807fea6c378a7b6c0b2bcc6a9e55507ea",
    "figures": 3,
-   "mots_prose": 4753,
+   "mots_prose": 4792,
    "n_cellules": 472,
    "titres": [
     "Table des matières",

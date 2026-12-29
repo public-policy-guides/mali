@@ -18,11 +18,11 @@ Ce guide documente, dispositif par dispositif, la fiscalité, les cotisations so
 
 [Formation et affectation primaire des revenus]{.etiquette-compte}
 
-Les salaires et les rémunérations publiques, le revenu des entreprises individuelles, les subventions sur les produits et les revenus de la propriété.
+Ce qui forme les revenus avant impôts et transferts. Le guide en couvre deux pièces : le salaire minimum, plancher des salaires, et les subventions sur les produits — électricité, carburants, denrées de base et intrants agricoles ; les rémunérations publiques, le revenu des entreprises individuelles et les revenus de la propriété n'y sont pas encore traités.
 
 - [Le marché du travail](./marche-travail/)
 
-  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+  Le salaire minimum interprofessionnel garanti, de ses deux minima d'avant 2004 au taux unique et à ses revalorisations, avec leurs textes ; et son rôle de référence pour d'autres règles (impôt sur les traitements et salaires, assiette de l'assurance maladie, pension minimale).
 
 - [La compensation](./compensation/)
 
@@ -44,7 +44,7 @@ Ce que l'État, les collectivités et les caisses prélèvent sur les revenus et
 
 - [Les retraites](./retraites/)
 
-  Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés, les fonctionnaires, les militaires et les parlementaires.
+  Âge de départ, durée requise, calcul et revalorisation de la pension, pour les salariés du secteur privé (INPS), les fonctionnaires (Caisse des retraites du Mali puis CMSS), les militaires et les parlementaires.
 
 :::
 

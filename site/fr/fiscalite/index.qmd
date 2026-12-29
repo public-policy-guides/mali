@@ -12,9 +12,10 @@ pour charge de famille et sa lignée, de l'héritage colonial à aujourd'hui. Le
 [impôts indirects](_impots_indirects.html) suivent, avec la taxe sur la valeur ajoutée et les droits
 de douane encadrés par le tarif extérieur commun de la CEDEAO. Chaque chapitre indique le
 **rendement** du dispositif dans le cadre macro-économique — catégorie de recette et ligne du
-Tableau des opérations financières de l'État. Une [annexe](_annexe_comptes_nation.html) présente
-les comptes nationaux du Mali — produit intérieur brut et bases successives — et la pression
-fiscale rapportée au PIB. Un [glossaire](_glossaire.html) réunit les notions employées.
+Tableau des opérations financières de l'État. Deux annexes complètent le volume : l'une
+présente les comptes nationaux du Mali — produit intérieur brut et bases successives — et la
+pression fiscale rapportée au PIB ([comptes de la nation](_annexe_comptes_nation.html)), l'autre la
+chronologie des [lois de finances](_annexe_lois_finances.html) de 1997 à 2026. Un [glossaire](_glossaire.html) réunit les notions employées.
 
 {{< include _gen/overview-policies.md >}}
 
