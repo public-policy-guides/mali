@@ -96,7 +96,7 @@
     - nom: Contrôle croisé, miroir DBnomics de l'export EDEN (millésime 2025-03-19)
       url: https://git.nomics.world/dbnomics-source-data/bceao-source-data/-/blob/933c2f8b/A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L%27ETAT.csv
       consulte_le: 2026-12-04
-    - nom: Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF ; copie archivée du 2 octobre 2026 (empreinte identique à la copie locale national-sources/plf-2027-mali.pdf, vérifiée le 2026-12-29 ; adresse d'origine https://finances.ml/sites/default/files/2026-10/PLF%202027_CNT_v_18-09-2026.pdf, serveur hors ligne le 2026-12-29)
+    - nom: Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF (copie archivée du 2 octobre 2026 ; publié sur finances.ml, hors ligne le 29 décembre 2026)
       url: https://web.archive.org/web/20261002225813/https://finances.ml/sites/default/files/2026-10/PLF%202027_CNT_v_18-09-2026.pdf
       consulte_le: 2026-12-05
   caveats:
