@@ -11,7 +11,7 @@ Engendré par ppg-generate depuis le cache des séries : ne pas éditer.
 ![](_gen/fig/rendement-fiscal.png){fig-alt="Recettes fiscales du Mali : en % du PIB (base 2015) et des recettes totales et dons du TOFE"}
 
 ::: {.figure-source .chronologie-repliable titre="Sources (6 notices)"}
-Source : BCEAO, EDEN (tableau A_2, TOFE, série DDDFP1004A0AP), Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF, BCEAO, EDEN (tableau A_2, TOFE, série DDDFP1001A0AP), BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série DDDFP1023A0AP, indexée 2025-03-19), INSTAT — comptes-nationaux-scn2008_pub.xlsx (« Comptes Nationaux 2023 selon le SCN 2008 », feuille PIB Courant, ligne « Produit intérieur brut au prix du marché »), INSTAT — note de rebasage SCN 2008 / base 2015 (janv. 2021), PIB 2015 dans les deux bases (p. 12, tableau 1) — PIB base 2015
+Source : BCEAO, EDEN (tableau A_2, TOFE, série DDDFP1004A0AP), Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF (copie archivée du 2 octobre 2026 ; publié sur finances.ml, hors ligne le 29 décembre 2026), BCEAO, EDEN (tableau A_2, TOFE, série DDDFP1001A0AP), BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série DDDFP1023A0AP, indexée 2025-03-19), INSTAT — comptes-nationaux-scn2008_pub.xlsx (« Comptes Nationaux 2023 selon le SCN 2008 », feuille PIB Courant, ligne « Produit intérieur brut au prix du marché »), INSTAT — note de rebasage SCN 2008 / base 2015 (janv. 2021), PIB 2015 dans les deux bases (p. 12, tableau 1) — PIB base 2015
 :::
 
 ::: {.callout-note appearance="simple" icon=true title="Comment lire cette figure"}
@@ -175,7 +175,7 @@ width="64" viewBox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
 **Recettes fiscales de l'État (TOFE)**
 
 - BCEAO, EDEN (tableau A_2, TOFE, série DDDFP1004A0AP) · consulté le 2026-11-27 · [lien ↗](https://edenpub.bceao.int/)
-- Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF · consulté le 2026-12-05 · [lien ↗](https://finances.ml/sites/default/files/2026-10/PLF%202027_CNT_v_18-09-2026.pdf)
+- Mali, PLF 2027, DPBEP 2027-2029, tableau 6 « Évolution des recettes et dons selon la présentation du TOFE » (réalisé 2023-2025, source DGTCP mars 2026), p. 289 du PDF (copie archivée du 2 octobre 2026 ; publié sur finances.ml, hors ligne le 29 décembre 2026) · consulté le 2026-12-05 · [lien ↗](https://web.archive.org/web/20261002225813/https://finances.ml/sites/default/files/2026-10/PLF%202027_CNT_v_18-09-2026.pdf)
 - *périmètre* : Mali (administration centrale) · *unité* : milliards FCFA
 
 **Recettes totales et dons de l'État (TOFE, ligne R1)**
