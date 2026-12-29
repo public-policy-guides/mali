@@ -40,6 +40,13 @@ si bien qu'un texte récent peut avoir échappé à la lecture. Les textes anté
 connus que lorsqu'un texte plus récent ou une autre source les cite. Le guide est mis à jour au fil
 des lectures.
 
+## Rédaction et intelligence artificielle
+
+Ce guide est rédigé et programmé avec l'aide d'agents d'intelligence artificielle, sous la
+direction de son auteur. Les chiffres et les références juridiques renvoient à des sources
+conservées. Les textes qui n'ont pas encore été relus par un humain sont signalés comme premiers
+jets (voir [Comment ce guide est vérifié](verification.html)).
+
 ## Citer ce guide
 
 Ben Jelloul, Mahdi, *Guide des politiques publiques — Mali*, Public Policy Guides, 2026,
