@@ -22,6 +22,7 @@ site:
     des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde,
     pour que le lecteur puisse la vérifier.'
   gabarit_parties: sequence-comptes
+  volume_mono_chapitre: entree  # GUI-30 : le chapitre unique devient la page d'entrée (A2)
   comptes_vides: masquer
   pages_generales:
   - index

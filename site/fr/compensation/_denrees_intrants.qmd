@@ -523,7 +523,9 @@ p. 4]. Pour les programmes de subvention des années 2000-2010, 100 kg d'engrais
 réduisent la demande commerciale de 13 kg en Zambie à 50 kg au Kenya (18 kg au Malawi, 35 kg au
 Nigeria), selon des estimations économétriques sur données d'enquêtes ; seuls deux cas d'attraction
 sont relevés, dans l'État de Kano au Nigeria et dans des zones zambiennes où le commerce privé est
-faible [@jayne-mason-burke-ariga-2018-input-subsidy, p. 8]. Dans la plupart des programmes, les
+faible [@jayne-mason-burke-ariga-2018-input-subsidy, p. 8].
+
+Dans la plupart des programmes, les
 bénéficiaires réels ressemblent peu à ceux que désignent les critères officiels : en Tanzanie, en
 2009, l'allocation ne fait pas mieux que le hasard, et au Malawi le ciblage par les communautés
 manque 46 % des ménages pauvres [@jayne-mason-burke-ariga-2018-input-subsidy, p. 6]. Au total, sur
@@ -548,7 +550,9 @@ de bas-fonds du sud ; la baisse attendue des prix à la production n'a pas lieu 
 urbains n'en tirent pas de bénéfice [@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 38]. Selon
 la même source, d'après des études antérieures, la subvention « largely benefited a few importing
 companies that had close ties to government » au Sénégal et au Mali
-[@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 43]. Koné, Thériault, Kergna et Smale
+[@druilhe-barreiro-hurle-2012-fertilizer-subsidies, p. 43].
+
+Koné, Thériault, Kergna et Smale
 relèvent que « le manque de ciblage des bénéficiaires rend difficile une distribution équitable »,
 décrivent de faux cautionnements techniques impliquant producteurs, fournisseurs et agents, et
 l'expérimentation d'un bon électronique en 2016-2017 et en 2018-2019 [@kone2019engrais, p. 18] ; en

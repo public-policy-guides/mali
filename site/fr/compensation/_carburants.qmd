@@ -723,7 +723,9 @@ du revenu par tête de 2 à 3 % par an [@coady-el-said-gillingham-kpodar-medas-n
 pp. 17, 19-20]. Selon la même étude, une formule automatique de prix introduite en 1994 est
 abandonnée en 2003, et les pertes de recettes atteignent 2 % du PIB en 2004, surtout par la baisse
 des taux de la taxe [@coady-el-said-gillingham-kpodar-medas-newhouse-2006-fuel-subsidies, pp. 13,
-16]. Les services du FMI estiment ensuite le manque à gagner, rapporté aux taux de la taxe de 2007,
+16].
+
+Les services du FMI estiment ensuite le manque à gagner, rapporté aux taux de la taxe de 2007,
 de « near zero » en 2009 à 2,4 % du PIB en 2012, et les recettes des produits pétroliers à 2 % du
 PIB en 2009-2010 contre 1 % en 2011-2012, plus volatiles qu'à taux constant
 [@imf-cr-14-31-2014, p. 15] ; d'après l'enquête ELIM de 2010, les carburants pèsent 4,2 % du budget
