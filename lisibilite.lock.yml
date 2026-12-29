@@ -2,8 +2,7 @@
 # A count may only go down: rewrite with `ppg-check-layout --lock` after fixing sections. _codes: codes under the ratchet.
 _codes: [A1, A2, A3, B1, B2, B3, C1, C2, C3, C4, C5, C6, D1, D2]
 site/fr/compensation/_carburants.qmd: {B3: 1, C3: 2}
-site/fr/compensation/_denrees_intrants.qmd: {D2: 1}
-site/fr/compensation/_electricite.qmd: {B3: 1, D2: 1}
+site/fr/compensation/_electricite.qmd: {B3: 1}
 site/fr/cotisations-sociales/_cotisations_sociales_agents_publics.qmd: {C3: 1}
 site/fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd: {
   C1: 1, C3: 1}
