@@ -26,6 +26,14 @@ working_notes_blocking = true
 index = ["${POLICY_GUIDES_SOURCES}/mali/corpus/index.db", "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"]
 pays = ["mali", "uemoa", "bceao"]
 
+[modele]
+# Modèle OpenFisca du Mali, non installé ici (il épingle openfisca-core<35) : paramètres capturés dans
+# data/instantanes.yml. Explorateur en ligne depuis le 30/12/2026 (français seul, chemins pointés).
+systeme = "openfisca_mali:CountryTaxBenefitSystem"
+distribution = "openfisca-mali"
+depot = "../../openfisca-mali"
+explorateur = "https://parameters.ml.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
+
 [rendu]
 langue = "fr"
 
