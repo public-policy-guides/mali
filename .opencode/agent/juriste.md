@@ -189,7 +189,7 @@ fichiers cités ci-dessous : lis-les, ne les recopie pas.
    `corpus_cache.db` ; manifeste `corpus.yml` (schéma d'URL de `sgg-mali.ml`, numéros spéciaux hors
    schéma). Couverture et trous (années scannées sans texte, années absentes) :
    `docs/notes/corpus-jo.md` et `depouillement-its.md`. Pas de téléchargement sans accord humain.
-3. **Registre régional** `${POLICY_GUIDES_SOURCES}/west-africa/sources/registre.yml` (section `mali`) :
+3. **Registre du pays** `${POLICY_GUIDES_SOURCES}/mali/sources/registre.yml` (section `mali`) :
    copies tierces du CGI (`annonce`, à recouper), collections coloniales (British Library, CRL),
    JO colonial de Guinée comme source de secours pour les arrêtés généraux de l'AOF.
 4. **En ligne**, en dernier recours : FAOLEX (extraits de JO), copies tierces à recouper avec le JO.
