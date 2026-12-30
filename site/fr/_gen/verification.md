@@ -19,5 +19,5 @@
 | fiscalite | [Annexe — Les comptes nationaux](fiscalite/_annexe_comptes_nation.html) | premier jet, comparé automatiquement aux textes (2/2) — concordance non mesurée |
 | fiscalite | [Annexe — Les lois de finances, 1997-2026](fiscalite/_annexe_lois_finances.html) | premier jet |
 | marche-travail | [Le salaire minimum](marche-travail/_salaire_minimum.html) | premier jet, comparé automatiquement aux textes (4/4) — concordance non mesurée |
-| retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet — 11/12 dispositions datées prouvées par un texte conservé |
-| retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet — 11/12 dispositions datées prouvées par un texte conservé |
+| retraites | [Les retraites — les salariés du secteur privé](retraites/_retraites_salaries_du_secteur_prive.html) | premier jet, comparé automatiquement aux textes (12/12) — concordance non mesurée |
+| retraites | [Les retraites — les agents publics](retraites/_retraites_agents_publics.html) | premier jet, comparé automatiquement aux textes (12/12) — concordance non mesurée |
