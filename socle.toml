@@ -19,10 +19,11 @@ editorial_bloquant = true
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
 
-# Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du corpus
-# construit par `ppg-index` dans sources-afrique-ouest (scripts/session.sh index).
+# Besoins documentaires (lu par `ppg-needs` et `ppg-verify-all`) : index du dépôt de sources du Mali
+# (`ppg-index --repo ${POLICY_GUIDES_SOURCES}/mali index`, [index] country = "mali", Q359) puis index régional
+# west-africa (plusieurs index : core#445).
 [besoins]
-index = "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"
+index = ["${POLICY_GUIDES_SOURCES}/mali/corpus/index.db", "${POLICY_GUIDES_SOURCES}/west-africa/corpus/index.db"]
 pays = ["mali", "uemoa", "bceao"]
 
 [rendu]
