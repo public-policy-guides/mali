@@ -335,6 +335,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts (barème ITS, art. 10)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 364
   statut: verifie
   note: lu par OCR (texte non décodable) ; taux du barème vérifiés visuellement sur l'image de la page
@@ -344,6 +346,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 février 2000
   texte: Loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS (art. 1er, 2, 4)
   fascicule: mali-2000-04
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2000/mali-jo-2000-04.pdf
+  sha256: 112940b347da47ac998fe3a62f20c8b4667a672cc3a9a8cb2acee0fa4ff6b0f7
   page_constatee: 129
   statut: verifie
   note: scan lu par OCR (ocr/mali-2000-04.txt, page PDF 9) ; aucun chiffre en jeu
@@ -353,6 +357,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°09 du 31 mars 2005
   texte: Décret n°04-567/P-RM du 8 décembre 2004 (assurance volontaire INPS) — classes de revenus (art. 9) et taux 8 % / 2 % / 9 % (art. 10)
   fascicule: mali-2005-09
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2005/mali-jo-2005-09.pdf
+  sha256: 5e9797a6e725ef4b27f72ca1bb240c539922584df3af228cdd05421eb8e9ee31
   page_constatee: 328-329
   statut: verifie
   note: lu par OCR ; taux et classes vérifiés visuellement sur l'image de la page 329 (PDF p. 9), dont le titre courant porte par erreur « 20 Janvier 2002 »
@@ -362,6 +368,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°30 du 24 juillet 2009
   texte: Loi n°09-015 du 26 juin 2009 portant institution du régime d'assurance maladie obligatoire (art. 44 assiette, art. 47)
   fascicule: mali-2009-30
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2009/mali-jo-2009-30.pdf
+  sha256: ffe5475451f6f32d9792ebcbab96af580c988eb9dc9273aded59ad550a531d6e
   page_constatee: 1164, 1168-1169
   statut: verifie
   verifie_le: '2026-12-03'
@@ -370,6 +378,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°47 du 20 novembre 2009
   texte: Décret n°09-552/P-RM du 12 octobre 2009 (modalités AMO) — art. 106 plancher SMIG, 110 part ouvrière ≤ 50 %, 111
   fascicule: mali-2009-47
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2009/mali-jo-2009-47.pdf
+  sha256: dbf9e800145a2749f7a7a17eddd96a7b10a6f30568a14701801610ab839b8122
   page_constatee: 1858, 1867
   statut: verifie
   verifie_le: '2026-12-03'
@@ -378,6 +388,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°48 du 26 novembre 2010
   texte: Décret n°10-578/P-RM du 26 octobre 2010 fixant le taux de cotisations AMO (3,06 % salarié ; 3,50 % employeur privé dont 2 % ex-maladie INPS ; 4,48 % État ; 0,75 % pensionnés ; 6,56 % volontaires)
   fascicule: mali-2010-48
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2010/mali-jo-2010-48.pdf
+  sha256: 332b02dfae92d0714217b8980f4f310ecff66c6fd4cb09211822e7e2c28c7316
   page_constatee: 1894
   statut: verifie
   verifie_le: '2026-12-03'
@@ -386,6 +398,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°32 du 11 décembre 2020
   texte: Loi n°2018-074 du 31 décembre 2018 portant institution du RAMU (art. 40-41)
   fascicule: mali-2020-32
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2020/mali-jo-2020-32.pdf
+  sha256: 4c91919f6e63dd4dc4da81c0cf05b527fcd650b78829981e055c35c7ae64ee34
   page_constatee: 1288, 1293
   statut: verifie
   verifie_le: '2026-12-03'
@@ -394,6 +408,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°03 du 28 janvier 2022
   texte: Décret n°2022-0018/PT-RM du 28 janvier 2022 (modalités RAMU) — art. 107 assiette, 121 deux parts, 133 abrogation du décret 09-552
   fascicule: mali-2022-03
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2022/mali-jo-2022-03.pdf
+  sha256: 6a63d9cad1bc0e33d5cb0ee3991cac83a6214139c2624cd2aa2b6fc0c25fc890
   page_constatee: 83, 93-94, 96
   statut: verifie
   verifie_le: '2026-12-03'
@@ -402,6 +418,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°08 du 20 mars 2007
   texte: Arrêté de détachement du 28 juillet 2004 — contribution CRM de 12 % dont 4 % de retenue et 8 % à la charge de l'organisme employeur
   fascicule: mali-2007-08
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2007/mali-jo-2007-08.pdf
+  sha256: 34a987547998efae17a404e242ea86d311bca2276a3a0d7957b0c576e696bbad
   page_constatee: 288
   statut: verifie
   verifie_le: '2026-12-03'
@@ -410,6 +428,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°29 du 18 juillet 2014
   texte: Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013 portant détachement — même formule 12 % (4 % + 8 %)
   fascicule: mali-2014-29
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2014/mali-jo-2014-29.pdf
+  sha256: 24830962a959d8c941f820678071a5e6f2f393556b360a9368ca8097ba0ef482
   page_constatee: 1146
   statut: verifie
   verifie_le: '2026-12-03'
@@ -418,6 +438,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
   texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, des militaires et des parlementaires (art. 5, 6, 41)
   fascicule: mali-2018-32
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-32.pdf
+  sha256: baf31fd86a729cac12de3821ffdbdec4023ace62eb273e8e1f48fc159cf69d66
   page_constatee: 1275-1276, 1279
   statut: verifie
   verifie_le: '2026-12-03'
@@ -426,6 +448,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°39 du 26 octobre 2018
   texte: Décret n°2018-0707/P-RM du 4 septembre 2018 (paramètres du Code des pensions) — 4 % + abondement 13 % ; parlementaires 12 % + 16 % ; effet 1er janvier 2019
   fascicule: mali-2018-39
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-39.pdf
+  sha256: a1cd9d8a6bf17af792cd7a42fc7e87ffea9f09fd520cef26d0eb79c31de33943
   page_constatee: 1545-1546
   statut: verifie
   verifie_le: '2026-12-03'
@@ -434,6 +458,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 19 novembre 2021
   texte: Décret n°2021-0768/PT-RM du 3 novembre 2021 (modalités du Code des pensions) — retraite complémentaire, part obligatoire 1 % à la charge de l'assuré (art. 11-12)
   fascicule: mali-2021-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2021/mali-jo-2021-35.pdf
+  sha256: 9b5dafe62a82eac5f46b4fe286c73706d3694aea50e14e38362a335bb9ffa6f4
   page_constatee: 1404-1405
   statut: verifie
   verifie_le: '2026-12-03'
@@ -442,6 +468,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°26 du 30 juin 2017
   texte: Loi n°2017-020 du 12 juin 2017 instituant la branche AT/MP des fonctionnaires, militaires et parlementaires (art. 8-10, cotisation entièrement à la charge de l'employeur)
   fascicule: mali-2017-26
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2017/mali-jo-2017-26.pdf
+  sha256: f82f84e4cf0d1d9008a1602269873a37e6d40b1f2ccaac2088c01998c61820a8
   page_constatee: 1018-1020
   statut: verifie
   verifie_le: '2026-12-03'
@@ -450,6 +478,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°52 du 29 décembre 2017
   texte: Décret n°2017-1001/P-RM du 20 décembre 2017 — taux AT/MP agents publics 1,5 % (art. 22-23)
   fascicule: mali-2017-52
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2017/mali-jo-2017-52.pdf
+  sha256: d960277354ea1210840f6abfc5b30326475d35a66b64e24160a1bbce7f7f530b
   page_constatee: 2054-2055
   statut: verifie
   verifie_le: '2026-12-03'
@@ -458,6 +488,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 28 décembre 2020
   texte: Ordonnance n°2020-015/PT-RM du 24 décembre 2020 — cotisation patronale ANPE/ONEF de 1 % de la masse salariale, recouvrée par l'INPS
   fascicule: mali-2020-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2020/mali-jo-2020-35.pdf
+  sha256: 112142c993879fb5bbab3de1e15426d4e1d5ab4c47489e5532038a09766a5d5a
   page_constatee: 1423-1424
   statut: verifie
   verifie_le: '2026-12-03'
@@ -466,6 +498,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°30 du 27 décembre 2024
   texte: Arrêté n°2024-4363/MTFPDS-SG du 27 décembre 2024 — cotisations forfaitaires des apprentis, 2 % de l'allocation mensuelle (art. A.7-1 nouveau)
   fascicule: mali-2024-30
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2024/mali-jo-2024-30.pdf
+  sha256: 3dcf27f26ac7e2f18dfda79b20178b8daa3cd6b4b7abc36d5b8e9a9005145588
   page_constatee: 1228
   statut: verifie
   verifie_le: '2026-12-03'
@@ -474,6 +508,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
   texte: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale (pensions ; aucun taux de cotisation)
   fascicule: mali-2004-01
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-01.pdf
+  sha256: a1227b04c16d097fabcb000a2dad23388201977c874ad2d46b642dc9c1c7fd48
   page_constatee: 3-4
   statut: verifie
   verifie_le: '2026-12-03'
@@ -482,6 +518,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°06 du 28 février 2006
   texte: Loi n°06-008 du 23 janvier 2006 portant modification du Code de prévoyance sociale (art. 144 et 158 ; aucun taux)
   fascicule: mali-2006-06
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2006/mali-jo-2006-06.pdf
+  sha256: f9d8f3eaa5d4cb7e67db70733aa6e2c1826291cb962c481742e1090c20a852c5
   page_constatee: 208
   statut: verifie
   verifie_le: '2026-12-03'
@@ -491,6 +529,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2004
   texte: Décret n°04-253/P-RM du 5 juillet 2004 fixant le SMIG — taux horaire 164,19 FCFA, taux mensuel 28 460 FCFA (agricole et non agricole) ; hors ITS ; abroge le décret n°94-383
   fascicule: mali-2004-20
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-20.pdf
+  sha256: b6aa29d14a72952434511f72d0ba028fd65925953faff32019220f1db5bc55c7
   page_constatee: 792-793
   statut: verifie
   verifie_le: '2026-12-03'
@@ -501,6 +541,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
   texte: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le SMIG — 201,92 FCFA/h et 35 000 FCFA/mois au 1er janvier 2015 ; 230,77 FCFA/h et 40 000 FCFA/mois au 1er janvier 2016 ; abroge le décret n°04-253
   fascicule: mali-2015-25
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-25.pdf
+  sha256: 03f9cb929d7998bd7735f33e3019132fa7f4ede36142cf2a0f38b8d6674d181d
   page_constatee: 972-973
   statut: verifie
   verifie_le: '2026-12-03'
@@ -511,6 +553,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°07 du 11 mars 2022
   texte: Décret n°2022-0125/PT-RM du 4 mars 2022 (application du Code du travail) — allocation d'apprentissage en % du SMIG (art. D.7-8) ; salaire minimum de la catégorie I à 40 000 FCFA/mois (art. D.86-10)
   fascicule: mali-2022-07
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2022/mali-jo-2022-07.pdf
+  sha256: 2070615664d45845b4e12a0894de27b1bcdd5ab0cf453fabe6dc61df19096265
   page_constatee: 252-253
   statut: verifie
   verifie_le: '2026-12-03'
@@ -519,6 +563,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
   texte: Visa du décret n°94-383/P-RM du 2 décembre 1994 fixant le SMIG et le SMAG (texte et montants hors corpus)
   fascicule: mali-2003-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2003/mali-jo-2003-10.pdf
+  sha256: 40048994c39e3d16e9dd3020f8c51b999120f51cde6c259729e12db453d4378a
   page_constatee: 2166
   statut: verifie
   verifie_le: '2026-12-03'
@@ -528,6 +574,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — art. 199 (institution de l'IS), art. 201 (taux 35 % sociétés, 25 % particuliers), art. 204 (minimum forfaitaire 0,75 % du CA HT) ; art. 2 de la loi (effet sur les bénéfices des exercices clos en 1998)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 381 et 392
   statut: verifie
   verifie_le: '2026-12-03'
@@ -537,6 +585,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
   texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 210 nouveau renvoyant à « l'imposition forfaitaire prévue à l'article 204 »
   fascicule: mali-2001-28
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2001/mali-jo-2001-28.pdf
+  sha256: 52602dfa660d0b79b23c5d08274d182ebe0bae936b329c487580ba86adbd408d
   page_constatee: 1084
   statut: verifie
   verifie_le: '2026-12-03'
@@ -546,6 +596,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°03 du 31 janvier 2002
   texte: Loi n°02-005 du 18 janvier 2002 modifiant le CGI — art. 201 nouveau (« Le taux de l'impôt est fixé à 35 % ») ; art. 224 nouveau (retenue-acompte IBIC/IS 10 %, 20 % sur honoraires)
   fascicule: mali-2002-03
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2002/mali-jo-2002-03.pdf
+  sha256: e70bf7604f8ae42715506b9a8106683bdbb593abcb8ad81a82a1c84498e73ccd
   page_constatee: 88
   statut: verifie
   verifie_le: '2026-12-03'
@@ -554,6 +606,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°05 du 20 février 2004
   texte: Loi n°04-009 du 14 janvier 2004 modifiant le CGI — art. 224 nouveau (retenue de 17,5 %, « minimum de perception » au titre de l'IBIC ou de l'IS)
   fascicule: mali-2004-05
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-05.pdf
+  sha256: 9cf41d2c68dec30f4a8c854493bfba7a5e7a8639011df8d08c31ef67910561da
   page_constatee: 168
   statut: verifie
   verifie_le: '2026-12-03'
@@ -562,6 +616,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°30 du 31 octobre 2005
   texte: Loi n°05-048 du 18 août 2005 modifiant le CGI — réel simplifié, art. 185-9 (taux 35 %, application de l'art. 204)
   fascicule: mali-2005-30
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2005/mali-jo-2005-30.pdf
+  sha256: 963953a3df3ce52c546a73efe5fd9b5967c6e888b6be73cd4abf516f04318094
   page_constatee: 1172-1173
   statut: verifie
   verifie_le: '2026-12-03'
@@ -570,6 +626,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°11 du 15 juin 1997
   texte: Arrêté n°97-0501/MFC-SG du 7 avril 1997 exonérant la société PMU-Mali de l'impôt minimum forfaitaire (IMF)
   fascicule: mali-1997-11
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1997/mali-jo-1997-11.pdf
+  sha256: 52c9fc8bfa3a99eb64ea5bb6f12075770719191ae4f7de66105bdcfaadb0256b
   page_constatee: 447
   statut: verifie
   verifie_le: '2026-12-03'
@@ -578,6 +636,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°02 du 9 janvier 2009
   texte: Arrêté n°07-1559/MEF-SG du 20 juin 2007 (PMU-Mali) — exonération de « l'impôt forfaitaire de 0,75 % du chiffre d'affaires » et de l'IS à hauteur de 75 % du bénéfice fiscal
   fascicule: mali-2009-02
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2009/mali-jo-2009-02.pdf
+  sha256: 171da280c9a1403eb6907ed7c0f4ba90b7e09f87c823fb0b85cdf620ec0ede9d
   page_constatee: 71
   statut: verifie
   verifie_le: '2026-12-03'
@@ -587,6 +647,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°28 du 9 juillet 2010
   texte: Loi n°10-014 du 31 mai 2010 modifiant le CGI 2006 — art. 47, 49, 51, 55, 74, 80, 81, 87 (assiette de l'IS ; taux non modifié)
   fascicule: mali-2010-28
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2010/mali-jo-2010-28.pdf
+  sha256: b488f7ceebc549027a5b90ed43cdcd48577d63a1dde22f692c78120ac6098520
   page_constatee: 1082-1094
   statut: verifie
   verifie_le: '2026-12-03'
@@ -596,6 +658,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°26 du 20 septembre 2004
   texte: Loi n°04-037 du 2 août 2004 (hydrocarbures) — art. 53, IBIC des titulaires de conventions pétrolières à 35 %
   fascicule: mali-2004-26
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-26.pdf
+  sha256: 22d129f21007d89698b77c9ad7156a5ec5829d53918c89db30fadf4d40de97b3
   page_constatee: 1011
   statut: verifie
   verifie_le: '2026-12-03'
@@ -604,6 +668,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°13 du 30 mars 2012
   texte: Loi n°2012-016 du 27 février 2012 portant Code des investissements — IBIC-IS réduit à 25 % (7, 10 ou 15 ans) ; exonération de l'IMF des exercices déficitaires
   fascicule: mali-2012-13
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2012/mali-jo-2012-13.pdf
+  sha256: fb15e84065068700ca95c6beea5d9f5f50bfb864989ace1744fb8218fd298ddc
   page_constatee: 484-486
   statut: verifie
   verifie_le: '2026-12-03'
@@ -612,6 +678,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°36 du 30 octobre 2019
   texte: Ordonnance n°2019-022/P-RM du 27 septembre 2019 portant Code minier — art. 117, IBIC-IS à 25 % pendant trois ans
   fascicule: mali-2019-36
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2019/mali-jo-2019-36.pdf
+  sha256: d3ff91a0567eda931703892d216f9576d999c58cea7d0e0f2cf7312769f8dad4
   page_constatee: 1397
   statut: verifie
   verifie_le: '2026-12-03'
@@ -620,6 +688,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°22 du 1er septembre 2023
   texte: Loi n°2023-040 du 29 août 2023 portant Code minier — art. 139, IBIC ou IS à 25 % pendant trois ans
   fascicule: mali-2023-22
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2023/mali-jo-2023-22.pdf
+  sha256: fd779a51482851cd75d678ab85f5cd04f37da5052a36143623246074f60a0408
   page_constatee: 881
   statut: verifie
   verifie_le: '2026-12-03'
@@ -628,6 +698,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°03 du 7 février 2025
   texte: Ordonnance n°2025-006/PT-RM du 7 février 2025 modifiant le CGI — contribution spéciale de solidarité de 0,5 % du CA HT des entreprises à l'IBIC ou à l'IS (art. 1er à 6)
   fascicule: mali-2025-03
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2025/mali-jo-2025-03.pdf
+  sha256: 8895adaabaf9a142fc1305ddc137e97d1fbea61d92d5fddd9f09d214759ba3b3
   page_constatee: 89-90
   statut: verifie
   verifie_le: '2026-12-03'
@@ -638,6 +710,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — art. 3 nouveau (allocations familiales affranchies de l'ITS)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 362
   statut: verifie
   verifie_le: '2026-12-03'
@@ -647,6 +721,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°23 du 15 décembre 1998
   texte: Loi n°98-044 du 3 août 1998 portant attribution d'allocations familiales à des fonctionnaires et agents des forces armées et de sécurité admis au programme de départ volontaire (art. 1er et 2, effet au 1er janvier 1997)
   fascicule: mali-1998-23
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1998/mali-jo-1998-23.pdf
+  sha256: 3605f08103f8ce86bc2a30f4b7f51e7e7aacfd0e0654e99fe6b735ab5ca8c8ee
   page_constatee: 1013
   statut: verifie
   verifie_le: '2026-12-03'
@@ -656,6 +732,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
   texte: Décret n°03-110/P-RM du 20 mars 2003 portant revalorisation des prestations familiales (INPS) — prime de premier établissement 9 155 FCFA, allocations prénatale et de maternité 915 FCFA/mois, allocation familiale 1 000 FCFA/mois ; effet au 1er avril 2003
   fascicule: mali-2003-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2003/mali-jo-2003-10.pdf
+  sha256: 40048994c39e3d16e9dd3020f8c51b999120f51cde6c259729e12db453d4378a
   page_constatee: 2166-2167
   statut: verifie
   verifie_le: '2026-12-03'
@@ -664,6 +742,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
   texte: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale — maintien des allocations familiales aux pensionnés et aux enfants des assurés décédés
   fascicule: mali-2004-01
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-01.pdf
+  sha256: a1227b04c16d097fabcb000a2dad23388201977c874ad2d46b642dc9c1c7fd48
   page_constatee: 3-4
   statut: verifie
   verifie_le: '2026-12-03'
@@ -672,6 +752,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°09 du 31 mars 2005
   texte: Décret n°04-567/P-RM du 8 décembre 2004 (assurance volontaire INPS) — prestations familiales, art. 20 et 23 à 34 (stage de deux trimestres, enfants de plus d'un an et de moins de 14 ans, 18 ans en apprentissage, 21 ans pour études ou infirmité ; allocations prénatales et de maternité)
   fascicule: mali-2005-09
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2005/mali-jo-2005-09.pdf
+  sha256: 5e9797a6e725ef4b27f72ca1bb240c539922584df3af228cdd05421eb8e9ee31
   page_constatee: 330-331
   statut: verifie
   verifie_le: '2026-12-03'
@@ -681,6 +763,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°44 du 31 octobre 2008
   texte: Décret n°08-530/P-RM du 18 septembre 2008 portant fixation du taux des allocations familiales — 1 500 FCFA par mois et par enfant à compter du 1er juillet 2008
   fascicule: mali-2008-44
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2008/mali-jo-2008-44.pdf
+  sha256: fc530de630d456a8614372850829d7fdc481a37400ae0dc12a356c5982dba0e8
   page_constatee: 1728-1729
   statut: verifie
   verifie_le: '2026-12-03'
@@ -690,6 +774,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°22 du 8 mai 2015
   texte: Liste de projets de textes mentionnant le « projet de décret fixant le taux des allocations familiales »
   fascicule: mali-2015-22
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-22.pdf
+  sha256: 9f90fc1beee18166b649841cd10215e424bc6eddecbf6fd820bb1324d940654c
   page_constatee: 848
   statut: verifie
   verifie_le: '2026-12-03'
@@ -698,6 +784,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
   texte: Décret n°2015-0362/P-RM du 19 mai 2015 fixant le taux des allocations familiales — 3 500 FCFA par mois et par enfant, 4 000 FCFA par enfant vivant avec un handicap, à compter du 1er juillet 2015 ; abroge le décret n°08-530
   fascicule: mali-2015-25
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-25.pdf
+  sha256: 03f9cb929d7998bd7735f33e3019132fa7f4ede36142cf2a0f38b8d6674d181d
   page_constatee: 972
   statut: verifie
   verifie_le: '2026-12-03'
@@ -706,6 +794,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°27 du 1er juillet 2016
   texte: Décret n°2016-0415/P-RM du 14 juin 2016 (indemnités et allocations des fonctionnaires de la Protection civile), art. 31-32 — allocations familiales selon le statut général des fonctionnaires
   fascicule: mali-2016-27
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2016/mali-jo-2016-27.pdf
+  sha256: 2938ecfec5d71a58b541e2c8bececa052a35e88e4bbc026d09a6d61b4a261693
   page_constatee: 1068
   statut: verifie
   verifie_le: '2026-12-03'
@@ -714,6 +804,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
   texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, art. 26 — allocations familiales ajoutées aux pensions
   fascicule: mali-2018-32
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-32.pdf
+  sha256: baf31fd86a729cac12de3821ffdbdec4023ace62eb273e8e1f48fc159cf69d66
   page_constatee: 1277
   statut: verifie
   verifie_le: '2026-12-03'
@@ -722,6 +814,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — enregistrement et timbre, art. 659 (mutations 15 %, 7 % habitation sans titre foncier), 659 bis (5 %), 671, 761 (actes de sociétés, droit fixe 6 000 F), 790, 796 (2 %), 810 (3 %), 993 (timbre à l'exportation) ; art. 2 (effet à la promulgation)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 391-392
   statut: verifie
   verifie_le: '2026-12-03'
@@ -731,6 +825,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
   texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 782 nouveau (baux à durée limitée 3 %, crédit-bail au droit fixe) et 790 nouveau (droit fixe 6 000 F)
   fascicule: mali-2001-28
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2001/mali-jo-2001-28.pdf
+  sha256: 52602dfa660d0b79b23c5d08274d182ebe0bae936b329c487580ba86adbd408d
   page_constatee: 1089
   statut: verifie
   verifie_le: '2026-12-03'
@@ -740,6 +836,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°34 du 10 décembre 2001
   texte: Loi n°01-105 du 10 décembre 2001 relative au financement de l'habitat, art. 14 à 20 — droits de mutation progressifs sur les logements (2/5/10/15 %), exonérations, inscription des sûretés (0,2 % + 0,1 %)
   fascicule: mali-2001-34
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2001/mali-jo-2001-34.pdf
+  sha256: 7a077af51ed2a997c632e92ba2eb5e8aed33be5bdb350954bf5a5c1d1535a2c1
   page_constatee: 1327-1328
   statut: verifie
   verifie_le: '2026-12-03'
@@ -749,6 +847,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°03 du 31 janvier 2002
   texte: Loi n°02-005 du 18 janvier 2002 modifiant le CGI — art. 927 nouveau (papier timbré 6 000 / 3 000 / 1 500 F ; correspondances 500 / 200 F)
   fascicule: mali-2002-03
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2002/mali-jo-2002-03.pdf
+  sha256: e70bf7604f8ae42715506b9a8106683bdbb593abcb8ad81a82a1c84498e73ccd
   page_constatee: 88
   statut: verifie
   verifie_le: '2026-12-03'
@@ -757,6 +857,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°28 du 9 juillet 2010
   texte: Loi n°10-014 du 31 mai 2010 modifiant le CGI — art. 270 nouveau (mutations d'immeubles 15 %, ramené à 7 % pour l'habitation sans titre foncier, le crédit-bail et les immeubles d'exploitation)
   fascicule: mali-2010-28
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2010/mali-jo-2010-28.pdf
+  sha256: b488f7ceebc549027a5b90ed43cdcd48577d63a1dde22f692c78120ac6098520
   page_constatee: 1093-1094
   statut: verifie
   verifie_le: '2026-12-03'
@@ -766,6 +868,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 7 août 2015
   texte: Ordonnance n°2015-019/P-RM du 30 juillet 2015 modifiant le CGI — art. 373, 380, 384 (timbre proportionnel 0,60 %, 0,33 % transferts à l'étranger) et 425 (timbre à l'exportation)
   fascicule: mali-2015-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-35.pdf
+  sha256: aafa047b338d11203b96964f111dfba37a2d8e9d3f12bdebe92d97e8c5ca9895
   page_constatee: 1373
   statut: verifie
   verifie_le: '2026-12-03'
@@ -774,6 +878,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°09 du 21 mars 2025
   texte: Ordonnance n°2025-015/PT-RM du 17 mars 2025 modifiant le CGI — art. 425 nouveau (timbre sur les exportations de produits miniers et de coton, 1,2 % puis 0,6 %)
   fascicule: mali-2025-09
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2025/mali-jo-2025-09.pdf
+  sha256: 035b2df6e0eb3edd50004d259375c99d489733ede07180d3644457e0b71de003
   page_constatee: 339-340
   statut: verifie
   verifie_le: '2026-12-03'
@@ -782,6 +888,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
   texte: Arrêtés d'agrément au Code des investissements — exonération quinquennale de l'impôt sur les revenus fonciers et de la taxe sur les biens de mainmorte (exemple)
   fascicule: mali-2003-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2003/mali-jo-2003-10.pdf
+  sha256: 40048994c39e3d16e9dd3020f8c51b999120f51cde6c259729e12db453d4378a
   page_constatee: 2185-2186
   statut: verifie
   verifie_le: '2026-12-03'
@@ -790,6 +898,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — impôt sur les revenus fonciers, art. 80, 82, 86-102 (taux 15 % dur et semi-dur, 10 % banco) ; art. 2 (revenus perçus en 1998)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 366-368 et 392
   statut: verifie
   verifie_le: '2026-12-03'
@@ -799,6 +909,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2000
   texte: Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, art. 5 (aucune taxe foncière parmi les impôts transférés)
   fascicule: mali-2000-20
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2000/mali-jo-2000-20.pdf
+  sha256: 61389077cb9b5d2f17c37ce548b7a468462adef0cb9bdf2a45c9fa7522f45bb4
   page_constatee: 785-786
   statut: verifie
   verifie_le: '2026-12-03'
@@ -808,6 +920,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 2 septembre 2011
   texte: Lois n°2011-034 (CGI, art. 185-E à 185-M, taxe foncière, taux 3 %), n°2011-035 (LPF, déclaration et contentieux) et n°2011-036 (ressources fiscales des collectivités, répartition 60/25/15 %) du 15 juillet 2011
   fascicule: mali-2011-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2011/mali-jo-2011-35.pdf
+  sha256: 4a92dd07df6e897bb9a6fa71af61682a71600195ca386331c374e7a68df5380d
   page_constatee: 1363-1368
   statut: verifie
   verifie_le: '2026-12-03'
@@ -816,6 +930,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°42 du 19 novembre 2018
   texte: Loi n°2018-062 du 5 novembre 2018 modifiant les articles 9, 10 et 13 de la loi n°2011-036 (ressources fiscales des collectivités)
   fascicule: mali-2018-42
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-42.pdf
+  sha256: 399aecbe4e11bd06c323b27670bd7e954fc9006852c2a351b0a4a50d52a30c46
   page_constatee: 1659
   statut: verifie
   verifie_le: '2026-12-03'
@@ -824,6 +940,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°21 du 11 septembre 2026
   texte: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des Collectivités territoriales — taxe foncière 75 % commune, 25 % région, 100 % District de Bamako ; abroge les lois n°2011-036 et 96-058
   fascicule: mali-2026-21
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2026/mali-jo-2026-21.pdf
+  sha256: 84c18e95790e612e29a5e6e0f9a420738aa6883a47d4a41d74b4cc4b4f322079
   page_constatee: 863-867
   statut: verifie
   verifie_le: '2026-12-03'
@@ -833,6 +951,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
   texte: Loi n°03-036 du 30 décembre 2003 modifiant le Code de prévoyance sociale — art. 143-157 (53 ans et 13 ans d'activité ; liquidation à 58 ans, anticipation dès 53 ans avec abattement de 5 %/an ; salaire de référence 1/96 des huit dernières années ; 26 % + 2 % par 12 mois ; plancher « SMIG annuel × 2 » ; réversion 50 %) ; loi n°03-037 (Code du travail art. L.60, 58 ans, effet 1er janvier 2003)
   fascicule: mali-2004-01
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-01.pdf
+  sha256: a1227b04c16d097fabcb000a2dad23388201977c874ad2d46b642dc9c1c7fd48
   page_constatee: 3-4
   statut: verifie
   verifie_le: '2026-12-03'
@@ -842,6 +962,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°06 du 28 février 2006
   texte: Loi n°06-008 du 23 janvier 2006 modifiant le Code de prévoyance sociale — art. 144 (anticipation entre 53 et 55 ans avec abattement de 5 %/an, sans abattement à 55 ans ; effet 1er janvier 2003) et 158 (paiement mensuel, 1er janvier 2006)
   fascicule: mali-2006-06
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2006/mali-jo-2006-06.pdf
+  sha256: f9d8f3eaa5d4cb7e67db70733aa6e2c1826291cb962c481742e1090c20a852c5
   page_constatee: 208
   statut: verifie
   verifie_le: '2026-12-03'
@@ -850,6 +972,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°52 du 30 décembre 2011
   texte: Loi n°2011-079 du 29 décembre 2011 modifiant le Code du travail — art. L.60 (retraite à 60 ans catégorie A, 58 ans B à E dans le privé ; liquidation dès 57/55 ans ; effet 1er janvier 2012)
   fascicule: mali-2011-52
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2011/mali-jo-2011-52.pdf
+  sha256: aaeba1d27705ea15dd6e28d216915311daae4e9c1a4db1edc1aef28f062bf3a7
   page_constatee: 2043
   statut: verifie
   verifie_le: '2026-12-03'
@@ -858,6 +982,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°21 du 12 juillet 2019
   texte: Loi n°2019-024 du 5 juillet 2019 modifiant le Statut général des fonctionnaires — art. 111-112 (limite d'âge 58, 61, 62, 65 ans ; retraite sur demande 55, 58, 59, 62 ans) ; loi n°2019-025 du 5 juillet 2019 modifiant le Code du travail — art. L.60 et L.60 bis (âges de retraite du privé, des contractuels et des établissements publics)
   fascicule: mali-2019-21
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2019/mali-jo-2019-21.pdf
+  sha256: ea767fc54efe6ecca108e27efefea6c57152077c471ae9d14513dd10b982239b
   page_constatee: 778, 780-781
   statut: verifie
   verifie_le: '2026-12-03'
@@ -866,6 +992,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°33 du 30 novembre 2006
   texte: Décret n°06-445/P-RM du 24 octobre 2006 — revalorisation des pensions INPS au 1er octobre 2005 par tranches d'arrérages trimestriels (13 %, 15 %, 6 %, 3,5 %, 2,5 %, 2,15 %) et des rentes AT (10 %, 5 %)
   fascicule: mali-2006-33
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2006/mali-jo-2006-33.pdf
+  sha256: 9c46742d477235e4800943a693a051756e32b0fcd9d1e2b378795f48889ff003
   page_constatee: 1296-1297
   statut: verifie
   verifie_le: '2026-12-03'
@@ -874,6 +1002,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°21 du 23 mai 2008
   texte: Décret n°08-197/P-RM du 31 mars 2008 — revalorisation de 5 % des pensions et rentes INPS au 1er janvier 2008
   fascicule: mali-2008-21
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2008/mali-jo-2008-21.pdf
+  sha256: fb34340d39de445acfa9153cb6ac863b286e21e863b2877b6911c414ef2b76b0
   page_constatee: 808
   statut: verifie
   verifie_le: '2026-12-03'
@@ -882,6 +1012,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°55 du 25 décembre 2015
   texte: Décret n°2015-0793/P-RM du 7 décembre 2015 — revalorisation de 5 % des pensions et rentes INPS au 1er avril 2015
   fascicule: mali-2015-55
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-55.pdf
+  sha256: b071bac259c5dd262e65f56df4adad73a64161d6523863cf2478ec6af3a58b71
   page_constatee: 2167
   statut: verifie
   verifie_le: '2026-12-03'
@@ -890,6 +1022,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°13 du 23 avril 2019
   texte: Décret n°2019-0286/P-RM du 2 avril 2019 — revalorisation des pensions et rentes INPS de 5 % au 1er janvier 2019, 2020 et 2021
   fascicule: mali-2019-13
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2019/mali-jo-2019-13.pdf
+  sha256: 15be37e1353e28ba65f3ad3e5fdab039d5d25e99e046dec4c032633677a33ce1
   page_constatee: 460-461
   statut: verifie
   verifie_le: '2026-12-03'
@@ -898,6 +1032,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°36 du 31 décembre 2002
   texte: Loi n°02-053 du 16 décembre 2002 portant Statut général des fonctionnaires — art. 111-112 (limite d'âge 55, 58, 59, 62 ans ; retraite sur demande 52, 55, 56, 58 ans)
   fascicule: mali-2002-36
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2002/mali-jo-2002-36.pdf
+  sha256: a899d94972cff901bec6ea4ec9b7e7a051a6510b896111f89fb695f8f82d076c
   page_constatee: 1412
   statut: verifie
   verifie_le: '2026-12-03'
@@ -906,6 +1042,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°23 du 20 août 2004
   texte: Loi n°04-015 du 16 juillet 2004 modifiant l'ordonnance n°79-7/CMLN (art. 51, paiement mensuel des pensions des fonctionnaires) et loi n°04-016 (art. 74 de l'ordonnance n°33/CMLN, pensions militaires)
   fascicule: mali-2004-23
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-23.pdf
+  sha256: 01a6496a82d1cb8a171d42df7ae918850cff4d9980a3199ecab599ee8b7aa02d
   page_constatee: 884-885
   statut: verifie
   verifie_le: '2026-12-03'
@@ -914,6 +1052,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
   texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions — art. 13-22 (salaire de référence des cinq dernières années, 2 % par annuité, proportionnelle ≥ 30 %), 30-33 (réversion), 73-74 (militaires), 103-104 (parlementaires 8 %/annuité, plafond 80 %), 135-143 (capitalisation, dispositions transitoires, abrogations)
   fascicule: mali-2018-32
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-32.pdf
+  sha256: baf31fd86a729cac12de3821ffdbdec4023ace62eb273e8e1f48fc159cf69d66
   page_constatee: 1277-1278, 1282, 1284, 1287
   statut: verifie
   verifie_le: '2026-12-03'
@@ -922,6 +1062,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°39 du 26 octobre 2018
   texte: Décret n°2018-0707/P-RM du 4 septembre 2018 — art. 4-6 (27 et 25 ans de service pour la pension d'ancienneté, 15 ans pour la proportionnelle, 40 annuités maximum), art. 9 (effet 1er janvier 2019)
   fascicule: mali-2018-39
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-39.pdf
+  sha256: a1cd9d8a6bf17af792cd7a42fc7e87ffea9f09fd520cef26d0eb79c31de33943
   page_constatee: 1546
   statut: verifie
   verifie_le: '2026-12-03'
@@ -930,6 +1072,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 19 novembre 2021
   texte: Décret n°2021-0768/PT-RM du 3 novembre 2021 — retraite complémentaire par capitalisation (art. 7-21 — part obligatoire 1 %, rente viagère, capital pour la part facultative, rendement fixé par le CA de la CMSS)
   fascicule: mali-2021-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2021/mali-jo-2021-35.pdf
+  sha256: 9b5dafe62a82eac5f46b4fe286c73706d3694aea50e14e38362a335bb9ffa6f4
   page_constatee: 1404-1405
   statut: verifie
   verifie_le: '2026-12-03'
@@ -939,6 +1083,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°11 du 20 mai 1999
   texte: Loi n°99-012 du 1er avril 1999 modifiant le CGI — art. 587-593 (ISCP) — intrants agricoles 5 %, cola 20 %, boissons gazeuses 10 %, alcools 50 %, tabacs 20 %, sel 50 %, essences 128 %, aviation 28 %, pétrole lampant 6 %, gazole 93 %, fuel-oils 5 %, huiles et graisses 13 %, véhicules 10 %, munitions 20 %, produits miniers 3 % ; art. 3 (effet à la promulgation)
   fascicule: mali-1999-11
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-11.pdf
+  sha256: 94a6e04b6f771cac779e623cbe71fa144a0f2581087d32dbc79785b97ac529ee
   page_constatee: 417-423
   statut: verifie
   verifie_le: '2026-12-03'
@@ -948,6 +1094,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°19 du 10 juillet 2000
   texte: Décret n°00-223/P-RM du 3 mai 2000 — ISCP des engrais et pesticides 5 % → 0 %, sel 50 % → 10 %
   fascicule: mali-2000-19
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2000/mali-jo-2000-19.pdf
+  sha256: 5a61804c9488028516b302c602ebc462d08e5ed8866965ea141f3421aaa0995d
   page_constatee: 725
   statut: verifie
   verifie_le: '2026-12-03'
@@ -957,6 +1105,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°25 du 10 septembre 2000
   texte: Décret n°00-330/P-RM du 14 juillet 2000 — ISCP des voitures de tourisme (8703) 10 % → 0 %
   fascicule: mali-2000-25
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2000/mali-jo-2000-25.pdf
+  sha256: e14fc4985682c433c5ac8d212a157d6366c04bc2c99ba8db6355135ac1db7d61
   page_constatee: 971-972
   statut: verifie
   verifie_le: '2026-12-03'
@@ -966,6 +1116,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2001
   texte: Loi n°01-064 du 9 juillet 2001 modifiant le CGI — art. 587 nouveau (ISCP sans les carburants) et art. 593-1 à 593-6 (création de la TIPP, taux par arrêté)
   fascicule: mali-2001-20
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2001/mali-jo-2001-20.pdf
+  sha256: 4155e0532010ee407be729c43abf0cbb0dd9e58e20ac496d2884b1b3db6ea95a
   page_constatee: 773-774
   statut: verifie
   verifie_le: '2026-12-03'
@@ -975,6 +1127,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
   texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 587 nouveau (fourchettes de l'ISCP, taux fixés par décret)
   fascicule: mali-2001-28
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2001/mali-jo-2001-28.pdf
+  sha256: 52602dfa660d0b79b23c5d08274d182ebe0bae936b329c487580ba86adbd408d
   page_constatee: 1088
   statut: verifie
   verifie_le: '2026-12-03'
@@ -984,6 +1138,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°21 du 31 juillet 2002
   texte: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux de l'ISCP (cola 20 %, boissons 10 %, alcools 45 %, tabacs 25 %, parfumerie 15 %, munitions 45 %, mines 3 %)
   fascicule: mali-2002-21
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2002/mali-jo-2002-21.pdf
+  sha256: 2e2b2227def4ab829094eefde717062869bc620bd150bfd51d633b97c683f5f3
   page_constatee: 818-819
   statut: verifie
   verifie_le: '2026-12-03'
@@ -992,6 +1148,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°05 du 20 février 2004
   texte: Loi n°04-009 du 14 janvier 2004 modifiant le CGI — art. 587 nouveau (fourchettes de l'ISCP ; armes ajoutées, parfumerie retirée)
   fascicule: mali-2004-05
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-05.pdf
+  sha256: 9cf41d2c68dec30f4a8c854493bfba7a5e7a8639011df8d08c31ef67910561da
   page_constatee: 170-171
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1000,6 +1158,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°14 du 20 mai 2005
   texte: Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux de l'ISCP (cigarettes par gamme 25/20/15 %, alcools 45 %, armes et munitions 40 %)
   fascicule: mali-2005-14
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2005/mali-jo-2005-14.pdf
+  sha256: 4c3c0da37eb1896e9221dcc51f1ec7b4237f52037dfac7fc38631c05b8dbee01
   page_constatee: 528-530
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1008,6 +1168,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°01 du 4 janvier 2008
   texte: Décret n°07-370/P-RM du 26 septembre 2007 fixant les taux de l'ISCP (art. 240 du CGI 2006 ; taux de 2005 reconduits)
   fascicule: mali-2008-01
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2008/mali-jo-2008-01.pdf
+  sha256: cfa107f7ae9d5ab50de637dfff965291f80e41101522e15fb20f412639ed0d4f
   page_constatee: 6-8
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1016,6 +1178,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°24 du 15 juin 2012
   texte: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux de l'ISCP (ajout sachets plastiques, marbres, lingots d'or, véhicules ≥ 13 CV à 5 %)
   fascicule: mali-2012-24
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2012/mali-jo-2012-24.pdf
+  sha256: c479fc93ec9de8fd98dd107ed2da285b3492c34323cdc6d180914cd45ee02c60
   page_constatee: 927-929
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1024,6 +1188,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°18 du 10 avril 2015
   texte: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux de l'ISCP (alcools 50 %, tabacs 32/22 %, sachets 10 %)
   fascicule: mali-2015-18
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-18.pdf
+  sha256: 4ac222865ced71984b32deec0cafa944a3680607f3071ce5513061c97cecbe91
   page_constatee: 702-704
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1032,6 +1198,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 7 août 2015
   texte: Ordonnance n°2015-024/P-RM du 6 août 2015 modifiant le CGI — art. 240 A (fourchettes de l'ISCP)
   fascicule: mali-2015-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-35.pdf
+  sha256: aafa047b338d11203b96964f111dfba37a2d8e9d3f12bdebe92d97e8c5ca9895
   page_constatee: 1376
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1040,6 +1208,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°39 du 4 septembre 2015
   texte: Décret n°2015-0548/P-RM du 6 août 2015 fixant les taux de l'ISCP (boissons non alcoolisées 12 %, alcools 50 %, tabacs 32/22 %)
   fascicule: mali-2015-39
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-39.pdf
+  sha256: a906ca36fc296c7ba5c3a1ef97257a99e5cdf501ad89ed8babe5f39579f1a149
   page_constatee: 1530-1533
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1048,6 +1218,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°15 du 13 avril 2018
   texte: Décret n°2018-0323/P-RM du 30 mars 2018 fixant les taux de l'ISCP (art. 240 A ; taux de 2015, eaux sucrées à 12 %)
   fascicule: mali-2018-15
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-15.pdf
+  sha256: f65c4dc81c421faf2a4864ee087ccba1b2bb833856533fd69d6521c4aa8c0e01
   page_constatee: 594-598
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1056,6 +1228,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°40 du 29 octobre 2018
   texte: Décret n°2018-0738/P-RM du 21 septembre 2018 modifiant le décret n°2018-0323 (véhicules ≥ 13 CV à 10 %)
   fascicule: mali-2018-40
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2018/mali-jo-2018-40.pdf
+  sha256: fce6035e4cbc9d975bdea9d9c8b635422b2f090ac3785225bd05db9d9034749d
   page_constatee: 1583-1584
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1064,6 +1238,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°31 du 30 septembre 2022
   texte: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux de l'ISCP (tabacs 37/27 %, boissons non alcoolisées 10-15 %, café, bouillons et cosmétiques 10 %)
   fascicule: mali-2022-31
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2022/mali-jo-2022-31.pdf
+  sha256: ba793a7c7555e90bcece68df54c6b741dc9511cb2e0e8cfda56273411d51ad9e
   page_constatee: 1242-1245
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1072,6 +1248,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°09 du 21 mars 2025
   texte: Ordonnance n°2025-015/PT-RM du 17 mars 2025 modifiant le CGI — art. 240 nouveau (fourchettes de l'ISCP, taux minimal et maximal)
   fascicule: mali-2025-09
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2025/mali-jo-2025-09.pdf
+  sha256: 035b2df6e0eb3edd50004d259375c99d489733ede07180d3644457e0b71de003
   page_constatee: 339
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1080,6 +1258,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°31 du 21 novembre 2025
   texte: Décret n°2025-0732/PT-RM du 29 octobre 2025 fixant les taux de l'ISCP — dispositif (réduction de 2 points pour les produits miniers sous protocole ; abrogation du décret n°2022-0555) ; annexe des taux non publiée dans le fascicule
   fascicule: mali-2025-31
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2025/mali-jo-2025-31.pdf
+  sha256: aa915d3ed315f746cf6258c5e52ce85945c5364aeb8415475b3d6a38bdce207f
   page_constatee: 1310
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1088,6 +1268,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2003
   texte: Arrêté n°01-1958/MEF-SG du 10 août 2001 fixant les taux de la TIPP par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou), au kilogramme net
   fascicule: mali-2003-01
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2003/mali-jo-2003-01.pdf
+  sha256: 33c7b909c027d28e6e57a484c985ec4a3cf0d2f5e8e657cc8e98fca71bddf373
   page_constatee: 31-32
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1096,6 +1278,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°19 du 28 juillet 2020
   texte: Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la TIPP (onze axes) — annexe non publiée dans le fascicule
   fascicule: mali-2020-19
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2020/mali-jo-2020-19.pdf
+  sha256: b93d5cd0a871526b90223aa6307196f8641b749685bd358bb05794b3e5cd855c
   page_constatee: 776
   statut: verifie
   verifie_le: '2026-12-03'
@@ -1105,6 +1289,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
   texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — ITS, art. 1er à 34 nouveaux (assiette, exemptions art. 3, déduction de 4 % art. 7, arrondi art. 9, barème art. 10, réductions art. 11-12, retenue art. 13 et 16-18) ; art. 35 à 56 abrogés (p. 366) ; art. 2 de la loi, effet au 1er janvier 1999 (p. 392)
   fascicule: mali-1999-10
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1999/mali-jo-1999-10.pdf
+  sha256: ec9bc5a7cd92e22f3c6ca4ca86d2d7d3aef7e921fe208f38ba818d35ed37dc5f
   page_constatee: 362-366 et 392
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1115,6 +1301,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2004
   texte: Décret n°04-253/P-RM du 5 juillet 2004 fixant le SMIG, art. 2 (le salaire minimum n'est pas soumis à l'ITS)
   fascicule: mali-2004-20
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2004/mali-jo-2004-20.pdf
+  sha256: b6aa29d14a72952434511f72d0ba028fd65925953faff32019220f1db5bc55c7
   page_constatee: 793
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1124,6 +1312,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
   texte: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le SMIG, art. 2 (les salaires minima ne sont pas soumis à l'ITS)
   fascicule: mali-2015-25
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2015/mali-jo-2015-25.pdf
+  sha256: 03f9cb929d7998bd7735f33e3019132fa7f4ede36142cf2a0f38b8d6674d181d
   page_constatee: 973
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1133,6 +1323,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°2 du 31 janvier 1997
   texte: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5 (montant intégral de l'ITS des agents payés sur le budget communal)
   fascicule: mali-1997-02
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/1997/mali-jo-1997-02.pdf
+  sha256: aa1105fa9f25321f8bc3736c8274aac1f1d1ddcecf5753fc8e9bab2c1de85b9a
   page_constatee: 44-45
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1142,6 +1334,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2000
   texte: Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, art. 5 (100 % de l'ITS des agents payés sur le budget de chaque collectivité)
   fascicule: mali-2000-20
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2000/mali-jo-2000-20.pdf
+  sha256: 61389077cb9b5d2f17c37ce548b7a468462adef0cb9bdf2a45c9fa7522f45bb4
   page_constatee: 785-786
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1152,6 +1346,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°35 du 2 septembre 2011
   texte: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions, art. 3 et 11 (100 % de l'ITS des agents des collectivités et de leurs établissements publics)
   fascicule: mali-2011-35
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2011/mali-jo-2011-35.pdf
+  sha256: 4a92dd07df6e897bb9a6fa71af61682a71600195ca386331c374e7a68df5380d
   page_constatee: 1365-1368
   statut: verifie
   verifie_le: '2026-12-04'
@@ -1161,6 +1357,8 @@ citations:
 - jo: Journal officiel de la République du Mali, n°21 du 11 septembre 2026
   texte: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales, art. 3, 11-12, 19 (100 % de l'ITS des agents des communes, régions, District de Bamako) ; art. 23 (abroge les lois 2011-036 et 96-058)
   fascicule: mali-2026-21
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2026/mali-jo-2026-21.pdf
+  sha256: 84c18e95790e612e29a5e6e0f9a420738aa6883a47d4a41d74b4cc4b4f322079
   page_constatee: 863-869
   statut: verifie
   verifie_le: '2026-12-04'
@@ -2693,3 +2891,100 @@ citations:
   fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2013/mali-jo-2013-40.pdf
   sha256: f26664b2e9c40db495019e1723a5d253820bdb83775ca490a4ab6c29b2366473
   verifie_le: '2026-12-27'
+- jo: J.O. de la République du Mali n°29 du 6 septembre 2019, p. 1124
+  texte_cite: Arrêté n°2019-1468/MEF-SG du 11 juin 2019 fixant les modalités d'application du décret n°2019-0032/P-RM
+  url: https://sgg-mali.ml/JO/2019/mali-jo-2019-29.pdf
+  fascicule: mali-2019-29
+  cle: mali2019arr1468
+  fichiers:
+  - dispositifs/denrees-intrants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 2
+  constat_le: '2026-12-30'
+  page_constatee: 2
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2019/mali-jo-2019-29.pdf
+  sha256: 603ea63907730b34f1b1a3955bbfb9231df2c1e899943f6f18549c6e4de750f8
+  verifie_le: '2026-12-30'
+- jo: J.O. de la République du Mali n°5 du 21 février 2020, p. 197-198
+  texte_cite: Arrêté n°2020-0209/MEF-SG du 7 février 2020 fixant les modalités d'application du décret
+    n°2019-0032/P-RM
+  url: https://sgg-mali.ml/JO/2020/mali-jo-2020-05.pdf
+  fascicule: mali-2020-05
+  cle: mali2020arr0209
+  fichiers:
+  - dispositifs/denrees-intrants.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 3
+  constat_le: '2026-12-30'
+  page_constatee: 3
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2020/mali-jo-2020-05.pdf
+  sha256: 4200e7cf82676d58c22e5d31c353294aae21ba79e1d6486f86bcfc94741f34a4
+  verifie_le: '2026-12-30'
+- jo: J.O. de la République du Mali n°13 du 28 mars 2008, p. 485-490 et suivantes
+  texte_cite: Loi n°08-009 du 28 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006
+    portant Code général des impôts
+  fascicule: mali-2008-13
+  cle: mali2008loi009
+  fichiers:
+  - dispositifs/impot-synthetique.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 1
+  constat_le: '2026-12-30'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2008/mali-jo-2008-13.pdf
+  sha256: 52da546d3fa7a991a283f613c637b1276bcfa05bd22c9d1bfdb8efaac417fa33
+  verifie_le: '2026-12-30'
+- jo: J.O. de la République du Mali n°36 du 31 décembre 2002, p. 1430 et 1436-1437
+  texte_cite: Loi n°02-055 du 16 décembre 2002 portant statut général des militaires
+  url: https://sgg-mali.ml/JO/2002/mali-jo-2002-36.pdf
+  fascicule: mali-2002-36
+  cle: mali2002loi055
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 1
+  constat_le: '2026-12-30'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2002/mali-jo-2002-36.pdf
+  sha256: a899d94972cff901bec6ea4ec9b7e7a051a6510b896111f89fb695f8f82d076c
+  verifie_le: '2026-12-30'
+- jo: J.O. de la République du Mali n°41 du 7 octobre 2016, p. 1607 et 1614-1616
+  texte_cite: Ordonnance n°2016-020/P-RM du 18 août 2016 portant statut général des militaires
+  url: https://sgg-mali.ml/JO/2016/mali-jo-2016-41.pdf
+  fascicule: mali-2016-41
+  cle: mali2016ord020
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 1
+  constat_le: '2026-12-30'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2016/mali-jo-2016-41.pdf
+  sha256: 327ce58ef32569601e7baf837e7ce1045b1d658b44bd50b1dc05e95b30de6a0b
+  verifie_le: '2026-12-30'
+- jo: J.O. de la République du Mali n°7 du 24 mars 2023, p. 260-266
+  texte_cite: Ordonnance n°2023-015/PT-RM du 21 mars 2023 portant statut général des militaires
+  url: https://sgg-mali.ml/JO/2023/mali-jo-2023-07.pdf
+  fascicule: mali-2023-07
+  cle: mali2023ord015
+  fichiers:
+  - dispositifs/retraites.yml
+  statut: verifie
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  constat: retrouve
+  constat_page_pdf: 1
+  constat_le: '2026-12-30'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2023/mali-jo-2023-07.pdf
+  sha256: 4d4f8ce541e0567a5a1b73dc89ad7013c11752704c489bf898e3abbecfdced06
+  verifie_le: '2026-12-30'
