@@ -366,10 +366,12 @@ sur la destination du produit et sur son recouvrement.
 
 **Entre 1999 et 2007**, le tarif de l'article 276 s'applique sans modification identifiée. Le
 [20 février 2007](#r-patente-cgi-2006), date de publication du Code général des impôts de 2006, le
-régime change de numérotation : la patente passe aux articles 130 à 144-A, la licence aux articles
-145 à 149-C, et l'article 276 devient l'article 144-A [@mali2006cgi]. Ce code n'est connu que par la
-copie consolidée de la Direction générale des impôts ; les barèmes qu'il contenait en 2006 et 2007 ne
-sont pas identifiés.
+régime change de numérotation : la patente passe aux articles 130 à 144, la licence aux articles
+145 à 149, et le tarif des patentes et licences est annexé à l'article 150 [@mali2006cgi]. Le texte
+adopté de ce code, publié par la Direction générale des marchés publics, le montre dans sa
+numérotation d'origine ; les articles 144-A et 149-C de la copie consolidée de la Direction générale
+des impôts sont des ajouts postérieurs. Les barèmes de ce tarif ne sont pas comparés ici à ceux de
+1999.
 <!-- RECHERCHE patente-cgi-2006 : texte du CGI de 2006 en fascicule (voir
 docs/notes/depouillement-patente-synthetique.md, P5) -->
 
@@ -533,9 +535,11 @@ associée [@mali2005loi048, art. 3], est présenté au chapitre sur l'impôt sur
 ### Les tarifs de 2008 et 2010 {#sec-patente-synthetique-tarifs}
 
 **Entre 2005 et 2008**, le tarif passe à l'article 74 du Code général des impôts de 2006
-([20 février 2007](#r-synth-cgi-2006)) ; le barème en vigueur en 2006 et 2007 n'est pas identifié.
-<!-- RECHERCHE synthetique-bareme-2006 : barème de l'art. 74 du CGI de 2006 (voir
-docs/notes/depouillement-patente-synthetique.md, S4) -->
+([20 février 2007](#r-synth-cgi-2006)), sous la forme d'une liste de cotisations par profession
+[@mali2006cgi, art. 74]. Les commerçants en gros, demi-gros ou au détail y paient de 120 000 F (chiffre
+d'affaires de 2,5 à 5 millions) à 900 000 F (jusqu'à 30 millions) ; les artisans, de 50 000 F (moins de
+deux ouvriers) à 300 000 F (plus de dix). Ce barème se lit sur le texte adopté du code, publié par la
+Direction générale des marchés publics.
 
 Le [28 mars 2008](#r-synth-tarif-2008), une loi du 28 février 2008 remplace le tarif
 [@mali2008loi009, art. unique]. Le commerçant en gros, demi-gros ou détail est désormais imposé sur

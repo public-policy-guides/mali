@@ -2988,3 +2988,26 @@ citations:
   fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/official-gazettes/2023/mali-jo-2023-07.pdf
   sha256: 4d4f8ce541e0567a5a1b73dc89ad7013c11752704c489bf898e3abbecfdced06
   verifie_le: '2026-12-30'
+- texte_cite: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (texte adopté intégral, art. 1
+    à 446 ; art. 85-86 IS et minimum ; art. 130 à 150 patente et licence ; art. 229 TVA ; art. 270-272,
+    324, 332-336 enregistrement ; art. 373, 378 timbre)
+  url: https://web.archive.org/web/20170829043614/http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  - dispositifs/impot-societes.yml
+  - dispositifs/droits-enregistrement.yml
+  - dispositifs/patente.yml
+  - dispositifs/impot-synthetique.yml
+  statut: verifie
+  note: 'Texte adopté de la loi n°06-067 publié par la Direction générale des marchés publics (site de l''État, Q403 a) ;
+    adresse d''origine http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf (redirigée en 2026 vers
+    marchespublics.ml), lue sur la capture Wayback du 29/08/2017. En-tête « LOI N° 06 - 067 / DU 29 DEC. 2006 PORTANT
+    CODE GENERAL DES IMPOTS », adoption du 1er décembre 2006, art. 446 et signature du 29 décembre 2006 ; numérotation
+    d''origine (ni A ni bis). Lu le 2026-12-31 : art. 85 (IS 35 %) et 86 (minimum 0,75 %) p. PDF 39 ; art. 74 (tarif de l''impôt synthétique) p. PDF 27-31 ; art. 130-144
+    patente, 145-149 licence, 150 tarif, p. PDF 52-57 ; art. 229 (TVA 18 %) p. PDF 115 ; art. 270 (15 %, 7 %), 271,
+    272 p. PDF 127 ; art. 324 (actes de sociétés, droit fixe 6 000 F) p. PDF 143 ; art. 332 (baux 3 %), 333, 335 (20 %),
+    336 p. PDF 146. Le J.O. n°05 de 2007 n''en publie qu''un extrait (art. 1, 2, 444-446), concordant.'
+  page_constatee: 1
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/dgmp/loi-06-067-cgi-2006.pdf
+  sha256: 43c890ba6d438dd85f95baf687b198f107b0a0cef6ee5df803b2506a917d9466
+  verifie_le: '2026-12-31'

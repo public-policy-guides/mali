@@ -135,27 +135,35 @@ etapes:
   - periode: CGI 2006 (exercice 2007 et suivants) — recodification
     nature: >
       Le CGI de 2006 (loi n°06-067) recodifie l'enregistrement et le timbre (mutations : art. 270 et
-      suivants ; timbre : art. 373 et suivants), mais le J.O. n°05 de 2007 ne le publie que par
-      extrait : les taux des baux et des actes de sociétés, comme le sort du barème « habitation »
-      de la loi n°01-105 dans le nouveau code, ne sont pas identifiés ici. Le code n'ayant pas de
-      clause d'effet, la date retenue est celle de sa publication au J.O.
-    # TODO : taux des baux, actes de sociétés et barème « habitation » dans le CGI 2006 (texte intégral) à retrouver.
+      suivants ; timbre : art. 373 et suivants). Le J.O. n°05 de 2007 ne le publie que par extrait ;
+      le texte adopté intégral, publié par la DGMP, fixe le droit sur les mutations d'immeubles
+      domaniaux à **15 %**, réduit à **7 %** pour les immeubles d'habitation sans titre foncier et
+      pour les immeubles acquis en crédit-bail aux fins d'exploitation (art. 270 ; 7 % aussi pour les
+      acquisitions des banques après adjudication infructueuse, art. 271) ; les baux à durée limitée
+      à **3 %** du cumul des années (art. 332), les cessions de droit au bail et baux à vie à **20 %**
+      (art. 333 et 335) ; les actes de formation ou de prorogation des sociétés au droit fixe de
+      **6 000 F** (art. 324). Le code n'ayant pas de clause d'effet, la date retenue est celle de sa
+      publication au J.O.
     date_effet: "2007-02-20"   # règle 3 (loi du 29 décembre 2006)
-    statut: a_reconstituer
+    statut: verifie
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
         jo: J.O. de la République du Mali n°05 du 20 février 2007, p. 179 (publication par extrait)
         fascicule: mali-2007-05
         url: https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf
         note: Livre de l'enregistrement et du timbre non publié dans ce fascicule.
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 270-272 (p. PDF 127), 324 (p. PDF 143), 332-336 (p. PDF 146)
+        url: https://web.archive.org/web/20170829043614/http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf
+        note: Texte adopté intégral publié par la DGMP (site de l'État, Q403 a), capture Wayback du 29/08/2017.
 
   - periode: à compter de juillet 2010 (mutations)
     nature: >
       La loi n°10-014 du 31 mai 2010 réécrit l'article 270 du CGI : droit de **15 %** sur les
       mutations à titre onéreux de « biens immeubles domaniaux » (même formule qu'en 1999), ramené à
-      **7 %** pour les immeubles d'habitation sans titre foncier, **et désormais** pour les immeubles
-      acquis par crédit-bail aux fins d'exploitation et les immeubles d'exploitation inscrits à
-      l'actif du bilan des entreprises. Pas de clause d'effet : date de publication au J.O. retenue.
+      **7 %** pour les immeubles d'habitation sans titre foncier et pour les immeubles acquis par
+      crédit-bail aux fins d'exploitation (déjà prévus en 2006), **et désormais** pour les immeubles
+      d'exploitation inscrits à l'actif du bilan des entreprises. Pas de clause d'effet : date de publication au J.O. retenue.
     date_effet: "2010-07-09"   # règle 3 (loi du 31 mai 2010)
     rupture: true
     statut: verifie

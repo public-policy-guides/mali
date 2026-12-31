@@ -142,14 +142,14 @@ etapes:
 
   - periode: à partir de 2007 (CGI de 2006)
     nature: >
-      Recodification de la TVA dans le Code général des impôts de 2006 : taux de 18 % (article 229),
-      toujours unique — le taux réduit de 5 % n'est institué que par la loi de finances pour 2012.
+      Recodification de la TVA dans le Code général des impôts de 2006 : taux de 18 % (article 229 :
+      « Le taux de la taxe est de 18 % »), toujours unique — le taux réduit de 5 % n'est institué que par la loi de finances pour 2012.
       Le champ, les déductions et les régimes d'imposition (réel normal, réel simplifié, impôt
       synthétique en deçà de 50 millions FCFA de chiffre d'affaires) y sont fixés. Le code n'ayant
       pas de clause d'effet, la date retenue est celle de sa publication au J.O.
     date_effet: "2007-02-20"   # règle 3 : publication au J.O. (loi du 29 décembre 2006)
-    statut: annonce  # JO 2007-05 (extrait) ne contient pas la TVA ; art. 229 hors corpus — à vérifier sur le CGI intégral
-    taux: 18 % (présumé reconduit)
+    statut: verifie  # art. 229 lu sur le texte adopté intégral (copie DGMP, 31/12/2026)
+    taux: 18 %
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
         article: art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement)
@@ -157,8 +157,11 @@ etapes:
         fascicule: mali-2007-05
         note: >
           Le fascicule local ne publie le code que par extrait (art. 1, 2, 444 à 446, sans clause
-          d'effet) : aucune disposition TVA, et notamment pas l'article 229, n'y figure. La reprise du
-          taux de 18 % est présumée.
+          d'effet) : aucune disposition TVA, et notamment pas l'article 229, n'y figure.
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 229 (taux de 18 %, p. PDF 115)
+        url: https://web.archive.org/web/20170829043614/http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf
+        note: Texte adopté intégral publié par la DGMP (site de l'État, Q403 a), capture Wayback du 29/08/2017.
 
   - periode: 2008-2021 (maintien du taux de 18 %, mesures ciblées)
     nature: >

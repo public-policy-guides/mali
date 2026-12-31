@@ -4,7 +4,7 @@ L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **
 
 ## Les taux et le minimum en vigueur {#sec-is-taux}
 
-La table donne le taux de l'impôt et le minimum forfaitaire fixés par le dernier texte publié qui les établit. Le Code général des impôts de 2006 n'étant publié que par extrait, leur reprise dans ce code reste à établir (voir la chronologie).
+La table donne le taux de l'impôt et le minimum forfaitaire fixés par le dernier texte publié qui les établit. Le Code général des impôts de 2006, que le *Journal officiel* ne publie que par extrait, les reprend : taux de 35 % (article 85) et minimum de 0,75 % du chiffre d'affaires hors taxe (article 86), lus sur le texte adopté intégral publié par la Direction générale des marchés publics (voir la chronologie).
 
 {{< include _gen/is-valeurs.md >}}
 

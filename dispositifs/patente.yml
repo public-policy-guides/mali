@@ -133,20 +133,22 @@ etapes:
   - id: patente-cgi-2006
     periode: à compter du 20 février 2007 — recodification (CGI de 2006)
     nature: >
-      Le Code général des impôts de 2006 renumérote le régime : patente aux art. 130 à 144-A,
-      licence aux art. 145 à 149-C ; l'art. 276 de 1999 devient l'art. 144-A. Le texte du code
-      n'est connu que par la copie consolidée de la DGI ; les barèmes de 2006-2007 ne sont pas
-      identifiés.
+      Le Code général des impôts de 2006 renumérote le régime : patente aux art. 130 à 144
+      (droit proportionnel de 10 % de la valeur locative, art. 144), licence aux art. 145 à 149,
+      tarif des patentes et licences annexé (art. 150, tableaux A à D). Les art. 144-A et 149-C de
+      la copie consolidée de la DGI sont des ajouts postérieurs. Texte lu sur le texte adopté
+      intégral publié par la DGMP ; les barèmes du tarif ne sont pas comparés ici à ceux de 1999.
     date_effet: "2007-02-20"   # règle 3, comme tva.yml
     portee: etape
     rupture_de: patente-tarif-1999
-    statut: annonce
+    statut: verifie
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
-        article: art. 130 à 149-C (numérotation de la copie consolidée de la DGI)
-        jo: J.O. de la République du Mali n°05 de 2007
+        article: art. 130 à 150 (patente, licence, tarif), p. PDF 52-57
+        jo: J.O. de la République du Mali n°05 de 2007 (publication par extrait)
         cle: mali2006cgi
-        note: Fascicule non indexé ; structure lue sur la copie DGI.
+        url: https://web.archive.org/web/20170829043614/http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf
+        note: Texte adopté intégral publié par la DGMP (site de l'État, Q403 a), capture Wayback du 29/08/2017.
 
   - id: patente-affectation-2011
     periode: à compter du 2 septembre 2011 — ressources fiscales des collectivités
