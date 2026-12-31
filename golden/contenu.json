@@ -226,7 +226,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "476f1900bf0a3c255186e491d88ea3c86e12d055",
    "figures": 0,
-   "mots_prose": 2180,
+   "mots_prose": 1906,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -496,11 +496,11 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "871592fb8bac72fda6f3aa2eca6c8fcf7444f406",
-   "empreinte_cellules": "fa8f58ed0817df17124be6f733914ab7405cf8aa",
+   "empreinte": "f4c1daec09202e1fbd481b72a583375fbdc88b1a",
+   "empreinte_cellules": "21417f1c1a90b6df3ddb7e17fa86021e2f853ca9",
    "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
    "figures": 0,
-   "mots_prose": 522,
+   "mots_prose": 537,
    "n_cellules": 113,
    "titres": [
     "Table des matières",
@@ -634,11 +634,11 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "093b532752320eb2aafe8d9dd42d1bf9c57d85a3",
-   "empreinte_cellules": "fbcbcd81fa434b8c094c89405c3f4126bcc60b89",
+   "empreinte": "43a4fd344e73a5d6c4b8d4cc8c59542a0e673fae",
+   "empreinte_cellules": "c5a36393383cfeb87b94dd93346960f3baffbdec",
    "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
    "figures": 0,
-   "mots_prose": 756,
+   "mots_prose": 804,
    "n_cellules": 60,
    "titres": [
     "Table des matières",
@@ -648,11 +648,11 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "d5a3d1b58b4bf9561280e4c5d4d24e74e3fd0a4d",
-   "empreinte_cellules": "6491b8b115e1e5957fbe44a404fcedf86bd14b39",
+   "empreinte": "fbc25a14b5c007982417e306223a7801f35078c2",
+   "empreinte_cellules": "479ebf9dbe392a25a6be2850e791c75769a94278",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2771,
+   "mots_prose": 2814,
    "n_cellules": 141,
    "titres": [
     "Table des matières",
@@ -668,11 +668,11 @@
    ]
   },
   "fr/fiscalite/_patente_synthetique.html": {
-   "empreinte": "647042e1e86b36876a19b9fa4b1116a4d09eb8d9",
-   "empreinte_cellules": "5cabf9a1b3d24c4927f38b9a5e0769e5a898a5a6",
+   "empreinte": "97429e8bd2577c0302e62f96ac7a2f7805f72cee",
+   "empreinte_cellules": "a4029a46c3dbf1c06d701aff4346bd4d0ce6981b",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 3,
-   "mots_prose": 8102,
+   "mots_prose": 8203,
    "n_cellules": 553,
    "titres": [
     "Table des matières",
@@ -715,7 +715,7 @@
    "empreinte_cellules": "6a90dcf466745ff91359dc18eec83950543062b1",
    "empreinte_titres": "76a68d5a74c4441a1305af7470d5ecc7f2872568",
    "figures": 1,
-   "mots_prose": 1700,
+   "mots_prose": 1717,
    "n_cellules": 91,
    "titres": [
     "Table des matières",
@@ -1037,8 +1037,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "b7db2f82f7eaa0c16e064ce626567b2ec5c67c4b",
-   "empreinte_cellules": "d6f083850fd693b2e48d526de23b30bf1fb446e3",
+   "empreinte": "d0d3de99da54181d9675aa6256c4588c33a1ef0c",
+   "empreinte_cellules": "f730851d2de1914c786be59c96b0534d91e38e04",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,
