@@ -48,13 +48,13 @@ chapters:
         anchor: sec-cs-prive-etat-du-droit
   cotisations-sociales/_prestations_familiales.qmd:
     source_checks:
-      - id: pf-taux-employeur
-        claim: "cotisation de prestations familiales : 8 % à la charge de l'employeur"
-        value: "Prestations Familiales : 8 % (employeur)"
-        source: "INPS, page « Présentation » (capture Wayback du 22/10/2020)"
-        issuer: INPS
-        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/inps/presentation-wayback-20201022.html
-        sha256: f0ced135137b8fc56a3b10d503db0f9f27fbc4941697d3a4a1ee72ecf84d29d5
+      - id: pf-taux-volontaires
+        claim: "assurés volontaires : cotisation de prestations familiales de 8 % à leur charge"
+        value: "assurance volontaire, prestations familiales : 8 % (au 1er janvier 2025)"
+        source: "CLEISS, « Les cotisations de sécurité sociale au Mali » (copie du 31/12/2026)"
+        issuer: CLEISS (établissement public français)
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/cleiss/cotisations-mali-2026-12-31.html
+        sha256: 19da9293515a8797765e0dcee5eda6b3d734cc3ad1955655e7913209d5eed691
         date: 2026-12-31
         anchor: sec-pf
   cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd:
