@@ -3011,3 +3011,16 @@ citations:
   fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/dgmp/loi-06-067-cgi-2006.pdf
   sha256: 43c890ba6d438dd85f95baf687b198f107b0a0cef6ee5df803b2506a917d9466
   verifie_le: '2026-12-31'
+- texte_cite: "État U : annexe fiscale à la loi n°2021-071 du 23 décembre 2021 portant loi de finances pour
+    l'exercice 2022 (art. 2, taux réduit de TVA)"
+  url: https://web.archive.org/web/20261116190859/https://www.dgi.gouv.ml/wp-content/uploads/2022/01/ANNEXE-FISCALE-2022.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  note: 'Publiée par la DGI (site de l''État, Q403 a) ; adresse d''origine https://www.dgi.gouv.ml/wp-content/uploads/2022/01/ANNEXE-FISCALE-2022.pdf.
+    PDF scanné, lu par OCR le 2026-12-31 : art. 2 p. PDF 2-5 (avant 2022, informatique et solaire au taux réduit ;
+    matériel agricole et hôtellerie, restauration, circuits touristiques agréés soumis au taux réduit).'
+  page_constatee: 3
+  fichier_local: ${POLICY_GUIDES_SOURCES}/mali/corpus/dgi/annexe-fiscale-lf-2022.pdf
+  sha256: e6862c3b3ef04068e267bae694b0cc440ba2d6d8f6d8e5193ad9e7127e8bcbdc
+  verifie_le: '2026-12-31'

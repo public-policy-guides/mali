@@ -100,11 +100,13 @@ impôts de 2006, que le Journal officiel ne publie que par extrait, le reprend e
 générale des marchés publics. Deux points restent hors de portée de ce chapitre : les taux de 1991 à
 mars 1999 ; la loi de
 finances pour 2012 qui institue le **taux réduit de 5 %**, connue par l'examen des politiques
-commerciales de l'OMC (2017) et non retrouvée au Journal officiel, de même que la liste du taux
-réduit et les textes de 2022 à 2026.
+commerciales de l'OMC (2017) et non retrouvée au Journal officiel. L'annexe fiscale à la loi de
+finances pour 2022, publiée par la Direction générale des impôts, en donne le champ d'origine
+(matériel informatique et matériels de production de l'énergie solaire) et l'étend en 2022 au
+matériel agricole et à l'hôtellerie, la restauration et les circuits touristiques agréés.
 :::
 
-<!-- TODO (juriste) : taux de TVA 1991-mars 1999 (loi n°90-115) ; loi n°2011-078 (LF 2012, taux réduit) et liste du taux réduit ; textes 2022-2026 (corpus JO lacunaire). -->
+<!-- TODO (juriste) : taux de TVA 1991-mars 1999 (loi n°90-115) ; loi n°2011-078 (LF 2012, taux réduit ; seul un visa au J.O. 2012-02 la cite) ; textes 2023-2026 (corpus JO lacunaire). -->
 
 ## Les droits de douane
 
