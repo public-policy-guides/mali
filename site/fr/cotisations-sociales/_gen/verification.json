@@ -1,18 +1,18 @@
 {
  "_cotisations_sociales_agents_publics.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6) · 1 chiffre concordant avec une source officielle (CMSS). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_cotisations_sociales_non_salaries_et_regimes_universels.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6) · 1 chiffre concordant avec une source officielle (CLEISS (établissement public français)). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_cotisations_sociales_salaries_du_secteur_prive.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (6/6) · 1 chiffre concordant avec une source officielle (INPS). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_prestations_familiales.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (CLEISS (établissement public français)). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }
