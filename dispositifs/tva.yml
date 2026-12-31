@@ -21,6 +21,7 @@ etapes:
     date_effet: "1991-01-01"
     rupture: true
     statut: annonce
+    before_series: true   # Q438 a : avant la première étape prouvée (loi n°99-012, 1999)
     taux: a_reconstituer
     textes:
       - loi: Loi n°90-115/AN-RM du 30 décembre 1990 portant institution de la Taxe sur la Valeur Ajoutée et de la Taxe sur les Prestations de Services

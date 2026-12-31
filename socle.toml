@@ -42,3 +42,21 @@ langue = "fr"
 quarto_version = "1.6.39"
 optimiser = true
 manifestes = ["structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 a).
+# Hors noyau, marqués « En préparation » : IS, taxe foncière, patente, enregistrement, annexes, SMIG.
+[redistribution_core]
+chapters = [
+  "fiscalite/_impot_revenu.qmd",
+  "cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd",
+  "cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd",
+  "cotisations-sociales/_cotisations_sociales_agents_publics.qmd",
+  "cotisations-sociales/_prestations_familiales.qmd",
+  "retraites/_retraites_salaries_du_secteur_prive.qmd",
+  "retraites/_retraites_agents_publics.qmd",
+  "fiscalite/_impots_indirects.qmd",
+  "fiscalite/_droits_accises.qmd",
+  "compensation/_carburants.qmd",
+  "compensation/_electricite.qmd",
+  "compensation/_denrees_intrants.qmd",
+]
