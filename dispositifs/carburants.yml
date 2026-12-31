@@ -253,6 +253,7 @@ etapes:
     fin: "2022-05-31"
     portee: ajustement
     statut: annonce
+    gap: {reason: "aucun texte adopté : communiqués de la Commission de suivi (13/05/2022) et de l'ONAP (07/06/2022) seulement", search: "J.O. 2022 (corpus local, 61 fascicules sur 100), onap.ml, commerce.gouv.ml, finances.gouv.ml (injoignables), amap.ml, Wayback ; 31/12/2026"}
     textes:
       - titre: Conférence de presse des ministres du Commerce et des Finances, 11 août 2022
         cle: amap2022viechere
@@ -271,6 +272,7 @@ etapes:
     portee: etape
     rupture_de: tipp-2001
     statut: annonce
+    gap: {reason: "aucun texte adopté : communiqués de la Commission de suivi (13/05/2022) et de l'ONAP (07/06/2022) seulement", search: "J.O. 2022 (corpus local, 61 fascicules sur 100), onap.ml, commerce.gouv.ml, finances.gouv.ml (injoignables), amap.ml, Wayback ; 31/12/2026"}
     avant: super 762 F/l ; gas-oil 760 F/l
     apres: super 811 F/l ; gas-oil 809 F/l (prix de revient 1 024 et 1 039 F/l)
     textes:

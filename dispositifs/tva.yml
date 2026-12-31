@@ -229,6 +229,7 @@ etapes:
       agricole et le matériel informatique ; le taux de 5 % en est le plancher.
     date_effet: "2012-01-01"
     statut: annonce
+    gap: {reason: "introuvable : loi n°2011-078 absente du J.O. local (n°51 et 52 de 2011, seul un visa au J.O. 2012-02 la cite) et de la médiathèque de la DGI (annexes fiscales depuis 2018)", search: "corpus J.O. local (gazette.sqlite, plein texte), sgg-mali.ml, dgi.gouv.ml (médiathèque, CGI consolidé), 31/12/2026"}
     taux: 18 % (normal) ; 5 % (réduit)
     textes:
       - titre: Loi n°2011-078 du 23 décembre 2011 portant adoption du budget de l'État au titre de l'exercice budgétaire 2012 (d'après OMC, WT/TPR/S/362, annexe 5 – Mali, 2017, § 3.22, p. 347)
