@@ -104,21 +104,26 @@ etapes:
 
   - periode: exercices 2007 et suivants (CGI 2006)
     nature: >
-      Le Code général des impôts de 2006 (loi n°06-067 du 29 décembre 2006) recodifie l'IS, mais le
-      J.O. n°05 de 2007 ne le publie que par extrait (art. 1, 2, 444 à 446) : le taux de l'IS et le
-      régime du minimum forfaitaire dans le nouveau code n'y figurent pas. Indice indirect : un arrêté
+      Le Code général des impôts de 2006 (loi n°06-067 du 29 décembre 2006) recodifie l'IS. Le J.O.
+      n°05 de 2007 ne le publie que par extrait (art. 1, 2, 444 à 446) ; le texte adopté intégral,
+      publié par la DGMP, fixe le taux de l'IS à **35 %** (art. 85) et un minimum de **0,75 %** du
+      chiffre d'affaires hors taxe, dû même en cas de déficit (art. 86). Concordant : un arrêté
       du 20 juin 2007 exonère encore le PMU-Mali de « l'impôt forfaitaire de 0,75 % du chiffre
       d'affaires » et de l'IS « à hauteur de 75 % du bénéfice fiscal ». La loi n°10-014 du 31 mai
       2010 modifie les articles 47 (exemptions d'IS), 49, 51, 55, 74, 80, 81 et 87 (régime
       mère-filiales, prix de transfert, frais de siège) sans toucher au taux.
     date_effet: "2007-01-01"
-    statut: a_reconstituer
+    statut: verifie
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
         jo: J.O. de la République du Mali n°05 du 20 février 2007, p. 179 (publication par extrait)
         fascicule: mali-2007-05
         url: https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf
         note: Taux de l'IS et minimum forfaitaire du CGI 2006 non publiés dans ce fascicule.
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 85 (taux de 35 %) et 86 (minimum de 0,75 %), p. PDF 39
+        url: https://web.archive.org/web/20170829043614/http://www.dgmp.gouv.ml/sites/default/files/code_general_impots.pdf
+        note: Texte adopté intégral publié par la DGMP (site de l'État, Q403 a), capture Wayback du 29/08/2017.
       - titre: Arrêté n°07-1559/MEF-SG du 20 juin 2007 fixant la clé de répartition des enjeux du PMU-Mali et le régime fiscal applicable à la société
         article: art. 5 (exonérations de l'impôt forfaitaire de 0,75 % du chiffre d'affaires ; IS à hauteur de 75 % du bénéfice fiscal)
         jo: J.O. de la République du Mali n°02 du 9 janvier 2009, p. 71
