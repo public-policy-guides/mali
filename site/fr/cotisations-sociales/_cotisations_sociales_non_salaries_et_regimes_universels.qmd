@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "non-salariés et régimes universels"
 ```
 
-Ce chapitre présente les cotisations de ceux que le salariat n'atteint pas : commerçants, artisans,
+Restent ceux que le salariat n'atteint pas : commerçants, artisans,
 industriels, membres des professions libérales et travailleurs indépendants. Le régime général de
 l'[Institut national de prévoyance sociale](#g-inps) (INPS) est construit pour les salariés relevant du Code
 du travail, dont l'employeur précompte et verse les cotisations. Pour les autres, l'État ouvre deux

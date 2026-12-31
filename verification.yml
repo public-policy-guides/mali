@@ -1,2 +1,114 @@
 version: 1
-chapters: {}
+# Chiffres concordants avec une source officielle (Q435 b, 31/12/2026), en attendant un relecteur.
+# Copies conservées dans le dépôt de sources du Mali (sources-mali#11) ; empreintes ci-dessous.
+chapters:
+  fiscalite/_impot_revenu.qmd:
+    source_checks:
+      - id: ir-bareme-2015-taux-superieur
+        claim: "barème du 1er juillet 2015 : 0 % jusqu'à 330 000 FCFA, 37 % au-delà de 3 494 130 FCFA"
+        value: "0 à 330.000 : 0 % ; au-delà de 3.494.130 : 37 % (art. 10, loi n°2016-10)"
+        source: "Code général des impôts consolidé, art. 10 (copie du 31/12/2026)"
+        issuer: DGI Mali
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/dgi/cgi-consolide-dgi-2026-12-31.html
+        sha256: 32cbd24e5cbd327d8a6c1e6b327cd62de5ffda541aa1f33c80bdb52012b737f5
+        date: 2026-12-31
+        measure: impot-revenu
+  fiscalite/_impots_indirects.qmd:
+    source_checks:
+      - id: pc-aes-2025
+        claim: "prélèvement confédéral de solidarité de l'AES de 0,5 % sur les importations de pays tiers, depuis 2025"
+        value: "new 0.5 percent tariff on imports from outside the bloc (from March 31, 2025)"
+        source: "FMI, Country Report No. 25/106 (Mali), mai 2025, p. PDF 52"
+        issuer: FMI
+        copy: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/fmi/rapports/cr-25-106-ml.pdf
+        sha256: 3d4b737360ad15d5c520cfa7d5464faf781139232897af6cda5607f196ebded3
+        date: 2026-12-31
+        anchor: sec-indirects
+  fiscalite/_droits_accises.qmd:
+    source_checks:
+      - id: iscp-vehicules-13cv
+        claim: "véhicules de tourisme d'au moins 13 chevaux : 5 %"
+        value: "Véhicules de tourisme dont la puissance est ≥ à 13 cv : 5 % (art. 240)"
+        source: "Code général des impôts consolidé, art. 240 (copie du 31/12/2026)"
+        issuer: DGI Mali
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/dgi/cgi-consolide-dgi-2026-12-31.html
+        sha256: 32cbd24e5cbd327d8a6c1e6b327cd62de5ffda541aa1f33c80bdb52012b737f5
+        date: 2026-12-31
+        anchor: sec-accises-histoire
+  cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.qmd:
+    source_checks:
+      - id: amo-taux-prive
+        claim: "AMO : 3,06 % salarié, 3,50 % employeur (6,56 %)"
+        value: "Assurance Maladie Obligatoire : 6,56 % dont 3,50 % à la charge de l'employeur et 3,06 à la charge du salarié"
+        source: "INPS, page « Présentation » (capture Wayback du 22/10/2020)"
+        issuer: INPS
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/inps/presentation-wayback-20201022.html
+        sha256: f0ced135137b8fc56a3b10d503db0f9f27fbc4941697d3a4a1ee72ecf84d29d5
+        date: 2026-12-31
+        anchor: sec-cs-prive-etat-du-droit
+  cotisations-sociales/_prestations_familiales.qmd:
+    source_checks:
+      - id: pf-taux-volontaires
+        claim: "assurés volontaires : cotisation de prestations familiales de 8 % à leur charge"
+        value: "assurance volontaire, prestations familiales : 8 % (au 1er janvier 2025)"
+        source: "CLEISS, « Les cotisations de sécurité sociale au Mali » (copie du 31/12/2026)"
+        issuer: CLEISS (établissement public français)
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/cleiss/cotisations-mali-2026-12-31.html
+        sha256: 19da9293515a8797765e0dcee5eda6b3d734cc3ad1955655e7913209d5eed691
+        date: 2026-12-31
+        anchor: sec-pf
+  cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.qmd:
+    source_checks:
+      - id: volontaire-vieillesse-classe1
+        claim: "assurance volontaire : vieillesse 9 %, revenu forfaitaire de la première classe 125 000 FCFA"
+        value: "vieillesse-invalidité-décès 9 % ; classe 1 : 125 000 FCFA par trimestre (au 1er janvier 2025)"
+        source: "CLEISS, « Les cotisations de sécurité sociale au Mali » (copie du 31/12/2026)"
+        issuer: CLEISS (établissement public français)
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/cleiss/cotisations-mali-2026-12-31.html
+        sha256: 19da9293515a8797765e0dcee5eda6b3d734cc3ad1955655e7913209d5eed691
+        date: 2026-12-31
+        anchor: sec-cs-ns-calcul
+  cotisations-sociales/_cotisations_sociales_agents_publics.qmd:
+    source_checks:
+      - id: cmss-retenue-abondement
+        claim: "retenue de 4 % et abondement de l'État de 13 %"
+        value: "4 % pour le fonctionnaire ; 13 % pour l'employeur (État ou collectivité)"
+        source: "CMSS, page « Vous êtes fonctionnaire ? » (copie du 31/12/2026)"
+        issuer: CMSS
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/cmss/fonctionnaire-2026-12-31.html
+        sha256: aaf41433facc50ced64bf09050815c92eda163e46656cd75f38029fffe99edc2
+        date: 2026-12-31
+        anchor: sec-cs-agents-calcul
+  retraites/_retraites_agents_publics.qmd:
+    source_checks:
+      - id: cmss-annuite
+        claim: "2 % par annuité liquidable, salaire de référence des cinq dernières années"
+        value: "Taux d'annuité : 2 %"
+        source: "CMSS, page « Vous êtes fonctionnaire ? » (copie du 31/12/2026)"
+        issuer: CMSS
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/cmss/fonctionnaire-2026-12-31.html
+        sha256: aaf41433facc50ced64bf09050815c92eda163e46656cd75f38029fffe99edc2
+        date: 2026-12-31
+        anchor: sec-rap-calcul
+  retraites/_retraites_salaries_du_secteur_prive.qmd:
+    source_checks:
+      - id: inps-age-58
+        claim: "liquidation à 58 ans après 13 ans d'assurance ; anticipation dès 53 ans"
+        value: "l'assuré âgé de 58 ans et ayant accompli au moins treize (13) ans d'assurance ; retraite anticipée à 53 ans au moins (15 ans d'assurance)"
+        source: "Portail des démarches administratives du Mali, fiche « pension de retraite INPS » (copie du 31/12/2026)"
+        issuer: Administration malienne (demarchesadministratives.gouv.ml)
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/administration/demarches-retraite-inps-2026-12-31.html
+        sha256: 13b3093b7ff5d19f1198ea8981ad859ae9acd6b373745850bf48d57a29579817
+        date: 2026-12-31
+        anchor: sec-rsp-calcul
+  compensation/_carburants.qmd:
+    source_checks:
+      - id: tipp-petrole-lampant-2013
+        claim: "TIPP du pétrole lampant, axe de Dakar, 2013 : 4,33 F par kg"
+        value: "355 F par hectolitre à la densité 0,820, soit 4,33 F par kg (juin 2013, axe de Dakar)"
+        source: "FMI, Country Report No. 14/31, Automatic Fuel Pricing Mechanism, tableau 2"
+        issuer: FMI
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/fmi/imf-cr-14-31-mali-fuel-pricing.pdf
+        sha256: a8d7788b73994c804f7f1ede120857a710e788cd5541ad9b0ff57e23136a183c
+        date: 2026-12-31
+        anchor: sec-carburants-2013

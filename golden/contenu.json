@@ -25,7 +25,7 @@
    "empreinte_cellules": "5c4651202a2ffd1df88dfba27fad621631af975b",
    "empreinte_titres": "05703d5a9ffc74d1c4558f84fa2ae3de79041a5b",
    "figures": 3,
-   "mots_prose": 8543,
+   "mots_prose": 8547,
    "n_cellules": 477,
    "titres": [
     "Table des matières",
@@ -55,7 +55,7 @@
    "empreinte_cellules": "ba881eb7015ae55020678e2358f8c83052cd7ba0",
    "empreinte_titres": "dca5525c7ad950bad2498ad71b25817b18f17c55",
    "figures": 4,
-   "mots_prose": 6057,
+   "mots_prose": 6056,
    "n_cellules": 225,
    "titres": [
     "Table des matières",
@@ -226,7 +226,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "476f1900bf0a3c255186e491d88ea3c86e12d055",
    "figures": 0,
-   "mots_prose": 1906,
+   "mots_prose": 1832,
    "n_cellules": 0,
    "titres": [
     "Contribuer",
@@ -254,7 +254,7 @@
    "empreinte_cellules": "5d3e9e6431c45068324152c9e5544ec27283b5ed",
    "empreinte_titres": "7d7017af19987446646fb94c9138eacf7d6d4807",
    "figures": 0,
-   "mots_prose": 2589,
+   "mots_prose": 2596,
    "n_cellules": 135,
    "titres": [
     "Table des matières",
@@ -276,7 +276,7 @@
    "empreinte_cellules": "1ee35ade196da030a08a28798b2c482d28dc5e9b",
    "empreinte_titres": "ede1a89bf294145e7d83b5f3b28db496cd519af1",
    "figures": 0,
-   "mots_prose": 1664,
+   "mots_prose": 1671,
    "n_cellules": 57,
    "titres": [
     "Table des matières",
@@ -294,7 +294,7 @@
    "empreinte_cellules": "87927afd13dc1a214a3102b108de5a6b7bbc752e",
    "empreinte_titres": "119cebbd9ae0a4033a7a443f433f9399ba79a358",
    "figures": 0,
-   "mots_prose": 2404,
+   "mots_prose": 2412,
    "n_cellules": 52,
    "titres": [
     "Table des matières",
@@ -410,7 +410,7 @@
    "empreinte_cellules": "f4733bdf0752fad614bf8359057dc19b251d4c5f",
    "empreinte_titres": "a4cbefaba41208f7410f945d990cd7c917d39fdc",
    "figures": 1,
-   "mots_prose": 2725,
+   "mots_prose": 2737,
    "n_cellules": 246,
    "titres": [
     "Table des matières",
@@ -448,7 +448,7 @@
    "empreinte_cellules": "1afa04df40f4b86c0e6b4a8d8209935cf00a2a6e",
    "empreinte_titres": "ebdb22f0e09e8f3706a5a7f8bd67a3b32e9b6d66",
    "figures": 5,
-   "mots_prose": 3181,
+   "mots_prose": 3206,
    "n_cellules": 767,
    "titres": [
     "Table des matières",
@@ -468,7 +468,7 @@
    "empreinte_cellules": "818d7e284bbb0bdb50a3c47c80e14e0b11a785f4",
    "empreinte_titres": "dffd13b9c52955e8392f44f0374a0e47041b7a3c",
    "figures": 0,
-   "mots_prose": 1132,
+   "mots_prose": 1157,
    "n_cellules": 414,
    "titres": [
     "Table des matières",
@@ -485,7 +485,7 @@
    "empreinte_cellules": "38fabe7f3c49af1758a84f4a5b98118c70342875",
    "empreinte_titres": "80e5afb12291c0b1e3e658ce75ed6f7b15c31cef",
    "figures": 0,
-   "mots_prose": 1658,
+   "mots_prose": 1667,
    "n_cellules": 274,
    "titres": [
     "Table des matières",
@@ -500,7 +500,7 @@
    "empreinte_cellules": "21417f1c1a90b6df3ddb7e17fa86021e2f853ca9",
    "empreinte_titres": "1f241ef9d83081f73bcc7d4ddc5e4f7f22da9a03",
    "figures": 0,
-   "mots_prose": 537,
+   "mots_prose": 562,
    "n_cellules": 113,
    "titres": [
     "Table des matières",
@@ -608,7 +608,7 @@
    "empreinte_cellules": "a5bbf5030b15b24ecedb18f130419ee6b74c135d",
    "empreinte_titres": "a4d10c7acb209cdb8abf9484820adf69af364dd0",
    "figures": 5,
-   "mots_prose": 5495,
+   "mots_prose": 5505,
    "n_cellules": 695,
    "titres": [
     "Table des matières",
@@ -638,7 +638,7 @@
    "empreinte_cellules": "c5a36393383cfeb87b94dd93346960f3baffbdec",
    "empreinte_titres": "d9f2552afb404cae95fde1db007fef9c3024425b",
    "figures": 0,
-   "mots_prose": 804,
+   "mots_prose": 829,
    "n_cellules": 60,
    "titres": [
     "Table des matières",
@@ -648,12 +648,12 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "fbc25a14b5c007982417e306223a7801f35078c2",
-   "empreinte_cellules": "479ebf9dbe392a25a6be2850e791c75769a94278",
+   "empreinte": "e9bd2b83e269274943b36c78d4949376db8f3180",
+   "empreinte_cellules": "1ebb4c4e4da67c3d715043c33b9bfb1ac63cc698",
    "empreinte_titres": "b74da10a9c0d6e7ae66ee2de069d9d6ca17b931a",
    "figures": 3,
-   "mots_prose": 2814,
-   "n_cellules": 141,
+   "mots_prose": 2871,
+   "n_cellules": 150,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
@@ -672,7 +672,7 @@
    "empreinte_cellules": "a4029a46c3dbf1c06d701aff4346bd4d0ce6981b",
    "empreinte_titres": "ee389495ceb5dd5e22893e1902421c95da6e9cd5",
    "figures": 3,
-   "mots_prose": 8203,
+   "mots_prose": 8228,
    "n_cellules": 553,
    "titres": [
     "Table des matières",
@@ -701,7 +701,7 @@
    "empreinte_cellules": "b863c7c4ceaf12c4b24de34cf044cc10ae46bb2a",
    "empreinte_titres": "37f33c2cf2af1e8aedc5f6b2d82c6e4193b5cb0b",
    "figures": 0,
-   "mots_prose": 458,
+   "mots_prose": 483,
    "n_cellules": 75,
    "titres": [
     "Table des matières",
@@ -715,7 +715,7 @@
    "empreinte_cellules": "6a90dcf466745ff91359dc18eec83950543062b1",
    "empreinte_titres": "76a68d5a74c4441a1305af7470d5ecc7f2872568",
    "figures": 1,
-   "mots_prose": 1717,
+   "mots_prose": 1707,
    "n_cellules": 91,
    "titres": [
     "Table des matières",
@@ -850,7 +850,7 @@
    "empreinte_cellules": "f9b7030dc737cc9a2bbee8b39dd1894c49612f71",
    "empreinte_titres": "a43db1b2c5596dde09afaf38dd5cdc1c520cf989",
    "figures": 1,
-   "mots_prose": 3210,
+   "mots_prose": 3251,
    "n_cellules": 175,
    "titres": [
     "Table des matières",
@@ -974,7 +974,7 @@
    "empreinte_cellules": "294e19da95afe770895ea295dca5db823eb04d10",
    "empreinte_titres": "b74750aa4f9009aead1e01542e224f8c0d201d0f",
    "figures": 2,
-   "mots_prose": 4484,
+   "mots_prose": 4493,
    "n_cellules": 471,
    "titres": [
     "Table des matières",
@@ -999,7 +999,7 @@
    "empreinte_cellules": "db3a4e4df06bc3cd60b678d40f21d388cb10566d",
    "empreinte_titres": "7033f43807fea6c378a7b6c0b2bcc6a9e55507ea",
    "figures": 3,
-   "mots_prose": 4783,
+   "mots_prose": 4794,
    "n_cellules": 472,
    "titres": [
     "Table des matières",
@@ -1037,8 +1037,8 @@
    ]
   },
   "fr/verification.html": {
-   "empreinte": "d0d3de99da54181d9675aa6256c4588c33a1ef0c",
-   "empreinte_cellules": "f730851d2de1914c786be59c96b0534d91e38e04",
+   "empreinte": "e28d3219c9e37ca1481a0f6be97ad36d5fea690a",
+   "empreinte_cellules": "fa8cd723c2334fce3b7cd8e8a42851e124cfd3f7",
    "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
    "figures": 0,
    "mots_prose": 0,

@@ -1,10 +1,10 @@
 {
  "_retraites_agents_publics.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (12/12). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (12/12) · 1 chiffre concordant avec une source officielle (CMSS). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_retraites_salaries_du_secteur_prive.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (12/12). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (12/12) · 1 chiffre concordant avec une source officielle (Administration malienne (demarchesadministratives.gouv.ml)). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }

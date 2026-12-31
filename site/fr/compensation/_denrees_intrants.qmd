@@ -303,8 +303,8 @@ pour 2026 fait état d'une exonération de 25 % des droits de douane sur le sucr
 contrepartie de la fixation de prix plafonds » [@mali2025plf2026, p. 794]
 ([registre](#r-denrees-sucre-25)). Sa date et son texte ne sont pas donnés par ce document.
 
-Ces chiffres de 2022 sont des déclarations officielles faites hors du Journal officiel ; ils ne
-s'inscrivent dans aucune série et portent sur sept mois. Aucune série annuelle du coût de ces
+Ces chiffres de 2022 sont des déclarations officielles faites hors du Journal officiel ; ils
+n'entrent dans aucune série et portent sur sept mois. Aucune série annuelle du coût de ces
 allègements n'est publiée dans les documents budgétaires relevés.
 <!-- TODO (documentaliste) : série annuelle des manques à gagner sur les denrées (rapports sur les
 dépenses fiscales, DGD) ; à défaut, TODO pour la construire. -->

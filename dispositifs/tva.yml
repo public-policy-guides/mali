@@ -21,6 +21,7 @@ etapes:
     date_effet: "1991-01-01"
     rupture: true
     statut: annonce
+    before_series: true   # Q438 a : avant la première étape prouvée (loi n°99-012, 1999)
     taux: a_reconstituer
     textes:
       - loi: Loi n°90-115/AN-RM du 30 décembre 1990 portant institution de la Taxe sur la Valeur Ajoutée et de la Taxe sur les Prestations de Services
@@ -219,14 +220,16 @@ etapes:
 
   - periode: à compter de 2012 — taux réduit de 5 %
     nature: >
-      La loi de finances pour l'exercice 2012 institue un taux réduit de 5 % sur certains produits,
-      ventes et prestations de services jusque-là exonérés de TVA, entre autres les matériels
-      agricoles et informatiques. Le taux standard reste de 18 %. Cadre communautaire : la directive
+      La loi de finances pour l'exercice 2012 institue un taux réduit de 5 %. Selon l'annexe fiscale
+      à la loi de finances pour 2022, deux biens y sont alors soumis : le matériel informatique et
+      les matériels de production de l'énergie solaire ; le matériel agricole reste exonéré
+      jusqu'en 2022 (l'OMC, 2017, le classe à tort au taux réduit). Le taux standard reste de 18 %. Cadre communautaire : la directive
       n° 02/2009/CM/UEMOA du 27 mars 2009 (art. 29 nouveau) autorise un taux réduit de 5 à 10 %, sur
       dix biens et services au plus choisis dans une liste communautaire qui comprend le matériel
       agricole et le matériel informatique ; le taux de 5 % en est le plancher.
     date_effet: "2012-01-01"
     statut: annonce
+    gap: {reason: "introuvable : loi n°2011-078 absente du J.O. local (n°51 et 52 de 2011, seul un visa au J.O. 2012-02 la cite) et de la médiathèque de la DGI (annexes fiscales depuis 2018)", search: "corpus J.O. local (gazette.sqlite, plein texte), sgg-mali.ml, dgi.gouv.ml (médiathèque, CGI consolidé), 31/12/2026"}
     taux: 18 % (normal) ; 5 % (réduit)
     textes:
       - titre: Loi n°2011-078 du 23 décembre 2011 portant adoption du budget de l'État au titre de l'exercice budgétaire 2012 (d'après OMC, WT/TPR/S/362, annexe 5 – Mali, 2017, § 3.22, p. 347)
@@ -259,19 +262,26 @@ etapes:
 
   - periode: à compter de 2022
     nature: >
-      Extension du champ du taux réduit de 5 % par la loi de finances pour 2022 : outre le matériel
-      informatique (position tarifaire 84.71), le matériel agricole (déjà au taux réduit selon
-      l'OMC, 2017) et les équipements de production d'énergie solaire, éolienne et de bioénergie, il
-      couvrirait les prestations des hôtels, restaurants et voyagistes agréés (article 195 E du CGI).
+      Extension du champ du taux réduit de 5 % par la loi de finances pour 2022 (annexe fiscale,
+      art. 2) : jusque-là limité au matériel informatique et aux matériels de production de
+      l'énergie solaire, il couvre désormais le matériel agricole des positions 82.01 à 84.32, dont
+      l'exonération est supprimée (art. 195 IV D du CGI), et les prestations d'hébergement et de
+      restauration des hôtels, restaurants et organismes assimilés agréés et des organisateurs de
+      circuits touristiques agréés (art. 195 E nouveau).
       L'hébergement et la restauration agréés, les circuits touristiques agréés et les matériels
       d'énergie solaire figurent dans la liste communautaire de la directive n° 02/2009/CM/UEMOA.
     date_effet: "2022-01-01"
-    statut: annonce
+    statut: verifie
     taux: 18 % (normal) ; 5 % (réduit, champ étendu)
     textes:
-      - titre: Loi de finances pour l'exercice 2022 (extension du taux réduit de TVA)
-        article: art. 195 E et art. 229 du CGI
-        note: "Corpus J.O. 2022 partiel (61 fascicules indexés sur 100 au 27/12/2026) ; la loi de finances pour 2022 n'y figure pas (recherche plein texte « 195 E » et titre)."
+      - titre: "État U : annexe fiscale à la loi n°2021-071 du 23 décembre 2021 portant loi de finances pour l'exercice 2022"
+        article: art. 2 (taux réduit de TVA ; art. 195 IV D complété et 195 E nouveau du CGI), p. PDF 2-5
+        url: https://web.archive.org/web/20261116190859/https://www.dgi.gouv.ml/wp-content/uploads/2022/01/ANNEXE-FISCALE-2022.pdf
+        note: >
+          Annexe publiée par la DGI (site de l'État, Q403 a), PDF scanné lu par OCR ; p. 3 : « deux biens
+          ont été soumis au taux réduit de 5 % … le matériel informatique et … les matériels de
+          production de l'énergie solaire ». La loi n°2021-071 elle-même (J.O. n°40 du 24 décembre 2021,
+          p. 1599) ne porte que le budget. Effet au 1er janvier 2022 (loi de finances de l'année).
 
   - periode: à compter de 2025
     nature: >

@@ -9,8 +9,8 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "salariés du secteur privé"
 ```
 
-Ce chapitre présente les **cotisations assises sur le salaire** des travailleurs relevant du Code
-du travail. Une [cotisation sociale](#g-cotisation-sociale) est un prélèvement proportionnel à la rémunération, versé par
+Les travailleurs relevant du Code du travail paient des **cotisations assises sur le
+salaire**. Une [cotisation sociale](#g-cotisation-sociale) est un prélèvement proportionnel à la rémunération, versé par
 l'employeur et, pour une part, par le salarié, qui ouvre des droits à des prestations : allocations
 familiales, soins, pensions, réparation des [accidents du travail](#g-accidents-travail-maladies-professionnelles). Au Mali, ces cotisations
 financent d'abord le régime général géré par l'[Institut national de prévoyance sociale](#g-inps) (INPS), régi
@@ -28,7 +28,7 @@ des pensions [@mali2003loi036 ; @mali2006loi008]. Les taux des branches du régi
 vieillesse-invalidité-décès — ne sont donc fixés par aucun texte identifié ici.
 <!-- RECHERCHE cotisations-inps-1999 : loi n°99-041 du 12 août 1999 (Code de prévoyance sociale)
 et décret fixant les taux par branche, le partage et le plafond (voir docs/notes/depouillement-cotisations.md, Restes 1) -->
-Ce chapitre présente l'AMO pour tous les publics qu'elle couvre ; les chapitres des agents publics
+L'AMO est présentée ici pour tous les publics qu'elle couvre ; les chapitres des agents publics
 et des non-salariés y renvoient. Les pensions que financent les cotisations de vieillesse sont
 présentées au volume consacré aux retraites.
 

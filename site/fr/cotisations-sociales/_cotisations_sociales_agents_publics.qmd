@@ -9,7 +9,7 @@ disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
 REGIME = "agents publics"
 ```
 
-Ce chapitre présente les **cotisations des agents publics** : fonctionnaires de l'État et des
+Les **agents publics** cotisent à part : fonctionnaires de l'État et des
 collectivités territoriales, militaires et parlementaires. Ces agents ne relèvent pas de
 l'[Institut national de prévoyance sociale](#g-inps) (INPS), qui gère le régime des salariés soumis au Code du
 travail, mais d'une caisse propre, la [Caisse des retraites du Mali](#g-crm) (CRM), devenue [Caisse malienne
