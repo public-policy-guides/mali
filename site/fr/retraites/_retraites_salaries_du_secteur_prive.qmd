@@ -151,8 +151,13 @@ l'âge de départ et le plancher.
    identifié ne fixe lequel s'applique : le point de départ de la majoration n'est donc pas
    établi.
 4. **L'âge.** La pension se liquide à 58 ans. Entre 53 et 55 ans, l'assuré peut demander une
-   liquidation anticipée, diminuée d'un **abattement** de 5 % par année d'anticipation ; à 55 ans
-   révolus, la liquidation anticipée se fait sans abattement [@mali2006loi008, art. 144].
+   liquidation anticipée, diminuée d'un **abattement** de 5 % par année d'anticipation ; la loi ne
+   prévoit l'abattement que pour la demande faite entre 53 et 55 ans, et aucun au-delà
+   [@mali2006loi008, art. 144]. L'article 144 ne fixe pas de durée d'assurance propre à la
+   liquidation anticipée : reste celle de l'article 143, treize ans. La fiche administrative de
+   l'INPS exige pourtant quinze ans d'assurance pour la retraite anticipée ; aucun texte retrouvé
+   au *Journal officiel* ne fixe cette durée pour les salariés. Quinze ans est la durée requise des assurés volontaires,
+   à partir de 55 ans [@mali2004dec567, art. 36].
    L'assuré reconnu inapte au travail liquide sans abattement dès 53 ans
    [@mali2003loi036, art. 145].
 5. **Le plancher.** Aucune pension ne peut être calculée sur un salaire moyen inférieur au « SMIG

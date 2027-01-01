@@ -99,7 +99,7 @@ chapters:
         issuer: Administration malienne (demarchesadministratives.gouv.ml)
         copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/administration/demarches-retraite-inps-2026-12-31.html
         sha256: 13b3093b7ff5d19f1198ea8981ad859ae9acd6b373745850bf48d57a29579817
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-rsp-calcul
   compensation/_carburants.qmd:
     source_checks:
@@ -112,3 +112,25 @@ chapters:
         sha256: a8d7788b73994c804f7f1ede120857a710e788cd5541ad9b0ff57e23136a183c
         date: 2026-12-31
         anchor: sec-carburants-2013
+  compensation/_electricite.qmd:
+    source_checks:
+      - id: edm-perte-apres-subvention-2023-2024
+        claim: "perte d'EDM-SA après subvention : 180,1 Md F CFA en 2023 (1,20 % du PIB) et 62,2 Md en 2024 (0,39 %)"
+        value: "EDM continued to face substantial losses in 2024, losing about 0.4 percent of GDP—an improvement from 1.2 percent in 2023"
+        source: "FMI, Country Report No. 25/255 (Mali, consultation article IV 2025), septembre 2025, § 8, p. PDF 10"
+        issuer: FMI
+        copy: ${POLICY_GUIDES_SOURCES}/west-africa/corpus/fmi/rapports/cr-25-255-ml.pdf
+        sha256: 7ce643f415dd470baf252396729060046a181ddafc45126cf346567899eaa4f6
+        date: 2027-01-01
+        anchor: sec-electricite-longue-etatq
+  compensation/_denrees_intrants.qmd:
+    source_checks:
+      - id: engrais-subvention-2008-2017
+        claim: "subvention des engrais : 11,64 Md FCFA (2008-2009) à 36,70 Md (2017-2018) ; 51 779 à 495 748 t"
+        value: "la quantité d'engrais distribuée par le PSI […] passant de 52 000 à 496 000 tonnes entre 2008 et 2017 ; le cout des subventions sur les engrais est passé de 12 milliards à 37 milliards […] entre 2008 et 2017"
+        source: "Banque mondiale, République du Mali, Rapport de revue du secteur agricole, vol. 2, août 2022, p. 57"
+        issuer: Banque mondiale
+        copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/banque-mondiale/rapport-revue-secteur-agricole-v2-2022-08.pdf
+        sha256: e432430c44f6a25aceac0c2615d95012a46997973ee23812b2c12b10e3f3058b
+        date: 2027-01-01
+        anchor: sec-denrees-longue

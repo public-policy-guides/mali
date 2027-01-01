@@ -648,7 +648,9 @@ subvention oscille entre 30 milliards de F CFA (2020) et 75 milliards (2019), av
 en 2021 et 60 milliards en 2024. Le résultat d'EDM-SA avant subvention passe d'une perte de
 55,1 milliards en 2015 à 108 milliards en 2018, puis à 254,6 milliards en 2022, avant de revenir à
 122,2 milliards en 2024 ; après subvention, la perte atteint 209,6 milliards en 2022
-(@fig-electricite-subvention). **Rapportée à la dépense de l'État**, la subvention culmine à 3,20 %
+(@fig-electricite-subvention). Elle est encore de 180,1 milliards en 2023, soit 1,20 % du PIB, et
+retombe à 62,2 milliards en 2024, soit 0,39 % du PIB. Le FMI donne les mêmes ordres de grandeur :
+une perte d'environ 1,2 % du PIB en 2023 et de 0,4 % en 2024 [@imf-cr-25-255-2025, § 8]. **Rapportée à la dépense de l'État**, la subvention culmine à 3,20 %
 en 2019 et tombe à 1,10 % en 2023 ; **rapportée au PIB**, elle varie entre 0,23 % (2023) et 0,63 %
 (2019) (@fig-electricite-subvention).
 

@@ -1910,6 +1910,48 @@
       },
       "publisher": "World Bank",
       "URL": "https://documents1.worldbank.org/curated/en/099033126185015176/pdf/P516046-2d915b14-22a2-466b-a182-095a82a65b43.pdf"
+    },
+    {
+      "id": "imf-cr-25-255-2025",
+      "type": "report",
+      "title": "Mali: 2025 Article IV Consultation — Staff Report",
+      "collection-title": "IMF Country Report",
+      "number": "25/255",
+      "author": [
+        {
+          "literal": "Fonds monétaire international"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9
+          ]
+        ]
+      },
+      "publisher": "International Monetary Fund",
+      "URL": "https://www.imf.org/-/media/files/publications/cr/2025/english/1mliea2025002-source-pdf.pdf"
+    },
+    {
+      "id": "worldbank-2022-mali-revue-secteur-agricole-v2",
+      "type": "report",
+      "title": "République du Mali — Rapport de revue du secteur agricole, volume 2",
+      "author": [
+        {
+          "literal": "Banque mondiale"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8
+          ]
+        ]
+      },
+      "publisher": "Banque mondiale",
+      "URL": "https://documents1.worldbank.org/curated/en/099335112062215857/pdf/P175852091c1f90e08fe703c7e10685ad9.pdf"
     }
   ]
 }
