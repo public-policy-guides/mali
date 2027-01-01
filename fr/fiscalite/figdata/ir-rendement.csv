@@ -1,0 +1,11 @@
+# Figure-data — généré le 2026-12-25
+# séries : ir-rendement, ml-recettes-fiscales, ml-pib-nominal
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Impôt sur les traitements et salaires recouvré, Mali, 2020-2023
+Année,Retenue sur le secteur privé (Md FCFA courants),Retenue sur le secteur public (Md FCFA courants),Total (Md FCFA courants),Part des recettes fiscales (%),Part du PIB (%)
+2020,109.3,19.6,128.9,8.9,1.08
+2021,119.8,11.5,131.3,8.0,1.03
+2022,110.0,31.1,141.1,8.9,1.0
+2023,136.0,38.5,174.5,9.2,1.16

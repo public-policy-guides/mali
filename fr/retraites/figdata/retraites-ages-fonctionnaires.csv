@@ -1,0 +1,25 @@
+# Figure-data — généré le 2026-12-27
+# séries : retraites-ages-fonctionnaires
+# sources (citation) : @mali2002loi053; @mali2019loi024
+# fiches : 
+# méthode/hypothèses : Loi n°02-053, art. 111 et 112 ; loi n°2019-024, art. 1er ; âges au 31 décembre de chaque année.
+# note : Limites d'âge et âges de la retraite sur demande des fonctionnaires selon la catégorie, 2002-2019 (ans)
+Année,"Limite d'âge,<br>catégorie A","Limite d'âge,<br>catégorie B2","Limite d'âge,<br>catégorie B1","Limite d'âge,<br>catégorie C","Retraite sur demande,<br>catégorie A","Retraite sur demande,<br>catégorie B2","Retraite sur demande,<br>catégorie B1","Retraite sur demande,<br>catégorie C"
+2002,62,59,58,55,58,56,55,52
+2003,62,59,58,55,58,56,55,52
+2004,62,59,58,55,58,56,55,52
+2005,62,59,58,55,58,56,55,52
+2006,62,59,58,55,58,56,55,52
+2007,62,59,58,55,58,56,55,52
+2008,62,59,58,55,58,56,55,52
+2009,62,59,58,55,58,56,55,52
+2010,62,59,58,55,58,56,55,52
+2011,62,59,58,55,58,56,55,52
+2012,62,59,58,55,58,56,55,52
+2013,62,59,58,55,58,56,55,52
+2014,62,59,58,55,58,56,55,52
+2015,62,59,58,55,58,56,55,52
+2016,62,59,58,55,58,56,55,52
+2017,62,59,58,55,58,56,55,52
+2018,62,59,58,55,58,56,55,52
+2019,65,62,61,58,62,59,58,55

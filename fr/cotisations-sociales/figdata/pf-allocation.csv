@@ -1,0 +1,39 @@
+# Figure-data — généré le 2026-12-26
+# séries : pf-allocation-escalier, ml-ipc, ml-ipc-base2023
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Montant mensuel de l'allocation familiale par enfant (FCFA), 2003-2026, montants établis sur les textes
+Grandeur,Année,"Montant en vigueur, moyenne de l'année (valeurs courantes)",Indice des prix à la consommation,Montant en valeurs de 2025
+Allocation familiale par enfant,2004,1000.0,74.2,1675.1
+Allocation familiale par enfant,2005,1000.0,78.9,1575.3
+Allocation familiale par enfant,2006,1000.0,80.2,1549.8
+Allocation familiale par enfant,2007,1000.0,81.3,1528.8
+Allocation familiale par enfant,2008,1250.0,88.8,1749.6
+Allocation familiale par enfant,2009,1500.0,90.9,2051.1
+Allocation familiale par enfant,2010,1500.0,90.6,2057.9
+Allocation familiale par enfant,2011,1500.0,94.7,1968.8
+Allocation familiale par enfant,2012,1500.0,99.7,1870.0
+Allocation familiale par enfant,2013,1500.0,99.1,1881.4
+Allocation familiale par enfant,2014,1500.0,100.0,1864.4
+Allocation familiale par enfant,2015,2500.0,101.4,3064.5
+Allocation familiale par enfant,2016,3500.0,99.6,4367.8
+Allocation familiale par enfant,2017,3500.0,102.0,4265.9
+Allocation familiale par enfant,2018,3500.0,103.9,4185.8
+Allocation familiale par enfant,2019,3500.0,100.8,4316.7
+Allocation familiale par enfant,2020,3500.0,101.3,4295.8
+Allocation familiale par enfant,2021,3500.0,105.2,4135.3
+Allocation familiale par enfant,2022,3500.0,115.4,3769.8
+Allocation familiale par enfant,2023,3500.0,117.7,3695.2
+Allocation familiale par enfant,2024,3500.0,121.5,3581.4
+Allocation familiale par enfant,2025,3500.0,124.3,3500.0
+Enfant vivant avec un handicap,2016,4000.0,99.6,4991.8
+Enfant vivant avec un handicap,2017,4000.0,102.0,4875.3
+Enfant vivant avec un handicap,2018,4000.0,103.9,4783.8
+Enfant vivant avec un handicap,2019,4000.0,100.8,4933.3
+Enfant vivant avec un handicap,2020,4000.0,101.3,4909.4
+Enfant vivant avec un handicap,2021,4000.0,105.2,4726.0
+Enfant vivant avec un handicap,2022,4000.0,115.4,4308.3
+Enfant vivant avec un handicap,2023,4000.0,117.7,4223.0
+Enfant vivant avec un handicap,2024,4000.0,121.5,4093.0
+Enfant vivant avec un handicap,2025,4000.0,124.3,4000.0

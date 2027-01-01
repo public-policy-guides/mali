@@ -1,0 +1,35 @@
+# Figure-data — généré le 2026-12-25
+# séries : carburants-tipp-escalier-escalier
+# sources (citation) : 
+# fiches : 
+# méthode/hypothèses : 
+# note : Taux de la taxe intérieure sur les produits pétroliers sur le super et le gas-oil sortis de dépôt, axe de Dakar, barèmes publiés identifiés, 2001-2013 (F CFA par kilo net)
+Grandeur,Date d'effet,Valeur,Ce que fait le texte,Texte,Journal officiel
+Super,2001-08-10,147.55,fixe la valeur,"Arrêté n°01-1958/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°1 du 10 janvier 2003, p. 31"
+Super,2001-10-10,153.85,change la valeur,"Arrêté n°01-2622/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°10 du 10 avril 2004, p. 396"
+Super,2002-02-11,177.72,change la valeur,"Arrêté n°02-0239/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°27 du 30 septembre 2004, p. 1077"
+Super,2002-05-10,177.72,reprend la valeur sans la changer,"Arrêté n°02-0915/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°31 du 10 novembre 2004, p. 1210"
+Super,2002-10-10,177.72,reprend la valeur sans la changer,"Arrêté n°02-2209/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°4 du 10 février 2005, p. 144"
+Super,2003-02-14,222.81,change la valeur,"Arrêté n°03-0232/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°9 du 31 mars 2004, p. 328"
+Super,2003-03-10,223.47,change la valeur,"Arrêté n°03-0424/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°11 du 20 avril 2005, p. 430"
+Super,2003-05-12,245.69,change la valeur,"Arrêté n°03-0962/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°28 du 10 octobre 2005, p. 1100"
+Super,2003-06-10,255.38,change la valeur,"Arrêté n°03-1203/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°35 du 20 décembre 2005, p. 1371"
+Super,2003-07-10,271.13,change la valeur,"Arrêté n°03-1472/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°1 du 10 janvier 2006, p. 16"
+Super,2003-10-10,252.56,change la valeur,"Arrêté n°03-2144/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°6 du 28 février 2006, p. 224"
+Super,2003-12-31,,supprime la grandeur,,
+Super,2013-07-10,94.35,fixe la valeur,"Arrêté n°2013-2796/MEAH-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°42 du 17 octobre 2014, p. 1655"
+Super,2013-12-31,,supprime la grandeur,,
+Gas-oil,2001-08-10,32.08,fixe la valeur,"Arrêté n°01-1958/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°1 du 10 janvier 2003, p. 31"
+Gas-oil,2001-10-10,36.61,change la valeur,"Arrêté n°01-2622/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°10 du 10 avril 2004, p. 396"
+Gas-oil,2002-02-11,64.07,change la valeur,"Arrêté n°02-0239/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°27 du 30 septembre 2004, p. 1077"
+Gas-oil,2002-05-10,64.07,reprend la valeur sans la changer,"Arrêté n°02-0915/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°31 du 10 novembre 2004, p. 1210"
+Gas-oil,2002-10-10,64.07,reprend la valeur sans la changer,"Arrêté n°02-2209/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°4 du 10 février 2005, p. 144"
+Gas-oil,2003-02-14,66.36,change la valeur,"Arrêté n°03-0232/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°9 du 31 mars 2004, p. 328"
+Gas-oil,2003-03-10,52.63,change la valeur,"Arrêté n°03-0424/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°11 du 20 avril 2005, p. 430"
+Gas-oil,2003-05-12,96.22,change la valeur,"Arrêté n°03-0962/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°28 du 10 octobre 2005, p. 1100"
+Gas-oil,2003-06-10,107.4,change la valeur,"Arrêté n°03-1203/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°35 du 20 décembre 2005, p. 1371"
+Gas-oil,2003-07-10,110.39,change la valeur,"Arrêté n°03-1472/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°1 du 10 janvier 2006, p. 16"
+Gas-oil,2003-10-10,106.21,change la valeur,"Arrêté n°03-2144/MEF-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°6 du 28 février 2006, p. 224"
+Gas-oil,2003-12-31,,supprime la grandeur,,
+Gas-oil,2013-07-10,45.83,fixe la valeur,"Arrêté n°2013-2796/MEAH-SG, annexe, tableau 1 (sortie de dépôt, axe de Dakar)","J.O. n°42 du 17 octobre 2014, p. 1655"
+Gas-oil,2013-12-31,,supprime la grandeur,,

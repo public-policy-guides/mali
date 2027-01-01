@@ -1,0 +1,24 @@
+# Figure-data — généré le 2026-12-25
+# séries : patente-synthetique-commercants
+# sources (citation) : @mali1999loi011; @mali2008loi009
+# fiches : 
+# méthode/hypothèses : Loi n°99-011, art. 177, et loi n°08-009, art. 74 nouveau ; revendeur de 1999 : 1re zone.
+# note : Forfait de l'impôt synthétique d'un commerçant selon le chiffre d'affaires, tarifs de 1999 et de 2008 (FCFA de 2025 et FCFA courants par an)
+Tarif,Rubrique,"Chiffre d'affaires, de<br>(M FCFA, exclu)","à<br>(M FCFA, inclus)",Forfait<br>(FCFA courants),Forfait<br>(FCFA de 2025),Texte
+1999,revendeur,0.0,1.0,14700,26403,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,revendeur,1.0,2.5,36750,66007,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,"commerçant en gros, demi-gros ou détail",2.5,5.0,120000,215532,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,"commerçant en gros, demi-gros ou détail",5.0,10.0,180000,323298,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,"commerçant en gros, demi-gros ou détail",10.0,15.0,300000,538829,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,"commerçant en gros, demi-gros ou détail",15.0,20.0,600000,1077659,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+1999,"commerçant en gros, demi-gros ou détail",20.0,30.0,900000,1616488,"Loi n°99-011, art. 177 (J.O. n°10 du 10 mai 1999, p. 374-379)"
+2008,revendeur,0.0,1.0,14700,20575,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,revendeur,1.0,2.0,36750,51438,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",2.0,3.0,55000,76981,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",3.0,4.0,85000,118971,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",4.0,5.0,120000,167959,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",5.0,10.0,180000,251939,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",10.0,15.0,300000,419899,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",15.0,20.0,500000,699831,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",20.0,25.0,700000,979764,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
+2008,"commerçant en gros, demi-gros ou détail",25.0,30.0,900000,1259696,"Loi n°08-009, art. 74 nouveau (J.O. n°13 du 28 mars 2008, p. 486-490)"
