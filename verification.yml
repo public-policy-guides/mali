@@ -99,7 +99,7 @@ chapters:
         issuer: Administration malienne (demarchesadministratives.gouv.ml)
         copy: ${POLICY_GUIDES_SOURCES}/mali/corpus/administration/demarches-retraite-inps-2026-12-31.html
         sha256: 13b3093b7ff5d19f1198ea8981ad859ae9acd6b373745850bf48d57a29579817
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-rsp-calcul
   compensation/_carburants.qmd:
     source_checks:
