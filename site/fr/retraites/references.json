@@ -858,6 +858,25 @@
       "page": "246-267",
       "URL": "https://sgg-mali.ml/JO/2023/mali-jo-2023-07.pdf",
       "title-short": "Ordonnance n° 2023-015/PT-RM du 21 mars 2023"
+    },
+    {
+      "type": "legislation",
+      "jurisdiction": "Mali",
+      "id": "mali2004dec567",
+      "title": "Décret n°04-567/P-RM du 8 décembre 2004 fixant les modalités d'application de la loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            12,
+            8
+          ]
+        ]
+      },
+      "container-title": "Journal officiel de la République du Mali, n°09 du 31 mars 2005",
+      "page": "328-331",
+      "URL": "https://sgg-mali.ml/JO/2005/mali-jo-2005-09.pdf",
+      "title-short": "Décret n° 04-567/P-RM du 8 décembre 2004"
     }
   ]
 }
